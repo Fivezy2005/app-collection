@@ -77,6 +77,7 @@ TRACKED = [
         "asset_contains": ".ipa",
         "asset_must_contain": "Quill.ipa",
         "version_from": "tag",  # tag v1.3.9-build176 -> version 1.3.9, buildVersion 176
+        "include_prerelease": True,  # track beta releases, not just latest stable
     },
 ]
 
@@ -124,7 +125,15 @@ def main():
             print(f"skip {bundle}: not in apps.json", file=sys.stderr)
             continue
         try:
-            release = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases/latest")
+            if rule.get("include_prerelease"):
+                # newest release overall, beta or stable (list is newest-first)
+                releases = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases?per_page=5")
+                release = releases[0] if releases else None
+                if release is None:
+                    print(f"skip {rule['repo']}: no releases", file=sys.stderr)
+                    continue
+            else:
+                release = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases/latest")
         except Exception as e:
             print(f"skip {rule['repo']}: API failed: {e}", file=sys.stderr)
             continue
