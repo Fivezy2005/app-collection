@@ -56,6 +56,20 @@ TRACKED = [
         "asset_must_contain": "Erosion_",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "com.huami.gestultx",
+        "repo": "huami1314/GestaltX",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "GestaltX_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "me.ssus.gestaltedit",
+        "repo": "frs0n/GestaltEdit",
+        "asset_contains": "-unsigned.ipa",
+        "asset_must_contain": "GestaltEdit-",
+        "version_from": "tag",
+    },
 ]
 
 
