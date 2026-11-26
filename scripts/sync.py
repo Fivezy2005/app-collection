@@ -6,6 +6,7 @@ No IPA is downloaded. Uses GITHUB_TOKEN from the environment when present.
 """
 import json
 import os
+import re
 import sys
 import urllib.request
 
@@ -70,6 +71,13 @@ TRACKED = [
         "asset_must_contain": "GestaltEdit-",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "dev.madebynuz.dev.feather",
+        "repo": "NuzProjects/Quill",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Quill.ipa",
+        "version_from": "tag",  # tag v1.3.9-build176 -> version 1.3.9, buildVersion 176
+    },
 ]
 
 
@@ -126,6 +134,11 @@ def main():
             continue
         tag = (release.get("tag_name") or "").strip()
         version = tag[1:] if tag.startswith("v") else tag
+        # Quill-style tags: v1.3.9-build176 -> version 1.3.9, buildVersion 176
+        m = re.match(r"^(.*)-build(\d+)$", version)
+        if m:
+            version = m.group(1)
+            app["buildVersion"] = m.group(2)
         # YTKACE: keep tweak version as version, YouTube version as buildVersion
         if bundle == "com.google.ios.youtube":
             # asset name: YTKACE_1.1.9_YouTube_21.47.6.ipa
