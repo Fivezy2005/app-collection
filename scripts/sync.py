@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Sync apps.json from upstream GitHub Releases. Twice daily via Actions.
+Reads GitHub API /repos/{owner}/{repo}/releases/latest, picks the .ipa asset
+by rule, and updates apps.json in place. Only writes when something changed.
+No IPA is downloaded. Uses GITHUB_TOKEN from the environment when present.
+"""
+import json
+import os
+import sys
+import urllib.request
+
+APPS_JSON = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "apps.json")
+
+# repo, asset picker, version source
+# version_from: "tag" = release tag stripped of leading v, "ytkace" = tweak tag vX.Y.Z
+# asset: substring that must be in the asset name, plus .ipa suffix
+TRACKED = [
+    {
+        "bundleIdentifier": "com.mystyle.purelive.liu",
+        "repo": "wzgrx/PureLive",
+        "asset_contains": "-ios-unsigned.ipa",
+        "version_from": "pubspec",  # tag is vX.Y.Z, asset is PureLive-X.Y.Z-<build>-ios-unsigned.ipa
+    },
+    {
+        "bundleIdentifier": "com.example.kazumi",
+        "repo": "Predidit/Kazumi",
+        "asset_contains": "_no_sign.ipa",
+        "asset_must_contain": "Kazumi_ios_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.linkpass.kazumi",
+        "repo": "LinkPass888/Kazumi-Swift",
+        "asset_contains": "_no_sign.ipa",
+        "asset_must_contain": "Kazumi_ios_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.example.piliplus",
+        "repo": "bggRGjQaUbCoE/PiliPlus",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "PiliPlus_ios_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.google.ios.youtube",
+        "repo": "itzzace/ytkace",
+        "asset_contains": ".ipa",
+        "asset_must_not_contain": "iOS16",
+        "version_from": "tag",  # tag v1.1.9; YouTube version is in the asset name
+    },
+    {
+        "bundleIdentifier": "com.jbdotparty.Erosion",
+        "repo": "Kianuni/Erosion-CN",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Erosion_",
+        "version_from": "tag",
+    },
+]
+
+
+def gh_get(url):
+    req = urllib.request.Request(url, headers={
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "app-collection-sync",
+    })
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def pick_asset(release, rule):
+    assets = [a for a in release.get("assets", []) if a["name"].endswith(".ipa")]
+    cands = []
+    for a in assets:
+        name = a["name"]
+        if rule.get("asset_contains") and rule["asset_contains"] not in name:
+            continue
+        if rule.get("asset_must_contain") and rule["asset_must_contain"] not in name:
+            continue
+        if rule.get("asset_must_not_contain") and rule["asset_must_not_contain"] in name:
+            continue
+        cands.append(a)
+    if not cands:
+        return None
+    # Prefer the largest file when several match (full IPA over stub).
+    cands.sort(key=lambda a: a.get("size", 0), reverse=True)
+    return cands[0]
+
+
+def main():
+    with open(APPS_JSON, encoding="utf-8") as f:
+        doc = json.load(f)
+    by_bundle = {a["bundleIdentifier"]: a for a in doc["apps"]}
+    changed = False
+    for rule in TRACKED:
+        bundle = rule["bundleIdentifier"]
+        app = by_bundle.get(bundle)
+        if app is None:
+            print(f"skip {bundle}: not in apps.json", file=sys.stderr)
+            continue
+        try:
+            release = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases/latest")
+        except Exception as e:
+            print(f"skip {rule['repo']}: API failed: {e}", file=sys.stderr)
+            continue
+        asset = pick_asset(release, rule)
+        if asset is None:
+            print(f"skip {rule['repo']}: no .ipa asset in latest release", file=sys.stderr)
+            continue
+        tag = (release.get("tag_name") or "").strip()
+        version = tag[1:] if tag.startswith("v") else tag
+        # YTKACE: keep tweak version as version, YouTube version as buildVersion
+        if bundle == "com.google.ios.youtube":
+            # asset name: YTKACE_1.1.9_YouTube_21.47.6.ipa
+            parts = asset["name"].replace(".ipa", "").split("_")
+            # ["YTKACE", "1.1.9", "YouTube", "21.47.6"]
+            if len(parts) >= 4:
+                version = parts[1]
+                app["buildVersion"] = parts[3]
+        date = release.get("published_at") or asset.get("updated_at") or ""
+        url = asset["browser_download_url"]
+        size = asset.get("size")
+        if app.get("version") == version and app.get("downloadURL") == url:
+            continue
+        print(f"update {bundle}: {app.get('version')} -> {version} ({url})")
+        app["version"] = version
+        app["versionDate"] = date
+        app["downloadURL"] = url
+        if size:
+            app["size"] = size
+        desc = (release.get("body") or "").strip()
+        entry = {
+            "version": version,
+            "date": date,
+            "downloadURL": url,
+            "localizedDescription": desc[:4000] if desc else app.get("localizedDescription", ""),
+        }
+        if size:
+            entry["size"] = size
+        if app.get("buildVersion"):
+            entry["buildVersion"] = app["buildVersion"]
+        if app.get("minOSVersion"):
+            entry["minOSVersion"] = app["minOSVersion"]
+        versions = app.setdefault("versions", [])
+        versions = [v for v in versions if v.get("version") != version]
+        versions.insert(0, entry)
+        app["versions"] = versions[:5]
+        changed = True
+    if changed:
+        with open(APPS_JSON, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        print("apps.json updated")
+    else:
+        print("apps.json already up to date")
+
+
+if __name__ == "__main__":
+    main()
