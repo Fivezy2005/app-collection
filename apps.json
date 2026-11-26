@@ -145,6 +145,66 @@
           "version": "1.0.7"
         }
       ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "MobileGestalt editor for iPhone and iPad",
+      "localizedDescription": "GestaltX 1.1.1 (Build 11140102). MobileGestalt editor for iPhone and iPad: display, device, iPad, Apple Intelligence and region presets, field editor, backups and restore. Requires iOS 27.x.",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#4A90D9",
+      "category": "utilities",
+      "version": "1.1.1",
+      "buildVersion": "11140102",
+      "versionDate": "2026-11-13T16:46:05Z",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "minOSVersion": "27.0",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11140102",
+          "date": "2026-11-13T16:46:05Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "minOSVersion": "27.0",
+          "localizedDescription": "GestaltX 1.1.1 (Build 11140102). MobileGestalt editor for iPhone and iPad. Requires iOS 27.x."
+        }
+      ]
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit",
+      "developerName": "frs0n",
+      "subtitle": "Edit MobileGestalt on-device",
+      "localizedDescription": "GestaltEdit 2.3.1 (14). Edit com.apple.MobileGestalt.plist directly on iPhone and iPad, with presets, a full field editor and backup / restore. Requires iOS / iPadOS 27+, developer mode. Keep the App Group entitlement when signing.",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/main/docs/icon.png",
+      "tintColor": "#6E56CF",
+      "category": "utilities",
+      "version": "2.3.1",
+      "buildVersion": "14",
+      "versionDate": "2026-11-16T16:03:54Z",
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+      "size": 7261456,
+      "minOSVersion": "27.0",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "2.3.1",
+          "buildVersion": "14",
+          "date": "2026-11-16T16:03:54Z",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+          "size": 7261456,
+          "minOSVersion": "27.0",
+          "localizedDescription": "GestaltEdit 2.3.1 (14). Requires iOS / iPadOS 27+ and developer mode. Keep the App Group entitlement when signing."
+        }
+      ]
     }
   ],
   "description": "My personal AltStore / SideStore / Feather source. Auto-synced twice a day from upstream GitHub Releases.",
@@ -154,7 +214,9 @@
     "com.linkpass.kazumi",
     "com.example.piliplus",
     "com.google.ios.youtube",
-    "com.jbdotparty.Erosion"
+    "com.jbdotparty.Erosion",
+    "com.huami.gestultx",
+    "me.ssus.gestaltedit"
   ],
   "iconURL": "https://github.com/Fivezy2005.png",
   "identifier": "com.fivezy.app-collection",
