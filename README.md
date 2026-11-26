@@ -16,6 +16,8 @@ https://raw.githubusercontent.com/Fivezy2005/app-collection/main/apps.json
 - PiliPlus (`bggRGjQaUbCoE/PiliPlus`, upstream) — unsigned iOS IPA
 - YTKACE (`itzzace/ytkace`) — iOS 17+ IPA (YouTube 21.47.6, YTKACE 1.1.9)
 - Erosion-CN (`Kianuni/Erosion-CN`) — v1.0.7, keep App Group entitlement when signing
+- GestaltX (`huami1314/GestaltX`) — v1.1.1, iOS 27.x MobileGestalt editor
+- GestaltEdit (`frs0n/GestaltEdit`) — v2.3.1, iOS 27+, keep App Group entitlement when signing
 
 ## How sync works
 
