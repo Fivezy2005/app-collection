@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/Fivezy2005/app-collection/main/apps.json
 - Erosion-CN (`Kianuni/Erosion-CN`) — v1.0.7, keep App Group entitlement when signing
 - GestaltX (`huami1314/GestaltX`) — v1.1.1, iOS 27.x MobileGestalt editor
 - GestaltEdit (`frs0n/GestaltEdit`) — v2.3.1, iOS 27+, keep App Group entitlement when signing
+- Quill (`NuzProjects/Quill`) — v1.3.9, Feather fork, on-device signing with your own certificate
 
 ## How sync works
 
