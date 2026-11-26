@@ -1,0 +1,165 @@
+{
+  "apps": [
+    {
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "category": "entertainment",
+      "developerName": "wzgrx",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-ios-unsigned.ipa",
+      "iconURL": "https://github.com/wzgrx.png",
+      "localizedDescription": "Pure Live: watch live streams from many platforms in one app.",
+      "name": "Pure Live",
+      "subtitle": "Pure Live live-stream aggregator",
+      "tintColor": "#E74C3C",
+      "version": "5.7.3",
+      "versionDate": "2026-11-26T15:41:07Z",
+      "versions": [
+        {
+          "date": "2026-11-26T15:41:07Z",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-ios-unsigned.ipa",
+          "localizedDescription": "Pure Live 5.7.3 (build 5149). Unsigned IPA for AltStore / SideStore signing.",
+          "version": "5.7.3"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.example.kazumi",
+      "category": "entertainment",
+      "developerName": "Predidit",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+      "iconURL": "https://github.com/Predidit.png",
+      "localizedDescription": "Kazumi: anime streaming client with danmaku, based on custom rules.",
+      "name": "Kazumi",
+      "subtitle": "Anime streaming with danmaku",
+      "tintColor": "#FF7A59",
+      "version": "2.4.7",
+      "versionDate": "2026-11-26T04:37:59Z",
+      "versions": [
+        {
+          "date": "2026-11-26T04:37:59Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "localizedDescription": "Kazumi 2.4.7. Unsigned IPA for AltStore / SideStore signing.",
+          "version": "2.4.7"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "category": "entertainment",
+      "developerName": "LinkPass",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
+      "iconURL": "https://linkpass888.github.io/Sideload/assets/apps/kazumi.png",
+      "localizedDescription": "Kazumi Swift: native SwiftUI anime streaming client with danmaku, based on custom rules.",
+      "name": "Kazumi Swift",
+      "size": 21572090,
+      "subtitle": "Anime streaming, native SwiftUI",
+      "tintColor": "#3FBFA8",
+      "version": "3.1.3",
+      "versionDate": "2026-11-25T02:28:50Z",
+      "versions": [
+        {
+          "date": "2026-11-25T02:28:50Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
+          "localizedDescription": "Kazumi Swift 3.1.3. Unsigned IPA for AltStore / SideStore signing.",
+          "size": 21572090,
+          "version": "3.1.3"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.example.piliplus",
+      "category": "entertainment",
+      "developerName": "bggRGjQaUbCoE",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "iconURL": "https://github.com/bggRGjQaUbCoE.png",
+      "localizedDescription": "PiliPlus: third-party Bilibili client (upstream, not the BTR fork).",
+      "name": "PiliPlus",
+      "subtitle": "Third-party Bilibili client",
+      "tintColor": "#FB7299",
+      "version": "2.2.1",
+      "versionDate": "2026-11-14T08:11:53Z",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
+          "size": 25053075
+        }
+      ],
+      "size": 25053075
+    },
+    {
+      "buildVersion": "21.47.6",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "category": "entertainment",
+      "developerName": "itzzace",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.9/YTKACE_1.1.9_YouTube_21.47.6.ipa",
+      "iconURL": "https://github.com/itzzace.png",
+      "localizedDescription": "YTKACE 1.1.9 on YouTube 21.47.6. Open-source YouTube enhancer with downloads, SponsorBlock, background playback. Requires iOS 17+.",
+      "minOSVersion": "17.0",
+      "name": "YTKACE",
+      "size": 143414110,
+      "subtitle": "YouTube with downloads, SponsorBlock and background play",
+      "tintColor": "#FF0000",
+      "version": "1.1.9",
+      "versionDate": "2026-11-22T23:14:34Z",
+      "versions": [
+        {
+          "buildVersion": "21.47.6",
+          "date": "2026-11-22T23:14:34Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.9/YTKACE_1.1.9_YouTube_21.47.6.ipa",
+          "localizedDescription": "YTKACE 1.1.9 on YouTube 21.47.6. Requires iOS 17+.",
+          "minOSVersion": "17.0",
+          "size": 143414110,
+          "version": "1.1.9"
+        }
+      ]
+    },
+    {
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "buildVersion": "32",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "category": "utilities",
+      "developerName": "Kianuni",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
+      "name": "Erosion-CN",
+      "size": 6948364,
+      "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
+      "tintColor": "#CF7D46",
+      "version": "1.0.7",
+      "versionDate": "2026-11-25T03:13:04Z",
+      "versions": [
+        {
+          "buildVersion": "32",
+          "date": "2026-11-25T03:13:04Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Requires App Group entitlement when signing.",
+          "size": 6948364,
+          "version": "1.0.7"
+        }
+      ]
+    }
+  ],
+  "description": "My personal AltStore / SideStore / Feather source. Auto-synced twice a day from upstream GitHub Releases.",
+  "featuredApps": [
+    "com.mystyle.purelive.liu",
+    "com.example.kazumi",
+    "com.linkpass.kazumi",
+    "com.example.piliplus",
+    "com.google.ios.youtube",
+    "com.jbdotparty.Erosion"
+  ],
+  "iconURL": "https://github.com/Fivezy2005.png",
+  "identifier": "com.fivezy.app-collection",
+  "name": "App Collection",
+  "subtitle": "Pure Live, Kazumi, Kazumi Swift, PiliPlus, YTKACE, Erosion-CN",
+  "tintColor": "#5B8DEF",
+  "website": "https://github.com/Fivezy2005/app-collection"
+}
