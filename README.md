@@ -14,6 +14,7 @@ https://raw.githubusercontent.com/Fivezy2005/app-collection/main/apps.json
 - Kazumi (`Predidit/Kazumi`) — unsigned iOS IPA
 - Kazumi Swift (`LinkPass888/Kazumi-Swift`) — unsigned iOS IPA
 - PiliPlus (`bggRGjQaUbCoE/PiliPlus`, upstream) — unsigned iOS IPA
+- PiliPlus 海外加速版 (`lemonteaau/PiliPlus`, PiliPlus fork with built-in BTR multi-thread download) — unsigned iOS IPA; same bundle ID as upstream PiliPlus, install one or the other
 - YTKACE (`itzzace/ytkace`) — iOS 17+ IPA (YouTube 21.47.6, YTKACE 1.1.9)
 - Erosion-CN (`Kianuni/Erosion-CN`) — v1.0.7, keep App Group entitlement when signing
 - GestaltX (`huami1314/GestaltX`) — v1.1.1, iOS 27.x MobileGestalt editor

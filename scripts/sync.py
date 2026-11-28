@@ -38,10 +38,19 @@ TRACKED = [
     },
     {
         "bundleIdentifier": "com.example.piliplus",
+        "name": "PiliPlus",
         "repo": "bggRGjQaUbCoE/PiliPlus",
         "asset_contains": ".ipa",
         "asset_must_contain": "PiliPlus_ios_",
         "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.example.piliplus",
+        "name": "PiliPlus 海外加速版",
+        "repo": "lemonteaau/PiliPlus",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "PiliPlus-custom-ios-unsigned.ipa",
+        "version_from": "tag",  # tag v2.2.1-fork.5870 -> version 2.2.1-fork.5870
     },
     {
         "bundleIdentifier": "com.google.ios.youtube",
@@ -107,6 +116,13 @@ TRACKED = [
         "asset_must_contain": "AnimeFlow-ios-",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "ani.baka",
+        "repo": "AniBakaBaka/AniBaka",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "-ios-unsigned.ipa",
+        "version_from": "tag",
+    },
 ]
 
 
@@ -145,10 +161,13 @@ def main():
     with open(APPS_JSON, encoding="utf-8") as f:
         doc = json.load(f)
     by_bundle = {a["bundleIdentifier"]: a for a in doc["apps"]}
+    by_key = {(a["bundleIdentifier"], a["name"]): a for a in doc["apps"]}
     changed = False
     for rule in TRACKED:
         bundle = rule["bundleIdentifier"]
-        app = by_bundle.get(bundle)
+        # Same bundle ID can appear twice (PiliPlus upstream + BTR fork):
+        # rules with "name" match by (bundleIdentifier, name).
+        app = by_key.get((bundle, rule["name"])) if rule.get("name") else by_bundle.get(bundle)
         if app is None:
             print(f"skip {bundle}: not in apps.json", file=sys.stderr)
             continue

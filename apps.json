@@ -89,6 +89,29 @@
       ]
     },
     {
+      "bundleIdentifier": "com.example.piliplus",
+      "category": "entertainment",
+      "developerName": "lemonteaau",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5870/PiliPlus-custom-ios-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
+      "name": "PiliPlus 海外加速版",
+      "size": 25144060,
+      "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
+      "tintColor": "#FB7299",
+      "version": "2.2.1-fork.5870",
+      "versionDate": "2026-11-22T09:41:17Z",
+      "versions": [
+        {
+          "date": "2026-11-22T09:41:17Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5870/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "PiliPlus 海外加速版 2.2.1-fork.5870，基于上游 PiliPlus 2.2.1，内置 BTR 多线程下载。Unsigned IPA for AltStore / SideStore signing.",
+          "size": 25144060,
+          "version": "2.2.1-fork.5870"
+        }
+      ]
+    },
+    {
       "buildVersion": "21.47.6",
       "bundleIdentifier": "com.google.ios.youtube",
       "category": "entertainment",
@@ -343,6 +366,30 @@
           "minOSVersion": "15.0",
           "size": 29735422,
           "version": "2.7.0"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "ani.baka",
+      "category": "entertainment",
+      "developerName": "AniBakaBaka",
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
+      "localizedDescription": "AniBaka: cross-platform anime aggregator, media player and danmaku client with multi-source playback, offline cache and local media library.",
+      "minOSVersion": "13.0",
+      "name": "AniBaka",
+      "subtitle": "Cross-platform anime aggregator and danmaku player",
+      "tintColor": "#0077B6",
+      "version": "5.2.5+261113",
+      "versionDate": "2026-11-18T12:04:44Z",
+      "versions": [
+        {
+          "date": "2026-11-18T12:04:44Z",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
+          "localizedDescription": "AniBaka 5.2.5+261113. Unsigned IPA for AltStore / SideStore signing.",
+          "minOSVersion": "13.0",
+          "size": 23563780,
+          "version": "5.2.5+261113"
         }
       ]
     }
