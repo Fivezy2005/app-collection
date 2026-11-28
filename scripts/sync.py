@@ -86,6 +86,27 @@ TRACKED = [
         "asset_must_contain": "Camlo_",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "org.animeko.animeko",
+        "repo": "open-ani/animeko",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "ani-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.anich",
+        "repo": "Sle2p/AniCh",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "anich-ios-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.ligg.animeflow",
+        "repo": "openAnimeFlow/AnimeFlow",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "AnimeFlow-ios-",
+        "version_from": "tag",
+    },
 ]
 
 
