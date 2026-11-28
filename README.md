@@ -19,6 +19,7 @@ https://raw.githubusercontent.com/Fivezy2005/app-collection/main/apps.json
 - GestaltX (`huami1314/GestaltX`) — v1.1.1, iOS 27.x MobileGestalt editor
 - GestaltEdit (`frs0n/GestaltEdit`) — v2.3.1, iOS 27+, keep App Group entitlement when signing
 - Quill (`NuzProjects/Quill`) — v1.4.0-beta3, Feather fork, on-device signing with your own certificate (tracks beta releases)
+- Camlo (`Kianuni/Camlo`) — v1.3.4, dynamic lock screen workshop for iOS 26/27, keep App Group entitlement when signing for one-tap direct write
 
 ## How sync works
 

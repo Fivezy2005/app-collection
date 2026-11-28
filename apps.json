@@ -73,20 +73,20 @@
       "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus: third-party Bilibili client (upstream, not the BTR fork).",
       "name": "PiliPlus",
+      "size": 25053075,
       "subtitle": "Third-party Bilibili client",
       "tintColor": "#FB7299",
       "version": "2.2.1",
       "versionDate": "2026-11-14T08:11:53Z",
       "versions": [
         {
-          "version": "2.2.1",
           "date": "2026-11-14T08:11:53Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
           "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
-          "size": 25053075
+          "size": 25053075,
+          "version": "2.2.1"
         }
-      ],
-      "size": 25053075
+      ]
     },
     {
       "buildVersion": "21.47.6",
@@ -137,12 +137,12 @@
       "versionDate": "2026-11-28T02:48:12Z",
       "versions": [
         {
-          "version": "1.0.8",
+          "buildVersion": "32",
           "date": "2026-11-28T02:48:12Z",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
           "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
           "size": 7081576,
-          "buildVersion": "32"
+          "version": "1.0.8"
         },
         {
           "buildVersion": "32",
@@ -155,95 +155,122 @@
       ]
     },
     {
-      "name": "GestaltX",
-      "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huamidev",
-      "subtitle": "MobileGestalt editor for iPhone and iPad",
-      "localizedDescription": "GestaltX 1.1.1 (Build 11140102). MobileGestalt editor for iPhone and iPad: display, device, iPad, Apple Intelligence and region presets, field editor, backups and restore. Requires iOS 27.x.",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "#4A90D9",
-      "category": "utilities",
-      "version": "1.1.1",
       "buildVersion": "11140102",
-      "versionDate": "2026-11-13T16:46:05Z",
+      "bundleIdentifier": "com.huami.gestultx",
+      "category": "utilities",
+      "developerName": "huamidev",
       "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794,
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "localizedDescription": "GestaltX 1.1.1 (Build 11140102). MobileGestalt editor for iPhone and iPad: display, device, iPad, Apple Intelligence and region presets, field editor, backups and restore. Requires iOS 27.x.",
       "minOSVersion": "27.0",
+      "name": "GestaltX",
+      "size": 6774794,
+      "subtitle": "MobileGestalt editor for iPhone and iPad",
+      "tintColor": "#4A90D9",
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:05Z",
       "versions": [
         {
-          "version": "1.1.1",
           "buildVersion": "11140102",
           "date": "2026-11-13T16:46:05Z",
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
+          "localizedDescription": "GestaltX 1.1.1 (Build 11140102). MobileGestalt editor for iPhone and iPad. Requires iOS 27.x.",
           "minOSVersion": "27.0",
-          "localizedDescription": "GestaltX 1.1.1 (Build 11140102). MobileGestalt editor for iPhone and iPad. Requires iOS 27.x."
+          "size": 6774794,
+          "version": "1.1.1"
         }
       ]
     },
     {
-      "name": "GestaltEdit",
-      "bundleIdentifier": "me.ssus.gestaltedit",
-      "developerName": "frs0n",
-      "subtitle": "Edit MobileGestalt on-device",
-      "localizedDescription": "GestaltEdit 2.3.1 (14). Edit com.apple.MobileGestalt.plist directly on iPhone and iPad, with presets, a full field editor and backup / restore. Requires iOS / iPadOS 27+, developer mode. Keep the App Group entitlement when signing.",
-      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/main/docs/icon.png",
-      "tintColor": "#6E56CF",
-      "category": "utilities",
-      "version": "2.3.1",
-      "buildVersion": "14",
-      "versionDate": "2026-11-16T16:03:54Z",
-      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
-      "size": 7261456,
-      "minOSVersion": "27.0",
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
         ],
         "privacy": {}
       },
+      "buildVersion": "14",
+      "bundleIdentifier": "me.ssus.gestaltedit",
+      "category": "utilities",
+      "developerName": "frs0n",
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/main/docs/icon.png",
+      "localizedDescription": "GestaltEdit 2.3.1 (14). Edit com.apple.MobileGestalt.plist directly on iPhone and iPad, with presets, a full field editor and backup / restore. Requires iOS / iPadOS 27+, developer mode. Keep the App Group entitlement when signing.",
+      "minOSVersion": "27.0",
+      "name": "GestaltEdit",
+      "size": 7261456,
+      "subtitle": "Edit MobileGestalt on-device",
+      "tintColor": "#6E56CF",
+      "version": "2.3.1",
+      "versionDate": "2026-11-16T16:03:54Z",
       "versions": [
         {
-          "version": "2.3.1",
           "buildVersion": "14",
           "date": "2026-11-16T16:03:54Z",
           "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
-          "size": 7261456,
+          "localizedDescription": "GestaltEdit 2.3.1 (14). Requires iOS / iPadOS 27+ and developer mode. Keep the App Group entitlement when signing.",
           "minOSVersion": "27.0",
-          "localizedDescription": "GestaltEdit 2.3.1 (14). Requires iOS / iPadOS 27+ and developer mode. Keep the App Group entitlement when signing."
+          "size": 7261456,
+          "version": "2.3.1"
         }
       ]
     },
     {
-      "name": "Quill",
-      "bundleIdentifier": "dev.madebynuz.dev.feather",
-      "developerName": "NuzFlameV2",
-      "subtitle": "On-device signing with in-app updates",
-      "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
-      "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
-      "tintColor": "#848EF9",
-      "category": "utilities",
-      "version": "1.4.0-beta3",
       "buildVersion": "182",
-      "versionDate": "2026-11-25T17:04:00Z",
+      "bundleIdentifier": "dev.madebynuz.dev.feather",
+      "category": "utilities",
+      "developerName": "NuzFlameV2",
       "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta3-build182/Quill.ipa",
+      "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
+      "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
+      "name": "Quill",
       "size": 14481254,
+      "subtitle": "On-device signing with in-app updates",
+      "tintColor": "#848EF9",
+      "version": "1.4.0-beta3",
+      "versionDate": "2026-11-25T17:04:00Z",
       "versions": [
         {
-          "version": "1.4.0-beta3",
           "buildVersion": "182",
           "date": "2026-11-25T17:04:00Z",
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta3-build182/Quill.ipa",
+          "localizedDescription": "Quill 1.4.0 Beta 3. Inspect App before signing, Share IPA, Sign with Quill from share sheet, Control Center controls, Check Sources, Make a Source, iCloud Sync for certificates, custom app icons.",
           "size": 14481254,
-          "localizedDescription": "Quill 1.4.0 Beta 3. Inspect App before signing, Share IPA, Sign with Quill from share sheet, Control Center controls, Check Sources, Make a Source, iCloud Sync for certificates, custom app icons."
+          "version": "1.4.0-beta3"
         },
         {
-          "version": "1.3.9",
           "buildVersion": "176",
           "date": "2026-11-23T17:06:29Z",
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.3.9-build176/Quill.ipa",
+          "localizedDescription": "Quill 1.3.9 (Build 176). Fork of Feather: on-device signing with your own certificate, in-app updates, certificate expiry alerts.",
           "size": 14222708,
-          "localizedDescription": "Quill 1.3.9 (Build 176). Fork of Feather: on-device signing with your own certificate, in-app updates, certificate expiry alerts."
+          "version": "1.3.9"
+        }
+      ]
+    },
+    {
+      "buildVersion": "27",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "category": "utilities",
+      "developerName": "Kianuni",
+      "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png",
+      "localizedDescription": "Camlo v1.3.4 (Build 27). Zero-code Core Animation (.tendies) dynamic and slide-to-unlock morph lock screen workshop for iOS 26/27. One-tap direct write to the lock screen needs App Group entitlement when signing.",
+      "minOSVersion": "26.0",
+      "name": "Camlo",
+      "size": 9563095,
+      "subtitle": "Slide-to-unlock morph and dynamic lock screen workshop",
+      "tintColor": "#6B4EFF",
+      "version": "1.3.4",
+      "versionDate": "2026-11-20T07:44:48Z",
+      "versions": [
+        {
+          "buildVersion": "27",
+          "date": "2026-11-20T07:44:48Z",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+          "localizedDescription": "Camlo v1.3.4 (Build 27). Fixes on-device lock screen depth effect (#7, #3); reworked 3D gyroscope parallax and occlusion inpainting; all 76 cloud packs recompiled.",
+          "minOSVersion": "26.0",
+          "size": 9563095,
+          "version": "1.3.4"
         }
       ]
     }

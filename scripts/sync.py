@@ -79,6 +79,13 @@ TRACKED = [
         "version_from": "tag",  # tag v1.3.9-build176 -> version 1.3.9, buildVersion 176
         "include_prerelease": True,  # track beta releases, not just latest stable
     },
+    {
+        "bundleIdentifier": "com.kianuni.Camlo",
+        "repo": "Kianuni/Camlo",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Camlo_",
+        "version_from": "tag",
+    },
 ]
 
 
