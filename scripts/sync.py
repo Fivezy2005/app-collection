@@ -208,6 +208,13 @@ TRACKED = [
         "asset_must_contain": "MiniWatts-unsigned.ipa",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "com.hupux.HupuX",
+        "repo": "bidabrain/hupuX",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "HupuX-unsigned.ipa",
+        "version_from": "tag",
+    },
 ]
 
 

@@ -727,6 +727,31 @@
         }
       ],
       "minOSVersion": "17.0"
+    },
+    {
+      "bundleIdentifier": "com.hupux.HupuX",
+      "category": "social",
+      "developerName": "bidabrain",
+      "downloadURL": "https://github.com/bidabrain/hupuX/releases/download/v1.8.19/HupuX-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bidabrain/hupuX/main/ios/HupuX/HupuX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "localizedDescription": "HupuX: third-party Hupu client (Kotlin Multiplatform, native SwiftUI on iOS). Clean interface, no ads, no push spam. Browse home, hot list, zones and topics, post details with nested comments, match scores and player ratings; log in via WebView or pasted cookie to like, reply, post and rate.",
+      "name": "HupuX",
+      "size": 5064169,
+      "subtitle": "Third-party Hupu client",
+      "tintColor": "#C8102E",
+      "version": "1.8.19",
+      "versionDate": "2026-11-03T01:44:16Z",
+      "versions": [
+        {
+          "date": "2026-11-03T01:44:16Z",
+          "downloadURL": "https://github.com/bidabrain/hupuX/releases/download/v1.8.19/HupuX-unsigned.ipa",
+          "localizedDescription": "HupuX: third-party Hupu client (Kotlin Multiplatform, native SwiftUI on iOS). Clean interface, no ads, no push spam. Browse home, hot list, zones and topics, post details with nested comments, match scores and player ratings; log in via WebView or pasted cookie to like, reply, post and rate.",
+          "size": 5064169,
+          "version": "1.8.19",
+          "minOSVersion": "26.5"
+        }
+      ],
+      "minOSVersion": "26.5"
     }
   ],
   "description": "My personal AltStore / SideStore / Feather source. Auto-synced twice a day from upstream GitHub Releases.",
