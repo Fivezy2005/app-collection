@@ -123,6 +123,13 @@ TRACKED = [
         "asset_must_contain": "-ios-unsigned.ipa",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "com.github.lingyan000.fluxdo",
+        "repo": "Lingyan000/fluxdo",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "fluxdo-unsigned.ipa",
+        "version_from": "tag",
+    },
 ]
 
 
