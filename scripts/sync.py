@@ -188,21 +188,25 @@ TRACKED = [
         "version_from": "tag",  # tag has no v prefix: 1.12.0
     },
     {
-        "bundleIdentifier": "com.google.ios.youtube",
-        "name": "YouProEXTRA",
-        "repo": "mrdrvt99/YouProEXTRA",
-        "asset_contains": ".ipa",
-        "asset_must_contain": "YouProExtra_",
-        "version_pattern": r"^YouProExtra_(.+)_.+\.ipa$",
-        "build_version_pattern": r"^YouProExtra_[0-9.]+_(.+)\.ipa$",
-        "latest_matching_release": True,  # repo hosts several rolling variant releases; /releases/latest may point at YTLite/YTKACE
-    },
-    {
         "bundleIdentifier": "tv.danmaku.bilianime",
         "repo": "lcmovie/BiliSponsorBlock-ios",
         "asset_contains": ".ipa",
         "asset_must_contain": "BiliSponsorBlock",
         "version_pattern": r"bili-([0-9.]+)-BiliSponsorBlock",
+    },
+    {
+        "bundleIdentifier": "com.suversal.wrappin",
+        "repo": "suversal/WrapPin",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "WrapPin-Standard-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "org.zhaohe.MiniWatts",
+        "repo": "ResistanceTo/MiniWatts",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "MiniWatts-unsigned.ipa",
+        "version_from": "tag",
     },
 ]
 
