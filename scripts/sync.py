@@ -130,6 +130,13 @@ TRACKED = [
         "asset_must_contain": "fluxdo-unsigned.ipa",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "com.liuliuya.PiliNative",
+        "repo": "liuliuya2333/LiLite",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "LiLite-",
+        "version_from": "tag",
+    },
 ]
 
 
