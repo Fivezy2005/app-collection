@@ -452,22 +452,256 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 34346227,
+      "size": 34765259,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.52",
-      "versionDate": "2026-11-30T22:51:54Z",
+      "version": "1.0.54",
+      "versionDate": "2026-12-01T17:46:10Z",
       "versions": [
+        {
+          "version": "1.0.54",
+          "date": "2026-12-01T17:46:10Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
+          "localizedDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 34765259
+        },
         {
           "date": "2026-11-30T22:51:54Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
           "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。",
           "size": 34346227,
           "version": "1.0.52"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "me.rrmm.douduo",
+      "category": "social",
+      "developerName": "81199000",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "localizedDescription": "DouDuo: open-source third-party Douyin client (unofficial), native SwiftUI.",
+      "minOSVersion": "26.0",
+      "name": "DouDuo",
+      "size": 21986304,
+      "subtitle": "Third-party Douyin client",
+      "tintColor": "#FE2C55",
+      "version": "2.0.5",
+      "versionDate": "2026-12-01T13:03:04Z",
+      "versions": [
+        {
+          "date": "2026-12-01T13:03:04Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
+          "localizedDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
+          "minOSVersion": "26.0",
+          "size": 21986304,
+          "version": "2.0.5"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "category": "social",
+      "developerName": "81199000",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "localizedDescription": "GuoDuo: open-source Hongguo short drama client (unofficial), native SwiftUI.",
+      "minOSVersion": "18.4",
+      "name": "GuoDuo",
+      "size": 8024292,
+      "subtitle": "Third-party Hongguo short drama client",
+      "tintColor": "#EE3B45",
+      "version": "1.1.3",
+      "versionDate": "2026-12-01T13:00:47Z",
+      "versions": [
+        {
+          "date": "2026-12-01T13:00:47Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
+          "localizedDescription": "# GuoDuo 1.1.3 · 选集分页对齐\n\n## 播放\n- **选集列表按页对齐**：翻页停稳后只显示当前这一页，选集铺满时不再露出半截下一集。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
+          "minOSVersion": "18.4",
+          "size": 8024292,
+          "version": "1.1.3"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.coolapk.desktop",
+      "category": "social",
+      "developerName": "coolapk-desktop",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
+      "localizedDescription": "CoolapkDesktop: unofficial Coolapk client (Tauri 2, Vue 3, Rust).",
+      "minOSVersion": "14.0",
+      "name": "CoolapkDesktop",
+      "size": 8953801,
+      "subtitle": "Unofficial Coolapk client",
+      "tintColor": "#24C8DB",
+      "version": "1.49.0",
+      "versionDate": "2026-11-30T04:33:25Z",
+      "versions": [
+        {
+          "date": "2026-11-30T04:33:25Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+          "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
+          "minOSVersion": "14.0",
+          "size": 8953801,
+          "version": "1.49.0"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "category": "social",
+      "developerName": "AsrielXuwu",
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+      "localizedDescription": "Swift C001APK: native SwiftUI Coolapk client with Liquid Glass UI.",
+      "minOSVersion": "26.0",
+      "name": "Swift C001APK",
+      "size": 9475246,
+      "subtitle": "Native Coolapk client",
+      "tintColor": "#0FC060",
+      "version": "2.1.10",
+      "versionDate": "2026-11-30T02:43:17Z",
+      "versions": [
+        {
+          "version": "2.1.10",
+          "date": "2026-11-30T02:43:17Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa",
+          "localizedDescription": "## Swift C001APK（S001）v2.1.10\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.1.10`\n- **Commit**：`bf14579` — 重构App\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.1.10-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-v2.1.10-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.0.0...v2.1.10",
+          "size": 9475246,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "category": "social",
+      "developerName": "infinityf4p",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
+      "localizedDescription": "TiebaPure: native SwiftUI Tieba client (unofficial).",
+      "minOSVersion": "16.4",
+      "name": "TiebaPure",
+      "size": 9347637,
+      "subtitle": "Third-party Tieba client",
+      "tintColor": "#708070",
+      "version": "1.4.15",
+      "versionDate": "2026-10-10T06:07:37Z",
+      "versions": [
+        {
+          "date": "2026-10-10T06:07:37Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123`\n\nCI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "minOSVersion": "16.4",
+          "size": 9347637,
+          "version": "1.4.15"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
+      "category": "social",
+      "developerName": "huamurui",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
+      "localizedDescription": "ZhihuMinusMinus: lightweight third-party Zhihu client, no ads.",
+      "minOSVersion": "15.1",
+      "name": "ZhihuMinusMinus",
+      "size": 14916202,
+      "subtitle": "Lightweight ad-free Zhihu client",
+      "tintColor": "#0084ff",
+      "version": "0.10.1",
+      "versionDate": "2026-11-25T07:00:41Z",
+      "versions": [
+        {
+          "date": "2026-11-25T07:00:41Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/221\r\n* 修复 Android 8 登录恢复，优化正文加载与信息流滚动 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/222\r\n* 固定「最近发布」顶栏并简化翻页控件 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/224\r\n* 统一自绘顶栏返回按钮，补齐文章和游客预览的返回入口 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/225\r\n* 调整回答详情顶栏显隐，增加滚动条越界压缩效果 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/226\r\n* 支持整张底部面板下拉关闭，优化弹出动效 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/227\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.0...v0.10.1",
+          "minOSVersion": "15.1",
+          "size": 14916202,
+          "version": "0.10.1"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.verback.YTLite",
+      "category": "entertainment",
+      "developerName": "verback2308",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
+      "localizedDescription": "Opaline: lightweight YouTube client with SponsorBlock, no ads, no tracking.",
+      "minOSVersion": "12.0",
+      "name": "Opaline",
+      "size": 6685919,
+      "subtitle": "YouTube client for iOS 12+",
+      "tintColor": "#FF0000",
+      "version": "1.12.0",
+      "versionDate": "2026-09-10T02:02:27Z",
+      "versions": [
+        {
+          "date": "2026-09-10T02:02:27Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+          "localizedDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there are none in the app either.\n- Get a downloaded video out of the app ([#115](https://github.com/verback2308/Opaline/issues/115)). The menu on a downloaded video has a new \"Save to Files\" row that hands the file to the usual iOS share sheet, so it can go to Files, Photos, AirDrop or another app. It is named after the video, and only the video leaves: subtitles, comments and the saved page stay where they were.\n- Clear the whole search history at once ([#121](https://github.com/verback2308/Opaline/issues/121)). The last row under Recent searches wipes the list, and it asks first.\n\n**Fixes**\n\n- The mini player no longer sits on top of the tab bar ([#118](https://github.com/verback2308/Opaline/issues/118)). Tapping a tab behind the collapsed player switches to that tab instead of reopening the video.\n- Stereo no longer gets spatialized on AirPods ([#119](https://github.com/verback2308/Opaline/issues/119)). Ordinary two-channel sound was being turned into a fake surround field that moved when you turned your head. Video that really is multichannel still spatializes.\n- The \"...\" menu stops closing on its own ([#128](https://github.com/verback2308/Opaline/issues/128)). It was reacting to the device being tilted or put down, which made it look random when you held the phone in your hand.\n\n**Also**\n\n- If your device is older than Opaline supports, the README now points at [a downport for iOS 9](https://github.com/Joeviocoe/Opaline) by another developer, which runs on the iPad 2, iPad 3, iPad mini and iPhone 4S ([#125](https://github.com/verback2308/Opaline/issues/125)).",
+          "minOSVersion": "12.0",
+          "size": 6685919,
+          "version": "1.12.0"
+        }
+      ]
+    },
+    {
+      "buildVersion": "1.3.4",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "category": "entertainment",
+      "developerName": "alibusut",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.33.6_1.3.4.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
+      "localizedDescription": "YouPro mod of YouTube for iOS: no ads, background playback, downloads, iSponsorBlock, PiP.",
+      "minOSVersion": "16.0",
+      "name": "YouProEXTRA",
+      "size": 126259311,
+      "subtitle": "YouTube mod with customizable tweaks",
+      "tintColor": "#FF0000",
+      "version": "21.33.6",
+      "versionDate": "2026-11-23T00:34:29Z",
+      "versions": [
+        {
+          "buildVersion": "1.3.4",
+          "date": "2026-11-23T00:34:29Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.33.6_1.3.4.ipa",
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+          "minOSVersion": "16.0",
+          "size": 126259311,
+          "version": "21.33.6"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "tv.danmaku.bilianime",
+      "category": "entertainment",
+      "developerName": "lcmovie",
+      "downloadURL": "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
+      "localizedDescription": "BiliSponsorBlock: repacked official Bilibili client with SponsorBlock injected (skip sponsor segments).",
+      "minOSVersion": "15.0",
+      "name": "BiliSponsorBlock",
+      "size": 279835183,
+      "subtitle": "SponsorBlock for the official Bilibili app",
+      "tintColor": "#FB7299",
+      "version": "9.10.0",
+      "versionDate": "2026-10-19T07:09:39Z",
+      "versions": [
+        {
+          "date": "2026-10-19T07:09:39Z",
+          "downloadURL": "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
+          "localizedDescription": "## ✨ 主要更新\r\n\r\n### 片段跳过\r\n- 使用上游 BilibiliSponsorBlock 的片段数据。\r\n- 支持按分类设置总是跳过、每次播放跳过一次、手动跳过、仅显示或禁用。\r\n- 优化半屏、横屏全屏及竖屏播放器适配。\r\n- 优化手动拖动进度后的跳过恢复逻辑。\r\n- 自动跳过后显示提示，支持点击撤销。\r\n- 在进度条中显示片段标记，弹出控制条的标记随控制条显示和收起。\r\n\r\n### 片段提交\r\n- 新增参考 PiliPlus 交互设计的片段提交面板。\r\n- 支持添加多个片段、取当前播放时间、手动编辑时间、选择分类与动作、预览及确认提交。\r\n- 提交按钮随播放器控制菜单显示和收起，减少对视频画面的遮挡。\r\n\r\n### 设置与更新\r\n- 优化设置入口、字体、颜色、间距及开关布局。\r\n- 空降助手入口仅显示在主设置页面顶部。\r\n- 新增 GitHub 稳定发行版更新提醒，支持手动检查。\r\n- 保留跳过次数、节省时间统计及个人提交身份。\r\n- 项目链接统一显示为“本项目地址”和“上游地址”。\r\n\r\n## 📦 安装方式\r\n\r\n1. 下载 `BiliSponsorBlock-v2.0.0.dylib`。\r\n2. 移除旧版插件注入项，只保留本版本。\r\n3. 沿用原来的注入、重签名和安装方式。\r\n4. 重启 App，在「设置 → 空降助手 → 版本号」确认显示 `2.0.0`。\r\n\r\n或自签安装bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa\r\n\r\n升级无需清除 App 数据。完整发行包内附安装说明及 SHA-256 校验信息。\r\n\r\n## 📱 适配说明\r\n\r\n- 架构：ARM64\r\n- 最低系统：iOS 15.0\r\n- 主要适配版本：哔哩哔哩 iOS 9.0.0及以后；哔哩哔哩国际版 v6.3.0及以后（原白哔哩不支持）\r\n\r\n静音和整片标记可提交，当前版本不自动执行静音或整片拦截。\r\n\r\n## 🙏 致谢\r\n\r\n- [BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)：上游项目与片段数据服务。\r\n- [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)：空降助手交互与提交方案参考。",
+          "minOSVersion": "15.0",
+          "size": 279835183,
+          "version": "9.10.0"
         }
       ]
     }

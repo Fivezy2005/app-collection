@@ -54,6 +54,7 @@ TRACKED = [
     },
     {
         "bundleIdentifier": "com.google.ios.youtube",
+        "name": "YTKACE",
         "repo": "itzzace/ytkace",
         "asset_contains": ".ipa",
         "asset_must_not_contain": "iOS16",
@@ -137,6 +138,72 @@ TRACKED = [
         "asset_must_contain": "LiLite-",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "me.rrmm.douduo",
+        "repo": "81199000/DouDuo",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "DouDuo-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "me.rrmm.hongguo",
+        "repo": "81199000/GuoDuo",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "GuoDuo-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.coolapk.desktop",
+        "repo": "coolapk-desktop/coolapk-desktop",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "-ios-arm64-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.asxw.s001.ios",
+        "repo": "AsrielXuwu/swift-c001apk",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Swift-C001APK-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "dev.infinityf4p.tiebapure",
+        "repo": "infinityf4p/TiebaPure-iOS",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "TiebaPure-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
+        "repo": "huamurui/zhihu-minus-minus",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "zhihu-minus-minus-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.verback.YTLite",
+        "repo": "verback2308/Opaline",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Opaline_",
+        "version_from": "tag",  # tag has no v prefix: 1.12.0
+    },
+    {
+        "bundleIdentifier": "com.google.ios.youtube",
+        "name": "YouProEXTRA",
+        "repo": "mrdrvt99/YouProEXTRA",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "YouProExtra_",
+        "version_pattern": r"^YouProExtra_(.+)_.+\.ipa$",
+        "build_version_pattern": r"^YouProExtra_[0-9.]+_(.+)\.ipa$",
+        "latest_matching_release": True,  # repo hosts several rolling variant releases; /releases/latest may point at YTLite/YTKACE
+    },
+    {
+        "bundleIdentifier": "tv.danmaku.bilianime",
+        "repo": "lcmovie/BiliSponsorBlock-ios",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "BiliSponsorBlock",
+        "version_pattern": r"bili-([0-9.]+)-BiliSponsorBlock",
+    },
 ]
 
 
@@ -186,19 +253,35 @@ def main():
             print(f"skip {bundle}: not in apps.json", file=sys.stderr)
             continue
         try:
-            if rule.get("include_prerelease"):
+            if rule.get("latest_matching_release"):
+                # Repo hosts several rolling variant releases (YouProEXTRA):
+                # /releases/latest may point at another variant. Scan recent
+                # releases and take the newest by publish date with a match.
+                releases = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases?per_page=10")
+                cands = []
+                for rel in releases or []:
+                    a = pick_asset(rel, rule)
+                    if a is not None:
+                        cands.append((rel.get("published_at") or "", rel, a))
+                if not cands:
+                    print(f"skip {rule['repo']}: no .ipa asset in recent releases", file=sys.stderr)
+                    continue
+                cands.sort(key=lambda t: t[0], reverse=True)
+                _, release, asset = cands[0]
+            elif rule.get("include_prerelease"):
                 # newest release overall, beta or stable (list is newest-first)
                 releases = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases?per_page=5")
                 release = releases[0] if releases else None
                 if release is None:
                     print(f"skip {rule['repo']}: no releases", file=sys.stderr)
                     continue
+                asset = pick_asset(release, rule)
             else:
                 release = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases/latest")
+                asset = pick_asset(release, rule)
         except Exception as e:
             print(f"skip {rule['repo']}: API failed: {e}", file=sys.stderr)
             continue
-        asset = pick_asset(release, rule)
         if asset is None:
             print(f"skip {rule['repo']}: no .ipa asset in latest release", file=sys.stderr)
             continue
@@ -209,8 +292,18 @@ def main():
         if m:
             version = m.group(1)
             app["buildVersion"] = m.group(2)
+        # Filename-derived version: tag is the plugin/tweak version, not the
+        # app version (BiliSponsorBlock host version, YouProEXTRA YouTube version).
+        if rule.get("version_pattern"):
+            m = re.search(rule["version_pattern"], asset["name"])
+            if m:
+                version = m.group(1)
+        if rule.get("build_version_pattern"):
+            m = re.search(rule["build_version_pattern"], asset["name"])
+            if m:
+                app["buildVersion"] = m.group(1)
         # YTKACE: keep tweak version as version, YouTube version as buildVersion
-        if bundle == "com.google.ios.youtube":
+        if rule.get("repo") == "itzzace/ytkace":
             # asset name: YTKACE_1.1.9_YouTube_21.47.6.ipa
             parts = asset["name"].replace(".ipa", "").split("_")
             # ["YTKACE", "1.1.9", "YouTube", "21.47.6"]
