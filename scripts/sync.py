@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync apps.json from upstream GitHub Releases. Twice daily via Actions.
+"""Sync apps.json from upstream GitHub Releases. Every 6 hours via Actions.
 Reads GitHub API /repos/{owner}/{repo}/releases/latest, picks the .ipa asset
 by rule, and updates apps.json in place. Only writes when something changed.
 No IPA is downloaded. Uses GITHUB_TOKEN from the environment when present.

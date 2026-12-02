@@ -1,6 +1,6 @@
 # App Collection
 
-My personal AltStore / SideStore / Feather source. Public repo, auto-synced twice a day.
+My personal AltStore / SideStore / Feather source. Public repo, auto-synced every 6 hours.
 
 Add this source URL in your signing app:
 
@@ -24,6 +24,6 @@ https://raw.githubusercontent.com/Fivezy2005/app-collection/main/apps.json
 
 ## How sync works
 
-`.github/workflows/sync.yml` runs twice a day (07:00 and 19:00 Toronto time) on `ubuntu-latest`. `scripts/sync.py` asks the GitHub API for each upstream's latest release, picks the iOS `.ipa` asset, and updates `apps.json` when the version or download URL changed. No IPA is downloaded. Public repo, so Actions is free.
+`.github/workflows/sync.yml` runs every 6 hours (00:00, 06:00, 12:00, 18:00 UTC) on `ubuntu-latest`. `scripts/sync.py` asks the GitHub API for each upstream's latest release, picks the iOS `.ipa` asset, and updates `apps.json` when the version or download URL changed. No IPA is downloaded. Public repo, so Actions is free.
 
 If an upstream changes its asset filename, the sync logs `no .ipa asset in latest release` for that app and leaves its old entry alone — check the Actions run log in that case.

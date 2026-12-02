@@ -4,15 +4,22 @@
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "category": "entertainment",
       "developerName": "wzgrx",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.7.4/PureLive-5.7.4-5150-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.8.0%2B5152/PureLive-5.8.0-5152-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/wzgrx/PureLive/master/apps/pure_live/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "Pure Live: watch live streams from many platforms in one app.",
       "name": "Pure Live",
       "subtitle": "Pure Live live-stream aggregator",
       "tintColor": "#E74C3C",
-      "version": "5.7.4",
-      "versionDate": "2026-11-30T20:21:05Z",
+      "version": "5.8.0+5152",
+      "versionDate": "2026-12-02T19:06:40Z",
       "versions": [
+        {
+          "version": "5.8.0+5152",
+          "date": "2026-12-02T19:06:40Z",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.8.0%2B5152/PureLive-5.8.0-5152-ios-unsigned.ipa",
+          "localizedDescription": "# Pure Live 5.8.0（构建 5152）\n\n本修正版保留应用版本 5.8.0，使用构建号 5152 和独立发布标签「v5.8.0+5152」。如已安装同版本的较早构建，可在“关于和版本”检查构建号更新。原标签及旧草稿保留，不覆盖旧包。\n\n- 修复快速切换多个平台热门区后，当前平台封面被旧页面慢图拖住的问题。优先加载当前页面需要的图片，离页工作可暂停恢复，共享图片仍受其他可见使用者保护，已有磁盘缓存继续复用。\n- 抖音和虎牙聊天帧改用可复用的后台解码任务，小压缩帧也不会把大量消息同步塞回界面线程；修正后台参数不可发送时静默回退的路径，保留消息数量、顺序、ACK 与离房取消。\n- 聊天消息分段派发，让绘制和输入能在高峰间隙继续处理；保持原弹幕密度和帧率设置。布局临时为零尺寸时，超过等待期限的飞行条目会及时清理，避免空转。\n- 直播间徽章图片也接入页面加载生命周期，离开页面后释放前台占用，保留原尺寸、比例、语义和成功加载后的间距。\n- 修复关注卡片中较长的主播名称被已播时长挤压的问题。主播名称独占文字行；封面卡片的时长放在封面底部，紧凑布局的时长另起一行，封面高度不因时长增加。\n- “设置 → 外观 → 房间卡片设置 → 显示内容”增加已播时长开关，以及“不滚动／主播名称／已播时长”三选一。默认不显示时长、不滚动；仅文字溢出时滚动，隐藏所选内容会暂停并保留选择，减少动画时保持静态。\n- 移动端与桌面端卡片配置分别保存，预设和重置保持默认兼容，新增选择支持备份恢复；旧紧凑配置继续修复，错误导入在写入前拒绝。电视原有焦点滚动保持原行为。\n- 增加直播间备注、关联房间和按稳定用户 ID 保存的弹幕用户标记，支持管理和备份。\n- 关注列表支持多选批量增减标签、标签数量和“未添加标签”筛选，手机卡片可独立选择大小。\n- 搜索栏支持直接粘贴直播间、分享短链和媒体链接；剪贴板监听复用同一入口，导入操作保留确认与取消。\n- 完善候播队列、列表轮播与关注换台兜底，支持标签、当前列表、历史记录和链接批量添加。\n- 统一每日、倒计时及开播触发管理，增加安全插播与返回；从备份恢复的自动规则默认暂停。\n- 增加默认关闭的磁盘会话回看，显示实际可回看范围，支持快速返回直播。容量为采样控制目标。\n- 完善 TV 四画面和横纵布局，各格独立选择弹幕、声音、画质与线路；增加共享录制和回放入口。\n- 增强 CHZZK 回放及各平台回放入口，普通视频目录扩展至 B站、虎牙、斗鱼、快手、抖音精选和小红书，沿用原播放器、倍速、进度与小窗。\n- 完善小红书匿名直播目录、分类与文字弹幕；TikTok 使用官方游客 SDK 获取推荐、分类和临时只读聊天能力。\n- 增加小红书原生 HTTP 游客快速路径、账号 Cookie 状态与签名搜索、官方红moji和备用线路；保留隔离网页兼容路径，登录身份不用于游客弹幕。\n- 完善 YouTube 动态分类、SOOP 批量状态与标题译文、抖音分区入口和画质排序、B站关键帧封面及可信图片处理。\n- 优化虎牙手动真原画、匿名增强线路的真实性判断、超时和失败回退，保留普通线路可用性。\n- 修复首内容就绪循环、播放倍速继承、醒目留言历史及多处桌面/TV布局和焦点问题；镜像只翻转视频。\n- 恢复 macOS 窗口操作按钮，分离视频输出与硬件解码策略，显示实际解码状态。\n- Linux 保持视频内嵌，原生库补充可选 PipeWire 和 NVDEC 解码支持，保留不满足运行条件时的音频与解码回退。\n- 统一缺省粉丝牌的渲染和等级色，保留平台原生样式，改善大字号及极端原生底色的文字可读性。\n- 完善临时活动通知的到期与离房清理、礼物昵称缓存及大数金额计算；小红书礼物保留原币，不推断人民币汇率。\n- 保留此前 35 项问题与需求的实现、八项社区贡献及原作者提交历史。\n\n平台返回验证、地区或权限限制时会明确提示；不会把失败伪装成成功空列表，也不会保证未提供开始时间的平台显示准确开播时间。匿名目录和聊天的可用范围由平台当前公开接口决定。\n\n原用户 Windows 显卡/多屏组合、Apple M5 发热和 Linux 原 GPU/驱动/Wayland 性能仍需原场景复验。其他机器、游客状态与诊断入口的结果不替代原硬件或真实账号验收。\n\n本次 Linux 普通包的画面与音频验收使用软件解码。本机 WSL2 环境的自动／NVDEC 解码在 bundled mpv/FFmpeg 与 NVIDIA 解码初始化链中可复现 SIGSEGV；脱离 Flutter 和应用界面的最小播放对照也能复现。通过应用设置关闭硬件解码后，普通包的画面与私有音频输出通过。此结果只适用于本次 WSL 环境，未证明其他 Linux 设备同因，未宣称默认 NVDEC 或原报告者 GPU 已通过。\n\n## 验收范围\n\n本次构建 5152 来自源码 `137555c765e5`，完成完整 14 项门禁、新问题回归及十个安装包和校验文件的私有完整字节核对。\n\n- Android、Windows、Linux 普通入口验证了首页、HLS 变化画面及本轮卡片设置和重启持久化；新增设置的实际导出、改值和恢复在 Android 普通包验证。Linux 的画面与非零私有 PCM 结果仅对应手动关闭硬件解码后的软件路径；默认自动／NVDEC 的本机 SIGSEGV 对照和原 GPU 未验收边界见上文。\n- Apple 四包由同源 CI 生产，完成 iOS 模拟器和 macOS 启动检查，以及两次独立的原样 macOS 成品启动／重开检查。五个平台的文件与中断录制恢复另由原生组件入口验证，包括生成 MP4 的解码检查；这些组件结果不等于普通入口录制界面验收。\n- 本轮游客适配器完成当前源码审查及离线回归。先前小红书／TikTok 的线上游客观察保留原构建来源；本轮没有重新执行这些线上场景。RTP、SDK 与编解码选择迁移仅在完整未变范围内沿用原实跑证据，不表述为本轮新包重新执行。API37 如采用适用性凭据，同样只代表原拒绝／允许观察与未变原生权限范围的绑定。\n- 原 35 项问题和八项贡献保留原闭环与作者提交；新问题 #304、#306、#307 的回复和关闭、源码 PR #305 的真实合并分别核对。\n\n本轮未重新覆盖普通入口的录制界面及 seek 操作，也未复验原报告者的 GPU、多屏或 M5 性能。以上基本场景、源码审查和原生组件结果不作普通包全部功能或所有设备通过的声明。",
+          "size": 56491562
+        },
         {
           "version": "5.7.4",
           "date": "2026-11-30T20:21:05Z",
@@ -27,7 +34,7 @@
           "version": "5.7.3"
         }
       ],
-      "size": 54983381
+      "size": 56491562
     },
     {
       "bundleIdentifier": "com.example.kazumi",
@@ -58,18 +65,18 @@
       "iconURL": "https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
       "localizedDescription": "Kazumi Swift: native SwiftUI anime streaming client with danmaku, based on custom rules.",
       "name": "Kazumi Swift",
-      "size": 21577359,
+      "size": 21581388,
       "subtitle": "Anime streaming, native SwiftUI",
       "tintColor": "#3FBFA8",
       "version": "3.1.4",
-      "versionDate": "2026-12-02T05:39:07Z",
+      "versionDate": "2026-12-02T11:51:38Z",
       "versions": [
         {
           "version": "3.1.4",
-          "date": "2026-12-02T05:39:07Z",
+          "date": "2026-12-02T11:51:38Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
           "localizedDescription": "### 推荐页\n\n- 主视觉改为可循环的 Cover Flow，突出当前封面并展示相邻封面，适配窄屏、横竖屏和 Duo/iPad 布局，支持系统的「减弱动态效果」设置\n- 优化封面尺寸、倒影、简介和播放入口；切换页面或转屏后重新校准轮播位置，避免转场错位\n- 调整货架布局和排序，主轮播扩至最多 10 部，并加入缓存、下拉刷新和收藏标记\n\n### 时间表与追番页\n\n- 时间表改用原生季度菜单，筛选集中到同一入口；快速切季时只应用最后一次选择，避免较早的缓存或网络结果覆盖当前列表，刷新失败时保留已有内容\n- 手动补番仅加入本季；查看往季时保留该季官方条目和手动设置的播出星期。首屏对齐所选日期，转屏后重新校准分页位置\n- 追番页的分类、排序、搜索和同步控件随列表滚动，标题由系统导航栏适配常规与窄窗口\n\n### 其他修正与回归\n\n- 修正播放器的 AniSkip 进度标记；验证页现在会等 WebKit 完成 Cookie 清理后再加载\n- 更新推荐页、时间表和追番页截图；PR 与发版工作流升级至 `actions/cache@v5`，仅改文档或截图的 PR 不再触发构建\n- 新增回归用例，覆盖推荐页轮播、布局和缓存，以及时间表切季、刷新失败和手动补番范围\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断，按钮悬空慢淡出。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
-          "size": 21577359
+          "size": 21581388
         },
         {
           "date": "2026-11-25T02:28:50Z",
@@ -475,16 +482,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 34876642,
+      "size": 35234006,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.55",
-      "versionDate": "2026-12-02T07:55:58Z",
+      "version": "1.0.56",
+      "versionDate": "2026-12-02T20:02:42Z",
       "versions": [
+        {
+          "version": "1.0.56",
+          "date": "2026-12-02T20:02:42Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
+          "localizedDescription": "### 首页和动态\n\n- 在「设置 → 外观与布局 → 导航布局」打开「横滑切换主栏目」，就能左右滑动切换首页、动态和我的。开启后，轻点顶栏切换频道和分类。\n- 浏览动态时，顶栏随向下浏览收起，往回滑就展开。分类里移除了「UP 主」，点头像仍可查看该 UP 主的动态。\n- 优化 iPad 顶栏首次出现的位置、多列动态滚动和横滑收尾。调整折叠屏展开与收起后的搜索布局。\n\n### 播放和评论\n\n- 楼内回复在评论区里作为二级页面打开。右滑返回，保留原楼层和阅读位置。点视频链接和短链可直接跳转，返回后接着看。\n- 竖屏视频打开评论时锁住视频切换手势。拖动评论抽屉时，画面和输入栏跟随移动。\n- 快捷收藏、取消收藏和手动选择收藏夹后显示轻哩提示。弹幕密集时也能看清结果。\n- 返回时声音逐渐减弱，中途撤回手势会恢复音量。优化连续打开视频、返回和从小窗还原时的画面与控件。\n- HDR 和杜比视界视频使用系统播放器输出，切回普通画质后恢复所选播放器。\n- 直播间竖屏上下滑动可切换房间。全屏时保留两侧调亮度和音量的手势。\n\n### 设备和系统\n\n- 修复部分重签包搜索投屏设备失败的问题，支持重新搜索和手动添加。\n- 改善 iPhone 备用图标的注册和切换，应用回到前台时同步当前图标。\n- 修复离线缓存选择文件夹、重新授权和迁移时的目录访问问题。\n- iOS 17、18 的液态玻璃选项只作用于底栏，其他控件使用系统样式。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 35234006
+        },
         {
           "version": "1.0.55",
           "date": "2026-12-02T07:55:58Z",

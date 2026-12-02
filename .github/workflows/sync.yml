@@ -2,9 +2,9 @@ name: Sync source
 
 on:
   schedule:
-    # Twice a day: 07:00 and 19:00 Toronto time (12:00 and 00:00 UTC, EST).
-    - cron: "0 12 * * *"
-    - cron: "0 0 * * *"
+    # Every 6 hours, matching AltGallery: 00:00, 06:00, 12:00, 18:00 UTC
+    # (19:00, 01:00, 07:00, 13:00 Toronto time, EST).
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
