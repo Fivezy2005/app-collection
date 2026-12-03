@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync apps.json from upstream GitHub Releases. Every 6 hours via Actions.
+"""Sync apps.json from upstream GitHub Releases. Hourly via Actions.
 Reads GitHub API /repos/{owner}/{repo}/releases/latest, picks the .ipa asset
 by rule, and updates apps.json in place. Only writes when something changed.
 No IPA is downloaded. Uses GITHUB_TOKEN from the environment when present.
@@ -14,6 +14,8 @@ APPS_JSON = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 
 # repo, asset picker, version source
 # version_from: "tag" = release tag stripped of leading v, "ytkace" = tweak tag vX.Y.Z
+#   "asset_updated" = asset upload date (rolling nightly/latest tags whose tag and
+#   download URL never change, e.g. SideStore nightly). Use with "release_tag".
 # asset: substring that must be in the asset name, plus .ipa suffix
 TRACKED = [
     {
@@ -215,6 +217,579 @@ TRACKED = [
         "asset_must_contain": "HupuX-unsigned.ipa",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "dev.huichen.atlas",
+        "repo": "Ckxkx/account-atlas",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Atlas.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.kaichuan.bilifast",
+        "repo": "KaiC5504/BiliFast",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "BiliFast-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.local.STV",
+        "repo": "my-name-is-alan/iDuanJu",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "STV-",
+        "version_from": "tag",
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "com.armsx2.ios",
+        "repo": "ARMSX2/ARMSX2",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "ARMSX2-nightly-",
+        "version_from": "tag",
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "ryuk2.anoxclan.com",
+        "repo": "faroukbmiled/RyukSign",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "RyukSign.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.wm0104.RepoPocket",
+        "repo": "wm0104/RepoPocket",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "RepoPocket.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.zephyr.breeze",
+        "repo": "breeze-project-org/Breeze",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Breeze-iOS-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "mumu.pduola.WQManager",
+        "repo": "hseons/WQManager",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "WQManager-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "io.nekohasekai.screensharing",
+        "repo": "nekohasekai/open-screen-sharing",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "OpenScreenSharing.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "io.nekohasekai.swipt",
+        "repo": "swipt-automation/swipt",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Swipt.ipa",
+        "version_from": "asset_updated",
+        "release_tag": "nightly",
+    },
+    {
+        "bundleIdentifier": "com.xitrix.iTorrent2",
+        "repo": "XITRIX/iTorrent",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "iTorrent.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.zarz.mornye",
+        "repo": "mornyeapp/Mornye",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Mornye-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "org.spotube.spotube.Spotube",
+        "repo": "team-spotube/spotube",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Spotube-ios.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "org.moviepilot.app",
+        "repo": "jxxghp/MoviePilot-App",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "MoviePilot-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.aidoku.Aidoku",
+        "repo": "Aidoku/Aidoku",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Aidoku.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.rayc.cilicili",
+        "repo": "Rone89/cilicili",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "bili-release-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.atebits.Tweetie2",
+        "repo": "NeoFreeBird/app",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "NeoFreeBird-sideloaded-Twitter_",
+        "version_from": "tag",
+        "version_pattern": r"Twitter_[0-9.]+_([0-9.]+)\.ipa",
+    },
+    {
+        "bundleIdentifier": "com.example.HermesEnabler",
+        "repo": "pookjw/HermesEnabler",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "HermesEnabler.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "cz.kolbi.wqfiles",
+        "repo": "kolbicz/WQFiles",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "WQFiles.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.thebcd69.bcd",
+        "repo": "thebcd69/bcd-games",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "BCD.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "wow.caicai.coda",
+        "repo": "Wow-CaiCai/Coda",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Coda-iOS-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+        "repo": "CyrilPeng/Venera-Next",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "VeneraNext-ios-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "wiki.qaq.GhostRemote",
+        "repo": "owngoal-dev/iGhostVT",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "GhostRemote-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.nusanx.studio",
+        "repo": "optimalabsistem/NusaNX",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "NusaNX-",
+        "version_from": "tag",
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "com.xycz.simple-live",
+        "repo": "June6699/dart_simple_live",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "ios_no_sign.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.mori.downloader",
+        "repo": "coflyn/Mori",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Mori-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "moye.MeloX",
+        "repo": "youshen2/MeloX",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "MeloX-iOS-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.g8row.photosbackup",
+        "repo": "g8row/PhotosBackup",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "PhotosBackup.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.kdt.livecontainer",
+        "repo": "LiveContainer/LiveContainer",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "LiveContainer+SideStore.ipa",
+        "version_from": "asset_updated",
+        "release_tag": "nightly",
+    },
+    {
+        "bundleIdentifier": "com.altman.moviepilot",
+        "repo": "singleton-altman/MoviePilotLite",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "ios-v",
+        "version_from": "tag",
+        "version_pattern": r"ios-v([0-9.]+)-",
+    },
+    {
+        "bundleIdentifier": "pro.areu.rich4",
+        "repo": "iam567/rich4-renew-app",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "rich4-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.lightnovel.shelf",
+        "repo": "LightNovelShelf/Flutter",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "app-ios-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "ani.aayush262.dartotsu",
+        "repo": "aayush2622/Dartotsu",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Dartotsu-iOS-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.thm.orcaios",
+        "repo": "huami1314/orca-ios",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Orca-iOS-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.local.iPadn",
+        "repo": "mengangs/ipadn",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "lite-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "dev.ibuilder.app",
+        "repo": "Absenti/iBuilder",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "GameApp-rust-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.moffatman.chan",
+        "repo": "moffatman/chan",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Chance.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "sb.moe.kumone-ios",
+        "repo": "missuo/kumone",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Kumone-iOS-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.xuegao.theosmobilecompiler",
+        "repo": "yangokok886/dylix",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Dylix-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.nuvio.media",
+        "repo": "NuvioMedia/NuvioMobile",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "nuvio-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "nl.jknaapen.fladder",
+        "repo": "DonutWare/Fladder",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Fladder-iOS-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.yoroin.globalrefresh",
+        "repo": "Yoroin/GlobalRefresh-PiP",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "GlobalRefresh_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.wqguard.app",
+        "repo": "Kianuni/WQGuard",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "WQGuard_v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.utmapp.UTM",
+        "repo": "utmapp/UTM",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "UTM.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
+        "repo": "ishtiaq156/stats",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Stats-v",
+        "version_from": "tag",
+        "version_pattern": r"Stats-v([0-9.]+)-iOS",
+    },
+    {
+        "bundleIdentifier": "com.naine.doer",
+        "repo": "moliango/doer",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "doer-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "io.github.vrcmteam.vrcm",
+        "repo": "vrcm-team/VRCM",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "VRCM-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.twindesk.ios",
+        "repo": "InukaAsith/TwinDesk",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "TwinDesk.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.mengangs.Cloudn",
+        "repo": "mengangs/Cloudn",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Cloudn-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.christianselig.Apollo",
+        "repo": "Apollo-Reborn/Apollo-Reborn",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "GLASS.ipa",
+        "version_from": "tag",
+        "version_pattern": r"Apollo-Reborn-([0-9.]+)-GLASS",
+    },
+    {
+        "bundleIdentifier": "com.music.bitchord",
+        "repo": "maanya145/BitChord-iOS",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "BitChord-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.aigch.OpenParsec",
+        "repo": "NearFrame/OpenParsec",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "OpenParsec.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
+        "repo": "MchinaMd57764/WQToolkit",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "WQToolkit-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.ipaside.escapeos",
+        "repo": "pwnapplehat/EscapeOS",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "EscapeOS-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.neogamelab.neostation",
+        "repo": "TarbleFR/RewindBox",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "RewindBox-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.rushhours.app",
+        "repo": "ekomlenovic/rush_hour_ios_android",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "rush-hours-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.md3music.md3music",
+        "repo": "EPXiaohua/MD3Music-iOS",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "MD3Music-3D-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.stik.stikdebug",
+        "repo": "StikDebug/StikDebug",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "StikDebug-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
+        "repo": "lpfoj/lsx4",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "LSX4-JIT-",
+        "version_from": "tag",
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
+        "repo": "Suwayomi/Suwayomi-Tsumiru",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "tsumiru-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.kuschqin.madeira.steamui",
+        "repo": "kuscholar/iDeck",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "iDeck-",
+        "version_from": "tag",
+        "include_prerelease": True,
+    },
+    {
+        "bundleIdentifier": "com.husk.app",
+        "repo": "Leviidev/Husk",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Husk.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.willfaust.madeora",
+        "repo": "willfaust/Madeira",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Madeira-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "dev.playport.app",
+        "repo": "playportdev/playport",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Playport-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.aoshuang.manicemu",
+        "repo": "Manic-EMU/ManicEMU",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "ManicEMU.v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.jeetraj.tdrive",
+        "repo": "ndgthuan/tdrive",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "TDrive-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "dev.linuxrunner.app",
+        "repo": "mxhm11cr/LinuxRunner",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "LinuxRunner-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.SideStore.SideStore",
+        "repo": "SideStore/SideStore",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "SideStore.ipa",
+        "version_from": "asset_updated",
+        "release_tag": "nightly",
+    },
+    {
+        "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
+        "repo": "999sian/melee-pc",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Melee-iOS-arm",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.sean.roamcontrol",
+        "repo": "seanhowarthdev/Roam-Control",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "RoamControl-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "wiki.qaq.Asspp",
+        "repo": "Lakr233/Asspp",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Asspp.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+        "repo": "Eslzzyl/Pixiv-SwiftUI",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Pixiv-SwiftUI.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.dddevid.musly",
+        "repo": "dddevid/Musly",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "musly-ios.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "org.d2rmobile.app",
+        "repo": "d2r-mobile/d2r-mobile",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "D2RMobile-shell.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.shirox.app",
+        "repo": "xibrox/Shirox",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Shirox.ipa",
+        "version_from": "asset_updated",
+        "release_tag": "latest",
+    },
+    {
+        "bundleIdentifier": "com.mak5er.aircard",
+        "repo": "Mak5er/AirCard-iOS",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "AirCard-iOS.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "software.iridium",
+        "repo": "intraducine/iridium",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Iridium-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "io.github.johnny901901901.applesauce",
+        "repo": "0xjohnnydev/Applesauce",
+        "asset_contains": "-unsigned.ipa",
+        "version_from": "tag",
+        "version_pattern": r"Applesauce-iOS-([0-9.]+(?:-[a-z]+)*)-unsigned",
+    },
+    {
+        "bundleIdentifier": "com.makr.orchard",
+        "repo": "MakrSas/orchard-ios",
+        "asset_contains": "Orchard.ipa",
+        "version_from": "tag",
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "app.scenebox.SceneBox",
+        "repo": "donbytyqi/scenebox",
+        "asset_contains": ".ipa",
+        "asset_must_not_contain": "tvOS",
+        "version_from": "tag",
+    },
 ]
 
 
@@ -287,6 +862,11 @@ def main():
                     print(f"skip {rule['repo']}: no releases", file=sys.stderr)
                     continue
                 asset = pick_asset(release, rule)
+            elif rule.get("release_tag"):
+                # Rolling release: fetch the release object by its stable tag
+                # (nightly/latest); the object is reused and assets are replaced.
+                release = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases/tags/{rule['release_tag']}")
+                asset = pick_asset(release, rule)
             else:
                 release = gh_get(f"https://api.github.com/repos/{rule['repo']}/releases/latest")
                 asset = pick_asset(release, rule)
@@ -298,6 +878,10 @@ def main():
             continue
         tag = (release.get("tag_name") or "").strip()
         version = tag[1:] if tag.startswith("v") else tag
+        if rule.get("version_from") == "asset_updated":
+            # Rolling release: tag and download URL never change; the asset is
+            # re-uploaded on every rebuild, so its upload date is the version.
+            version = (asset.get("updated_at") or "")[:10]
         # Quill-style tags: v1.3.9-build176 -> version 1.3.9, buildVersion 176
         m = re.match(r"^(.*)-build(\d+)$", version)
         if m:
@@ -322,6 +906,10 @@ def main():
                 version = parts[1]
                 app["buildVersion"] = parts[3]
         date = release.get("published_at") or asset.get("updated_at") or ""
+        if rule.get("version_from") == "asset_updated":
+            # The rolling release object itself is old (e.g. SideStore nightly
+            # was created in 2023); the asset upload date is the real build date.
+            date = asset.get("updated_at") or date
         url = asset["browser_download_url"]
         size = asset.get("size")
         if app.get("version") == version and app.get("downloadURL") == url:
