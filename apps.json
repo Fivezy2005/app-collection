@@ -371,16 +371,24 @@
       "bundleIdentifier": "app.anich",
       "category": "entertainment",
       "developerName": "Sle2p",
-      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "localizedDescription": "AniCh: online anime player with super-resolution, multi-source danmaku, tracking and offline cache.",
       "minOSVersion": "12.0",
       "name": "AniCh",
       "subtitle": "Anime player with super-resolution and danmaku",
       "tintColor": "#F0E0D0",
-      "version": "1.5.28",
-      "versionDate": "2026-11-27T01:01:29Z",
+      "version": "1.5.29",
+      "versionDate": "2026-12-03T00:07:41Z",
       "versions": [
+        {
+          "version": "1.5.29",
+          "date": "2026-12-03T00:07:41Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
+          "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
+          "size": 41583725,
+          "minOSVersion": "12.0"
+        },
         {
           "date": "2026-11-27T01:01:29Z",
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
@@ -389,7 +397,8 @@
           "size": 41232889,
           "version": "1.5.28"
         }
-      ]
+      ],
+      "size": 41583725
     },
     {
       "bundleIdentifier": "com.ligg.animeflow",
@@ -482,16 +491,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 35234006,
+      "size": 35253874,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.56",
-      "versionDate": "2026-12-02T20:02:42Z",
+      "version": "1.0.58",
+      "versionDate": "2026-12-03T05:41:06Z",
       "versions": [
+        {
+          "version": "1.0.58",
+          "date": "2026-12-03T05:41:06Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
+          "localizedDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n\n- 首页刷新后，第二批新推荐加载完成才会在旧推荐前显示「换一批」。可在「推荐设置」关闭「显示换一批按钮」。\n- 动态页顶栏在滑动中收起或展开时，卡片保持跟手，减少反向跳动。\n- 横屏播放时切到其他应用，再回到轻哩会等一秒后读取当前设备方向，减少意外退出全屏。\n\n快速从桌面返回横屏播放时，真机复测中偶尔出现短暂的横屏占位画面，随后视频恢复。另有锁屏约一分钟后持续黑屏的反馈，仍在排查。\n\n附件为未签名 IPA，需自行签名安装。AltStore Classic 和 SideStore 可使用同一 Release 的 LiLite-source.json 订阅更新。",
+          "size": 35253874
+        },
         {
           "version": "1.0.56",
           "date": "2026-12-02T20:02:42Z",
@@ -633,17 +649,25 @@
       "bundleIdentifier": "app.asxw.s001.ios",
       "category": "social",
       "developerName": "AsrielXuwu",
-      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa",
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
       "localizedDescription": "Swift C001APK: native SwiftUI Coolapk client with Liquid Glass UI.",
       "minOSVersion": "26.0",
       "name": "Swift C001APK",
-      "size": 14661060,
+      "size": 14720338,
       "subtitle": "Native Coolapk client",
       "tintColor": "#0FC060",
-      "version": "2.2.3",
-      "versionDate": "2026-12-02T17:46:49Z",
+      "version": "2.2.5",
+      "versionDate": "2026-12-02T20:54:48Z",
       "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2026-12-02T20:54:48Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.3...v2.2.5",
+          "size": 14720338,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.2.3",
           "date": "2026-12-02T17:46:49Z",
@@ -873,9 +897,17 @@
       "size": 19380512,
       "subtitle": "还是熟悉的味道，就是快了亿点点",
       "tintColor": "#FB7299",
-      "version": "1.5.0",
+      "version": "1.5.0-3",
       "versionDate": "2026-12-02T10:42:06Z",
       "versions": [
+        {
+          "version": "1.5.0-3",
+          "date": "2026-12-02T10:42:06Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-3/BiliFast-1.5.0-3.ipa",
+          "localizedDescription": "## 更新内容\n\n- 新增视频章节和 Hi-Res 无损音质\n- 竖屏视频：评论和简介改为底部面板，相关视频可连续观看\n- 收藏夹支持缓存全部，新增收藏后自动缓存\n- 细节优化\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
+          "size": 19380512,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.5.0",
           "date": "2026-12-02T10:42:06Z",
@@ -891,16 +923,24 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.9-release/STV-1.0.9b10-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.11-release/STV-1.0.11b12-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "name": "i短剧",
-      "size": 59784028,
+      "size": 59902825,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.9-release",
-      "versionDate": "2026-12-02T09:01:09Z",
+      "version": "1.0.11-release",
+      "versionDate": "2026-12-02T16:01:39Z",
       "versions": [
+        {
+          "version": "1.0.11-release",
+          "date": "2026-12-02T16:01:39Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.11-release/STV-1.0.11b12-unsigned.ipa",
+          "localizedDescription": "### i短剧 v1.0.11\n\n本版本合入社区重磅视觉与交互动效更新（#60），带来 **Android 自研 Compose AGSL 液态玻璃引擎** 与 **iOS / Android / Desktop 三端统一连续性动画体系及无障碍适配**。\n\n#### Android 自研 AGSL 液态玻璃引擎（#60）\n- **原生 AGSL 光学渲染**：新增自研 `LiquidGlassEngine`（API 33+ `RenderNode` + `RenderEffect` + AGSL `RuntimeShader`），移除外部 `io.github.kyant0:backdrop` 依赖；支持局部裁切录制、1/4 降采样模糊、1/8 环境光晕、小控件与大面板自适应光学、外缘折射与镜面高光。\n- **全版本平滑降级与可读性优化**：API 31–32 及毛玻璃（`FROSTED`）模式自动走硬件 `FrostedBlurRenderer` 真实模糊，低版本与未就绪帧平滑降级为高对比基底；抬升浅色模式液态玻璃雾面基底与模糊散射，确保深色海报滚动透底时底栏图标与文字保持高可读性。\n- **稳定性与性能保护**：内置 `isRecording` 重入保护防止 `RenderNode` 循环绘制崩溃；平板侧边 Rail 布局跳过无用背景采样以节省显存；修复小说根 Tab 顶栏状态栏避让与播放器面板切换布局崩溃。\n\n#### 三端连续性动画体系与无障碍适配（#60）\n- **全局「减弱动态效果」支持**：Android 监听系统 `ANIMATOR_DURATION_SCALE`、iOS 适配 `accessibilityReduceMotion`、Desktop 适配 `MediaQuery.disableAnimationsOf`，开启后自动降级为温和淡入淡出过渡。\n- **卡片、搜索框与音乐播放器连续展开**：Android 接入 `SharedTransitionLayout` 与 `PredictiveBackHandler`（采用稳定卡片键支持返回退场共享动画，音乐封面/歌词手势互斥）；iOS 接入 iOS 18+ `.navigationTransition(.zoom)` / `.matchedTransitionSource` 与共享 `@Namespace` 全屏音乐页（修复浅色模式 Sheet 对比度与 iPad 横屏歌词手势）；Desktop 实现源矩形展开、2/3 节奏时长与关闭过程数据保留。\n- **细节动效统一**：三端统一胶囊标签平滑伸展指示器、详情/榜单页滚动收拢顶栏标题、触发边角展开菜单及稳定键列表重排动画。\n\n---\n- **iOS**：包内版本 1.0.11 build 12（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：b379a775b97609256ed72b847a7357b05d3e6bef\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46916880672",
+          "size": 59902825,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.9-release",
           "date": "2026-12-02T09:01:09Z",
@@ -923,9 +963,17 @@
       "size": 41401936,
       "subtitle": "PlayStation 2 emulator for ARM64",
       "tintColor": "#3CAEFF",
-      "version": "2.6.1-nightly.20261202.0547",
-      "versionDate": "2026-12-02T06:19:40Z",
+      "version": "nightly-20261202",
+      "versionDate": "2026-12-02T05:17:33Z",
       "versions": [
+        {
+          "version": "nightly-20261202",
+          "date": "2026-12-02T05:17:33Z",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261202/ARMSX2-nightly-20261202-b97f4f1e49-iOS-arm64.ipa",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- OSD: ARMSX2 3.0 on Android\n- Android: a pause asked for while a game boots is kept\n- Android: notifications wait while the game is paused\n- PS2 Mode: Delete for imported songs and videos\n- About: the licenses test counts FFmpeg's entry\n- About: FFmpeg in the third-party licenses\n- Controller Preview: the readings beside the pad on a wide screen\n- Controller Preview: a screen of its own, from Settings > Controls and the quick menu\n- Controller Preview: PS2 Mode's page fits on one screen\n- PS2 Mode: Icon in the in-game menu, under Transparent\n- PS2 Mode: the saves' icons carry on under a save's Information; an album's stand-in room in its colour\n- Controller Preview: holding B leaves PS2 Mode's page; the hold counts the button mapped to Circle\n- PS2 Mode: an album opens without a flash of black\n- Icons: an icon loaded once is kept a while, so one drawn again shows at once\n- PS2 Mode: Transparent in the in-game menu, under Restart\n- Controls: Settings > Controls opens the Controller Preview too\n- PS2 Mode: Time Notation, Date Notation and Aspect Ratio stand under Use Device Time; one Language\n- PS2 Mode: the Controls tab ends with the Controller Preview too\n- PS2 Mode: a settings tab opens without a flash of its name or of the cubes\n- Controller Preview: drawn with the on-screen controls' own art, and in PS2 Mode\n- PS2 Mode: Leave the Browser? asks first; Browser Settings can turn it off\n- PS2 Mode: a save's Information stands on its card's saves however it is opened, out to the edges in Full Screen\n- Android(controls): add live controller preview panel\n- Remote Play: offers and answers go out after the usual four seconds again\n- PS2 Mode: Format now? takes a tap on Yes or No\n- PS2 Mode: the DVD player's video shaders look up Vulkan 1.1's functions, so the Android 8 build links\n- Remote Play: the router search's comments give how long it takes\n- Remote Play: the first online invite after the app starts carries the router's port too\n- PS2 Mode: Arabic and Persian read right to left, their letters joined\n- PS2 Mode: its on-screen keyboard never mirrors either\n- PS2 Mode: its screens never mirror, whatever language the app or the phone reads in\n- Android: the layout reads the way ARMSX2's language reads, not the phone's\n- Touch controls: a tap on an on-screen stick can click it (L3 / R3)\n- PS2 Mode: a dialog stands on a cleared screen; the page's own items fade out under it\n- PS2 Mode: the memory card import's Replace / Keep both and slot prompts as the console's dialog\n- Memory Cards: an import named as a card already here asks Replace or Keep both, and a new card offers its slots\n- PS2 Mode: Menu Style, System Configuration's lists several settings at a time; Apply & Restart only in a game\n- PS2 Mode: a grid's name in the in-game menu starts after START Resume\n- PS2 Mode: Copy, Delete and Format as the BIOS does them; Version Inf",
+          "size": 41401936,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.6.1-nightly.20261202.0547",
           "date": "2026-12-02T06:19:40Z",
@@ -1073,9 +1121,17 @@
       "size": 48264251,
       "subtitle": "The universal iOS automation platform",
       "tintColor": "#455A64",
-      "version": "0.1.0",
-      "versionDate": "2026-12-01T13:56:58Z",
+      "version": "2026-12-01",
+      "versionDate": "2026-12-01T13:56:54Z",
       "versions": [
+        {
+          "version": "2026-12-01",
+          "date": "2026-12-01T13:56:54Z",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "localizedDescription": "* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add stream actions and the process API\n* Fix lifecycle and concurrency bugs\n* Simplify loopback VPN setup\n* Fix cancellation and validation bugs\n* Follow the Apple Style Guide in the CLI strings\n* Allow sideload install to downgrade Swipt\n* Fix fetch crashing in Swiplet interfaces\n* Clean up legacy designs\n* Pause services and the API while the device is unavailable\n* Replace the background audio with the developer service\n* Fix slow detection of unsupported networks\n* Resolve DNS with the system configuration on iOS\n* Detect the foreground app right after connecting\n* Connect touch input before the first tap\n* Send input without checking the lock state\n* Split the CLI commands into one file each\n* Fix the detection of the foreground app\n* Download swiplet updates on demand and show progress\n* Number enumerations with iota\n* Skip unchanged builds in dev install\n* Reformat code\n* Fix the position of the repository loading indicator\n* Fix choosing VPN addresses that do not loop back\n* Generate the CLI's Protobuf code as TypeScript\n* Move the CLI to TypeScript\n* Generate Protobuf code with buf\n* Version releases automa",
+          "size": 48264251,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-01T13:56:58Z",
@@ -1166,16 +1222,24 @@
       "bundleIdentifier": "org.moviepilot.app",
       "category": "entertainment",
       "developerName": "jxxghp",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
       "name": "MoviePilot",
-      "size": 52383706,
+      "size": 53444096,
       "subtitle": "MoviePilot 的 iOS 原生客户端",
       "tintColor": "#8844F6",
-      "version": "2.0.18",
-      "versionDate": "2026-11-30T23:03:38Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-02T23:36:18Z",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-02T23:36:18Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.0`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **播放体验全面升级**：章节列表支持 16:9 缩略图，Android 采用右侧章节抽屉，iOS 修复部分设备起播卡住与音频会话激活问题，三端补齐海报缩放与发现页视觉转场。\n- **多实例文件与整理流程**：文件浏览、媒体识别与整理支持实例级身份隔离，避免跨服务器误操作；管理员可在设置中查看服务器更新状态。\n- **插件与通知能力增强**：插件市场增加多维筛选，Android 支持通知驱动的按需刷新，iOS 通知扩展可展示海报、站点和插件图标。\n- **订阅工作台优化**：订阅编辑固定顶栏并独立滚动，搜索与筛选栏按需展开，取消操作移至表单底部独立展示；订阅文件详情支持跳转影片详情页。\n- **跨端认证与系统兼容性修复**：继续保留三端原生通行密钥、中文路径/IPv6/反代子路径规范化，以及 HarmonyOS 深浅色模式和应用图标兼容修复。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.0` | `MoviePilot-2.1.0-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.1.0` | `MoviePilot-2.1.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.0` | `MoviePilot-2.1.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.0` | `MoviePilot-2.1.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `46`（Android 版本代码 `2010046`，HarmonyOS 版本代码 `2010046`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[dbf0798c1128401e0d8c7daf2a2609826a22f1f2](https://github.com/jxxghp/MoviePilot-App/commit/dbf0798c1128401e0d8c7daf2a2609826a22f1f2)。",
+          "size": 53444096,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.18",
           "date": "2026-11-30T23:03:38Z",
@@ -1273,9 +1337,17 @@
       "size": 964996,
       "subtitle": "Enable Hermès Watch Faces on any Apple Watch",
       "tintColor": "#70C0F0",
-      "version": "1.0",
+      "version": "1.6.6",
       "versionDate": "2026-11-30T15:21:19Z",
       "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-11-30T15:21:19Z",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
+          "localizedDescription": "Added support for watchOS 27.0 beta 1~8\r\n**NOT 27.3 beta 2**\r\n**NOT 26.x**",
+          "size": 964996,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0",
           "date": "2026-11-30T15:21:19Z",
@@ -1366,16 +1438,24 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "category": "entertainment",
       "developerName": "CyrilPeng",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
       "name": "VeneraNext",
-      "size": 21983825,
+      "size": 22073920,
       "subtitle": "跨平台漫画阅读器",
       "tintColor": "#2090E0",
-      "version": "1.18.6",
-      "versionDate": "2026-11-29T15:55:36Z",
+      "version": "1.19.0",
+      "versionDate": "2026-12-03T05:31:37Z",
       "versions": [
+        {
+          "version": "1.19.0",
+          "date": "2026-12-03T05:31:37Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
+          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从列表打开时沿用列表封面（#221）。\n- 修复空章节黑屏和异常页码，显示暂无图片提示并允许重试（#223）。\n- 修复源站短暂返回空内容后封面持续加载失败的问题。已有的空缓存会在再次加载时清除（#233）。\n- 修复从首页「历史」打开本地漫画并返回后封面悬浮残留的问题（#216）。\n- 修复 Android 外链或文本分享拉起重复引擎，导致 SQLite 数据库锁冲突的问题（#209）。\n- 修复官网 Linux 安装说明错位、长文本挤占布局，以及封面越界遮挡内容的问题。\n- 鸿蒙更新提醒统一使用正式版本称呼，并明确覆盖升级需要沿用原签名密钥。\n\n鸿蒙安装指南 / HarmonyOS installation: [简体中文](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.zh.md) · [English](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.en.md)",
+          "size": 22073920,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.18.6",
           "date": "2026-11-29T15:55:36Z",
@@ -1398,9 +1478,17 @@
       "size": 7328410,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.6.43",
+      "version": "1.6.43-456",
       "versionDate": "2026-11-29T15:20:34Z",
       "versions": [
+        {
+          "version": "1.6.43-456",
+          "date": "2026-11-29T15:20:34Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
+          "localizedDescription": "iGhostVT 1.6.43-456 moves the iPhone's bottom bar down to just above the Home indicator, so the terminal gets more of the screen; it connects to devices on any 1.6 release.\n\n- On an iPhone with a Home indicator, the bottom bar's tabs and buttons sat 26 pt above the indicator. They now end 8 pt above it, and the terminal above them gains the 17 pt.\n- Held sideways, the bar was closer to the terminal's text on the right than on the left. It now stays 16 pt from the screen's left edge and ends 16 pt short of where the terminal's text ends on the right.\n- An iPhone with a Home button, the iPad, the sidebar layout, the accessory bar and the software keyboard are unchanged.\n- Releases now carry their build: this one is tagged `v1.6.43-456`, its files are named `…-1.6.43-456…`, and the package's version is 1.6.43-456. Check for Updates on 1.6.43 offers it. 1.6.42 and earlier do not see it, and update through the APT repository, AltStore, or by hand.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.43-456-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.43-456.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7328410,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.6.43",
           "date": "2026-11-29T15:20:34Z",
@@ -1548,9 +1636,17 @@
       "size": 23997759,
       "subtitle": "Run iOS apps without actually installing them!",
       "tintColor": "#0784FC",
-      "version": "3.8.14",
+      "version": "2026-11-27",
       "versionDate": "2026-11-27T08:54:40Z",
       "versions": [
+        {
+          "version": "2026-11-27",
+          "date": "2026-11-27T08:54:40Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "localizedDescription": "**Commit:** [f7965ef83fe281f008de180c2ac4a90f093451f9](https://github.com/LiveContainer/LiveContainer/commit/f7965ef83fe281f008de180c2ac4a90f093451f9)\n**Message:** Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).",
+          "size": 23997759,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.8.14",
           "date": "2026-11-27T08:54:40Z",
@@ -1748,9 +1844,17 @@
       "size": 32818095,
       "subtitle": "Imageboard browser for iOS and Android",
       "tintColor": "#497C4A",
-      "version": "1.2.9",
+      "version": "1.2.9+126-forked-engine",
       "versionDate": "2026-11-22T21:26:03Z",
       "versions": [
+        {
+          "version": "1.2.9+126-forked-engine",
+          "date": "2026-11-22T21:26:03Z",
+          "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
+          "localizedDescription": "**You will not be able to downgrade from this version due to changes in the saved database format. Please backup before upgrading if you want to be able to downgrade**\r\n\r\n---\r\n\r\n## New Features\r\n\r\n- iPhone Duo interface\r\n  - Sidebar aligned with iOS standard\r\n  - Status bar handling\r\n  - New compact sidebar layout for different functions\r\n  - Swipe left/right at bottom of screen to switch tabs even with sidebar layout\r\n- AyaseQuart archive support\r\n- Rewrite of tree comment tracking\r\n  - For \"new posts inserted at bottom\" mode (default)\r\n  - Goal is that posts are never inserted into existing/scrolled-past trees\r\n  - Add the parent as a dimmed context in the inserted subtrees\r\n- Customizable filter highlight color\r\n  - Matched text is highlighted specifically\r\n- Text highlighting combines across multiple sources\r\n\r\n## General Improvements\r\n\r\n- Added video gestures and controls to soundposts\r\n- Better handling of Reddit login firewall\r\n  - Added alternative API to /morechildren\r\n- Added haptic feedback in a lot of places\r\n- Tweaks to the luck algorithm\r\n- Show usernames as Reddit quotelinks instead of identifiers (not relevant)\r\n- Long-press \"#\" button in search page to open a board/thread/comment by URL\r\n- Use alternative FoolFuuka search page to bypass server-side block\r\n- Rewrite archive handling\r\n  - Goal is that thread doesn't get stuck in archived mode\r\n- Optimized new tab board picker\r\n  - If closed without picking a board, the new tab will be closed too\r\n  - Appears instantly without flash of empty catalog\r\n- Added a long-press menu to cross-thread quotelinks\r\n- Drag to reorder saved threads in drawer (when sorting by order added)\r\n\r\n## Tweaks\r\n\r\n- Board switcher optimizations\r\n- Smarter selection of next tab after closing a tab\r\n- Format boards according to site in error messages\r\n- Optimized xenforo-based forum loading performance\r\n- Hero animation from rich link thumbnails\r\n- \"hn\" shortcut for Hacker News in board switcher\r\n- Optimized shorter thread indicator menu error messages\r\n- Don't insert (OP) quotelink on top level Reddit comments\r\n- Try to preserve Reddit title when thread is deleted\r\n- Rewrote search query pagination interface\r\n- Centered active thread in catalog instead of aligning to bottom\r\n- New style for selected threads to match tabs\r\n- Better support for cyclic/infinite threads on dvach and 8chan\r\n- Highlight currently selected board in board switcher\r\n\r\n## Bugfixes\r\n\r\n- Scrolling to top when tapping buttons at top of screen (iPad, iPhone Duo)\r\n- Timeout when trying to register with Firebase notifications\r\n- Gray screen flash in captcha popup\r\n- False-positive compatibility error due to cached GREASE TLS algorithms\r\n- Broken videos when swiping quickly on Reddit\r\n- Some boards on 8chan tried to post 5 images per post instead of 3\r\n- Potential fixes for \"App not responding\" on Android\r\n- (Dead) seen in quotelinks in search results\r\n- (OP) not seen in quotelink search results\r\n- Try to avoid stale site data when files per post changes\r\n- Newly discovered pages were not marked as unread\r\n- Missing handling for loading a forum post from an unloaded page\r\n- Attachment preloading errors popped up for background threads\r\n- Reloading threads could get stuck if switching tab during load\r\n- Post scroll position was not optimal when loading an earlier forum page\r\n- Poor handling of non-existent subreddits\r\n- Cancelling one http/2 request could break the others on the same connection\r\n- Reddit crossposts with quotes had broken OPs\r\n- Cloudflare could popup from reply box image suggestion requests\r\n- Edited posts not properly recognized as changed\r\n- Reddit threads could be come corrupted on boards with very high identifier values\r\n- Error loading reddit children could cause an improper alert popup\r\n- Replies count/button not shown in split tree scenario\r\n- Transient message popups had no height cap\r\n- Thread auto-update would try to extend deep comment chains\r\n  - Since this is now heavily restricted by Reddit, ",
+          "size": 32818095,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.2.9",
           "date": "2026-11-22T21:26:03Z",
@@ -2016,16 +2120,24 @@
       "bundleIdentifier": "com.twindesk.ios",
       "category": "utilities",
       "developerName": "Inuka Asith",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
       "name": "TwinDesk",
-      "size": 3706522,
+      "size": 4283611,
       "subtitle": "Use your iPhone and your computers as one desk",
       "tintColor": "#5E5CE6",
-      "version": "3.2.1",
-      "versionDate": "2026-11-15T04:43:39Z",
+      "version": "3.3.1",
+      "versionDate": "2026-12-03T01:37:06Z",
       "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-03T01:37:06Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+          "localizedDescription": "## TwinDesk 3.3.1: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\n### 🩹 What 3.3.1 fixes\r\n\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found through Windows' own brightness control.\r\n- **The Cursor portals card shows on the Mouse page** (#398, #399 by @pengusto), in Multi-device on the Mac and on every Windows and Linux Mouse page. The Jump to a device card is translated (#400 by @pengusto).\r\n- **Shortcuts from Logi Options+, Stream Deck and similar tools keep their modifiers** when they go to another computer from a Mac (#396, #397 by @hughesyadaddy).\r\n- **Windows: the pointer keeps up with fast moves** on the fast input lane (#392, #393 by @hughesyadaddy).\r\n\r\nEverything else is 3.3.0, below.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.3](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-hero.jpg)\r\n\r\n3.3 rebuilds **Multi-device** around what each device can do. Every screen goes where you drag it, a shortcut jumps the pointer to any monitor, a manager computer looks after the others, and your phone unlocks them. The **File Shelf** holds files on their way somewhere, the **Deck** becomes a desk dashboard, and **controllers**, **photos** and the **phone's internet** can now be shared too.\r\n\r\n### ⬇️ Download\r\n\r\n#### TwinDesk Standard Edition\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Setup-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Setup-3.3.1-arm64.exe) |\r\n| **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.dmg) \\| [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x64_Intel.dmg) \\| Homebrew: `brew install --cask inukaasith/twindesk/twindesk` |\r\n| **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-full.apk) (notification access, SMS, Accessibility) \\| [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1.apk) \\| [Android TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-TV-3.3.1.apk) |\r\n| **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa) (sideload) |\r\n| **Linux** | .deb: [amd64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-amd64.deb) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.deb) \\| AppImage: [x86_64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x86_64.AppImage) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.AppImage), or our [APT repository](https://inukaasith.github.io/twindesk-apt) |\r\n| **Any browser** | Turn on **TwinDesk Web** on a computer, then open `twindesk.local` |\r\n\r\n#### TwinDesk Pro\r\n\r\nEverything in Standard, and the mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and, with System-wide, the login screen, through a system service. It adds biometric unlock from your phone and can be a mesh manager. It installs over Standard, so a computer has one or the other. Free.\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-Setup-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-Setup-3.3.1-arm64.exe) |\r\n| **Linu",
+          "size": 4283611,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.2.1",
           "date": "2026-11-15T04:43:39Z",
@@ -2221,9 +2333,17 @@
       "size": 19091977,
       "subtitle": "Slide the cars, free the red one.",
       "tintColor": "#E5A019",
-      "version": "2.2.2",
+      "version": "2.2.2-b70",
       "versionDate": "2026-11-10T17:40:40Z",
       "versions": [
+        {
+          "version": "2.2.2-b70",
+          "date": "2026-11-10T17:40:40Z",
+          "downloadURL": "https://github.com/ekomlenovic/rush_hour_ios_android/releases/download/v2.2.2-b70/rush-hours-unsigned.ipa",
+          "localizedDescription": "## Release v2.2.2\n\nWhat's new:\n• The 3 daily missions now give 200 XP\n• XP bonuses: every day in a row with your missions done or the daily challenge won boosts all the XP you earn, up to ×3\n• An \"XP bonus\" card in your profile, and your bonus at the end of your XP bar\n• Your level has its own emblem, also next to your nickname in multiplayer\n• The streak flame and the freeze snowflake open their own screen\n\nMulti-platform build from `044d3b3e2c5914f27d1754352b5586c6a456ebe4`.\n\n### iOS (unsigned IPA)\nInstall with SideStore / AltStore.\n\n### Android (APK)\nDirect install.\n\n### Checksums\n\n| File | MD5 | SHA-256 |\n|---|---|---|\n| `rush-hours-unsigned.ipa` | `720352e7379f5355addd2844488f5832` | `a5c80e3a17fc2b97a9de7e0666417edc219f79529dbf1ba200b99203bd5e18c5` |",
+          "size": 19091977,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "2.2.2",
           "date": "2026-11-10T17:40:40Z",
@@ -2246,9 +2366,17 @@
       "size": 59561466,
       "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放器",
       "tintColor": "#4F7BCF",
-      "version": "6.2.0",
+      "version": "6.2.0+53",
       "versionDate": "2026-11-09T08:34:00Z",
       "versions": [
+        {
+          "version": "6.2.0+53",
+          "date": "2026-11-09T08:34:00Z",
+          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
+          "localizedDescription": "## 已知问题\n\n- **切歌无声 / 上一首残留问题仍存在**：本版已尝试根治（原生层播放/暂停去早退、切歌意图确立后立即静音旧源、挂起后死亡播放器自愈），真机实测概率性仍可复现——后续版本继续排查\n\n## 上游 6.2.0 移植\n\n- 版本号与上游对齐（6.2.0+53），全量同步上游 md3Music 6.2.0：播放链路重构（本地 API 服务器新增响度参数与预热、媒体会话收敛）、依赖更新（m3_expressive、ort_dart、image、sqflite_common_ffi 等）、桌面小组件服务调整与全部上游修复\n- just_audio 播放内核同步至上游版本，iOS fork 补丁（音频焦点中断转发、均衡器挂载、辅助播放器）全部保留并适配新接口\n\n## iOS 修复\n\n- **iOS 26 桌面小组件按钮全部无响应修复**：iOS 26 弃用了在 extension 中设置 `openAppWhenRun` 的行为（点击 intent 根本不执行）；按钮 intent 改为双 target 共享 + 新 `supportedModes` 属性。播放控制类按钮（播放/暂停、上下曲、FM 控制等）现走系统后台执行协议——**点组件直接切歌，不再跳转打开 app**\n- **短暂挂起回前台后播放不了修复**：挂起会触发系统媒体服务重置，播放器实例死亡但应用状态未更新，点播放走快路径无声无错。新增前台死亡观察：播放中但进度 10 秒不动的判定为死播放器，自动重建并恢复到原进度（锁屏/切后台几分钟后回来自动恢复）\n- **挂起恢复后搜索/解析全部失败修复**：挂起后本地 API 服务器工作线程死亡而监听端口残留，旧探测方式被内核代答误判「服务正常」且永不自愈；探测改为真实 HTTP 请求，回前台主动健康检查并按需重建服务\n- **3D 封面系列修复**：iOS 缓存目录异常曾导致推理链路完全静默失败（不推理也无提示），失败原因现已对用户可见；脏缓存条目（索引在、文件丢）被误判为「设备不支持 shader」导致全进程降级多层视差的问题修复——缓存命中增加完整性校验，缺失自动重新推理\n- **歌词画中画修复**：双行布局在较大字号下上下顶边裁切（行距超界），改为按剩余空间三等分居中——任何字号、单双行都完整居中\n- **显示大小**：调整后未点「保留」就杀后台，不再把未确认档位带进下次启动（确认前仅内存预览，点「保留」才落盘）；iOS 隐藏「硬件解码播放」入口（iOS 播放器恒为系统级硬解，无对应开关可做）\n- CI 构建修复：恢复 Rust 静态库编译产物（上游同步时被覆盖丢失导致 iOS 构建失败）\n\n## 其它\n\n- 签名与小组件兼容说明：App Group 兼容**目前仅支持 [iloader](https://github.com/nab138/iloader)**（电脑签）；SideStore/AltStore 手机签后小组件显示「无法加载」是其签名流程丢弃 App Group 权限所致，主应用功能不受影响\n\n未签名 IPA：下载后自行签名安装（推荐 [iloader](https://github.com/nab138/iloader)，免费 Apple ID 签名即可）。\n\n- `MD3Music-unsigned.ipa`：标准版（无 3D 封面，推荐）\n- `MD3Music-3D-unsigned.ipa`：含 3D 封面支持版（内置 Depth Anything V2 深度模型与 MI-GAN 修补模型，设置中开启 3D 封面即可；生成失败时自动回退平面封面，包体约 +40MB）\n\n仅供学习交流，请勿用于商业用途！详见[免责声明](https://github.com/EPXiaohua/MD3Music-iOS/blob/main/DISCLAIMER.md)。如条件允许请支持原作者项目：[zzyoxml/md3Music](https://github.com/zzyoxml/md3Music/)。",
+          "size": 59561466,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "6.2.0",
           "date": "2026-11-09T08:34:00Z",
@@ -2296,9 +2424,17 @@
       "size": 77017813,
       "subtitle": "Open-source PS4/PS5 emulator",
       "tintColor": "#C09050",
-      "version": "128.9934",
+      "version": "ios-jit-128.9934",
       "versionDate": "2026-11-08T00:33:06Z",
       "versions": [
+        {
+          "version": "ios-jit-128.9934",
+          "date": "2026-11-08T00:33:06Z",
+          "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-JIT-128.9934.ipa",
+          "localizedDescription": "[Download IPA](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-JIT-128.9934.ipa) · [IPA + English instructions](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-iOS-JIT-128.9934-English.zip)\n\n- Fixed visual issues in select games, including green video frames in **The Last of Us Remastered** and title-screen flicker in **God of War III Remastered**.\n- Updated per-game settings and presets, including a presentation setting for **God of War III Remastered**.\n\n[Installation guide](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/INSTALLATION.txt)\n\niOS 26+ · JIT. Update using the same signing account and bundle ID. Keep app extensions enabled when signing.",
+          "size": 77017813,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "128.9934",
           "date": "2026-11-08T00:33:06Z",
@@ -2314,16 +2450,24 @@
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "category": "entertainment",
       "developerName": "Suwayomi",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "localizedDescription": "Tsumiru is a native client for reading manga & manhwa from a Suwayomi-Server instance, built for long webtoon binges. Offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
       "name": "Tsumiru",
-      "size": 17346615,
+      "size": 17582268,
       "subtitle": "Native manga & manhwa reader for Suwayomi-Server",
       "tintColor": "#7c7bff",
-      "version": "1.6.5",
-      "versionDate": "2026-11-07T23:44:29Z",
+      "version": "1.6.6",
+      "versionDate": "2026-12-02T17:52:32Z",
       "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-12-02T17:52:32Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added a **Page gap** slider to **Long strip with gaps**, saved per series and shared with WebUI (@aaronbamblett)\n- Added support for both iPhone Duo displays (@saralilyb)\n\n### ⚙️ Changes\n\n- Made **Open in browser** on Browse covers open the source page (@aaronbamblett)\n- Made finishing a chapter also mark its copies from other groups as read (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Made the library appear sooner after launch (@yohanim)\n- Made the app settle on a server address within 2 seconds at launch, even on mobile data (@yohanim, @aaronbamblett)\n- Made long strip remember your position inside tall pages across devices (@yohanim)\n- Made **Split tall images** use less memory (@yohanim)\n- Made covers stay on the device after switching between the local and external server addresses (@yohanim)\n- Made the series header backdrop clearer and faster to draw (@aaronbamblett)\n\n### 🧩 Fixes\n\n- Fixed the library stuttering right after it loads (@yohanim)\n- Fixed the app picking a local address where your Suwayomi server isn't running (@yohanim)\n- Fixed every screen reloading when the app switches between the local and external server addresses (@yohanim)\n- Fixed the app retrying endlessly when the network drops (@yohanim)\n- Fixed the app getting stuck on **Tsumiru couldn't start** when no account is signed in (@saralilyb)\n- Fixed the failed updates count next to **Update** not refreshing after a library update (@aaronbamblett)\n- Fixed empty lists showing a blank screen instead of their message (@aaronbamblett)\n- Fixed **Server was updated** showing on every launch (@yohanim)\n- Fixed new-chapter notifications missing chapters after restarting the app or switching server addresses (@yohanim)\n- Fixed new-chapter notifications ignoring a series' custom cover (@yohanim)\n- Fixed wide and square covers not filling their tiles in Browse on desktop and tablet (@Kythros)\n- Fixed blurry covers in Library and Browse grids (@Kythros)\n- Fixed tall long-strip pages making the reader jump as they load (@aaronbamblett)\n- Fixed **WebView** on the series page failing when the web UI is turned off (@aaronbamblett)\n- Fixed lists jumping to the top when you select items on tablets and narrow desktop windows (@aaronbamblett)\n- Fixed going back to an earlier page not updating your reading progress (@yohanim)\n- Fixed the reader ignoring **Preferred groups** (@aaronbamblett)\n- Fixed the reader opening two copies of the same chapter in a row (@aaronbamblett)\n- Fixed the mouse wheel needing Shift to scroll the legacy continuous horizontal modes (@aaronbamblett)\n- Fixed the app taking several seconds to close on Windows (@KatoSred, @aaronbamblett)\n- Fixed the window flashing at the wrong size at launch on Windows (@KatoSred, @aaronbamblett)\n\n*Thanks to our Weblate translators: Constantin Piber for German, Damien O'Neil for French, Kisnov for Catalan and js850604 for Traditional Chinese.*\n\n## Install\n\nYou'll need a running Suwayomi server. See [Getting started](https://tsumiru.app/docs/guides/getting-started).\n\n### Mobile\n\n**Android:** download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n**iOS:** the `…-ios.ipa` below is unsigned and has to be sideloaded. Add `https://tsumiru.app/apps.json` as a source in [SideStore](https://sidestore.io/) or [AltStore](https://altstore.io/) to install it and get later releases as updates.\n\n<details>\n<summary>Which sideloading tool should I use?</summary>\n\n- **[SideStore](https://sidestore.io/)** signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n- **[AltStore](https://altstore.io/)** expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n- **[TrollStore](https://ios.cfw.guide/installing-trollstore/)** installs permanently with no expiry, but on",
+          "size": 17582268,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.6.5",
           "date": "2026-11-07T23:44:29Z",
@@ -2346,9 +2490,17 @@
       "size": 173835258,
       "subtitle": "Steam Big Picture on iPhone and iPad",
       "tintColor": "#50D0F0",
-      "version": "0.1.3",
+      "version": "0.1.3-alpha.6",
       "versionDate": "2026-11-06T05:45:57Z",
       "versions": [
+        {
+          "version": "0.1.3-alpha.6",
+          "date": "2026-11-06T05:45:57Z",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+          "localizedDescription": "# Steam64 setup, one step at a time\n\n**Experimental prerelease · Build145 · Known issue: Steam can freeze after the third game exit. This update improves setup; it does not fix that stability issue.**\n\n## What’s new\n\n- **Install Steam64 in the launcher:** downloads the matched Steam/browser packages from Valve over HTTPS, verifies sizes/SHA-256 and installs with rollback. Cancel/retry, Verify/Repair and Return to previous environment are available.\n- **Four clear actions:** Install Steam → Connect LocalDevVPN → Pair this device → Enable JIT. Runtime preparation is automatic, signing/address checks remain mandatory, completed steps are checked/skipped and the view follows the next action.\n- **Pair in iDeck:** starts the existing on-device pairing immediately with live instructions/PIN, without hunting through JIT settings. iOS calls the pairing host Madeira. Advanced methods/import/recovery/account/auto-start settings are collapsed.\n- **Data stays yours:** the original environment remains intact; no auth cache, game or save is silently transferred. Use Valve’s own login and Steam Guard yourself.\n\n## Install and test\n\nDownload `iDeck-0.1.3-alpha.6-build145.ipa` and `SHA256SUMS`, verify the hash, then sign/sideload using your own coherent development main/helper profiles. Keep `MadeiraJITHelper.appex` and debugging permission; signing alone does not activate JIT. Back up saves and keep the same app identity when upgrading—uninstalling can erase local data.\n\nOpen iDeck and follow the highlighted setup step; fully close/reopen when prompted after installing Steam64. For on-device pairing use iOS27; iOS26 offers pairing-file import. Activate JIT again for each new app process.\n\nThe IPA includes the local runtime and pinned source-built open support components, **no Valve Steam client/libcef, games, accounts, maintainer profile or pairing file**. The installer acquires the client from Valve. Both source companions, relink, license/audit and inventory/checksum assets accompany this release.\n\n## What was verified\n\nThe user reports Build144 installation can complete. Build145 passed host ordering/skip/restart/signing/VA checks, installer/rollback/privacy regressions, existing JIT integration checks and full Xcode compilation. Its separate Fresh Test version was development-signed, installed/read back and opened on an iPhone15ProMax; original iDeck was preserved. The public ad-hoc IPA was audited (1480files, no findings), and its105-input relink ran with all30TEXT section hashes matching.\n\nThe complete revised145 first-run UI, another-device sideload/JIT, new Steam login and repeated gameplay have **not** received a new acceptance result; the public IPA was not installed again after ad-hoc packaging. iPad, Bluetooth and arbitrary games are not validated by this release. Full independent-machine/offline runtime rebuilding is not claimed.\n\n## Limits that still matter\n\n- **Third game return may freeze Steam.** Report the first failing stage and game-cycle count.\n- Steam64 does **not** enlarge the device’s virtual address space. Unsupported layouts can still fail;32-bit games/helpers may still hit separate limits. Guards remain enabled.\n- The compatibility snapshot is **Steam manifest1769025840 (January22,2026), CEF126**, held to its matched components. It is not the latest Steam/Chromium and has security/compatibility limitations; future snapshots need fresh review.\n- Game support remains limited. No DRM, authentication or anti-cheat bypass is provided. Never post credentials, Steam Guard data, pairing files, profiles or raw personal logs.\n\nSee [the four-step guide](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.6/docs/STEAM64_SETUP.md), [Build145 evidence](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.6/docs/release/BUILD145_RESULTS.md) and the bilingual README.",
+          "size": 173835258,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.3",
           "date": "2026-11-06T05:45:57Z",
@@ -2514,16 +2666,24 @@
       "bundleIdentifier": "dev.linuxrunner.app",
       "category": "utilities",
       "developerName": "Leminos",
-      "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.0.1/LinuxRunner-1.0.1.ipa",
+      "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp",
       "localizedDescription": "Run ARM64 Linux applications and desktop environments on iOS without a jailbreak, virtual machine, or JIT.",
       "name": "LinuxRunner",
-      "size": 14646386,
+      "size": 31815793,
       "subtitle": "Run ARM64 Linux apps and desktops on iOS",
       "tintColor": "#60B0F0",
-      "version": "1.0.1",
-      "versionDate": "2026-10-27T07:30:48Z",
+      "version": "1.1.3",
+      "versionDate": "2026-11-29T21:20:14Z",
       "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-11-29T21:20:14Z",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "localizedDescription": "LinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.3 puts Blender on the GPU, adds experimental Vulkan and OpenGL 4.6, and turns the iPhone into a 24/7 home server with Pi-hole and faster self-hosted services.\n\n## What's New\n\n- **Blender on the GPU:** every draw of the test scene now runs on Apple's GPU through the Mesa/Metal bridge. Measured on an iPhone 16 Pro (iOS 27.2): **about 20 FPS in Blender**. New on Metal: geometry-shader lines, integer outline textures, large uniform blocks, up to 256 instances, program point sizes, exact GPU texture copies and shared contexts. We keep working on Blender performance: upcoming releases aim for smoother viewports and higher frame rates.\n- **Vulkan 1.4 and OpenGL 4.6 · Experimental:** **Settings → Graphics → Vulkan** on Arch Linux ARM, Manjaro, Fedora, openSUSE and NixOS. Linux apps get Vulkan through Mesa's Venus driver on KosmicKrisp (Mesa's Vulkan driver for Metal); **Applications → Vulkan (Zink)** runs OpenGL apps on Vulkan. Needs Metal 4 (A14 or newer, iOS 26); off by default; OpenGL keeps working if Vulkan cannot start.\n- **Server Mode (24/7):** screen awake, Linux in the background, services restarted after a relaunch, a burn-in-safe screensaver (dim moving status at the lowest brightness), battery and temperature monitoring.\n- **Pi-hole:** network-wide ad blocking from Pi-hole's official releases; web interface on port 8053, DNS on port 53, blocklist built at install.\n- **Faster self-hosting:** Audiobookshelf starts in about 30 seconds instead of several minutes; Node.js programs (Claude Code, Codex, Code Server, npm tools) keep their compiled code between starts.\n- **New distributions · Experimental:** **NixOS 26.05** (genuine NixOS with the Nix package manager; Xfce), **Manjaro ARM** (Manjaro's repositories with Arch's desktops), **openSUSE Tumbleweed** (zypper; Xfce) and **Gentoo** (prebuilt binary packages; terminal). Install them from **Distributions → Set Up Linux…**.\n- **Distributions:** Ubuntu, Pop!_OS, Zorin OS and Void Linux are no longer experimental. Newer Mesa (Arch, Fedora, openSUSE) starts Vulkan on LinuxRunner's GPU.\n- **Runtime and JIT:** fixed stale code after programs rewrite their own machine code under the JIT, a crash when translating very large blocks, and translation of more instructions; Linux-compatible network queries (dnsmasq, Pi-hole), capability-based user switching (setpriv), and an empty /dev/shm after each start, as on Linux.\n\n## Self-hosting\n\nSee [Self-Hosting and Modes](https://github.com/mxhm11cr/LinuxRunner#self-hosting-and-modes) for every service and mode, its port, how it runs and how to reach it from your Wi-Fi or through Tailscale.\n\n## Known limits\n\n- Vulkan/Zink, Pi-hole DNS on port 53 for other devices, and Server Mode are new; report results from your device.\n- Debian 13's Mesa does not run Zink; Debian keeps the Metal GPU path.\n- iOS can still suspend LinuxRunner when it is not on screen unless Keep Linux Running in Background or Server Mode is on.\n- ARM64 Linux userspace only: no x86 applications, kernel modules or Linux kernel boot.\n\n## Installation\n\nInstall the IPA with a compatible sideloading tool and keep the app's frameworks when signing (the Vulkan driver is one of them). Your environments and files carry over from 1.1.x. Back up important files before updating and keep the same app identity.\n\n## Downloads\n\n- **LinuxRunner-1.1.3-build915.ipa**: ad-hoc signed, without an Apple provisioning profile. JIT remains optional.\n- **LinuxRunner-1.1.3-source.tar.gz**: corresponding application source, required dependency sources, build instructions and notices.\n- **LICENSES.txt**: project and third-party notices.\n- **SHA256SUMS**: asset checksums.\n\nThe IPA is **31,815,793 bytes**, SHA-256:\n\n```text\n905b5492001b3e7c1cf425a75d2cd3206e3c278612c2f6c02b1f3a9f69feffc0\n```",
+          "size": 31815793,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.1",
           "date": "2026-10-27T07:30:48Z",
@@ -2546,9 +2706,17 @@
       "size": 30681634,
       "subtitle": "Untethered alternative app store for iOS",
       "tintColor": "#A405FA",
-      "version": "0.7.0-20261027.1507+cd260851",
-      "versionDate": "2026-10-27T04:19:42Z",
+      "version": "2026-10-27",
+      "versionDate": "2026-10-27T04:19:40Z",
       "versions": [
+        {
+          "version": "2026-10-27",
+          "date": "2026-10-27T04:19:40Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
+          "localizedDescription": "This is an ⚠️ **EXPERIMENTAL** ⚠️ Nightly build for commit [cd260851ae99bf1fc946b123db24e89c8cd21dc6](https://github.com/SideStore/SideStore/commit/cd260851ae99bf1fc946b123db24e89c8cd21dc6).\n\nNightly builds are **extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!**\n\n## Build Info\n\nBuilt at (UTC): `Tue Oct 27 04:19:32 2026`\nBuilt at (UTC date): `2026-10-27`\nCommit SHA: `cd260851ae99bf1fc946b123db24e89c8cd21dc6`\nVersion: `0.7.0-20261027.1507+cd260851`\n#### What's Changed:\n- Update SDK to 27.2 and runner to xcode-27\n\n#### Full Changelog: [d97ec133...cd260851](https://github.com/SideStore/SideStore/compare/d97ec133719d79916675bdaf722b82a8d091d545...cd260851ae99bf1fc946b123db24e89c8cd21dc6)",
+          "size": 30681634,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.7.0-20261027.1507+cd260851",
           "date": "2026-10-27T04:19:42Z",
@@ -2621,9 +2789,17 @@
       "size": 16458246,
       "subtitle": "The ultimate multi-region App Store manager",
       "tintColor": "#3060D0",
-      "version": "4.2.0",
+      "version": "4.2.2",
       "versionDate": "2026-10-20T03:08:48Z",
       "versions": [
+        {
+          "version": "4.2.2",
+          "date": "2026-10-20T03:08:48Z",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+          "localizedDescription": "## Changes\n\n- Recover downloads when Apple returns an empty HTTP 500 by retrying the version-pinned request through the bag’s update endpoint.\n- Update ApplePackage to 2.0.3 with Swift 6.2 compatibility fixes.\n- Report Keychain save failures before completing login, and preserve stored data when loading fails.\n- Improve empty account layout, editable device identifiers, and account table column widths.\n- Remove personal metadata from bundled installation certificates and omit the CA private key.\n- Explicitly clear development teams for release builds and check packaged artifacts before publication.\n\n## Installation certificate\n\nThe local installation CA was replaced to remove personal metadata. If you use OTA installation, install and trust the new certificate from Settings after updating.\n\nThe release contains an unsigned iOS IPA and a macOS ZIP without a personal development team.",
+          "size": 16458246,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "4.2.0",
           "date": "2026-10-20T03:08:48Z",
@@ -2696,9 +2872,17 @@
       "size": 4435542,
       "subtitle": "Play Diablo II: Resurrected on iPhone and iPad",
       "tintColor": "#F09020",
-      "version": "1.0",
+      "version": "1.0.1",
       "versionDate": "2026-10-13T01:28:21Z",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-10-13T01:28:21Z",
+          "downloadURL": "https://github.com/d2r-mobile/d2r-mobile/releases/download/v1.0.1/D2RMobile-shell.ipa",
+          "localizedDescription": "## English\n\n**This release fixes the v1.0 shell, which could not be packaged by anyone.** If you downloaded `D2RMobile-shell.ipa` from v1.0, replace it with the one on this page and update the repository to this version.\n\n### What was wrong in v1.0\n\nPackaging with the v1.0 shell and the public repository went through every step and then stopped at the final check with:\n\n```\n[x] 有 1 项没做出来：dm/bootlist.tsv\n```\n\n(1 item was not produced: `dm/bootlist.tsv`.) The v1.0 shell listed a startup prefetch list among the things the tool must add, but the public repository deliberately does not carry that list, so the tool could never produce it. The shell had been built in a working directory that still held an old copy of the list, and our pre-release check ran in the same directory, so it did not catch the mismatch. Thanks to the reporter of issue #1 for the precise diagnosis.\n\n### What changed\n\n- The shell is now built from the public tree in a fresh working directory; it no longer asks for the prefetch list.\n- When the public tree has no prefetch list, the rewrite step now also removes any old copy left in the build output directory.\n- If the tool still finds an item it could not produce, the error now says the shell and the tool are from different versions and what to do.\n- Before publishing, we now package once with exactly what you get: the shell to be published, the tree to be pushed, and an empty working directory. The shell is published only if that writes an install package. This release passed that check.\n\n### Assets\n\n- `D2RMobile-shell.ipa`: the shell (for both iPhone and iPad). Its checksum is in `SHA256SUMS.txt`. Use it with the source of **this version**.\n\n### Not verified (stated plainly)\n\n- This shell file has not been run on a device. The package made from it was written successfully on a Mac; it has not been signed and installed on a phone.\n- Everything listed as not verified in v1.0 still applies: sideloading tools (Sideloadly, AltStore, ...), devices with 6 GB or 8 GB of RAM, A16 or older chips, `.nsp` game packages, packaging on Linux.\n\n---\n\n## 中文\n\n**这一版修正 v1.0 的壳：它对所有人都做不出安装包。** 如果你下载过 v1.0 的 `D2RMobile-shell.ipa`，请换成本页的这一份，并把仓库更新到这一版。\n\n### v1.0 的问题\n\n用 v1.0 的壳加公开仓库做包，各步都能走完，最后核对时停在：\n\n```\n[x] 有 1 项没做出来：dm/bootlist.tsv\n```\n\nv1.0 的壳把一份启动预取清单列在「工具要补进去的东西」里，而公开仓库有意不带这份清单，工具永远做不出它。出壳用的工作目录里留着这份清单的旧文件，我们发布前的检查又是在同一个目录里做的，所以没有发现两边对不上。感谢 Issue #1 的报告者给出了准确的定位。\n\n### 改了什么\n\n- 壳改为在全新的工作目录里从公开的代码出，不再要求预取清单。\n- 公开的代码没有预取清单时，改写这一步会把产物目录里以前留下的旧清单一并清掉。\n- 工具若仍发现有东西没做出来，报错会直说是壳与工具不是同一版，以及该怎么办。\n- 发布前新增一道检查：用你拿到的那一套——待发布的壳、待推送的代码、空的工作目录——原样做一次包，写出安装包才发布。这一版通过了这道检查。\n\n### 附件\n\n- `D2RMobile-shell.ipa`：壳（同时面向 iPhone 与 iPad），校验值见 `SHA256SUMS.txt`。请与**这一版**的源码一起用。\n\n### 没验过的（直说）\n\n- 这份壳文件本身没上过真机。用它做出的安装包在 Mac 上成功写出，还没有签名装到手机上。\n- v1.0 里列的没验项仍然成立：自签工具（Sideloadly、AltStore 等）、6 GB / 8 GB 内存的机型、A16 及更早的芯片、`.nsp` 格式的游戏包、在 Linux 上做包。",
+          "size": 4435542,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.0",
           "date": "2026-10-13T01:28:21Z",
@@ -2721,9 +2905,17 @@
       "size": 27327422,
       "subtitle": "Personal anime and manga library manager for iOS",
       "tintColor": "#1C1C1E",
-      "version": "1.0.6",
-      "versionDate": "2026-10-08T13:11:34Z",
+      "version": "2026-11-21",
+      "versionDate": "2026-11-21T12:18:14Z",
       "versions": [
+        {
+          "version": "2026-11-21",
+          "date": "2026-11-21T12:18:14Z",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "localizedDescription": "Discord: your status now goes out while something plays, not only once you pause, and it has a progress bar that follows seeks and playback speed. Titles played from Simkl show their season (\"Season 2 · Episode 5\"), and manga shows the same TV icon as anime. The status keeps working after the app was away for a while, and two token refreshes at once no longer sign you out of Discord without a word.\n\nSubtitles: every cue on screen is shown at once, so a long sign no longer hides the dialogue under it. Bottom Padding goes up to 400 pt, so subtitles can sit on the picture when you watch in portrait. The units on the Subtitles settings page are translated.\n\nSimkl: episodes of a title opened from Simkl can be downloaded and have their progress reset from their menu, like AniList episodes.\n\nShirox speaks Thai, in Settings › General › Change Language. The Started On and Finished On labels read as dates in every language, and the already downloaded and already queued toasts are translated.\n\nApp icons: Manga, a new home screen icon in Settings › General › App Icon.\n\nAlso: the player's subtitle settings and episode pickers take your accent color, holding the tab bar opens its menu on every tab when the bar minimizes on scroll, and a few spots that could crash on bad input from a server now handle it.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "size": 27327422,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.6",
           "date": "2026-10-08T13:11:34Z",
@@ -2796,9 +2988,17 @@
       "size": 41666853,
       "subtitle": "A playful emulator for iOS",
       "tintColor": "#F01F14",
-      "version": "0.4.2",
+      "version": "ios-v0.4.2",
       "versionDate": "2026-08-15T23:21:28Z",
       "versions": [
+        {
+          "version": "ios-v0.4.2",
+          "date": "2026-08-15T23:21:28Z",
+          "downloadURL": "https://github.com/0xjohnnydev/Applesauce/releases/download/ios-v0.4.2/Applesauce-iOS-unsigned.ipa",
+          "localizedDescription": "# Applesauce 0.4.2\n\nFive fixes, mostly found by pushing Blade Dash and Talking Tom until they\nbroke. Nothing about installing or your library changes — pick the same IPA\nyou used for 0.4.0.\n\nApplesauce is an unaffiliated fork. The emulation is the work of\n[touchHLE](https://github.com/touchHLE/touchHLE) and its fork\n[HyperHLE](https://github.com/HyperHLE/HyperHLE); neither project is connected\nto this one or endorses it. Please report problems here rather than to them.\n\n## The on-screen keyboard now appears in games that use text fields\n\nGames that focus a text field — The Sims Medieval naming your Sim or kingdom,\nPeggle's profile certificate, Blokus, Spore — loaded the iOS keyboard\nsubsystem but no keyboard ever came up, so those names could not be entered.\nThe cause was run-loop starvation: the emulator holds the main thread and only\nlet iOS service its run loop for microseconds per frame, far too little for the\nasynchronous keyboard-presentation handshake to finish, so iOS invalidated the\nkeyboard service connection. The emulator now services the run loop generously\nwhile a text field is focused, which is not performance-sensitive because those\nare name-entry screens.\n\n## Talking-character apps can use the microphone\n\nApps like Talking Tom sat silent because input audio queues were created but\nnever delivered any audio. They now capture through the microphone, and iOS\nshows its normal microphone-permission prompt the first time a game records.\nAlong the way this also fixes two things that made Talking Tom unusable:\n\n- **It no longer freezes after a couple of taps.** Its recorder treated a\n  buffer that reported zero packets as empty and re-enqueued it without ever\n  looking at the audio, so it waited forever for speech that had already\n  arrived. The real sample count is reported now.\n- **Opening the upgrade screen no longer crashes.** That screen loads a\n  UTF-16 text file, the format Apple recommended for older apps, and the\n  loader used to abort on it. It reads UTF-16 in either byte order now.\n\n## Games that crashed on launch now start\n\nBlade Dash — and other games built on Google's protobuf/Tag Manager runtime —\ncrashed immediately with a stack overflow or an infinite loop. Three separate\ncauses:\n\n- The old-toolchain `[super …]` call was unbound, turning every super-call\n  into infinite recursion on the object itself.\n- `NSAllocateObject` was implemented by re-sending `alloc`, which recursed\n  forever whenever an app allocates with a computed size.\n- Legitimately deep start-up chains (protobuf nests initialisation through\n  hundreds of classes) overflowed the small per-thread host stack before the\n  recursion guard could catch it; threads get a much larger stack now.\n\n## Notes\n\nThese fixes are in the HyperHLE core and the shared iOS layer. As always, JIT\nmust be enabled before starting a game, and gameplay behaviour on a physical\ndevice can differ from the simulator — please report anything that still\nmisbehaves, with the log from **On My iPhone → Applesauce → touchhle-host.log**.",
+          "size": 41666853,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.2",
           "date": "2026-08-15T23:21:28Z",
