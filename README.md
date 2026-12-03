@@ -1,29 +1,28 @@
 # App Collection
 
-My personal AltStore / SideStore / Feather source. Public repo, auto-synced every 6 hours.
+个人的 AltStore / SideStore / Feather 源，共 109 个应用，每小时自动同步上游最新版本。
 
-Add this source URL in your signing app:
+在签名工具里添加源地址：
 
 ```
 https://raw.githubusercontent.com/Fivezy2005/app-collection/main/apps.json
 ```
 
-## Apps
+应用清单见 [apps.json](apps.json)。
 
-- Pure Live (`wzgrx/PureLive`) — latest, unsigned iOS IPA
-- Kazumi (`Predidit/Kazumi`) — unsigned iOS IPA
-- Kazumi Swift (`LinkPass888/Kazumi-Swift`) — unsigned iOS IPA
-- PiliPlus (`bggRGjQaUbCoE/PiliPlus`, upstream) — unsigned iOS IPA
-- PiliPlus 海外加速版 (`lemonteaau/PiliPlus`, PiliPlus fork with built-in BTR multi-thread download) — unsigned iOS IPA; same bundle ID as upstream PiliPlus, install one or the other
-- YTKACE (`itzzace/ytkace`) — iOS 17+ IPA (YouTube 21.47.6, YTKACE 1.1.9)
-- Erosion-CN (`Kianuni/Erosion-CN`) — v1.0.7, keep App Group entitlement when signing
-- GestaltX (`huami1314/GestaltX`) — v1.1.1, iOS 27.x MobileGestalt editor
-- GestaltEdit (`frs0n/GestaltEdit`) — v2.3.1, iOS 27+, keep App Group entitlement when signing
-- Quill (`NuzProjects/Quill`) — v1.4.0-beta3, Feather fork, on-device signing with your own certificate (tracks beta releases)
-- Camlo (`Kianuni/Camlo`) — v1.3.4, dynamic lock screen workshop for iOS 26/27, keep App Group entitlement when signing for one-tap direct write
+## 同步方式
 
-## How sync works
+`.github/workflows/sync.yml` 每小时整点（UTC）在 `ubuntu-latest` 上运行 `scripts/sync.py`：
 
-`.github/workflows/sync.yml` runs every 6 hours (00:00, 06:00, 12:00, 18:00 UTC) on `ubuntu-latest`. `scripts/sync.py` asks the GitHub API for each upstream's latest release, picks the iOS `.ipa` asset, and updates `apps.json` when the version or download URL changed. No IPA is downloaded. Public repo, so Actions is free.
+1. 通过 GitHub API 读取每个上游仓库的最新 release。
+2. 选出 iOS `.ipa` 资源，版本或下载地址有变化时更新 `apps.json`。
+3. 有变化才提交，不下载 IPA。
 
-If an upstream changes its asset filename, the sync logs `no .ipa asset in latest release` for that app and leaves its old entry alone — check the Actions run log in that case.
+GitHub 的定时任务高峰期可能延迟或跳过，实际间隔不一定严格为 1 小时。
+
+上游改了 ipa 文件名时，日志会出现 `no .ipa asset in latest release`，该应用保留旧条目，需到 Actions 日志里排查。
+
+## 注意
+
+- 同 Bundle ID 的应用（如 PiliPlus 与 PiliPlus 海外加速版）只能装其一。
+- 部分应用签名时需保留 App Group entitlement，详见各应用的说明。
