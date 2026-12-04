@@ -498,16 +498,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 35311561,
+      "size": 35316205,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.60",
-      "versionDate": "2026-12-04T01:13:54Z",
+      "version": "1.0.61",
+      "versionDate": "2026-12-04T18:25:32Z",
       "versions": [
+        {
+          "version": "1.0.61",
+          "date": "2026-12-04T18:25:32Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
+          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 35316205
+        },
         {
           "version": "1.0.60",
           "date": "2026-12-04T01:13:54Z",
@@ -535,13 +542,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
           "localizedDescription": "### 首页和动态\n\n- 在「设置 → 外观与布局 → 导航布局」打开「横滑切换主栏目」，就能左右滑动切换首页、动态和我的。开启后，轻点顶栏切换频道和分类。\n- 浏览动态时，顶栏随向下浏览收起，往回滑就展开。分类里移除了「UP 主」，点头像仍可查看该 UP 主的动态。\n- 优化 iPad 顶栏首次出现的位置、多列动态滚动和横滑收尾。调整折叠屏展开与收起后的搜索布局。\n\n### 播放和评论\n\n- 楼内回复在评论区里作为二级页面打开。右滑返回，保留原楼层和阅读位置。点视频链接和短链可直接跳转，返回后接着看。\n- 竖屏视频打开评论时锁住视频切换手势。拖动评论抽屉时，画面和输入栏跟随移动。\n- 快捷收藏、取消收藏和手动选择收藏夹后显示轻哩提示。弹幕密集时也能看清结果。\n- 返回时声音逐渐减弱，中途撤回手势会恢复音量。优化连续打开视频、返回和从小窗还原时的画面与控件。\n- HDR 和杜比视界视频使用系统播放器输出，切回普通画质后恢复所选播放器。\n- 直播间竖屏上下滑动可切换房间。全屏时保留两侧调亮度和音量的手势。\n\n### 设备和系统\n\n- 修复部分重签包搜索投屏设备失败的问题，支持重新搜索和手动添加。\n- 改善 iPhone 备用图标的注册和切换，应用回到前台时同步当前图标。\n- 修复离线缓存选择文件夹、重新授权和迁移时的目录访问问题。\n- iOS 17、18 的液态玻璃选项只作用于底栏，其他控件使用系统样式。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 35234006
-        },
-        {
-          "version": "1.0.55",
-          "date": "2026-12-02T07:55:58Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
-          "localizedDescription": "**直播**\n\n- 进直播间更快：点开就先显示房间封面，不再黑屏等画面。\n- 从后台回到直播间不再黑屏：先显示离开时的画面，再自动接到直播最新进度。\n- 直播和视频的画中画重新调过：开了自动画中画时回桌面直接进小窗，点回来无缝退回页面里接着播；直播的小窗里不能快进快退。\n- 底部加了渐变（参照官方），弹幕区顶部渐隐。\n\n**视频**\n\n- 竖屏视频上下滑到下一个时不再卡住不播（快滑、慢拖、滑回去都会接着播）。\n- 热门里的竖屏视频也和推荐一样，直接进上下滑的竖屏模式。\n- 番剧、影视的评论数打开就显示，不用先点评论。\n\n**首页、动态、我的**\n\n- 首页顶部标签间距收紧、居中。\n- 动态页顶部改成透明；切换「全部」和分类时标签不再跳。\n- 写动态：进页面就弹出键盘，底部不再先闪一下选项再切成工具栏。\n- UP 主空间顶栏的渐变改柔和，标签吸顶后变成实底。\n- 「我的」旋转屏幕后头像区不再错位；iPhone 横屏用紧凑布局。\n\n**设置和搜索**\n\n- 关闭搜索时页面不再抽动；键盘弹起时搜索结果不再被挡住；收起键盘时列表下面不再露出白条。\n\n**iOS 17、iOS 18**\n\n- 在二级页面打开液态玻璃再返回，底栏不再变成点不动的旧样式。\n- 导航栏标题不再贴着右上角的按钮。\n- 右滑返回时右上角「保存」这类按钮不再被截掉一半。\n- 弹层右上角的 ✕ 改成正圆；动态页顶部状态栏下不再透出内容；设置页标题和搜索框下不再透字。\n- 从「⋯」菜单打开页面时，等菜单收起再进入。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 34876642
         }
       ]
     },
@@ -929,16 +929,24 @@
       "bundleIdentifier": "com.kaichuan.bilifast",
       "category": "entertainment",
       "developerName": "KaiC",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
       "name": "BiliFast",
-      "size": 19391555,
+      "size": 19682835,
       "subtitle": "还是熟悉的味道，就是快了亿点点",
       "tintColor": "#FB7299",
-      "version": "1.5.0-4",
-      "versionDate": "2026-12-03T07:11:18Z",
+      "version": "1.6.0-1",
+      "versionDate": "2026-12-04T18:59:19Z",
       "versions": [
+        {
+          "version": "1.6.0-1",
+          "date": "2026-12-04T18:59:19Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
+          "localizedDescription": "## 更新内容\n\n- 收藏夹、稍后再看可以连续播放：正序、倒序、随机，收藏夹 ⋮ 里新增播放全部\n- 弹幕大小对齐官方，小窗、全屏、竖屏的字体大小可以分开调\n- 点一下进度条就能跳转\n- 修复上下滑动时容易误触左右切换的问题（评论区、首页等）\n- 修复左右切换的动画还没结束时，上下滑动没反应的问题\n- 新增 设置 → 界面设置：底栏可换成液态玻璃样式，默认关闭\n- 新版本提醒会列出更新内容，点更新直接打开手机上的签名工具\n- 签名到期提醒改为首页顶部的小横幅，不再弹窗\n- 面板滑到顶部后再下拉即可关闭，竖屏的简介/评论面板点上方画面也能关闭\n- 3.0X 倍速修复：画面流畅，声音正常，切换约 1 秒生效\n\n感谢 @GuanghereGuo 的反馈（#5 #6 #7 #8 #9 #10 #11）和 @eric1932 的贡献（#15）\n\n安装方法见 [README](https://github.com/KaiC5504/BiliFast#-%E5%AE%89%E8%A3%85)",
+          "size": 19682835,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.5.0-4",
           "date": "2026-12-03T07:11:18Z",
