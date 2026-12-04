@@ -533,14 +533,6 @@ TRACKED = [
         "version_from": "tag",
     },
     {
-        "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
-        "repo": "ishtiaq156/stats",
-        "asset_contains": ".ipa",
-        "asset_must_contain": "Stats-v",
-        "version_from": "tag",
-        "version_pattern": r"Stats-v([0-9.]+)-iOS",
-    },
-    {
         "bundleIdentifier": "com.naine.doer",
         "repo": "moliango/doer",
         "asset_contains": ".ipa",
@@ -830,6 +822,7 @@ def main():
     by_bundle = {a["bundleIdentifier"]: a for a in doc["apps"]}
     by_key = {(a["bundleIdentifier"], a["name"]): a for a in doc["apps"]}
     changed = False
+    failures = []  # API errors: make the Actions run red instead of silently green
     for rule in TRACKED:
         bundle = rule["bundleIdentifier"]
         # Same bundle ID can appear twice (PiliPlus upstream + BTR fork):
@@ -872,6 +865,7 @@ def main():
                 asset = pick_asset(release, rule)
         except Exception as e:
             print(f"skip {rule['repo']}: API failed: {e}", file=sys.stderr)
+            failures.append(f"{rule['repo']}: {e}")
             continue
         if asset is None:
             print(f"skip {rule['repo']}: no .ipa asset in latest release", file=sys.stderr)
@@ -914,6 +908,11 @@ def main():
         size = asset.get("size")
         if app.get("version") == version and app.get("downloadURL") == url:
             continue
+        # No downgrades: upstream sometimes deletes/re-creates releases, so
+        # "latest" can briefly point at an older one (TwinDesk 3.3.2 -> 3.3.1).
+        if date and app.get("versionDate") and date < app["versionDate"]:
+            print(f"skip {rule['repo']}: upstream {version} ({date}) is older than {app.get('version')} ({app['versionDate']}), not downgrading", file=sys.stderr)
+            continue
         print(f"update {bundle}: {app.get('version')} -> {version} ({url})")
         app["version"] = version
         app["versionDate"] = date
@@ -945,6 +944,11 @@ def main():
         print("apps.json updated")
     else:
         print("apps.json already up to date")
+    if failures:
+        print(f"{len(failures)} source(s) failed:", file=sys.stderr)
+        for f in failures:
+            print(f"  - {f}", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
