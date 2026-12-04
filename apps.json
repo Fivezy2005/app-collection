@@ -491,16 +491,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 35289116,
+      "size": 35311561,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.59",
-      "versionDate": "2026-12-03T18:09:05Z",
+      "version": "1.0.60",
+      "versionDate": "2026-12-04T01:13:54Z",
       "versions": [
+        {
+          "version": "1.0.60",
+          "date": "2026-12-04T01:13:54Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
+          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 35311561
+        },
         {
           "version": "1.0.59",
           "date": "2026-12-03T18:09:05Z",
@@ -528,13 +535,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
           "localizedDescription": "**直播**\n\n- 进直播间更快：点开就先显示房间封面，不再黑屏等画面。\n- 从后台回到直播间不再黑屏：先显示离开时的画面，再自动接到直播最新进度。\n- 直播和视频的画中画重新调过：开了自动画中画时回桌面直接进小窗，点回来无缝退回页面里接着播；直播的小窗里不能快进快退。\n- 底部加了渐变（参照官方），弹幕区顶部渐隐。\n\n**视频**\n\n- 竖屏视频上下滑到下一个时不再卡住不播（快滑、慢拖、滑回去都会接着播）。\n- 热门里的竖屏视频也和推荐一样，直接进上下滑的竖屏模式。\n- 番剧、影视的评论数打开就显示，不用先点评论。\n\n**首页、动态、我的**\n\n- 首页顶部标签间距收紧、居中。\n- 动态页顶部改成透明；切换「全部」和分类时标签不再跳。\n- 写动态：进页面就弹出键盘，底部不再先闪一下选项再切成工具栏。\n- UP 主空间顶栏的渐变改柔和，标签吸顶后变成实底。\n- 「我的」旋转屏幕后头像区不再错位；iPhone 横屏用紧凑布局。\n\n**设置和搜索**\n\n- 关闭搜索时页面不再抽动；键盘弹起时搜索结果不再被挡住；收起键盘时列表下面不再露出白条。\n\n**iOS 17、iOS 18**\n\n- 在二级页面打开液态玻璃再返回，底栏不再变成点不动的旧样式。\n- 导航栏标题不再贴着右上角的按钮。\n- 右滑返回时右上角「保存」这类按钮不再被截掉一半。\n- 弹层右上角的 ✕ 改成正圆；动态页顶部状态栏下不再透出内容；设置页标题和搜索框下不再透字。\n- 从「⋯」菜单打开页面时，等菜单收起再进入。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 34876642
-        },
-        {
-          "version": "1.0.54",
-          "date": "2026-12-01T17:46:10Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
-          "localizedDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 34765259
         }
       ]
     },
@@ -1444,16 +1444,24 @@
       "bundleIdentifier": "com.thebcd69.bcd",
       "category": "games",
       "developerName": "thebcd69",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
       "localizedDescription": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in, powered by Wine, FEX and Metal via DXMT.",
       "name": "BCD",
-      "size": 236294165,
+      "size": 239041250,
       "subtitle": "Windows games on iPhone and iPad",
       "tintColor": "#F070F0",
-      "version": "0.1.724",
-      "versionDate": "2026-11-30T09:42:15Z",
+      "version": "0.1.1000",
+      "versionDate": "2026-12-04T04:32:18Z",
       "versions": [
+        {
+          "version": "0.1.1000",
+          "date": "2026-12-04T04:32:18Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
+          "localizedDescription": "# BCD 0.1.1000 (Beta)\n\nBCD moves from alpha to beta with a new Arcade interface, a Store catalog, Steam achievements, local mod management, compatibility reports and additional game compatibility improvements. This release includes all changes since BCD 0.1.724.\n\n## Store, achievements and mods\n\n- Browse games from connected stores in Arcade’s **Store** tab. Filter by provider, search your catalog, sort by title and open a game’s existing details and install flow.\n- Open a Steam game’s **Achievements** to see icons and descriptions. Account progress is shown when Steam provides it.\n- **Mods** opens Steam Workshop for eligible games. For verified Steam installations on this device, import a file, folder or ZIP at a new path without overwriting existing files. Each file can be up to 16 MiB and each mod up to 32 MiB. Disable or re-enable imports, or remove them while preserving changed or added files.\n- **Compatibility** lets you save a result on your device and choose whether to submit it for review. The page can also display reviewed community results when they become available.\n- Arm an optional two- or four-hour gameplay measurement and start, pause or finish it from the in-game menu. It measures game frame submissions, not physical display refreshes; gaps of two seconds or more are excluded. Results include average FPS, 1% low and high FPS, sampled time and device information. A local chart shows FPS over time, and you can choose whether to include the summary in a compatibility report.\n\n## Arcade\n\nBCD introduces the redesigned Arcade interface. To switch back, choose **Settings › Appearance › Interface design › Classic (727)**.\n\n## Steam downloads\n\n- On iOS 26 and later, an active Steam download can continue when you leave BCD if iOS grants background time. Its Live Activity picks up the current game and byte count when background time begins after the transfer has started.\n- When iOS pauses a transfer, returning to BCD resumes the queue in its original order. Games you paused yourself stay paused.\n\n## Input and compatibility\n\n- Touch trackpad, mouse-look and Aim each have an optional acceleration setting. The Duo lower touchpad uses the trackpad setting in relative mode.\n- Turing Complete has an updated Zink compatibility profile and a scoped executable-page recheck for a startup failure.\n- A Wine device-name conversion now terminates its output within the allocated buffer.\n\n## Game and launcher fixes\n\n- **Sonic Rumble Party and Sword Art Online: Integral Factor.** BCD validates the readable range of a reused Windows image before copying it into the JIT pool. This prevents the copy from stalling on a page the image no longer owns.\n- **Mass Effect 2.** BCD keeps the session open after the EA launch stub hands off when its launcher helper is still running.\n- **Bendy and the Dark Revival.** Windows processes keep the iOS process name intact, avoiding a native crash caused by a stale process-name pointer during system calls.\n- **Pentiment.** An optional 64-bit Windows Speech library is available at the path the game uses for speech initialization.\n- **BioShock Remastered.** BCD can request an owned shared depot through the installing app after a manifest refusal under the depot's owner app. Valve issues the key and download permission to the signed-in account.\n- **OpenCode.** The Windows memory allocator rejects a soft reservation whose requested offset cannot be tracked.\n- **Hello Neighbor.** ARM64EC thread startup handles an exhausted lookup-cache allocation through normal cleanup.\n- **BioShock.** The 32-bit Shader Model 4 compiler supports half-precision addition and multiplication; a separate clip-distance shader issue is still diagnosed independently.\n- **SnowRunner.** DXMT applies texture limits to internal two-dimensional requests and swap-chain resizes. Failed Metal texture allocations are excluded from the live texture count.\n- **Ori and the Blind Forest.** WoW64 keeps enough repeated self-modifying-code messages for ",
+          "size": 239041250,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.724",
           "date": "2026-11-30T09:42:15Z",
@@ -1818,16 +1826,24 @@
       "bundleIdentifier": "com.thm.orcaios",
       "category": "developer",
       "developerName": "huami1314",
-      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.7/Orca-iOS-v0.1.7-unsigned.ipa",
+      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
       "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
       "name": "Orca",
-      "size": 15094322,
+      "size": 15340743,
       "subtitle": "iPhone client for Orca, the agent development environment",
       "tintColor": "#151619",
-      "version": "0.1.7",
-      "versionDate": "2026-12-03T09:22:54Z",
+      "version": "0.1.8",
+      "versionDate": "2026-12-04T06:15:20Z",
       "versions": [
+        {
+          "version": "0.1.8",
+          "date": "2026-12-04T06:15:20Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
+          "size": 15340743,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.7",
           "date": "2026-12-03T09:22:54Z",
@@ -2184,16 +2200,24 @@
       "bundleIdentifier": "com.twindesk.ios",
       "category": "utilities",
       "developerName": "Inuka Asith",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
       "name": "TwinDesk",
-      "size": 4283611,
+      "size": 4315769,
       "subtitle": "Use your iPhone and your computers as one desk",
       "tintColor": "#5E5CE6",
-      "version": "3.3.1",
-      "versionDate": "2026-12-03T01:37:06Z",
+      "version": "3.3.3",
+      "versionDate": "2026-12-04T01:47:23Z",
       "versions": [
+        {
+          "version": "3.3.3",
+          "date": "2026-12-04T01:47:23Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "localizedDescription": "## TwinDesk 3.3.3: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV** brings your phone and computers to an Android TV. 3.3.3 is the polished build of all this: phones on Android 17 connect over Wi-Fi again, the phone's shared folder stops opening Explorer at every connect, iPhones keep their Bluetooth link with Windows PCs, and portals, the Deck and the Android screen viewer get the fixes and touches below.\r\n\r\n<details>\r\n<summary><b>🩹 What's new and fixed in 3.3.3</b> (17 changes)</summary>\r\n\r\n- **Smaller downloads for every computer**: the Mac, Windows and Linux apps no longer carry the full Android app (about 30 MB). **Install** downloads it from this release, checks its SHA-256 and keeps it.\r\n- **Photos: the viewer opened below the grid instead of over the window** (#413), on the Mac, Windows, Linux and Multi-device.\r\n- **Windows: \"Location is not available\" for the phone's drive at every connect** (#415). The phone's shared folder now mounts quietly by itself; **Open** still shows it.\r\n- **Photos › Copy did nothing on the computer** (#414). The picture now goes on the clipboard.\r\n- **Windows: the copy shortcut with files selected on the desktop** (#410) copies them, as it does in File Explorer.\r\n- **Android: says when Android blocks TwinDesk from the Wi-Fi network** (#411). When Android 17 refuses every discovery packet (Nearby devices not allowed, often after updating from 3.3.0), Overview says so and opens TwinDesk's permissions. Before, the packets were dropped silently.\r\n- **Windows: an iPhone's Bluetooth link stays up beside Wi-Fi**, and the computer's invites now reach a linked iPhone, so it comes back after the background.\r\n- **iPhones and Windows PCs whose Bluetooth can't advertise**: some Windows adapters abort advertising every time, so the iPhone never found the PC. The iPhone now advertises for such a computer and Windows links to it. Update the iPhone app and the Windows app.\r\n- **Multi-device portals: back through any portal**, landing on that portal's own stretch, and a new *When to hold the keys* (going there, coming back or both) on the Cursor portals card (#401, #408 by @pengusto).\r\n- **Android screen viewer: zoom in Touchpad mode on any screen** (#390 by @alexlsilva7). Pinch to enlarge even when the computer can't send a sharper picture, three fingers to pan.\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found through Windows' own brightness control.\r\n- **The Cursor portals card shows on the Mouse page** (#398, #399 by @pengusto), in Multi-device on the Mac and on every Windows and Linux Mouse page. The Jump to a device card is translated (#400 by @pengusto).\r\n- **Shortcuts from Logi Options+, Stream Deck and similar tools keep their modifiers** when they go to another computer from a Mac (#396, #397 by @hughesyadaddy).\r\n- **Windows: the pointer keeps up with fast moves** on the fast input lane (#392, #393 by @hughesyadaddy).\r\n\r\n</details>\r\n\r\n![TwinDesk 3.3](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-hero.jpg)\r\n\r\n## ⬇️ G",
+          "size": 4315769,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.3.1",
           "date": "2026-12-03T01:37:06Z",
