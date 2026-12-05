@@ -6,6 +6,9 @@ on:
     # delays scheduled runs at :00 under load.
     - cron: "17 */2 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
