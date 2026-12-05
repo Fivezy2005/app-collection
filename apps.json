@@ -505,16 +505,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 35824375,
+      "size": 35833118,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.62",
-      "versionDate": "2026-12-05T09:50:25Z",
+      "version": "1.0.63",
+      "versionDate": "2026-12-05T11:58:51Z",
       "versions": [
+        {
+          "version": "1.0.63",
+          "date": "2026-12-05T11:58:51Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
+          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 35833118
+        },
         {
           "version": "1.0.62",
           "date": "2026-12-05T09:50:25Z",
@@ -542,13 +549,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
           "localizedDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n- iPad 和 iPhone Duo 展开时，评论区显示在右侧栏，楼中楼在栏内展开。右侧评论栏不再被竖向标签栏挡住，右边不再空出一条。\n- iPhone Duo 外屏打开评论后展开，评论转到右侧栏，视频停在原来那一页；外屏进入竖屏视频再展开，不再出现空白侧栏和底栏。\n- 从推荐页进入竖屏视频时，已关注的 UP 主不再显示「+关注」。\n- 上下滑动切换视频时不再有触感反馈。\n\n### 首页、动态和播放\n\n- iPad 启动时，首页顶栏不再在顶部标签栏旁边和下一行之间来回跳动。\n- 优化 iPad 动态瀑布流的上下滚动性能。动态页顶栏不再随滚动自动收起，修复顶栏高度来回抽动。\n- 锁屏或切到后台一会儿再回来，系统播放器不再黑屏一直加载。\n- 应用内小窗可以用双指缩放大小，松手后记住。\n- 投币成功、已投过币和已完成三连改为轻提示，不再弹出需要关闭的对话框。\n- iOS 26 起，「点我发弹幕」和关注按钮使用液态玻璃。直播页分区改为胶囊标签。\n\n### 设备和系统\n\n- iOS 27 进入设置、关注列表等带搜索框的页面时，搜索框不再先丢失玻璃样式再恢复。\n- 选择缓存和图片保存文件夹改由系统直接弹出文件选择器，自签安装点「打开」也能选中文件夹。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 35289116
-        },
-        {
-          "version": "1.0.58",
-          "date": "2026-12-03T05:41:06Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
-          "localizedDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n\n- 首页刷新后，第二批新推荐加载完成才会在旧推荐前显示「换一批」。可在「推荐设置」关闭「显示换一批按钮」。\n- 动态页顶栏在滑动中收起或展开时，卡片保持跟手，减少反向跳动。\n- 横屏播放时切到其他应用，再回到轻哩会等一秒后读取当前设备方向，减少意外退出全屏。\n\n快速从桌面返回横屏播放时，真机复测中偶尔出现短暂的横屏占位画面，随后视频恢复。另有锁屏约一分钟后持续黑屏的反馈，仍在排查。\n\n附件为未签名 IPA，需自行签名安装。AltStore Classic 和 SideStore 可使用同一 Release 的 LiLite-source.json 订阅更新。",
-          "size": 35253874
         }
       ]
     },
@@ -1539,22 +1539,22 @@
       "bundleIdentifier": "wow.caicai.coda",
       "category": "entertainment",
       "developerName": "Wow-CaiCai",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/icon.webp",
       "localizedDescription": "面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐。",
       "name": "Coda",
-      "size": 10058702,
+      "size": 10058226,
       "subtitle": "多平台原生音乐客户端",
       "tintColor": "#EC4949",
       "version": "0.1.5",
-      "versionDate": "2026-12-05T07:18:47Z",
+      "versionDate": "2026-12-05T12:31:45Z",
       "versions": [
         {
           "version": "0.1.5",
-          "date": "2026-12-05T07:18:47Z",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
-          "localizedDescription": "0.1.5会有闪退问题，先用beta4过渡！\r\n\r\n### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需返回重新选择平台；保存账号期间暂不能切换或关闭。\r\n- 重构音乐库顶部账号区：缩小头像，左侧为已登录平台的头像堆叠（点按或左右滑动切换），右侧依次显示平台单色图标、当前平台用户名，以及云盘、最近、下载与更多四个圆形图标按钮；头像与右侧信息上下对齐。\r\n- 平台图标统一为单色样式并跟随文字颜色；封面左上角的平台角标按官方位置与比例随封面大小缩放。\r\n- 多个自定义音源改为同时查找：仍优先使用列表中靠前的音源，靠前的音源 8 秒内没有结果时，直接使用已找到的音源，不再逐个等待。\r\n- Mac 播放与预加载改为先查缓存：已缓存且音质满足设置的歌曲直接播放，不再先请求平台或自定义音源；联网但所有音源都无法播放时，改为播放已有的缓存。\r\n- 底部标签栏与侧边栏的「我的」「账户」更名为「音乐库」并使用新图标，「探索」改用指南针图标；侧边栏图标默认为黑白色、选中时为红色，与 iPhone 底部标签栏一致。\r\n- 侧边栏账号切换弹层改为与设置页账号卡片一致的渐变风格。\r\n- 搜索无需登录：搜索结果页始终包含全部五个平台的「综合」结果与各平台分页，不再受账号启用状态影响；搜索结果中的歌曲、歌手与专辑不再显示平台图标，仍可在右键或长按菜单中切换平台。\r\n- 横向滚动的歌曲列表在首页、歌手热门歌曲、专辑、搜索结果与听歌排行中统一列宽。\r\n- 歌单、专辑、每日推荐、最近播放、云盘与已下载页面的按钮与列表间距收紧；搜索结果改用更紧凑的行高。\r\n- 更多菜单中的排序方式统一为二级菜单。\r\n- 播放时歌词时钟不再在每次刷新时完整比对整份歌词，播放进度时间标签改用更轻量的格式化，减少播放页主线程占用；移除多处未使用的代码与图片资源。\r\n- 降低 Mac 播放时的 CPU 占用：播放进度条按进度实际移动的速度刷新，不再让整个窗口每帧重新布局（播放时停留在首页约从 12% 降到 2%）；播放页尺寸计算不再每帧遍历整个视图树，逐字歌词改用 8 位绘制缓冲，播放页主线程占用约降至原来的三分之一。",
-          "size": 10058702,
+          "date": "2026-12-05T12:31:45Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+          "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需返回重新选择平台；保存账号期间暂不能切换或关闭。\r\n- 重构音乐库顶部账号区：缩小头像，左侧为已登录平台的头像堆叠（点按或左右滑动切换），右侧依次显示平台单色图标、当前平台用户名，以及云盘、最近、下载与更多四个圆形图标按钮；头像与右侧信息上下对齐。\r\n- 平台图标统一为单色样式并跟随文字颜色；封面左上角的平台角标按官方位置与比例随封面大小缩放。\r\n- 多个自定义音源改为同时查找：仍优先使用列表中靠前的音源，靠前的音源 8 秒内没有结果时，直接使用已找到的音源，不再逐个等待。\r\n- Mac 播放与预加载改为先查缓存：已缓存且音质满足设置的歌曲直接播放，不再先请求平台或自定义音源；联网但所有音源都无法播放时，改为播放已有的缓存。\r\n- 底部标签栏与侧边栏的「我的」「账户」更名为「音乐库」并使用新图标，「探索」改用指南针图标；侧边栏图标默认为黑白色、选中时为红色，与 iPhone 底部标签栏一致。\r\n- 侧边栏账号切换弹层改为与设置页账号卡片一致的渐变风格。\r\n- 搜索无需登录：搜索结果页始终包含全部五个平台的「综合」结果与各平台分页，不再受账号启用状态影响；搜索结果中的歌曲、歌手与专辑不再显示平台图标，仍可在右键或长按菜单中切换平台。\r\n- 横向滚动的歌曲列表在首页、歌手热门歌曲、专辑、搜索结果与听歌排行中统一列宽。\r\n- 歌单、专辑、每日推荐、最近播放、云盘与已下载页面的按钮与列表间距收紧；搜索结果改用更紧凑的行高。\r\n- 更多菜单中的排序方式统一为二级菜单。\r\n- 播放时歌词时钟不再在每次刷新时完整比对整份歌词，播放进度时间标签改用更轻量的格式化，减少播放页主线程占用；移除多处未使用的代码与图片资源。\r\n- 降低 Mac 播放时的 CPU 占用：播放进度条按进度实际移动的速度刷新，不再让整个窗口每帧重新布局（播放时停留在首页约从 12% 降到 2%）；播放页尺寸计算不再每帧遍历整个视图树，逐字歌词改用 8 位绘制缓冲，播放页主线程占用约降至原来的三分之一。",
+          "size": 10058226,
           "minOSVersion": "16.0"
         },
         {
@@ -1721,16 +1721,24 @@
       "bundleIdentifier": "moye.MeloX",
       "category": "entertainment",
       "developerName": "youshen2",
-      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
+      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp",
       "localizedDescription": "面向 iPhone、iPad 与 Apple Watch 的原生网易云音乐客户端，使用 SwiftUI 构建，参考 Apple Music 的 Liquid Glass 设计，支持逐字歌词、文字 PV 歌词、全屏天际歌词等特色功能。",
       "name": "MeloX",
-      "size": 31272636,
+      "size": 34402925,
       "subtitle": "使用 SwiftUI 开发的网易云音乐第三方客户端",
       "tintColor": "#E01F2D",
-      "version": "1.5.0",
-      "versionDate": "2026-11-28T15:34:29Z",
+      "version": "1.6.0",
+      "versionDate": "2026-12-05T12:37:23Z",
       "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-05T12:37:23Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.0`\n- Commit：`8dc1142308582a4e26e11598bd0d26e6418365a9`\n- 构建编号：`188`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了仅含 iPhone 和 iPad 应用的 IPA，可在 CI 构建和 GitHub Release 中与含 Apple Watch 应用的版本按需选择\n- 增加了网易云音乐扫码和短信验证码登录，可切换到官方网页继续登录\n- 增加了独立的音乐插件源设置，支持 QQ 音乐扫码登录和插件提供的网页登录，搜索与播放可沿用已登录的账号\n- 增加了首页、音乐库和底部标签栏的独立显示开关与排序，同一页面可在多处显示，首页的推荐也可隐藏或移动\n- 增加了歌单、排行榜和专辑曲目列表的封面展示，封面与序号并排显示，可在通用设置中关闭\n- 增加了锁屏全屏封面，可在系统播放设置中开启。支持网易云动态封面，没有动态素材时显示静态封面（感谢 @Hurt-In-Dream）\n- 增加了锁屏和控制中心的歌曲收藏按钮，可收藏或取消收藏当前播放的网易云歌曲\n- 增加了播放器内的 AirPlay 输出选择，连接 AirPlay 设备时歌词会按系统报告的输出延迟自动对齐\n- 增加了对第三方开源歌词库 MelismaKit 的支持，可在歌词外观设置中启用。支持逐字高亮、暂停时查看歌词，以及点按跳转时的逐行跟随动画。开启歌词模糊时，自动换行会同时虚化上一句的原文和翻译\n- 增加了播放器外观中的背景渲染画质选项，可在自动、高、标准和低之间选择以平衡观感与续航\n- 修复了 iPad 播放器歌词栏边缘裁掉间奏圆点和逐字高亮的问题\n- 修复了 iPad 常规宽度下从侧栏或顶部标签打开搜索时页面空白的问题\n- 修复了 iPad 底部迷你播放器在旋转屏幕或调整窗口大小时，歌曲可能从头播放的问题\n- 修复了私人漫游只播放首批歌曲的问题。播放到队尾或向下浏览队列时会继续获取推荐\n- 修复了点击音乐插件源的信息按钮后，详情页可能立即关闭的问题\n- 修复了 QQ 音乐插件搜索提示 UNAVAILABLE 的问题。主搜索不可用时，会显示 QQ 音乐搜索建议中的匹配歌曲\n- 修复了逐字强调时歌词字体容易抖动，以及点按歌词跳转时有时缺少相邻歌词依次跟随动画的问题\n- 优化了歌词滚动与换行动效的流畅度，减少进度同步和逐帧渲染带来的卡顿\n- 优化了 Apple Music、流光和模糊封面背景的性能与功耗，预烘焙背景模糊并按系统电量与温控自动调整渲染负载\n\n## English\n\n- Added an iPhone and iPad only IPA to CI builds and GitHub Releases alongside the IPA that includes the Apple Watch app\n- Added QR code and SMS sign-in for NetEase Cloud Music, with the official website available as an alternative\n- Added dedicated Music Sources settings with QR and web sign-in. Search and playback use the account signed in to each source, including QQ Music\n- Added independent visibility and ordering for pages in Home, Library, and the tab bar. Pages can appear in multiple locations, and For You can be moved or hidden on Home\n- Added artwork alongside track numbers in playlists, charts, and albums, with an option to hide it in General settings\n- Added optional full-screen Lock Screen artwork with animated NetEase covers and a static fallback (thanks to @Hurt-In-Dream)\n- Added a Lock Screen and Control Center button to favorite or unfavorite the current NetEase song\n- Added an AirPlay route picker to the player and automatic lyric timing compensation for AirPlay output latency\n- Added the third-party open-source MelismaKit renderer in Lyrics Appearance, with word-by-word highlighting, lyrics visible while paused, and cascading line motion when tapping a lyric. With lyric blur enabled, the previous line and its translation blur together as playback moves on\n- Added a Background Render Quality option in Player Appearance (Automatic, High, Standard, Low) to balance visual detail and battery life\n- Fixed clipped interlude dots and word highlights at the edge of the iPad lyrics panel\n- Fixed a blank Search page when opened from the sidebar or top tab bar on iPad\n- Fixed songs sometimes restarting when rotating an iPad or resizing its window with the mini player visible\n- Fixed Personal FM stopping after its first batch. Playing to the end or scrolling down the queue fetches more recommendations\n- Fixed music source details sometimes closing immediately after tapping the Info button\n- Fixed QQ Music searches failing with UNAVAILABLE. When the main search is unavailable, matching tracks are retrieved from",
+          "size": 34402925,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.5.0",
           "date": "2026-11-28T15:34:29Z",
