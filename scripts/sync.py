@@ -782,6 +782,86 @@ TRACKED = [
         "asset_must_not_contain": "tvOS",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "com.rileytestut.AltStore",
+        "repo": "altstoreio/AltStore",
+        "asset_contains": "AltStore_Classic_Notarized_",
+        "version_from": "tag",  # tag v2.3 -> version 2.3 (IPA internal version is 2.3.1)
+    },
+    {
+        "bundleIdentifier": "com.beans.app",
+        "repo": "XIaodou0416/Beans-Music",
+        "asset_contains": "Beans-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.ahmedbafkir.dlipa",
+        "repo": "AhmedBafkir/DLiPA",
+        "asset_contains": "DLiPA_v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+        "repo": "OatmealDome/dolphin-ios",
+        "asset_contains": "Non-Jailbroken.ipa",
+        "version_from": "tag",
+        "include_prerelease": True,  # all recent releases are betas (v5.0.0b6)
+    },
+    {
+        "bundleIdentifier": "com.mafty.dukex",
+        "repo": "MaftyManicEMU/DukeX",
+        "asset_contains": "DukeX.v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "dev.twilitrealm.dusk",
+        "repo": "TwilitRealm/dusklight",
+        "asset_contains": "-ios-arm64.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.ehpanda",
+        "repo": "EhPanda-Team/EhPanda",
+        "asset_contains": "EhPanda-AltStore.ipa",
+        "version_from": "tag",  # 3.x split into AltStore/GitHub/SideStore variants; take AltStore
+    },
+    {
+        "bundleIdentifier": "app.fathom.emulator",
+        "repo": "Leviidev/Fathom",
+        "asset_contains": "Fathom.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "thewonderofyou.Feather",
+        "repo": "claration/feather",
+        "asset_contains": "Feather.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "novadev.iram-plus",
+        "repo": "NexSideloading/iRAM-Plus",
+        "asset_contains": "iRAM-Plus.ipa",
+        "version_from": "tag",  # stay on stable; experimental 2FA builds are prereleases
+    },
+    {
+        "bundleIdentifier": "com.macxk.KMusic",
+        "repo": "Mac-XK/KMusic",
+        "asset_contains": ".ipa",
+        "version_pattern": r"([0-9]+\.[0-9]+\.[0-9]+)",  # tag is Chinese (歌一刀2.3.0); take version from asset name
+    },
+    {
+        "bundleIdentifier": "com.miguel.psx3ios",
+        "repo": "xmiguel911x/PSX3IOS",
+        "asset_contains": "-unsigned.ipa",
+        "version_from": "tag",
+        "include_prerelease": True,  # all recent releases are betas (v0.2.7-beta)
+    },
+    {
+        "bundleIdentifier": "com.ooiua.hongguo.ios",
+        "repo": "OOIUa/hongguo-ios",
+        "asset_contains": "-unsigned.ipa",
+        "version_from": "tag",
+    },
 ]
 
 
