@@ -20,7 +20,6 @@ APPS_JSON = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 TRACKED = [
     {
         "bundleIdentifier": "com.mystyle.purelive.liu",
-        "name": "Pure Live",
         "repo": "wzgrx/PureLive",
         "asset_contains": "-ios-unsigned.ipa",
         "version_from": "pubspec",  # tag is vX.Y.Z, asset is PureLive-X.Y.Z-<build>-ios-unsigned.ipa
@@ -862,13 +861,6 @@ TRACKED = [
         "repo": "OOIUa/hongguo-ios",
         "asset_contains": "-unsigned.ipa",
         "version_from": "tag",
-    },
-    {
-        "bundleIdentifier": "com.mystyle.purelive.liu",
-        "name": "PureLive",
-        "repo": "liuchuancong/pure_live",
-        "asset_contains": "-ios-arm64-trollstore.ipa",
-        "version_from": "tag",  # AG's PureLive branch (liuchuancong); same bundle as wzgrx, different name
     },
 ]
 
