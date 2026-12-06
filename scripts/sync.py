@@ -862,6 +862,12 @@ TRACKED = [
         "asset_contains": "-unsigned.ipa",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+        "repo": "ccch1mneyyy/dsh-Go",
+        "asset_contains": "-ios-unsigned.ipa",
+        "version_from": "tag",
+    },
 ]
 
 
