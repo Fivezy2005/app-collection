@@ -685,17 +685,25 @@
       "bundleIdentifier": "com.coolapk.desktop",
       "category": "social",
       "developerName": "coolapk-desktop",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "localizedDescription": "CoolapkDesktop: unofficial Coolapk client (Tauri 2, Vue 3, Rust).",
       "minOSVersion": "14.0",
       "name": "CoolapkDesktop",
-      "size": 9337118,
+      "size": 9368319,
       "subtitle": "Unofficial Coolapk client",
       "tintColor": "#24C8DB",
-      "version": "1.50.0",
-      "versionDate": "2026-12-03T08:08:29Z",
+      "version": "1.51.0",
+      "versionDate": "2026-12-07T07:23:34Z",
       "versions": [
+        {
+          "version": "1.51.0",
+          "date": "2026-12-07T07:23:34Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
+          "localizedDescription": "## v1.51.0 更新日志\r\n\r\n**比较范围**：`v1.50.0 → v1.51.0`\r\n\r\n### 新增\r\n\r\n- **应用评分明细与打星评分**：在应用详情页点击评分卡片可查看评分用户明细列表（支持分页加载与跳转用户主页），登录后可直接为应用进行 1–5 星打分、修改或撤回评分，并同步更新评分概览。\r\n- **游戏礼包中心与「我的礼包」**：新增全站「游戏礼包中心」与「我的礼包」页面，并在「我的」「更多」（支持检索）及「应用详情 › 礼包」提供入口；支持查看礼包剩余数量与使用说明、在客户端直接领取并复制兑换码，以及在「我的礼包」中查看、复制或移除已领取记录。\r\n- **自定义主题配色**：在外观设置「主题强调色」中新增「自定义」配色，支持分别自定义主色（按钮底色）与强调色（导航高亮、标签与链接），同时适配浅色与深色模式，提供实时预览与一键重置。\r\n- **二手搜索排序与同城筛选**：二手搜索页新增排序方式（综合排序、按发布时间、价格从低到高、价格从高到低、只看面议）以及「只看同城」筛选，支持自动识别当前城市并一键开关。\r\n- **酷友主页「应用评论」栏**：用户主页新增「应用评论」标签页，支持分页查看该用户的公开应用评论并跳转至对应应用详情页。\r\n- **图文发布前转换确认**：发布图文前自动预检内容，当内容较少会被转为普通动态时弹出确认提示，可选择返回修改或直接以普通动态发布。\r\n- **点赞通知提醒「永久忽略」**：通知页和通知设置的「忽略点赞提醒」新增「永久忽略」选项，桌面端与 Android 后台通知同步生效，并支持随时恢复正常提醒。\r\n\r\n### 优化\r\n\r\n- **精简文本与评论操作菜单文案**：将选区及私信右键/长按菜单精简为「复制」「酷安内搜索」「浏览器搜索」，评论菜单精简为「点赞」「评论」「复制」，减少移动端单行操作条的宽度占用。\r\n- **调整评论时间展示位置**：将主评论与楼中楼回复的时间标签统一移至元信息行末尾，提升阅读连贯性。\r\n\r\n### 修复\r\n\r\n- **修复动态卡片底部操作栏按钮对齐问题**：修复动态卡片、点评卡片、回答卡片及发现页卡片中底部操作栏按钮在垂直方向偏下、以及无数字文案时图标水平偏移的问题。\r\n- **修复忽略点赞提醒未覆盖评论点赞的问题**：补全对评论点赞类通知（`reply_like` / `replylike`）的识别，并在设置初始化时及时同步点赞免打扰状态。\r\n- **修复头像加载失败时未回退显示默认头像的问题**：当用户头像图片加载失败时自动回退至默认头像占位。",
+          "size": 9368319,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.50.0",
           "date": "2026-12-03T08:08:29Z",
@@ -958,16 +966,24 @@
       "bundleIdentifier": "dev.huichen.atlas",
       "category": "utilities",
       "developerName": "Ckxkx",
-      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
       "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
       "name": "Account Atlas",
-      "size": 4875427,
+      "size": 4960117,
       "subtitle": "记录邮箱和手机号绑定的各类账号",
       "tintColor": "#0A84FF",
-      "version": "2.8",
-      "versionDate": "2026-12-04T08:38:26Z",
+      "version": "2.9",
+      "versionDate": "2026-12-07T08:20:35Z",
       "versions": [
+        {
+          "version": "2.9",
+          "date": "2026-12-07T08:20:35Z",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+          "localizedDescription": "## 更新内容\n\n- 2.9 更新说明\n- 启动画面改为 Telegram 式（iOS / 安卓）：只有居中的 Logo，系统启动屏与 App 内启动画面同尺寸同位置无缝衔接；去掉星轨 / 星图连线和星点\n- iOS 关系图：点选 / 只看它的移动改为按值动画（挂在整张图上），卡片、App、组名不再一帧跳到位；CI 截图改为手动勾选才跑\n- iOS: Sync.FILE 默认参数改为字面量（去掉 Swift 6 isolation 警告）\n- 同步：关闭后记住连接（令牌/应用密码+同步密码存本机钥匙串），设置页一键重新连接、长按/左滑忘记；网站密码随加密同步端到端加密同步（独立文件 atlas.pw.enc.json，网页版不碰），修改/删除也同步，旧密码可一键加入；iOS + Android，PwSyncTest\n- iOS 关系图：卡片和 App 的外观拆成 Equatable 小视图，点选时只改位置 / 透明度 / 缩放，不再每次重建 ~60 个卡面——之前主线程卡住让卡片直接跳到终点、只有连线在滑；宽度在滚动视图外量一次\n- iOS 关系图：宽度改在滚动视图外量一次，地图内容不再包在 GeometryReader 里——选中卡片 / App 时高度变化不再让整张图每帧重算，动画更稳\n- 安卓：从关系图切回卡包时顶部闪一下——关系图离开时更快淡出（120 ms，先快后慢），不再与进来的页面在顶部长时间叠在一起；其他切换不变\n- 关系图：单击右边 App 时，它排到右列最上方，连着的身份卡一起浮到左列最上方（同一组时上面显示组名），并自动滚到顶部；沿用单击卡片的同一套弹簧动画与连线过渡，减弱动态效果时直接跳；MapModel.left(List)/cardsOf + 单测；iOS + Android\n- 关系图：单击卡片时它也浮到左列最上方（上面显示它的分组名，其余卡片按原顺序变暗排在下面、各组标题跟着下移），并自动滚到顶部，卡片、连着的 App 和「详情」一屏看全、连线变短；再点 / 点空白恢复原顺序；减弱动态效果时直接跳；MapModel.left + 单测；iOS + Android\n- 关系图：单击卡片时连着的 App 一起排到右列最上方（其余变暗排在下面），顶部加「详情」按钮（单击选中 / 只看它都能直接打开卡片详情，只看它时在「✕ 关闭」左边）；iOS + Android\n- 关系图：单击卡片时连着的 App 排到它旁边（重排动画，连线跟着缩短），双击进入「只看它」聚焦（再双击 / 点空白 / 关闭返回）；三端同步；sw atlas-v42\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v2.8...v2.9",
+          "size": 4960117,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.8",
           "date": "2026-12-04T08:38:26Z",
@@ -1040,16 +1056,24 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "name": "i短剧",
-      "size": 60637483,
+      "size": 60658759,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.15-release",
-      "versionDate": "2026-12-06T08:59:51Z",
+      "version": "1.0.17-release",
+      "versionDate": "2026-12-07T05:43:01Z",
       "versions": [
+        {
+          "version": "1.0.17-release",
+          "date": "2026-12-07T05:43:01Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
+          "localizedDescription": "### i短剧 v1.0.17\n\n本版本为紧急稳定性与界面修复版本，修复了 **iOS 详情页右滑返回必现闪退** 与 **音乐发现页「每日推荐 / 私人 FM」卡片大小不一致（#99）** 问题。\n\n#### iOS 紧急修复\n- **修复详情页右滑返回闪退回桌面**：修复 v1.0.16 新增的 `NavRootLifecycleObserver` 在 `transitionCoordinator.animate(alongsideTransition:completion:)` 回调中把转场上下文 `ctx` 捕获到 `DispatchQueue.main.async` 后再访问 `ctx.isCancelled` 导致的 Use-After-Free（`EXC_BAD_ACCESS / SIGSEGV`）崩溃，改为同步提取转场取消状态并延后主队列同步导航深度；补充详情页左边缘右滑返回、取消右滑及点击返回的 UI 回归测试。\n\n#### Android / iOS 体验修复\n- **修复音乐页「每日推荐」与「私人 FM」卡片高度不一致（#99）**：\n  - Android 端为双卡并排 `Row` 补充 `IntrinsicSize.Min` + `.fillMaxHeight()` 等高约束，优化「每日推荐」卡片内部垂直排布与标题单行截断。\n  - iOS 端为双卡 `HStack` 补充 `.fixedSize(horizontal: false, vertical: true)` 与统一 `minHeight: 108` / `maxHeight: .infinity` 约束，确保在默认及动态大字号下严格等高对齐。\n\n---\n- **iOS**：包内版本 1.0.17 build 18（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：030ea46a6687662a2c414e6143968588da049611\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47755321097",
+          "size": 60658759,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.15-release",
           "date": "2026-12-06T08:59:51Z",
@@ -1080,14 +1104,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
           "localizedDescription": "### i短剧 v1.0.12\n\n本版本合入 **Android TV 正式端（含 Android 5.0 兼容）**、**全端 WebDAV 配置三方合并引擎**，并集中修复多个影响播放、同步与桌面端交互的核心问题。\n\n#### Android TV 正式端与低版本兼容（#64 / #58）\n- 新增独立 Android TV 遥控器端界面（首页、片源、搜索、播放器与 WebDAV 同步），支持焦点导航与 TV 端交互。\n- Android 最低系统支持下探至 Android 5.0（API 21），补齐画中画与宽色域等高版本 API 降级保护。\n\n#### WebDAV 配置三方合并（三端 + 电视端，#69）\n- 引入跨端统一规格与共享测试集，基于本地哈希基线 `sync-base.json`（不含密码）对设置项、采集站、订阅、插件、TG 频道、首页文件夹、TVBox 与书源执行三方合并，彻底解决旧云端覆盖本机最新配置及已删除条目复活问题。\n- 接入 HTTP `ETag` / `If-Match` / `If-None-Match: *` 乐观并发与 412 自动重试机制，并在三端统一补齐恢复后过渡基线（`interimBase`）、混合大小写 TG 频道删除与排序、插件清空设置/域名同步、Android `music.preferLXSource` 合并及桌面端移动端前缀保留。\n\n#### 关键修复与体验增强\n- **红果同步与历史播放（#66）**：修复桌面端红果账号同步携带封面 URL 时的 Rust `RwLock` 自锁死锁；三端观看进度合并保护本机已解析剧名与封面不被空值/纯数字 ID 覆盖；修复红果插件更新后播放历史仍命中旧内置源或旧缓存导致空包报错的问题。\n- **桌面端 CMS 与搜索修复（#65）**：苹果 CMS 资源站自动处理一级父分类空列表（新增「全部/最新」及子分类回退）、透出站点关闭搜索的明确提示，并修复 Windows 搜索弹窗无法输入字符的问题。\n- **插件日志清理（#67）**：iOS、Android、Desktop 三端均支持查看并一键清空 JS 插件运行日志。\n- **竖屏视频方向锁定（#68）**：iOS 与 Android 手机端播放竖屏视频时锁定竖屏，防止重力感应误转横屏（手动全屏与平板设备不受影响）。\n- **音乐登录与 macOS 托盘**：iOS / Android 音乐插件恢复手机号、扫码、桌面端网页与手动 Cookie 登录入口；修复 macOS 桌面端开启「关闭按钮最小化到托盘」后点击红叉直接退出的问题，并支持点击 Dock 图标还原窗口。\n\n---\n- **iOS**：包内版本 1.0.12 build 13（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：109b649c604803199314072a5216dc16ae64b155\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47110498921",
           "size": 60250677,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.11-release",
-          "date": "2026-12-02T16:01:39Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.11-release/STV-1.0.11b12-unsigned.ipa",
-          "localizedDescription": "### i短剧 v1.0.11\n\n本版本合入社区重磅视觉与交互动效更新（#60），带来 **Android 自研 Compose AGSL 液态玻璃引擎** 与 **iOS / Android / Desktop 三端统一连续性动画体系及无障碍适配**。\n\n#### Android 自研 AGSL 液态玻璃引擎（#60）\n- **原生 AGSL 光学渲染**：新增自研 `LiquidGlassEngine`（API 33+ `RenderNode` + `RenderEffect` + AGSL `RuntimeShader`），移除外部 `io.github.kyant0:backdrop` 依赖；支持局部裁切录制、1/4 降采样模糊、1/8 环境光晕、小控件与大面板自适应光学、外缘折射与镜面高光。\n- **全版本平滑降级与可读性优化**：API 31–32 及毛玻璃（`FROSTED`）模式自动走硬件 `FrostedBlurRenderer` 真实模糊，低版本与未就绪帧平滑降级为高对比基底；抬升浅色模式液态玻璃雾面基底与模糊散射，确保深色海报滚动透底时底栏图标与文字保持高可读性。\n- **稳定性与性能保护**：内置 `isRecording` 重入保护防止 `RenderNode` 循环绘制崩溃；平板侧边 Rail 布局跳过无用背景采样以节省显存；修复小说根 Tab 顶栏状态栏避让与播放器面板切换布局崩溃。\n\n#### 三端连续性动画体系与无障碍适配（#60）\n- **全局「减弱动态效果」支持**：Android 监听系统 `ANIMATOR_DURATION_SCALE`、iOS 适配 `accessibilityReduceMotion`、Desktop 适配 `MediaQuery.disableAnimationsOf`，开启后自动降级为温和淡入淡出过渡。\n- **卡片、搜索框与音乐播放器连续展开**：Android 接入 `SharedTransitionLayout` 与 `PredictiveBackHandler`（采用稳定卡片键支持返回退场共享动画，音乐封面/歌词手势互斥）；iOS 接入 iOS 18+ `.navigationTransition(.zoom)` / `.matchedTransitionSource` 与共享 `@Namespace` 全屏音乐页（修复浅色模式 Sheet 对比度与 iPad 横屏歌词手势）；Desktop 实现源矩形展开、2/3 节奏时长与关闭过程数据保留。\n- **细节动效统一**：三端统一胶囊标签平滑伸展指示器、详情/榜单页滚动收拢顶栏标题、触发边角展开菜单及稳定键列表重排动画。\n\n---\n- **iOS**：包内版本 1.0.11 build 12（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：b379a775b97609256ed72b847a7357b05d3e6bef\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46916880672",
-          "size": 59902825,
           "minOSVersion": "16.0"
         }
       ],
