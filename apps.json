@@ -40,15 +40,22 @@
       "bundleIdentifier": "com.example.kazumi",
       "category": "entertainment",
       "developerName": "Predidit",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
       "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "Kazumi: anime streaming client with danmaku, based on custom rules.",
       "name": "Kazumi",
       "subtitle": "Anime streaming with danmaku",
       "tintColor": "#FF7A59",
-      "version": "2.4.8",
-      "versionDate": "2026-12-06T14:02:10Z",
+      "version": "2.4.9",
+      "versionDate": "2026-12-07T13:44:44Z",
       "versions": [
+        {
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器",
+          "size": 30514267
+        },
         {
           "version": "2.4.8",
           "date": "2026-12-06T14:02:10Z",
@@ -63,7 +70,7 @@
           "version": "2.4.7"
         }
       ],
-      "size": 30473508
+      "size": 30514267
     },
     {
       "bundleIdentifier": "com.linkpass.kazumi",
