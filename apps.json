@@ -520,16 +520,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 35999434,
+      "size": 37003036,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.66",
-      "versionDate": "2026-12-06T15:00:56Z",
+      "version": "1.0.67",
+      "versionDate": "2026-12-07T09:32:50Z",
       "versions": [
+        {
+          "version": "1.0.67",
+          "date": "2026-12-07T09:32:50Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
+          "localizedDescription": "### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕却不显示。\n- 扫一扫：扫电视、平板或第三方客户端的登录二维码后卡住，不跳确认页。\n- 换过应用图标后，再选「默认」换不回来。\n- UP 主空间：标签条固定在顶栏下时，顶栏和「主页 / 动态 / 投稿」之间不再夹着一道模糊横条。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 37003036
+        },
         {
           "version": "1.0.66",
           "date": "2026-12-06T15:00:56Z",
@@ -557,13 +564,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
           "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 35833118
-        },
-        {
-          "version": "1.0.62",
-          "date": "2026-12-05T09:50:25Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
-          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳过，跳过后可以「回看」。需要自己填写模型服务的 API Key（默认 DeepSeek，也支持 OpenAI 兼容接口），Key 只存在钥匙串里、不进备份，用量由你自己的账号计费。和普通空降助手二选一；没有字幕的视频不会分析。\n\n### 空降助手\n\n- 服务器改为 bsb.prts.cc，连不上时自动换到备用的 bsb.mugendaimewtype.com。也可以在 设置 › 播放器 › 空降助手 › 服务器 里填自定义地址（仅限 HTTPS）并检查连接。原来的 www.bsbsb.top 已停用，旧设置会自动改用默认服务器。\n\n### 播放\n\n- 横屏和全屏的长按加速改成按住 0.25 秒就触发（原来要约 1 秒）。\n- 滑动调音量改成每格 5%，显示的数字就是系统实际音量；直播间同样。\n- mpv 内核拖动进度条预览时不再关掉再打开音频，后台音乐不会在拖动途中冒出来又被打断。\n\n### 界面\n\n- iPad 等宽屏上，首页频道不超过 4 个时，频道胶囊按标题宽度居中，不再拉成一整条。\n- 动态页第一次左右滑动时，不再在手指下停顿一下再跳过去。\n- 底栏藏在二级页下面时不再跟着那一页的列表缩小；从观看记录等二级页返回后，首页往下滚时底栏能正常缩小。\n- UP 主空间：可以充电的 UP 主都会显示「为 TA 充电」，人数为 0 时不再写「0 人」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 35824375
         }
       ]
     },
@@ -1007,16 +1007,24 @@
       "bundleIdentifier": "com.kaichuan.bilifast",
       "category": "entertainment",
       "developerName": "KaiC",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
       "name": "BiliFast",
-      "size": 19682835,
+      "size": 19772825,
       "subtitle": "还是熟悉的味道，就是快了亿点点",
       "tintColor": "#FB7299",
-      "version": "1.6.0-1",
-      "versionDate": "2026-12-04T18:59:19Z",
+      "version": "1.6.1-1",
+      "versionDate": "2026-12-07T09:18:13Z",
       "versions": [
+        {
+          "version": "1.6.1-1",
+          "date": "2026-12-07T09:18:13Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+          "localizedDescription": "## 更新内容\n\n- 空降助手：可跳过恰饭、片头等社区标记的片段（在 设置 → 播放设置 开启）\n- 动态详情：可以查看赞和转发\n- 竖屏视频在简介和评论之间切换时，播放器不再忽大忽小\n- 修复历史记录、关注和直播的几处问题\n\n感谢 @checkpoint1112 的反馈（#21）\n\n安装方法见 [README](https://github.com/KaiC5504/BiliFast#-%E5%AE%89%E8%A3%85)",
+          "size": 19772825,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.6.0-1",
           "date": "2026-12-04T18:59:19Z",
@@ -1056,16 +1064,24 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "name": "i短剧",
-      "size": 60658759,
+      "size": 60656020,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.17-release",
-      "versionDate": "2026-12-07T05:43:01Z",
+      "version": "1.0.18-release",
+      "versionDate": "2026-12-07T08:37:50Z",
       "versions": [
+        {
+          "version": "1.0.18-release",
+          "date": "2026-12-07T08:37:50Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+          "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
+          "size": 60656020,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.17-release",
           "date": "2026-12-07T05:43:01Z",
@@ -1096,14 +1112,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
           "localizedDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
           "size": 60525586,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.12-release",
-          "date": "2026-12-03T13:24:50Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
-          "localizedDescription": "### i短剧 v1.0.12\n\n本版本合入 **Android TV 正式端（含 Android 5.0 兼容）**、**全端 WebDAV 配置三方合并引擎**，并集中修复多个影响播放、同步与桌面端交互的核心问题。\n\n#### Android TV 正式端与低版本兼容（#64 / #58）\n- 新增独立 Android TV 遥控器端界面（首页、片源、搜索、播放器与 WebDAV 同步），支持焦点导航与 TV 端交互。\n- Android 最低系统支持下探至 Android 5.0（API 21），补齐画中画与宽色域等高版本 API 降级保护。\n\n#### WebDAV 配置三方合并（三端 + 电视端，#69）\n- 引入跨端统一规格与共享测试集，基于本地哈希基线 `sync-base.json`（不含密码）对设置项、采集站、订阅、插件、TG 频道、首页文件夹、TVBox 与书源执行三方合并，彻底解决旧云端覆盖本机最新配置及已删除条目复活问题。\n- 接入 HTTP `ETag` / `If-Match` / `If-None-Match: *` 乐观并发与 412 自动重试机制，并在三端统一补齐恢复后过渡基线（`interimBase`）、混合大小写 TG 频道删除与排序、插件清空设置/域名同步、Android `music.preferLXSource` 合并及桌面端移动端前缀保留。\n\n#### 关键修复与体验增强\n- **红果同步与历史播放（#66）**：修复桌面端红果账号同步携带封面 URL 时的 Rust `RwLock` 自锁死锁；三端观看进度合并保护本机已解析剧名与封面不被空值/纯数字 ID 覆盖；修复红果插件更新后播放历史仍命中旧内置源或旧缓存导致空包报错的问题。\n- **桌面端 CMS 与搜索修复（#65）**：苹果 CMS 资源站自动处理一级父分类空列表（新增「全部/最新」及子分类回退）、透出站点关闭搜索的明确提示，并修复 Windows 搜索弹窗无法输入字符的问题。\n- **插件日志清理（#67）**：iOS、Android、Desktop 三端均支持查看并一键清空 JS 插件运行日志。\n- **竖屏视频方向锁定（#68）**：iOS 与 Android 手机端播放竖屏视频时锁定竖屏，防止重力感应误转横屏（手动全屏与平板设备不受影响）。\n- **音乐登录与 macOS 托盘**：iOS / Android 音乐插件恢复手机号、扫码、桌面端网页与手动 Cookie 登录入口；修复 macOS 桌面端开启「关闭按钮最小化到托盘」后点击红叉直接退出的问题，并支持点击 Dock 图标还原窗口。\n\n---\n- **iOS**：包内版本 1.0.12 build 13（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：109b649c604803199314072a5216dc16ae64b155\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47110498921",
-          "size": 60250677,
           "minOSVersion": "16.0"
         }
       ],
