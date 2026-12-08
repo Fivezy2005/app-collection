@@ -2,9 +2,10 @@ name: Sync source
 
 on:
   schedule:
-    # Every 6 hours at minute 17. Avoid the top of the hour: GitHub drops or
+    # Twice a day at 00:17 and 12:17 UTC (07:17 and 19:17 Toronto).
+    # Avoid the top of the hour: GitHub drops or
     # delays scheduled runs at :00 under load.
-    - cron: "17 */6 * * *"
+    - cron: "17 0,12 * * *"
   workflow_dispatch:
   push:
     branches:
