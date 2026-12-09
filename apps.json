@@ -543,16 +543,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 37140992,
+      "size": 37302136,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.68",
-      "versionDate": "2026-12-08T01:49:12Z",
+      "version": "1.0.69",
+      "versionDate": "2026-12-09T05:42:10Z",
       "versions": [
+        {
+          "version": "1.0.69",
+          "date": "2026-12-09T05:42:10Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
+          "localizedDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n- 竖屏刷视频：\n  - 新增「竖屏播完自动翻页」开关。\n  - 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n  - 评论区会记住看到的楼层，关掉再打开还在原处。\n- 竖屏视频点标题打开的面板照官方客户端重做：\n  - 「简介 / 评论」两个标签，可点也可横滑。\n  - 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n  - 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。\n  - iPad 和折叠屏内屏上放在右侧栏。\n\n### 改进\n\n- 动态页：\n  - 手机头像栏里的直播收进一格，点一下展开或收起。\n  - 有更新的 UP 主排在前面。\n  - 点 UP 主在原地筛选，不再推出新页面。\n- 首页顶栏：搜索放进底栏后，频道上移到头像旁那一行；消息放进底栏后不再显示铃铛。\n- 视频页：从评论打开的楼中楼往上滑时，暂停的播放器会跟着折起来。\n- 评论里楼中楼预览的名字和「共 N 条回复」不再用主题色：名字灰色，年度大会员粉色，和楼主名字一致。\n- 弹幕设置等滑块拖动时跟手不掉帧。\n- 听视频时 App 不再每 8 秒整体重算一次，旧的收听进度会自动迁移。\n\n### 修复\n\n- 画中画：\n  - 竖屏视频进小窗不再灰屏。\n  - mpv 内核横屏视频进小窗时画面不再卡一下。\n  - mpv 内核从小窗回到 App 时不再卡死、被系统关掉。\n  - mpv 内核在小窗里播完、自动连播下一个时，小窗接着放新视频；不再变黑、显示成直播，回到 App 后小窗也不再一直浮着。\n- mpv 内核播 4K 等高负载视频、开高倍速时，从画中画或后台回到 App 不再只有声音、画面一直黑着。\n- 后台连播下一个视频时不再报 audio output initialization failed、没有声音。定时关闭恰好在换视频时到点，也会停下来。\n- iPad、折叠屏内屏上，应用内小窗点还原后不再自己缩回去。\n- 「外观」选浅色时，竖屏、视频页播放器、直播间等黑底页面的状态栏改为白字，不再看不清。\n- 顶栏渐变模糊停在顶部时，不再糊住第一排卡片的上沿。\n- iPad 切回首页时，首页标签不再先跑到顶栏旁边、又掉到下一行。\n- 展开的 Duo 横过来时，视频页下方不再留出一大块空白。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 37302136
+        },
         {
           "version": "1.0.68",
           "date": "2026-12-08T01:49:12Z",
@@ -580,13 +587,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.65/LiLite-1.0.65-unsigned.ipa",
           "localizedDescription": "### 新功能\n\n- 竖屏视频右上角 ⋯ 菜单加了「倍速」，不用把倍速键放进底栏也能选一个持续的速度。\n- 视频页画面支持多指操作：长按倍速时，另一只手指仍然可以点暂停等按钮。\n- `piliplus://story/<id>` 链接可以直接打开竖屏视频。\n\n### 改进\n\n- 底栏后面的内容不再被一层很重的模糊盖住，和系统自带 App 一样。\n- 顶栏：手机上首页和动态的顶栏回到整条磨砂；iPad 和 Duo 内屏展开时，头像、频道、搜索、铃铛各自悬浮，后面不再垫模糊。设置里的「顶栏渐变模糊」已去掉。\n- 半屏评论的「回复」页有了自己的顶栏（返回、简洁列表、发评论、关闭），侧滑返回用系统原生转场。\n- 竖屏视频左下角重新排版：名字比标题醒目，标题不再比名字大。\n- 切换底栏改用系统淡入，切换过程中底栏一直可以点。\n- 全面减少加载和切换时的闪烁与跳动：\n  - 列表第一页直接出现，不再先空白、转圈再淡入；换排序或筛选时不再整页重建。\n  - 消息、粉丝、黑名单、关注分组，以及删除、置顶 UP 动态时，都在原地更新，不再跳回顶部重载。\n  - 「我的」里观看记录等横排刷新时，不再先闪一排空白封面。\n  - 动态正文不再闪白，表情加载前先占好位置。\n  - 各处倍速菜单一出来就是当前倍速，不再先显示 1.0×；全屏顶部的时钟和电量不再晚到。\n  - 番剧和单集链接先显示播放页形状的占位，不再先出一张列表再整页换掉。\n  - 竖屏直播一开始就是竖屏布局。\n  - 离线视频先跳到上次看到的位置再出画面。\n  - AVPlayer 内核进全屏时从当前画面开始放大，不再从黑底开始。\n  - 首页热门下拉刷新，新内容等列表回弹停稳后再换上。\n\n### 修复\n\n- AVPlayer 内核：暂停时右下角不再冒出系统的「实况文本」按钮挡住画面。\n- 竖屏视频：底栏倍速键的读数跟上实际速度；滑动松手时不再先弹回上一条再跳过去。\n- 看完视频退回首页后，往下滑时底栏又能正常收起了。\n- iPad 和 Duo 内屏上，动态页「全部 / 投稿」胶囊的上半截不再被切掉。\n- 半屏评论的回复页推入时不再先高一截再落下；评论框里的 @ 和引用选择不再反复弹出。\n- 评论区切换最热 / 最新时不再丢掉投票卡；点翻译不再把已展开的评论收起来。\n- 空降助手的「跳过」按钮跟着播放进度出现和消失，不再卡住或晚到。\n- 换视频时不再闪一下上一个视频的时长；听视频换曲时，上一首的操作结果不再串到下一首。\n- 回到首页时，只有列表在顶部才展开搜索栏，不再在滚动中途弹出来。\n- 进 UP 主空间时，已关注的人一开始就显示「已关注」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 35969973
-        },
-        {
-          "version": "1.0.64",
-          "date": "2026-12-06T04:49:53Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
-          "localizedDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「立即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按标题、列表排好，太长时可以滚动。\n- 直播小窗可以甩到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预览更流畅。\n\n### 修复\n\n- 评论区「删除这条评论？」的确认框从这条评论的 ⋮ 旁边弹出，不再跑到列表顶上或左上角。\n- AVPlayer 内核：「自动画中画」关着时，回桌面不再自己进小窗，和 mpv 内核一致。\n- AVPlayer 内核：「更多 → 画中画」按钮恢复可用。\n- 全屏面板里的「隔空播放」不再自己闪出一个高亮框。\n- 换回默认主题后，「我的」等分组列表的卡片之间不再露出白条；主题页「使用中」那一行的分隔线补全。\n- 观看记录、关注等带搜索框的页面，从左边缘滑动返回又取消后，不再变成大标题。\n- iOS 17 上首页长按卡片弹菜单时，如果卡片已经不在屏幕上，不再闪退。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 35911770
         }
       ]
     },
@@ -1095,16 +1095,24 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "name": "i短剧",
-      "size": 60656020,
+      "size": 60729074,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.18-release",
-      "versionDate": "2026-12-07T08:37:50Z",
+      "version": "1.0.19-release",
+      "versionDate": "2026-12-09T04:03:51Z",
       "versions": [
+        {
+          "version": "1.0.19-release",
+          "date": "2026-12-09T04:03:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
+          "size": 60729074,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.18-release",
           "date": "2026-12-07T08:37:50Z",
@@ -1135,14 +1143,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.14-release/STV-1.0.14b15-unsigned.ipa",
           "localizedDescription": "### i短剧 v1.0.14\n\n本版本带来 **Android 原生 TDLib Telegram 客户端接入**、**三端 TVBox 多仓直播源支持**、**三端音乐自动切源与沉浸全屏覆盖**，并重点修复 **iOS 播放中突然黑屏**、**偶发 `-1004` / `MPV (-17)` 代理异常**、**长时播放音画不同步**、**Android 6 TLS 与国内更新加速镜像**、**红果云端进度同步** 及多项四端播放/TV 交互问题。\n\n#### iOS 播放器黑屏自愈、本地代理与音画同步加固（#87 / #94）\n- **修复短剧播放中黑屏但声音/弹幕继续（#87）**：加固短剧竖屏 `EpisodeFeed` 与 `stage` 层级防止非当前页纯黑遮罩盖住视频层；修复 `MPVPlayerEngine` 进后台与停止切集后 `vid=\"no\"` 残留及后台 Metal 重建竞态；新增 `AVPlayer` / `MPV` 渲染面健康检测与运行期黑屏 Watchdog，播放中途画面脱离时先原地无感自愈（重绑 `AVPlayerLayer` / 重建 MoltenVK VO），持续异常则保留当前时间戳自动切内核或原地重开。\n- **修复偶发 `-1004` 与 `MPV unrecognized file format (-17)`**：加固 `LocalHLSProxy` 与 TVBox `LocalProxy` 监听保活、TCP FIN 半关闭与伪装图片头剥离，拒绝非 M3U8 错误页返回 `502` 避免透传给播放器；`MPVPlayerEngine` 兼容大小写 HTTP 请求头并隔离切集残余事件；本地代理端口断开时自动重建端口并无缝续播。\n- **横竖屏与长时音画同步（#94）**：优化 MPV 横竖屏切换防重缓冲与防自动熄屏；三端统一加固长时播放音画同步（MPV `video-sync=audio` + `autosync=30` + `audio-stream-silence`，Android 禁用易漂移的 OEM `AudioTrack` 倍速参数并启用网络唤醒锁，AVPlayer 续播与切换对齐时间基）。\n\n#### Android 原生 TDLib、旧设备兼容与 TV 模式优化（#88 / #90 / #92 / #93 / #95）\n- **原生 TDLib 客户端与流媒体播放**：Android 接入官方 TDLib 1.8.71（`io.github.tdlib-android:core:0.1.4`，支持 API 21+ 与 16KB 页对齐），补齐 Telegram 账号登录/二步验证、对话列表、机器人检索、原生 Media3 流式分片播放与 Coil 图片加载，并与公开频道预览平滑回退。\n- **Android 6 TLS 兼容与国内镜像加速更新（#88 / #92）**：修复 Android 6 及旧机安装插件/拉取订阅时的 TLS 握手与证书链问题；新增可配置的 GitHub 更新加速镜像（支持快捷预设，下载强制校验官方 SHA-256 与签名），补齐旧设备同步保护与弱网兜底。\n- **TV 模式触屏安全退出与交互优化（#90 / #93 / #95）**：非电视触屏设备进入 TV 模式前增加二次确认提示，并在 TV 界面右上角常驻可点按的「返回手机版」入口；支持触屏直接点击 TV 焦点控件；优化换源搜索关键词相关性过滤与排序（#93），修复图文详情裁切与漫画返回状态丢失（#95）。\n\n#### 红果观看进度同步、TVBox 多仓直播与音乐体验升级（#89 / #96）\n- **红果观看进度双向同步与清空保护（#89）**：配套红果插件升级至 `v2.0.17`（修复 `series_detail` 集数映射与播放进度上报），三端客户端同步修复剧集级进度合并与「清空本地历史」后被云端旧记录瞬间恢复的问题。\n- **三端 TVBox 多仓直播（#96）**：iOS、Android 与 PC 桌面端均支持解析并展示多仓 / 多组 `lives` 直播源，可在直播页自由切换不同直播源与分组频道。\n- **三端音乐自动切源与沉浸全屏覆盖**：支持多音源解析失败时自动依次回退其他音源，并在播放面板内提供快捷换源入口无需跳回设置页；修复 iOS / Android 音乐全屏播放面板未覆盖顶部状态栏与底部导航栏区域的问题。\n\n---\n- **iOS**：包内版本 1.0.14 build 15（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：8c7bea88f4dc6c8352c81f448fd6e86efa079bd5\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47620063216",
           "size": 60637231,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.13-release",
-          "date": "2026-12-04T12:05:11Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
-          "localizedDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
-          "size": 60525586,
           "minOSVersion": "16.0"
         }
       ],
@@ -2868,16 +2868,24 @@
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "category": "entertainment",
       "developerName": "Suwayomi",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "localizedDescription": "Tsumiru is a native client for reading manga & manhwa from a Suwayomi-Server instance, built for long webtoon binges. Offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
       "name": "Tsumiru",
-      "size": 17582268,
+      "size": 17464944,
       "subtitle": "Native manga & manhwa reader for Suwayomi-Server",
       "tintColor": "#7c7bff",
-      "version": "1.6.6",
-      "versionDate": "2026-12-02T17:52:32Z",
+      "version": "1.7.0",
+      "versionDate": "2026-12-09T05:08:14Z",
       "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-09T05:08:14Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added in-app updates to Android APKs from GitHub releases (@aaronbamblett)\n- Added in-app updates to Windows builds from GitHub releases (@aaronbamblett)\n- Added in-app updates to Linux AppImages from GitHub releases (@aaronbamblett)\n- Added **E-ink mode** under **Appearance** with a flat black and white theme, no animations, periodic screen refreshes and automatic e-ink display detection (@aaronbamblett)\n- Added paged lists and a **Go to page** dialog for Library, Browse and Updates in **E-ink mode** (@aaronbamblett)\n- Added password manager autofill across sign-in, account, tracker and server forms (@aaronbamblett)\n- Added a **Trackers not logged into** warning before restoring a backup (@aaronbamblett)\n- Added **Delete downloads of current entry after migration** to clean up the old series' downloads automatically (@aaronbamblett)\n- Added **Advanced search mode** to migration for searching by title keywords (@aaronbamblett)\n- Added hosted web mode with a dedicated login page when Suwayomi-Server serves Tsumiru as its web interface (@aaronbamblett)\n- Added a cover size slider to the desktop library tab strip (@aaronbamblett)\n- Added a **Show rating** toggle under **Appearance** for the star rating on series pages (@aaronbamblett)\n- Added **Show Updates in navigation bar** and **Show Downloads in navigation bar** under **Appearance** on phones, moving hidden tabs into **More** (@aaronbamblett)\n- Added **Always show navigation labels** under **Appearance** on phones to hide labels on inactive tabs when turned off (@aaronbamblett)\n- Added **Show History in navigation bar** under **Appearance** on phones, keeping the bar capped at five tabs (@aaronbamblett)\n- Added a **Start screen** setting under **General** to pick which screen opens at launch (@aaronbamblett)\n- Added an **All** tab to Library combining every visible category when you have multiple categories, with **Show All tab** under Library **Group** settings to toggle it (@aaronbamblett)\n- Added **Verbose logging** under **Advanced** to include extra timings and traces in the debug log (@yohanim)\n- Added **Load ahead only on Wi-Fi** under **Reader** on Android and iOS to limit page preloading on mobile data (@aaronbamblett)\n- Added a per-source **Default category** option, synced to your account and applied to both single and bulk adds (@aaronbamblett)\n- Added fullscreen mode on Windows and Linux with F11, an **Enter fullscreen** button in the reader and **Toggle fullscreen** under **Keyboard shortcuts** (@aaronbamblett)\n- Added zoom down to 20% in the continuous reader on desktop and web via Ctrl/⌘ plus scroll or trackpad pinch, listed as **Zoom in/out** under **Keyboard shortcuts** (@DattatreyaReddy)\n- Added **Hide status bar in portrait** under **General** on tablets and unfolded phones (@saralilyb)\n- Added **Navigation side** under **Appearance** on Android and iOS to place the navigation rail or sidebar on the left or right (@saralilyb, @aaronbamblett)\n- Added a **Categories** filter to **Updates** (@aaronbamblett)\n- Added a synced new-chapters badge on the **Updates** tab that clears across devices when opened, with **Show unread count on Updates icon** under **Library** to toggle it (@aaronbamblett)\n\n### ⚙️ Changes\n\n- Updated the app icon across every platform (@aaronbamblett)\n- Updated to Flutter 3.50.2, which includes an upstream fix for random crashes on Windows PCs with NVIDIA graphics (@aaronbamblett)\n- Raised the default cover size on desktop and tablet layouts to 160 px for new installs while keeping 128 px on phones (@aaronbamblett)\n- Excluded chapters in **Updates** from groups hidden in a series' chapter list (@aaronbamblett)\n- Excluded chapters in **Updates** that a series already had when added to your library (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Started queued downloads sooner after a batch finishes (@yohanim)\n- Focused the existing window when laun",
+          "size": 17464944,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.6.6",
           "date": "2026-12-02T17:52:32Z",
@@ -3750,16 +3758,24 @@
       "bundleIdentifier": "thewonderofyou.Feather",
       "category": "utilities",
       "developerName": "Samara",
-      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/icon.webp",
       "localizedDescription": "Free on-device iOS/iPadOS application manager and installer. Feather uses certificates from the Apple Developer Program to sign and install ipas on stock iOS, with built-in app management.",
       "name": "Feather",
-      "size": 14241853,
+      "size": 14207944,
       "subtitle": "On-device signing application",
       "tintColor": "#848ef9",
-      "version": "2.9.0",
-      "versionDate": "2026-07-05T02:11:53Z",
+      "version": "2.10.1",
+      "versionDate": "2026-12-09T05:49:34Z",
       "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate revocation.\r\n* Removed unused settings bundle.\r\n\r\n## New Contributors\r\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.9.0...v2.10.1",
+          "size": 14207944,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.9.0",
           "date": "2026-07-05T02:11:53Z",
