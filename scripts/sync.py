@@ -362,13 +362,6 @@ TRACKED = [
         "version_from": "tag",
     },
     {
-        "bundleIdentifier": "wow.caicai.coda",
-        "repo": "Wow-CaiCai/Coda",
-        "asset_contains": ".ipa",
-        "asset_must_contain": "Coda-iOS-",
-        "version_from": "tag",
-    },
-    {
         "bundleIdentifier": "com.github.cyrilpeng.veneranext",
         "repo": "CyrilPeng/Venera-Next",
         "asset_contains": ".ipa",
