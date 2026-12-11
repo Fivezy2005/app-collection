@@ -543,16 +543,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 37697627,
+      "size": 37794235,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.70",
-      "versionDate": "2026-12-09T18:18:50Z",
+      "version": "1.0.71",
+      "versionDate": "2026-12-11T01:26:00Z",
       "versions": [
+        {
+          "version": "1.0.71",
+          "date": "2026-12-11T01:26:00Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+          "localizedDescription": "### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad 和 iPhone Duo 上，主题不再画首页顶区图和「我的」页头图（这两张图是照手机画的）。主题的颜色、图标、底栏和壁纸照常生效。\n- 观看历史、我的订阅等列表左滑删除时，确认框从被滑的那一行弹出，不再出现在页面顶上（#36）。\n\n### 修复\n\n- 打开「首页推荐不显示竖屏视频」后，有的账号整页推荐都被当成竖屏滤掉，只剩「这一页没有可显示的视频」：\n  - 现在只按画面宽高判断是不是竖屏。\n  - 第一页被滤空时会继续往下加载。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 37794235
+        },
         {
           "version": "1.0.70",
           "date": "2026-12-09T18:18:50Z",
@@ -580,13 +587,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
           "localizedDescription": "### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕却不显示。\n- 扫一扫：扫电视、平板或第三方客户端的登录二维码后卡住，不跳确认页。\n- 换过应用图标后，再选「默认」换不回来。\n- UP 主空间：标签条固定在顶栏下时，顶栏和「主页 / 动态 / 投稿」之间不再夹着一道模糊横条。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 37003036
-        },
-        {
-          "version": "1.0.66",
-          "date": "2026-12-06T15:00:56Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-          "localizedDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 35999434
         }
       ]
     },
@@ -1653,22 +1653,22 @@
       "bundleIdentifier": "com.atebits.Tweetie2",
       "category": "social",
       "developerName": "NeoFreeBird",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "localizedDescription": "NeoFreeBird is a modified Twitter app with classic branding reverts, BHTwitter, and other quality-of-life modifications. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed.",
       "name": "NeoFreeBird",
-      "size": 295331780,
+      "size": 295337284,
       "subtitle": "Modified Twitter with classic branding and QoL tweaks",
       "tintColor": "#1DA1F2",
       "version": "12.51",
-      "versionDate": "2026-12-10T04:09:31Z",
+      "versionDate": "2026-12-10T22:04:15Z",
       "versions": [
         {
           "version": "12.51",
-          "date": "2026-12-10T04:09:31Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
-          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not working\r\n- Fixed the video timestamp option not working\r\n- Fixed the spaces bar leaving a blank spot when the option to hide it was on\r\n- Fixed sideloading through SideStore/AltStore\r\n- Fixed sensitive profiles and tweets being hidden\r\n- Fixed the default reply sorting always loading replies by relevancy by @asgeirtj in https://github.com/NeoFreeBird/app/pull/356\r\n- Fixed forced LTR breaking Arabic text\r\n- Fixed Liquid Glass breaking some accent colors in versions 12.50+\r\n- Fixed the reply sort order being broken when sorting by most liked\r\n- Fixed the custom tab bar not being locked in correctly\r\n- Fixed Fast Blocking not working\r\n\r\n## Localizations\r\n* QoL and new strings ES Localization update by @polygonMicrosystems in https://github.com/NeoFreeBird/app/pull/326\r\n* Update Brazilian Portuguese localization for vertical tab bar by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/324\r\n* Add vertical tab rail localization strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/329\r\n* zh-Hant to 7.4.0 by @mumuisdog in https://github.com/NeoFreeBird/app/pull/332\r\n* Update Brazilian Portuguese translation for timeline refresh confirmation by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/340\r\n* Add European Portuguese (pt-PT) localization for NeoFreeBird v7 by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/342\r\n* Add confirmation for timeline refresh by @so-5699 in https://github.com/NeoFreeBird/app/pull/344\r\n* Add optional timeline margins for wide phone windows by @nelwang in https://github.com/NeoFreeBird/app/pull/343\r\n* Add new localization strings for Japanese by @so-5699 in https://github.com/NeoFreeBird/app/pull/346\r\n* Update French translations [2026-12-04] by @jleroy in https://github.com/NeoFreeBird/app/pull/348\r\n* Arabic Localization Update by @ipapplus in https://github.com/NeoFreeBird/app/pull/351\r\n* Update Brazilian Portuguese localization for iPhone Duo margins and web login by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/352\r\n* Update European Portuguese localization for iPhone Duo margins and web login by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/353\r\n* L10n/ja 189c9f7 by @so-5699 in https://github.com/NeoFreeBird/app/pull/361\r\n* Updated localization languages for Simplified Chinese by @shy1248 in https://github.com/NeoFreeBird/app/pull/362\r\n* Update Brazilian Portuguese localization for custom refresh sounds by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/364\r\n* Update European Portuguese localization for custom refresh sounds by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/365\r\n\r\n## New Contributors\r\n* @chloebubble made their first contribution in https://github.com/NeoFreeBird/app/pull/333\r\n* @nugraizy made their first contribution in https://github.com/NeoFreeBird/app/pull/345\r\n* @nelwang made their first contribution in https://github.com/NeoFreeBird/app/pull/343\r\n* @asgeirtj made their first contribution in https://github.com/NeoFreeBird/app/pull/356\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.0...v7.4.1",
-          "size": 295331780,
+          "date": "2026-12-10T22:04:15Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+          "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
+          "size": 295337284,
           "minOSVersion": "15.0"
         },
         {
@@ -1850,16 +1850,24 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "name": "Ghost Remote",
-      "size": 7364651,
+      "size": 7341174,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.6.44-460",
-      "versionDate": "2026-12-09T18:18:46Z",
+      "version": "1.6.44-461",
+      "versionDate": "2026-12-11T05:53:10Z",
       "versions": [
+        {
+          "version": "1.6.44-461",
+          "date": "2026-12-11T05:53:10Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
+          "localizedDescription": "iGhostVT 1.6.44-461 is a maintenance release that trims internal code and documentation, hardens monotonic timing and replay-bound invariants, and expands automated repository checks; it connects to devices on any 1.6 release.\n\n- Monotonic elapsed-time checks across the daemon, supervisors, and ZMODEM progress throttling now use saturating subtraction instead of wrapping arithmetic, preventing negative-delta underflow.\n- Consolidated duplicated UI, daemon, CLI, and relay code paths while preserving all existing behavior and adding automated invariant and regression checks across builds and tests.\n- Fixed stale relay rate-limit documentation and aligned remote version compatibility wording in the READMEs.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.44-461-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.44-461.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7341174,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.6.44-460",
           "date": "2026-12-09T18:18:46Z",
