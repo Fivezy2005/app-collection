@@ -191,21 +191,30 @@
       ]
     },
     {
-      "buildVersion": "21.49.5",
+      "buildVersion": "21.50.4",
       "bundleIdentifier": "com.google.ios.youtube",
       "category": "entertainment",
       "developerName": "itzzace",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "YTKACE 1.1.9 on YouTube 21.47.6. Open-source YouTube enhancer with downloads, SponsorBlock, background playback. Requires iOS 17+.",
       "minOSVersion": "17.0",
       "name": "YTKACE",
-      "size": 145153499,
+      "size": 146182910,
       "subtitle": "YouTube with downloads, SponsorBlock and background play",
       "tintColor": "#FF0000",
-      "version": "1.2.1",
-      "versionDate": "2026-12-07T17:57:10Z",
+      "version": "1.2.2",
+      "versionDate": "2026-12-13T21:15:42Z",
       "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-13T21:15:42Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "size": 146182910,
+          "buildVersion": "21.50.4",
+          "minOSVersion": "17.0"
+        },
         {
           "buildVersion": "21.49.5",
           "date": "2026-12-07T17:57:10Z",
@@ -347,16 +356,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta7/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta8/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15517008,
+      "size": 14616382,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.0-beta7",
-      "versionDate": "2026-12-13T02:33:18Z",
+      "version": "1.4.0-beta8",
+      "versionDate": "2026-12-13T18:23:52Z",
       "versions": [
+        {
+          "version": "1.4.0-beta8",
+          "date": "2026-12-13T18:23:52Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta8/Quill.ipa",
+          "localizedDescription": "## Update 1.4.0 Beta 8\n\n**New:**\n* Settings is reorganized into Certificates, Signing & Installation, Data and Appearance\n* Signing keeps an app's extensions (share sheets, widgets, Safari extensions) unless you sign with a free Apple ID. Advanced > App Extensions lists them with a switch for each\n* Sources has an Edit button to select and delete several sources, and a Sort By menu (Name, Newest First, Oldest First)\n* Signing, download and update progress now show in a rounded capsule with no timer or percent\n\n**Fixes:**\n* Library Edit no longer leaves an empty space to the left of the trash button",
+          "size": 14616382,
+          "buildVersion": "201"
+        },
         {
           "buildVersion": "201",
           "date": "2026-12-13T02:33:18Z",
@@ -388,14 +405,6 @@
           "localizedDescription": "Quill 1.4.0 Beta 3. Inspect App before signing, Share IPA, Sign with Quill from share sheet, Control Center controls, Check Sources, Make a Source, iCloud Sync for certificates, custom app icons.",
           "size": 14481254,
           "version": "1.4.0-beta3"
-        },
-        {
-          "buildVersion": "176",
-          "date": "2026-11-23T17:06:29Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.3.9-build176/Quill.ipa",
-          "localizedDescription": "Quill 1.3.9 (Build 176). Fork of Feather: on-device signing with your own certificate, in-app updates, certificate expiry alerts.",
-          "size": 14222708,
-          "version": "1.3.9"
         }
       ]
     },
@@ -600,16 +609,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 38807774,
+      "size": 39294017,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.74",
-      "versionDate": "2026-12-12T07:43:58Z",
+      "version": "1.0.76",
+      "versionDate": "2026-12-13T19:53:10Z",
       "versions": [
+        {
+          "version": "1.0.76",
+          "date": "2026-12-13T19:53:10Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+          "localizedDescription": "### 新功能\n\n- 视频结束页（照官方客户端）：\n  - 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n  - 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n  - 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n- 合集 / 列表下一集倒计时（照官方客户端）：\n  - 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n  - 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n  - 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n  - 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n- 主题商店改版（GitHub #45）：\n  - 分类筛选：免费、大会员专属、社区原创、官方装扮、收藏集、已安装、我发布的。\n  - 按颜色找主题，可以和分类一起用。\n  - 排序可选推荐、最多下载、最新上架、按名称。\n  - 首页按货架分组展示，主题详情页下面有相似主题。\n\n### 改进\n\n- 长按倍速改回官方客户端的做法：\n  - 按住按默认长按倍速播放（视频页 3×、竖屏 2×），松手恢复；上一版的左右滑调速取消。\n  - 锁定改成可选，设置 › 播放倍速 › 长按倍速锁定：关闭（默认）/ 上滑锁定 / 拖到底部锁定。锁定只对当前视频，提示「锁定倍速中」带「取消」。\n- 竖屏刷视频长按倍速时清屏，只留画面、进度条和倍速提示。\n- 评论输入框照官方客户端重做：\n  - 键盘弹起时贴着键盘升起，点空白处随键盘一起收下，草稿保留。\n  - 工具栏有转到动态、表情、@、图片、更多；表情面板放在键盘的位置。\n  - 「更多」里可以插入视频进度、视频截图、公式等。\n- 消息页（GitHub #43）：「新增粉丝」收进右上角 ⋯；一键已读、清空列表照官方改成弹窗确认。\n- 视频起播前照官方纯黑等待，不再先铺封面；起播 0.8 秒后才出加载圈，播放中卡顿 1 秒后才显示「正在缓冲…」。\n- 右滑返回视频页途中声音不再消失，松手确认离开后才渐弱。\n- 选集面板开着时把手机横过来，直接进全屏，不用先关面板。\n- 点按范围照官方扩大：简介里 UP 主整行都能点开空间，播放器按键、评论下的点赞 / 点踩 / 分享 / 回复更好点中。\n- 选集卡片标题排满两行，卡片下面不再空一截。\n- UP 主空间顶栏照官方整条随滚动淡入，底下加分隔线；快速下滑时不再透出底下的内容。\n- 短视频的高能进度条画成平滑的波形，不再是一排尖刺。\n- 视频页「回首页」按钮换成官方图标库里的房子，挨着返回键；全屏标题栏不再显示。\n- 竖屏刷视频：底栏「切换到普通视频」图标和弹幕图标一样大；右上角 ⋯ 菜单每一项都带图标。\n\n### 修复\n\n- 评论框点「图片」打开相册后，相册反复弹出又关上（GitHub #48）。\n- 评论列表快速滚动时，点赞 / 点踩 / 回复那一排按钮从上面掉下来（GitHub #44，没能复现，按原因修复）。\n- 全屏锁定后把手机竖过来会退出全屏（GitHub #46）。现在锁着时保持全屏，竖着解锁才退出。\n- 直播间横屏全屏时，底部的主屏幕指示条不会自动隐藏。\n- 「我的」页快速下滑后切回首页，首页先闪一下收起的顶栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 39294017
+        },
         {
           "date": "2026-12-12T07:43:58Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
@@ -637,13 +653,6 @@
           "localizedDescription": "### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad 和 iPhone Duo 上，主题不再画首页顶区图和「我的」页头图（这两张图是照手机画的）。主题的颜色、图标、底栏和壁纸照常生效。\n- 观看历史、我的订阅等列表左滑删除时，确认框从被滑的那一行弹出，不再出现在页面顶上（#36）。\n\n### 修复\n\n- 打开「首页推荐不显示竖屏视频」后，有的账号整页推荐都被当成竖屏滤掉，只剩「这一页没有可显示的视频」：\n  - 现在只按画面宽高判断是不是竖屏。\n  - 第一页被滤空时会继续往下加载。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 37794235,
           "version": "1.0.71"
-        },
-        {
-          "date": "2026-12-09T18:18:50Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 37697627,
-          "version": "1.0.70"
         }
       ]
     },
@@ -1160,17 +1169,25 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "minOSVersion": "16.0",
       "name": "i短剧",
-      "size": 61597025,
+      "size": 61604786,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.27-release",
-      "versionDate": "2026-12-13T05:18:51Z",
+      "version": "1.0.28-release",
+      "versionDate": "2026-12-13T15:56:56Z",
       "versions": [
+        {
+          "version": "1.0.28-release",
+          "date": "2026-12-13T15:56:56Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
+          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼容性错误分流处理。\n- **音乐模块 Coda × iDuanJu 全量重构（Android）**：\n  - 同步全新四 Tab 架构（推荐 · 探索 · 典藏 · 音乐库）、悬浮液态玻璃导航与 API 34 局部 Backdrop 防环崩溃修复、3D 典藏 Cover Flow、14 宫格情绪电台、全屏流光播放页与真实系统音量条同步、迷你播放条上滑展开 / 左滑关闭及详情页视觉升级。\n- **TVBox 导入流程简化与排错提示优化（Android）**：\n  - 一键导入：支持剪贴板订阅 / 配置自动识别直导、统一来源选择弹窗与本地文件多选（一次同时选中配置 JSON 与配套 `.jar` 自动配对）。\n  - 本地 `./xxx.jar` 自动配对：配置缺少本地库时在导入后、配置页、TVBox 主页及报错提示处直接提供「去导入本地文件」入口，自动按配置引用的文件名配对并重新加载。\n  - 报错人话化：`NoClassDefFoundError` / `NoSuchMethodError` 等不兼容报错补充「这份配置的 spider 与当前 App 版本不配套，建议更换配置源」提示。\n- **稳定性修复（Android）**：\n  - 修复长按底部导航栏左右拖动并放手切至「小说」Tab 时因 Dalvik 寄存器越界触发的 `VerifyError` 闪退。\n\n---\n- **iOS**：包内版本 1.0.28 build 29（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.28-android（versionCode 128）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f1030b0052efcdf529b718223c27e4ec3080a06f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49126455886",
+          "size": 61604786,
+          "minOSVersion": "16.0"
+        },
         {
           "date": "2026-12-13T05:18:51Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
@@ -1202,14 +1219,6 @@
           "minOSVersion": "16.0",
           "size": 60809009,
           "version": "1.0.21-release"
-        },
-        {
-          "date": "2026-12-09T04:03:51Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
-          "minOSVersion": "16.0",
-          "size": 60729074,
-          "version": "1.0.19-release"
         }
       ]
     },
@@ -1406,17 +1415,25 @@
       "bundleIdentifier": "io.nekohasekai.screensharing",
       "category": "utilities",
       "developerName": "nekohasekai",
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "localizedDescription": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
       "minOSVersion": "15.0",
       "name": "Open Screen Sharing",
-      "size": 11817127,
+      "size": 12223656,
       "subtitle": "Remote desktop client optimized for Mac screen sharing",
       "tintColor": "#1060F0",
-      "version": "1.0.12",
-      "versionDate": "2026-12-01T14:56:52Z",
+      "version": "1.1.0",
+      "versionDate": "2026-12-13T16:22:29Z",
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-13T16:22:29Z",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
+          "localizedDescription": "* Introducing Open Screen Sharing for Windows\n* Improve iPhone Duo support\n* Add an on-screen trackpad in portrait mode on iPhone and iPad\n* Allow customizing shortcut and modifier key mappings between Mac and PC\n* Redesign the full-screen toolbar on macOS\n* Add an option to follow device orientation on Android phones\n* Fixes and improvements",
+          "size": 12223656,
+          "minOSVersion": "15.0"
+        },
         {
           "date": "2026-12-01T14:56:52Z",
           "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
@@ -1784,17 +1801,25 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "category": "utilities",
       "developerName": "kolbicz",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
       "minOSVersion": "26.0",
       "name": "WQ Files",
-      "size": 3775340,
+      "size": 3893984,
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "tintColor": "#1E8FC7",
-      "version": "0.9.63",
-      "versionDate": "2026-12-12T20:11:37Z",
+      "version": "0.9.71",
+      "versionDate": "2026-12-13T16:35:50Z",
       "versions": [
+        {
+          "version": "0.9.71",
+          "date": "2026-12-13T16:35:50Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in [0.9.70](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70): no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "size": 3893984,
+          "minOSVersion": "26.0"
+        },
         {
           "date": "2026-12-12T20:11:37Z",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
@@ -1826,14 +1851,6 @@
           "minOSVersion": "26.0",
           "size": 2411848,
           "version": "0.9.40"
-        },
-        {
-          "date": "2026-11-30T11:23:15Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Latest Backup (AirDrop…)**, **Open Data Folder** and **Copy Identifier**. **Back Up All** backs up every group of the app at once.\n  - Group backups appear in **App Backups** under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore.\n  - Restoring a group asks first and names the installed apps that probably use it, since they all see the change. Close those apps before restoring.\n  - Group backups are separate from the app's own backup: back up both when you need everything.\n  - iOS doesn't record which app owns a group, so groups are matched by name: groups named after the app, and other groups from the same developer. A group named unlike its app isn't listed; open it from the App Groups folder instead.\n- **Release notes in the app:** **Settings** → **Release Notes** lists every version, newest first, and shows its notes without a connection ([#75](https://github.com/kolbicz/WQFiles/issues/75)). In the classic design the row is in the tools list on the start screen. The notes are in English.\n\n## Fixed\n\n- **Language in LiveContainer:** the language picked in **Settings** → **Language** had no effect when WQ Files ran inside LiveContainer, so the app could stay in a language you couldn't change ([#77](https://github.com/kolbicz/WQFiles/issues/77)). WQ Files now loads the picked language itself. Not yet confirmed in LiveContainer: if it still doesn't switch, please send the Log.\n  - **System Default** still follows the language iOS starts the app in. If that is the wrong one in LiveContainer, pick a language from the list.\n- **File actions while searching:** with the search field open in the file browser, **Share as ZIP**, **Share**, **Rename**, **Delete** and the other actions that open a sheet or ask first did nothing, and their messages weren't shown. They now work from search results, and closing a progress window no longer closes the search.\n- **\"Backup was edited\" for older backups:** backups made before 0.9.31 have no file list, so the warning now says plainly that it can't name the changed files, instead of listing nothing.\n\n## Changed\n\n- **Clearer restore errors:** when a restore stops because its copy of the backup doesn't match the backup (\"The copied tree could not be verified\"), the message now names the first file that differs, and the Log lists up to 20 differences with sizes and permissions. If the backup itself changed during the restore, it says that instead. Nothing is changed in either case. If you see this, please send the Log.\n\n## Known issue\n\n- **Import as Backup → Folder** does nothing when WQ Files was installed directly over USB with `ios-deploy` or `ideviceinstaller`: iOS then doesn't hand the picked folder back to the app ([#72](https://github.com/kolbicz/WQFiles/issues/72), found by truongtv22 on iOS 27.2.1). Install with AltStore, SideStore or another tool from [Signing](https://github.com/kolbi",
-          "minOSVersion": "26.0",
-          "size": 2368670,
-          "version": "0.9.32"
         }
       ]
     },
@@ -4143,17 +4160,26 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "category": "developer",
       "developerName": "ccch1mneyyy",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "localizedDescription": "DSH Go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "minOSVersion": "15.0",
       "name": "DSH Go",
-      "size": 163855681,
+      "size": 159356049,
       "subtitle": "DeepSeek Harness on your phone",
       "tintColor": "#4B67B4",
-      "version": "1.9.0",
-      "versionDate": "2026-12-13T13:04:37Z",
+      "version": "1.9.2",
+      "versionDate": "2026-12-13T19:56:03Z",
       "versions": [
+        {
+          "version": "1.9.2",
+          "date": "2026-12-13T19:56:03Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recognized and taken over, so the local engine no longer waits until it times out; **Restore last working configuration** in safe mode also understands the new lock record.",
+          "size": 159356049,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-13T13:04:37Z",
@@ -4189,15 +4215,6 @@
           "minOSVersion": "15.0",
           "size": 138657614,
           "version": "1.8.0"
-        },
-        {
-          "buildVersion": "1",
-          "date": "2026-12-05T17:22:01Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n#### 新功能\n\n- **手机操控快车道与技能脚本回放。** 新增可选的手机操控快车道与本地执行计划：成功跑通的任务流程会自动整理成带参数的技能脚本，可在技能页查看、编辑并直接回放；支持把 OCR 识别到的文字区域作为可点目标，在等待页面时本地自动关闭已记住的弹窗，并记住各应用已验证的页面特征。\n- **语音通话后台与锁屏保持。** Android、iOS、鸿蒙三端均支持在语音通话期间切到后台或锁屏后继续保持通话、字幕恢复与远程流式连接。\n- **伙伴小屋重塑与看屏陪伴升级。** 重塑伙伴小屋界面与动效，支持自定义外观背景；可在小屋内直接悬浮展开聊天并切换模型；细化看屏陪伴控制项，看屏吐槽会留存在对话里并进入长期记忆，便于后续接着聊。\n- **对话消息原地切换版本。** 对话中重新生成或编辑重发消息时，可直接在原位置切换不同版本，不用重开分支。\n- **内联读图预览与富文件预览。** 工具读取图片时，对话流支持内联预览，折叠工具组与回合摘要右侧显示微缩图条；文件预览现已支持直接渲染网页与 SVG、播放音视频以及浏览 ZIP 压缩包目录。\n- **自定义主题工作室升级。** 新增 4 种背景渐变模式、交叉/波浪纹理、浮起表面预设、渐变用户气泡、玻璃助手卡片、渐隐分割线和气泡最大宽度，编辑器加入撤销、模板、随机配色与和谐调色，并打磨全部 5 套内置主题的明暗对比度。\n- **独立内测包与更新通道（DSH Run）。** 新增可与正式版并存的独立内测版构建（包名后缀 `.run`）与专属更新通道，后续内测版可直接在应用内接收内测更新。\n\n#### 改进与修复\n\n- **域名迁移至 `chimneys.ai`。** 官网、分享页、创意工坊与自有下载更新源统一切换至 `go.chimneys.ai` 与 `dl.chimneys.ai`，同时保留旧版插件深链兼容。\n- **动态壁纸、界面动效与触感。** 修复动态壁纸预览黑屏、起播延迟和无缝循环；提纯深色玻璃材质、消缝高频动效并统一按压手感；界面音效改为跟随媒体音量，线性马达改用机型原生点按，并修复晚到停止后残留排队震动。\n- **手机操控交互与稳定性。** 收窄确认弹窗触发范围（搜索提交等不再重复确认，仅在真实发送、支付或删除前询问，任务授权空闲保留 30 分钟）；修复 Android 17 后台虚拟屏启动、后台任务复用与 OCR 敏感区域局部遮罩；内置 PRoot 升级至 `5.1.107.104`。\n- **看屏记忆与悬浮聊天。** 视觉读屏失败时自动回落纯文本；修复悬浮聊天回复在看屏吐槽上反复循环、锁屏期间保持安静以及精确遗忘逻辑。\n- **稳健性细节。** 修复消息草稿写前恢复、损坏备份清单拒收、SSH 凭据读取失败保护、托管分享请求超时中止以及跨夏令时日期标签偏差。\n\n#### 验证情况\n\n这版改动已通过 CI 全量自动化测试（Flutter 分片、Dart 包、Android JVM 单测、运行时与记忆回放、iOS 模拟器引擎冒烟与归档校验、鸿蒙 ArkTS 编译检查），尚未在所有机型上逐项实机验收；手机操控快车道、各厂商系统下的后台语音保活、iOS / 鸿蒙侧载安装以及新域名应用内覆盖升级以实机为准。\n\n### English\n\n#### New\n\n- **Phone-control fast lane and scripted skill replay.** Added an opt-in fast lane and typed local execution plans: successful phone tasks compile into parameterized skill scripts that you can inspect, edit and replay from the Skills page. Recognized OCR text regions can be tapped directly, remembered per-app pop-ups close locally during waits, and verified page features are reused per app.\n- **Background and lock-screen voice calls.** Android, iOS and HarmonyOS now keep active voice calls running in the background and with the screen locked, including subtitle recovery and remote streaming keep-alive.\n- **Redesigned companion room and screen-watching upgrades.** Refreshed the companion room UI and animations with customizable backgrounds, added in-room overlay chat with model switching, polished screen-watching controls, and turned screen remarks into lasting chat context and shared memories.\n- **In-place message version switching.** Regenerated or edited-and-resent messages can now be switched right in place without forking the thread.\n- **Inline image-read previews and rich file preview.** Tool image reads now preview inline in the chat stream with thumbnail strips on collapsed tool groups and turn summaries. File preview now renders web pages and SVG, plays audio and video, and lists ZIP archives.\n- **Expanded Theme Studio.** Added four backdrop gradient modes, cross/waves patterns, elevated surface presets, gradient user bubbles, glass assistant cards, fade dividers, configurable bubble width, plus undo, templates, randomizer and harmonize tools, along with refined light/dark contrast across all five built-in presets.\n- **Standalone preview track (`DSH Run`).** Added a side-by-side preview build (`.run` package ID) with its own dedicated in-app update feed so test builds can self-update independently of stable releases.\n\n#### Improvements & Fixes\n\n- **Migrated domains to `",
-          "minOSVersion": "15.0",
-          "size": 137297465,
-          "version": "1.7.0"
         }
       ]
     },
