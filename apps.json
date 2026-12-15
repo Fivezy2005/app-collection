@@ -157,16 +157,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "lemonteaau",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
       "name": "PiliPlus 海外加速版",
-      "size": 25109932,
+      "size": 25208327,
       "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
       "tintColor": "#FB7299",
-      "version": "2.2.1-fork.5875",
-      "versionDate": "2026-12-07T16:26:39Z",
+      "version": "2.2.1-fork.5907",
+      "versionDate": "2026-12-15T01:29:08Z",
       "versions": [
+        {
+          "version": "2.2.1-fork.5907",
+          "date": "2026-12-15T01:29:08Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 已缓存视频的“片段”列表里出现本 App 还不认识的空降分类（比如社区服务器新加的 AIGC 标签）时不再显示出错，直接显示分类名。\n- 空降助手查询片段改为只发送视频号哈希的前 4 位，再在本地挑出当前视频和分 P 的片段，服务器不再知道你具体在看哪个视频。\n- 空降助手的官方服务器（两个域名）都连不上时，会自动从社区镜像读取片段。镜像名单来自社区维护的服务器目录，使用前会先确认对方确实是官方服务器的镜像。提交片段、投票、跳过统计和用户信息仍然只发给官方服务器。设置 → 空降助手里可以关掉这个功能，用自定义服务器时也不会启用。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux；构建失败、未包含：macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/d1fdfa18618360f85386334789d20c58a169647a) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/558ff554317fb503baabed348b77e09a348f327d)",
+          "size": 25208327
+        },
         {
           "date": "2026-12-07T16:26:39Z",
           "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
@@ -255,16 +262,24 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
       "name": "Erosion-CN",
-      "size": 7088180,
+      "size": 7106333,
       "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
       "tintColor": "#CF7D46",
-      "version": "1.0.9",
-      "versionDate": "2026-12-12T13:21:44Z",
+      "version": "1.0.10",
+      "versionDate": "2026-12-15T08:44:23Z",
       "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-15T08:44:23Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期间的主线程磁盘读取**：Removed synchronous full-file Plist/UTF-8 reads from `FileRow.onAppear`, replacing them with on-demand `128 B` / `4 KB` header prefix checks only when opening or long-pressing an item.\n   - **Progressive Infinite-Scroll Mounting & `O(1)` Multi-Select / 大目录按需分批挂载与 `O(1)` 多选**：Precomputed canonical item `id` and formatted byte strings, added seamless progressive `400`-item page mounting for massive directories (while keeping search and **Select All** scoped to the full directory), and reduced multi-select toggling and selection counts to `O(1)`.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.10_Bilingual.ipa` (`7,106,333` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c`",
+          "size": 7106333,
+          "buildVersion": "32"
+        },
         {
           "buildVersion": "32",
           "date": "2026-12-12T13:21:44Z",
@@ -356,16 +371,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta2/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta4/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 14591646,
+      "size": 14599999,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.1-beta2",
-      "versionDate": "2026-12-14T21:18:37Z",
+      "version": "1.4.1-beta4",
+      "versionDate": "2026-12-15T01:47:54Z",
       "versions": [
+        {
+          "version": "1.4.1-beta4",
+          "date": "2026-12-15T01:47:54Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta4/Quill.ipa",
+          "localizedDescription": "## Update 1.4.1 Beta 4\n\n**Changed:**\n* Signing, importing, downloading and Quill updating or reinstalling itself use the same popup as installing, with the same icon and ring and no Cancel button\n* Switching tabs brings each page back at the top of its first page instead of where you left off\n\n**Removed:**\n* Settings search",
+          "size": 14599999,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.1-beta2",
           "date": "2026-12-14T21:18:37Z",
@@ -397,14 +420,6 @@
           "localizedDescription": "## Update 1.4.0 Beta 5\n\n**New:**\n* App pages in Sources now look like the App Store: large icon, bold name, developer, GET and share buttons, and an info strip with version, size, category and last update\n* App page headers use the source's header image, and the blur is gone from headers and news cards\n* The Sources tools menu uses a wrench and screwdriver icon instead of circled dots\n* Quill warns you before signing removes an app's extensions, such as a Safari extension. A wildcard certificate keeps them\n* Importing a link that isn't an IPA but is a source (Install IPA from URL, quill:///install/ links, Share to Quill) now adds it as a source instead of failing\n* What's New lists only the changes in each beta and doesn't pop up after updating a beta. Open it from Settings > Updates\n\n**Fixes:**\n* Apple ID certificates showed about 270 days left. They now show the real 7 days and update after each signing\n* Inspect App no longer leaves a large empty gap at the bottom of the Compatibility card",
           "size": 15521445,
           "version": "1.4.0-beta5"
-        },
-        {
-          "buildVersion": "186",
-          "date": "2026-11-30T17:05:59Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta4-build186/Quill.ipa",
-          "localizedDescription": "## Update 1.4.0 Beta 4\n\n**New:**\n* Update and Install: one tap downloads a source app's update, signs it with the same certificate, settings, icon and name, and installs it. If that certificate was revoked or expired, Quill uses your selected one\n* Install IPA from URL: a new Shortcuts action that downloads, signs and installs an app from a link, including install links\n* Share to Quill: share a link to an .ipa from Safari, Discord, Messages or any app, pick Quill, and it installs after you confirm\n* Inspect App now says whether an app will run on this device, and flags injected tweaks and libraries that are missing from the app\n* Password-protected backups: a backup can be one encrypted file that only restores with your password. Backups without apps now include your custom app icons\n* iCloud Sync for sources: sources you add or remove show up the same on your other devices. Turn it on in Settings > iCloud Sync\n\n**Fixes:**\n* Install failures now explain what went wrong and how to fix it, instead of showing raw error text\n* GitHub updates keep the custom icon you picked for the app\n* Updating an unsigned app replaces the old copy instead of leaving a duplicate with an update badge\n* quill:///install/ links now sign and install the app instead of only downloading it",
-          "size": 14595718,
-          "version": "1.4.0-beta4"
         }
       ]
     },
@@ -472,17 +487,25 @@
       "bundleIdentifier": "app.anich",
       "category": "entertainment",
       "developerName": "Sle2p",
-      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "localizedDescription": "AniCh: online anime player with super-resolution, multi-source danmaku, tracking and offline cache.",
       "minOSVersion": "12.0",
       "name": "AniCh",
-      "size": 41583725,
+      "size": 25307024,
       "subtitle": "Anime player with super-resolution and danmaku",
       "tintColor": "#F0E0D0",
-      "version": "1.5.29",
-      "versionDate": "2026-12-03T00:07:41Z",
+      "version": "1.5.30",
+      "versionDate": "2026-12-15T04:23:25Z",
       "versions": [
+        {
+          "version": "1.5.30",
+          "date": "2026-12-15T04:23:25Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+          "localizedDescription": "- 升级Flutter版本\r\n- 新增全局字体大小调节功能\r\n- 新增过渡动画\r\n- 新增共享元素过渡动画\r\n- 观看记录在长按删除的基础上添加单独的删除按钮",
+          "size": 25307024,
+          "minOSVersion": "12.0"
+        },
         {
           "date": "2026-12-03T00:07:41Z",
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
@@ -667,17 +690,25 @@
       "bundleIdentifier": "me.rrmm.douduo",
       "category": "social",
       "developerName": "81199000",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "localizedDescription": "DouDuo: open-source third-party Douyin client (unofficial), native SwiftUI.",
       "minOSVersion": "26.0",
       "name": "DouDuo",
-      "size": 22953125,
+      "size": 22953725,
       "subtitle": "Third-party Douyin client",
       "tintColor": "#FE2C55",
-      "version": "3.0.2",
-      "versionDate": "2026-12-14T19:19:16Z",
+      "version": "3.0.3",
+      "versionDate": "2026-12-15T07:51:54Z",
       "versions": [
+        {
+          "version": "3.0.3",
+          "date": "2026-12-15T07:51:54Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+          "localizedDescription": "# DouDuo 3.0.3\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n## 修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "size": 22953725,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.0.2",
           "date": "2026-12-14T19:19:16Z",
@@ -709,14 +740,6 @@
           "minOSVersion": "26.0",
           "size": 22110375,
           "version": "2.1.1"
-        },
-        {
-          "date": "2026-12-05T20:20:01Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
-          "localizedDescription": "# 抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 更名\n- DouDuo 现在叫「抖多」：桌面名称、设置、关于页和各类提示里的名字都已更新。\n- 包名、软件源和更新地址不变，直接覆盖安装即可，登录状态、缓存和设置都保留。\n\n## 播放\n- 撤掉默认模式右侧栏的沉浸按钮（2.0.9 加的），它会让右侧栏按钮错位。沉浸模式仍可从「更多」里进入。\n\n## 私信\n- 删除聊天好友改走抖音官方的会话删除接口，之前在消息列表里经常弹「操作未完成」，现在能直接删掉；官方接口没成功时仍会退回原来的方式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "minOSVersion": "26.0",
-          "size": 22087393,
-          "version": "2.1.0"
         }
       ]
     },
@@ -920,17 +943,25 @@
       "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
       "category": "social",
       "developerName": "huamurui",
-      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
       "localizedDescription": "ZhihuMinusMinus: lightweight third-party Zhihu client, no ads.",
       "minOSVersion": "15.1",
       "name": "ZhihuMinusMinus",
-      "size": 14916202,
+      "size": 14945592,
       "subtitle": "Lightweight ad-free Zhihu client",
       "tintColor": "#0084ff",
-      "version": "0.10.1",
-      "versionDate": "2026-11-25T07:00:41Z",
+      "version": "0.10.2",
+      "versionDate": "2026-12-15T06:32:09Z",
       "versions": [
+        {
+          "version": "0.10.2",
+          "date": "2026-12-15T06:32:09Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+          "localizedDescription": "### What's Changed\r\n\r\n* fix: 点赞按钮接入已有震动反馈 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/234\r\n* fix: Android 上内容操作栏改为不透明，悬浮栏里的赞同胶囊去掉中性灰底 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/214\r\n* fix: 收起问题描述后让下方内容留在原处，避免整页空白 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/215\r\n* fix: 用户主页简介按 HTML 显示可见文本，不再出现 <br/> by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/241\r\n* fix: 段落评论数以段落评论接口为准，并修正段落评论分页参数 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/242\r\n* fix: 收藏夹显示修正：已收藏状态、按钮顺序与私密标记 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/240\r\n* feat: 本地过滤可扩展到所有内容列表 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/239\r\n* feat(layout): 双栏支持展开阅读、列表当前项高亮与水平安全区适配 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/249\r\n* iOS 首页接入原生导航栏与原位搜索，退出时保留阅读位置 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/247\r\n* feat: 支持用户头像、主页 banner 及多处详情页图片查看大图与保存 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/253\r\n* feat(rich-content): 划线讨论 Sheet、跨段划线评论修复与 iOS 评论图标高清绘制 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/248\r\n* 改善 iOS 液态玻璃导航栏的进退场动画和系统返回体验(ios26+会有更多原生的交互反馈，duo 的适配应该也会好许多，好吧 ipad 首页有点怪x) by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/246\r\n* fix: 设置里把首页顶部分区和底部导航栏分开列出并加说明 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/251\r\n* 修复 Android 回答详情惯性滚动时横纵滑动切换不灵敏的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/257\r\n\r\n### New Contributors\r\n* @hhh2210 made their first contribution in https://github.com/huamurui/zhihu-minus-minus/pull/234\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.1...v0.10.2",
+          "size": 14945592,
+          "minOSVersion": "15.1"
+        },
         {
           "date": "2026-11-25T07:00:41Z",
           "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
@@ -1693,17 +1724,25 @@
       "bundleIdentifier": "com.rayc.cilicili",
       "category": "entertainment",
       "developerName": "Rone89",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 B 站浏览、动态、视频播放和弹幕体验。",
       "minOSVersion": "26.1",
       "name": "cilicili",
-      "size": 22859361,
+      "size": 23431682,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端",
       "tintColor": "#F06090",
-      "version": "2.1.1",
-      "versionDate": "2026-12-11T18:24:12Z",
+      "version": "2.2",
+      "versionDate": "2026-12-14T22:20:41Z",
       "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-14T22:20:41Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
+          "localizedDescription": "## v2.2 更新说明（Build 986）\n\n本版本在 `v2.1.1`（Build `823`）基础上全面升级 **竖屏连续刷视频流**、**全播放器纯清透液态玻璃视觉体系**、**iPhone Duo 折叠屏横竖屏与竖栏深度适配**、**视频流横屏全可视区弹幕** 以及 **灵动岛后台播放策略收口**，带来更流畅、通透且克制的原生播放体验。\n\n---\n\n### 一、全新竖屏连续刷「视频流」体验全面成熟\n\n- **官方 Story 推荐流与普通推荐自由切换**：\n  - 接入 B 站官方 `/x/v2/feed/index/story` 推荐流，支持持续续加载、去重过滤与独立游标，不干扰首页推荐进度；修复官方 Story 请求 `-400` 校验问题并在「推荐诊断」中提供 Story 流状态与日志导出。\n  - **未登录** 时默认使用普通推荐内容；**已登录** 时可在设置中自由切换「视频流推荐来源」（官方 Story 流 / 普通推荐），首页视频播放模式默认调整为「自动」。\n- **双渲染层零黑闪切换与静音 Standby 预解码**：\n  - 彻底取消视频流进场与翻页封面占位闪跳，改用纯黑底直接起播首帧，并通过同层 Standby 预解码无缝接力、防裁剪停靠与非 Standby 旧帧/黑闪屏蔽，显著降低上下滑切条黑闪与卡顿。\n  - 切条即时清理上一条视频弹幕，杜绝切视频后旧弹幕短暂残留闪灭；上下滑切换底部视频信息与进度条增加顺滑淡入淡出动画；支持长标题点按展开、播完自动切下一条。\n- **视频流交互与界面精修**：\n  - 去除独立「+ 关注」按钮，UP 主头像改为复用视频详情页的关注角标与长按/点按菜单交互；左上角首页切换菜单图标改为中性主色；评论、播放设置与收藏等弹窗在视频流下强制统一使用官方暗色外观。\n  - 按 Apple HIG 优化视频流「显示互动数量」显示：采用全屏宽自适应舒展胶囊与轻量化数字层级，精准避开 iOS 27 大圆角底栏溢出折叠红线（解决部分机型底栏变成无响应 `...` 溢出按钮的问题），并修复翻页后底栏按钮回调失效问题。\n\n---\n\n### 二、全播放器纯清透液态玻璃（Liquid Glass）与转场视觉修复\n\n- **视频流顶栏与底部横栏全面升级纯清透液态玻璃**：\n  - 隐藏系统 `UIToolbar` / `UINavigationBar` 默认 `.regular` 共享磨砂底壳，统一改用官方 `.glassEffect(.clear.interactive())` 清透胶囊与圆钮，根治浅色模式下进入视频流时底栏玻璃先白后黑的闪烁问题。\n  - 同步锁定根 `UITabBar` 始终跟随应用内容外观，修复浅色模式下从视频流返回首页时底部 `TabBar` 先黑后白闪烁的问题。\n- **全播放器底部进度条统一官方清透玻璃**：\n  - 普通视频竖屏详情页、横屏全屏、视频流与纯音频播放器底部进度条统一去白漆底轨，采用官方 `.glassEffect(.clear)` 清透底轨搭配更通透克制的半透已播放段，并在开启系统「降低透明度 / 增强对比度」时自动增强对比度兜底。\n\n---\n\n### 三、弹幕区域与灵动岛播放状态优化\n\n- **视频流横屏视频支持完整弹幕区域分档**：\n  - 解除视频流横屏视频弹幕被硬截断在顶部黑边（约 4 行）的限制，扩展为顶栏下至底部信息栏上的完整安全可视区，并完整响应弹幕设置中的 **`1/4` / `半屏` / `3/4` / `全屏`** 比例（`1/4` 仍自然落在上方黑边，`全屏` 铺满安全区且不压顶部与底部控件）。\n  - 透传上移后横屏视频真实画框矩形，在视频流横屏下恢复并精准对齐智能人像防挡脸蒙版。\n- **灵动岛「正在播放」策略收口**：\n  - 修复前台观看普通视频或视频流时灵动岛常驻显示播放状态的问题：改为 **仅在退出到后台且处于「听视频模式」或开启「后台播放」时** 发布系统 Now Playing（显示灵动岛与锁屏控制）。\n  - 后台手动暂停保留暂停态便于锁屏/耳机续播，返回前台时立即清空 `MPNowPlayingInfoCenter` 并彻底注销全部 `MPRemoteCommandCenter` 远程控制目标，零残留。\n\n---\n\n### 四、iPhone Duo 折叠屏与全局界面优化\n\n- **iPhone Duo 全形态视频流与横屏修复**：\n  - 全面放开 iPhone Duo 折叠外屏、展开内屏竖屏与展开内屏横屏（`951×669`）的视频流入口；视频流点赞/评论/投币/收藏与返回/发弹幕操作栏方向严格对齐系统设置中的「TabBar 与工具栏方向」，并校准右侧竖栏互动计数尺寸（`40×34 pt`），修复开启互动数量后竖栏退回横栏的问题。\n  - 修复 iPhone Duo 横屏全屏播放时弹幕仍停留在未全屏画布位置，以及内屏横屏退出全屏瞬间简介区闪现返回按钮与简介/评论切换栏的问题。\n- **动态页卡片与设置项统一**：\n  - 动态页等高网格与瀑布流视频卡片统一参考首页自适应 16:9 比例收紧底部留白；「显示互动数量」统一收口到「我的 → 设置」中与普通播放页共用同一开关（视频流 0 计数同步展示）。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`6fa1fa44`（`main` 分支，标签 `v2.2`）\n- **应用版本**：`2.2`（Build `986`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`22.35 MiB` / `23,431,682` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2-source.zip`（`17.84 MiB` / `18,710,276` bytes；基于标签 `v2.2` / `6fa1fa44` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n57b94a9106525243a0a06396c7f72d0c7aab8d1ac3981a9c35832d4d026fb9be  bili-release-unsigned.ipa\ne41c7893cdddb643d20a63ac743a1708249831e9c6366b6b64f140e64fab2653  cilicili-v2.2-source.zip\n```",
+          "size": 23431682,
+          "minOSVersion": "26.1"
+        },
         {
           "date": "2026-12-11T18:24:12Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
@@ -1735,14 +1774,6 @@
           "minOSVersion": "26.1",
           "size": 27564242,
           "version": "2.0.2"
-        },
-        {
-          "date": "2026-12-03T09:38:46Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
-          "localizedDescription": "## v2.0.1 更新说明（Build 334）\n\n本版本在 `v2.0.0` 基础上累计推进 80 个提交，重点补齐 **iOS 原生搜索联想词与最近历史体验**，全面重塑 **直播广场与直播间播放/聊天交互**，采用 **Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板**，并统一全端自适应页面边距与弹幕渲染架构。\n\n---\n\n### 一、搜索体验升级\n\n- **iOS 原生搜索联想词**：\n  - 修复 B 站联想词接口地址为 `https://s.search.bilibili.com/main/suggest`，将输入防抖缩短至 `200ms`，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n  - 采用 iOS `InsetGrouped` 圆角分组卡片与 `44pt` 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n  - 支持关键词高亮：优先解析接口 `<em class=\"suggest_high_light\">` 标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。\n  - 实现双热区交互：点击整行直接收起键盘并搜索，点击右侧 `44×46pt` 的 `↖` 按钮将词条填入搜索框、保持聚焦并拉取下一级联想；卡片底部附带「搜索「当前关键词」」兜底入口。\n- **最近搜索历史**：支持本地保存最近 10 条搜索记录，在发现页展示并支持一键点击搜索、单条删除与一键清空；同步修复搜索状态快照未包含搜索历史的问题。\n- **直播间搜索**：搜索页新增支持直播间检索与结果展示。\n\n---\n\n### 二、直播广场与直播间全面升级\n\n- **直播广场改版**：\n  - 新增已关注主播头像条与「关注直播间」列表展示，重构分页加载链路提升稳定性。\n  - 将直播分区分类筛选整合进原生导航工具栏，保持列表视觉清爽。\n- **聊天优先的直播间布局**：\n  - 采用以聊天弹幕为主导的竖屏直播间布局，精简设置项与界面层级。\n  - 接入原生工具栏与全屏主播信息胶囊菜单；直播间播放设置弹窗与竖屏交互全面向视频详情页 1:1 对齐，竖屏全屏下采用适配竖屏弹窗、精简线路胶囊文案并优化底部工具栏样式。\n- **直播后台播放、画中画与「听直播」**：\n  - 直播间支持后台持续播放、系统画中画（PiP）以及应用内迷你播放器接管切换，菜单提供后台播放开关、竖屏 PiP 与迷你播放器快捷入口。\n  - 新增直播「听视频 / 听直播」纯音频播放模式，兼顾后台收听场景。\n- **直播播放与弹幕稳定性修复**：\n  - 修复直播 PiP 视频表面重复附着风暴、切出即刻被迷你播放器劫持及恢复卡顿问题，完善直播启播回退与卡顿恢复策略。\n  - 将直播弹幕全面统一到同步层渲染器（`DanmakuSynchronizedLayerView`），移除旧 Metal 弹幕后端与相关诊断残留，提升跨端时间轴同步稳定性。\n\n---\n\n### 三、播放器与视频详情页（Apple HIG & Liquid Glass）\n\n- **Liquid Glass 播放控件重设计**：\n  - 依照 iOS 26/27 Liquid Glass 与 Apple HIG 重设计全屏/竖屏自适应播放控件与全屏顶部状态栏胶囊。\n  - 全屏控制层布局与视频实际宽高比解耦；依据文本内容动态撑开清晰度与线路胶囊宽度，并针对顶部文字可读性、横屏位置偏移与进度条粗细进行细节打磨。\n- **播放与弹幕设置面板重构**：\n  - 统一全站设置齿轮图标，按 Apple HIG 重构视频详情与直播间的播放设置菜单及弹幕设置表单（Form），完善听视频模式回退逻辑。\n- **视频详情页功能与修复**：\n  - 相关推荐列表自动过滤已观看视频，加固详情页路由复用；新增「隐藏相关推荐统计数据」与「自定义详情默认内容标签页」设置项。\n  - 优化分集与详情弹窗交互，采用分层滚动优先（scroll-first）停靠高度与自适应高度策略；修复 iPhone Duo 分栏模式下内联清晰度/字幕弹窗导致播放页意外弹出的问题；修复「稍后再看」状态同步及首页推荐卡片发布时间展示。\n\n---\n\n### 四、动态、首页、我的页与全端布局规范\n\n- **自适应边距与排版统一**：\n  - 抽取统一自适应居中容器 `adaptiveCenteredFeedContainer`，将 iPhone 常规页面左右边距统一为 `16pt`，对齐首页、动态、直播、搜索（含骨架屏与空状态）、UP 主空间及 iPhone Duo 封面页间距。\n  - 动态流卡片字号排版与 UP 主徽章样式对齐首页卡片，动态详情页恢复顶部柔和滚动边缘效果。\n- **细节与基础体验修复**：\n  - **评论区**：修复新增评论追加后 gRPC 评论分页允许复用会话游标的问题。\n  - **看图器**：修复分页全屏图片缩放时底部安全区裁剪显示异常。\n  - **「我的」与动态页**：动态页头精简为纯头像展示；历史记录页面新增本地搜索能力；关于页面支持展示版本号与构建号。\n\n---\n\n### 五、发布产物与校验信息\n\n- **Git 提交**：`c82c7768`（`main` 分支）\n- **应用版本**：`2.0.1`（Build `334`）\n- **未签名 IPA**：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **SHA-256 校验值**：\n  ```text\n  583b3275eaf9754ba0421cdef6ebc36eb93608c4d781c340ff1399a1e780d1ae  bili-release-unsigned.ipa\n  ```",
-          "minOSVersion": "26.1",
-          "size": 27768231,
-          "version": "2.0.1"
         }
       ]
     },
@@ -2748,17 +2779,25 @@
       "bundleIdentifier": "com.twindesk.ios",
       "category": "utilities",
       "developerName": "Inuka Asith",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
       "minOSVersion": "16.0",
       "name": "TwinDesk",
-      "size": 4414945,
+      "size": 4517062,
       "subtitle": "Use your iPhone and your computers as one desk",
       "tintColor": "#5E5CE6",
-      "version": "3.3.4",
-      "versionDate": "2026-12-08T04:06:06Z",
+      "version": "3.3.5",
+      "versionDate": "2026-12-15T04:14:39Z",
       "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-15T04:14:39Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "localizedDescription": "## TwinDesk 3.3.5: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\n\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV** brings your phone and computers to an Android TV. 3.3.5 makes an expired TwinDesk on the iPhone easy to bring back from the computer, adds Traditional Chinese everywhere, disconnect alerts, a backup of texts and calls, a Quick Settings tile, a new cursor portal editor, and fixes the clipboard on KDE Wayland, Linux input access, firewall and Full KVM checks, and Monitor 2's drop line.\n\n<details>\n<summary><b>🩹 What's new and fixed in 3.3.5</b> (26 changes)</summary>\n\n- **iPhone signing: an expired TwinDesk is easy to bring back.** TwinDesk iPhone on the computer says when TwinDesk or another app has expired, with one button that signs every app again: with the saved session, or an Apple ID typed once. A notification says it when TwinDesk itself has expired. Apps and data stay.\n- **iPhone: App refresh lists every app the computer installed**, with its date, a Refresh on each and Refresh all; Install and Reinstall can use the saved session; automatic refresh renews every app together.\n- **Traditional Chinese on every app** (#471 by @poychang, #335).\n- **Notifications › Disconnect alerts**: a notification when a connected phone drops and stays away.\n- **Messages › Back up texts and calls** into one file on the computer.\n- **Wireless debugging › Preinstalled apps**: remove the apps the phone came with, or bring them back.\n- **Clipboard › Recent**: pin, pause, move repeats to the top or not, double-click to copy; Windows leaves out chosen programs.\n- **Windows, Linux: a Media icon in the tray** for what plays on the phone.\n- **Android: a TwinDesk tile in Quick Settings.**\n- **Linux: sms: and tel: links** open Messages or Calls.\n- **Mac: Open at login starts in the menu bar**, without the window.\n- **Cursor portals: an in-place editor**, and straight back through a portal while its key is held (#474, #475, #480 by @pengusto).\n- **Local API: pair switches, sound, microphone and keyboard state**, in Multi-device and one-to-one (#482 by @hughesyadaddy).\n- **Linux, KDE Wayland: texts and pictures from other computers reach the clipboard** (#505 by @icariantk); no more wl-paste windows filling the taskbar (#478).\n- **Linux: Input access said OK while only the mouse could be read** (#508); Fix is offered again.\n- **Linux, Fedora: a false firewall warning** that Fix didn't clear (#509).\n- **Linux: Full KVM from a renamed AppImage** installs properly (#510).\n- **Linux: after updating, the mouse no longer crossed the edge** (#499, #503 by @tlq5l): Setup says to Fix once more.\n- **Linux: notifications with buttons** stay as long as the desktop decides (#495 by @kaileyventures, #494).\n- **Monitor 2: the drop line stuck at 100%** (#507).\n- **Phone unlock's Open Login & UAC** opens Login & UAC (#500 by @icariantk, #466).\n- **Windows: Num Lock from the other computer** (#486), and **cursor portals no longer ask to update both computers** (#461).\n- **Windows: Full KVM capture after Win+L** (#487 by @sagasm), the pointer back after a capture stops (#489), and one TwinDesk in the desktop's right-click menu (#483, #457).\n- **Multi-device map: devices no longer move** when one reports no displays (#490 by @kaileyventures).\n- **Share screen: typing digits and Enter on a PC's screen** from a Mac or a phone.\n- **Hardening**: oversized pictures, links in Downloads, half-received files, shared-folder links, and settings written whole or not at all.\n\n</details>\n\n<details>",
+          "size": 4517062,
+          "minOSVersion": "16.0"
+        },
         {
           "date": "2026-12-08T04:06:06Z",
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
@@ -2790,14 +2829,6 @@
           "minOSVersion": "16.0",
           "size": 4315771,
           "version": "3.3.2"
-        },
-        {
-          "date": "2026-11-15T04:43:39Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
-          "localizedDescription": "## TwinDesk 3.2.1: TwinDesk pop-ups, a richer Messages, and Photos albums\r\n\r\n3.2.1 adds what's under **New in 3.2.1** below; everything after it is what 3.2 brought.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.2](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v32-banner.jpg)\r\n\r\nThe first release since 3.0. Your phone becomes a **Deck** of buttons for the computer, with a window space that arranges your windows. **TwinDesk Drive** keeps one folder the same on all your computers, with no cloud. **Multi-device is out of beta**, with every device's monitors on **one map**. There's also **search everywhere**, an **air mouse with a laser pointer**, **encrypted history**, **updates that install in place**, and a **tour** for someone new, in Multi-device too.\r\n\r\n### ⬇️ Download\r\n\r\n| Device | File |\r\n|---|---|\r\n| **Windows** (Intel / AMD) | [`TwinDesk-Setup-3.2.1.exe`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-Setup-3.2.1.exe) |\r\n| **Windows** (ARM) | [`TwinDesk-Setup-3.2.1-arm64.exe`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-Setup-3.2.1-arm64.exe) |\r\n| **Windows Portable** (Intel / AMD, no install) | [`TwinDesk-Portable-3.2.1.exe`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-Portable-3.2.1.exe) |\r\n| **Windows Portable** (ARM, no install) | [`TwinDesk-Portable-3.2.1-arm64.exe`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-Portable-3.2.1-arm64.exe) |\r\n| **Mac** (Apple silicon, M1 and later) | [`TwinDesk-3.2.1-arm64.dmg`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-3.2.1-arm64.dmg) |\r\n| **Mac** (Intel) | [`TwinDesk-3.2.1-x64_Intel.dmg`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-3.2.1-x64_Intel.dmg) |\r\n| **Mac** (Homebrew) | `brew install --cask inukaasith/twindesk/twindesk` |\r\n| **Linux** (any distro) | [`TwinDesk-3.2.1-x86_64.AppImage`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-3.2.1-x86_64.AppImage) |\r\n| **Linux** (Debian / Ubuntu) | [`TwinDesk-3.2.1-amd64.deb`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-3.2.1-amd64.deb), or our [APT repository](https://inukaasith.github.io/twindesk-apt) |\r\n| **Linux** (Arch) | [`twindesk-bin-3.2.1-1-x86_64.pkg.tar.zst`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/twindesk-bin-3.2.1-1-x86_64.pkg.tar.zst) |\r\n| **Android** | [`TwinDesk-3.2.1.apk`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-3.2.1.apk) |\r\n| **Android** (full: notification access, SMS, Accessibility) | [`TwinDesk-3.2.1-full.apk`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-3.2.1-full.apk) |\r\n| **iPhone and iPad** (sideload) | [`TwinDesk.ipa`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa) |\r\n| **Any browser** | Turn on **TwinDesk Web** on a computer, then type `twindesk.local` |\r\n\r\n#### Full KVM edition\r\n\r\nThe mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and, with System-wide, the login screen, through a system service. It installs over the normal TwinDesk (the same app with the service added), so a computer has one or the other.\r\n\r\n| Device | File |\r\n|---|---|\r\n| **Windows** (Intel / AMD) | [`TwinDesk-FullKVM-Setup-3.2.1.exe`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-FullKVM-Setup-3.2.1.exe) |\r\n| **Windows** (ARM) | [`TwinDesk-FullKVM-Setup-3.2.1-arm64.exe`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-FullKVM-Setup-3.2.1-arm64.exe) |\r\n| **Linux** (any distro) | [`TwinDesk-FullKVM-3.2.1-x86_64.AppImage`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-FullKVM-3.2.1-x86_64.AppImage) |\r\n| **Linux** (Debian / Ubuntu) | [`TwinDesk-FullKVM-3.2.1-amd64.deb`](https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk-FullKVM-3.2.1-amd64.deb) |\r\n\r\n",
-          "minOSVersion": "16.0",
-          "size": 3706522,
-          "version": "3.2.1"
         }
       ]
     },
