@@ -83,16 +83,23 @@
       "bundleIdentifier": "com.linkpass.kazumi",
       "category": "entertainment",
       "developerName": "LinkPass",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
       "iconURL": "https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
       "localizedDescription": "Kazumi Swift: native SwiftUI anime streaming client with danmaku, based on custom rules.",
       "name": "Kazumi Swift",
-      "size": 21486513,
+      "size": 20629713,
       "subtitle": "Anime streaming, native SwiftUI",
       "tintColor": "#3FBFA8",
-      "version": "3.1.10",
-      "versionDate": "2026-12-12T07:24:26Z",
+      "version": "3.2.0",
+      "versionDate": "2026-12-16T09:38:22Z",
       "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T09:38:22Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+          "localizedDescription": "### 新增\n\n- Bangumi 加速拆成三项独立选线路：番剧条目（直连 / kazumi.fyi / agm.lat / chii.sarl）、时间表与榜单（直连 / kazumi.fyi）、搜索（直连 / agm.lat / chii.sarl），展开菜单显示各线路延迟。搜索、收藏榜与综合排名现在可以走公益镜像，默认 agm.lat；评论、开启 NSFW 后的搜索、受限条目与收藏同步仍直连官方\n- 强调色新增 11 种 iOS 系统配色（系统蓝、系统绿、系统靛蓝等）\n\n### 优化\n\n- 推荐页缓存跨线路兜底：换镜像或镜像拉不到时先用已有缓存顶上，不再整行消失；拉取失败时顶部横幅报错并可重新加载，提示更换镜像或检查网络\n- 加速菜单 60 秒内重复展开复用上次延迟结果，不再每次都发探测请求\n- 引导的欢迎与完成两屏重排为 iOS 原生欢迎页样式\n- 配色卡片三块改成实际在用的颜色：深色外观强调色、强调色淡底、浅色外观强调色\n\n### 修复\n\n- 修复菜单式按钮（如应用主题）切深浅色不实时变色、要退出重进才变\n- 修复深色模式下多处按钮白字盖浅色背景看不清\n- Bangumi 返回 403 时显示服务端给出的具体原因（如邮箱未验证），不再一律提示令牌被拒绝\n- 弹幕时钟硬对齐阈值随播放倍速缩放，倍速播放时弹幕不再频繁跳变对齐\n- 远程 m3u8 清单预取兼容 brotli / zstd 压缩，清单被压缩的站点也能正常起播\n- 规则站点的 Set-Cookie 正确回存，cookie 过期与删除按响应处理，登录态不再莫名丢失\n- 离线播放进度条的缓冲段直接画满\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
+          "size": 20629713
+        },
         {
           "date": "2026-12-12T07:24:26Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
@@ -120,13 +127,6 @@
           "localizedDescription": "### 优化\n\n- 改追番状态时界面立即生效，不再等 Bangumi 返回；「自动同步追番」开着时改为后台推送，推送期间切到后台也会继续完成\n- 推送失败时自动把状态改回修改前的样子，并提示具体原因；收藏页同步期间那颗按钮会变淡\n- 推荐页「开始观看」按钮改为进入番剧详情页并自动弹出选源面板，以减少轮播封面尺寸变化；不再按观看历史直接跳到播放器\n- 推荐页轮播优先加载当前页与左右相邻封面，其余封面按顺序加载，切页时不再先看到空图\n- 海报格子按自身显示尺寸解码，不再统一按较大尺寸处理\n\n### 修复\n\n- 修复 HLS 视频在分片较多时频繁新建连接导致的卡顿：恢复默认的持久连接，保留短超时与断线重连，并兼容后缀与实际格式不符的源\n- 修复播放器续播位置在总时长还没就绪时就跳转、导致续播失效的问题\n\n### 调整\n\n- 片尾不再弹出「下一集 / 取消」提示，与片头一致，统一走「跳过 + 撤销」倒计时；仍按播放设置里的「自动连播」决定播完是否切下一集\n- 图片磁盘缓存上限由 120MB 放宽到 300MB\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
           "size": 21460605,
           "version": "3.1.7"
-        },
-        {
-          "date": "2026-12-05T11:38:27Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-          "localizedDescription": "**交流群：** <https://t.me/kazumiswift>\n\n### 优化\n\n- 播放器时间标签恢复按实际文字宽度排列，短视频不再在进度条旁留出大段空档；横屏进度条两侧仍按是否满一小时保留最小宽度\n- 第三方许可证页同步移除已不再随包分发的许可条目\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
-          "size": 21472249,
-          "version": "3.1.6"
         }
       ]
     },
@@ -157,16 +157,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "lemonteaau",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5923/PiliPlus-custom-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
       "name": "PiliPlus 海外加速版",
-      "size": 25208327,
+      "size": 25168151,
       "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
       "tintColor": "#FB7299",
-      "version": "2.2.1-fork.5907",
-      "versionDate": "2026-12-15T01:29:08Z",
+      "version": "2.2.1-fork.5923",
+      "versionDate": "2026-12-16T06:04:48Z",
       "versions": [
+        {
+          "version": "2.2.1-fork.5923",
+          "date": "2026-12-16T06:04:48Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5923/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "## 本版修改\n\n- 空降助手各类别的默认跳过方式改成和社区插件一致：赞助/恰饭、填充内容/前黑/后黑、音乐:非音乐部分、惊吓片段默认“总是跳过”（惊吓片段在插件里是自动静音，App 没有静音功能，按跳过处理）；无偿/自我推广、三连/互动提醒、精彩时刻/重点、过场/开场动画、鸣谢/结束画面默认“手动跳过”；独家访问/抢先体验、回顾/概要默认“仅显示”；离题闲聊/玩笑默认“禁用”。以前没改过跳过方式的会直接用新的默认值，自己设过的保持不变。\n- 设置 → 空降助手的分类列表下面加了“恢复默认”，确认后把各分类的跳过方式恢复成上面的默认值。服务器地址、用户 ID、颜色等其它设置不受影响。\n- 设置 → 空降助手里填服务器地址时没写 https:// 会自动补上，以前存过这种地址的也会按 https:// 连接。\n- 空降助手设置里的服务器状态不再一直显示“错误”（同步了上游对社区服务器的适配，改用服务器的就绪检查接口）。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux。iOS 和 macOS 版是在本地 Mac 上打包的，其它平台由 GitHub Actions 构建。\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/b361d3e80baaa4471d06229574159303a4929a19) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/22acd93c80105b8fbbf806198a940eed0d958ab1)",
+          "size": 25168151
+        },
         {
           "version": "2.2.1-fork.5907",
           "date": "2026-12-15T01:29:08Z",
@@ -655,16 +662,23 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "category": "entertainment",
       "developerName": "liuliuya2333",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "localizedDescription": "LiLite: native third-party Bilibili client with mpv/AVPlayer dual engine, danmaku, PiP and offline cache.",
       "name": "LiLite",
-      "size": 40071096,
+      "size": 40195621,
       "subtitle": "Lightweight native Bilibili client",
       "tintColor": "#14C8F5",
-      "version": "1.0.79",
-      "versionDate": "2026-12-15T19:03:14Z",
+      "version": "1.0.80",
+      "versionDate": "2026-12-16T09:35:29Z",
       "versions": [
+        {
+          "version": "1.0.80",
+          "date": "2026-12-16T09:35:29Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+          "localizedDescription": "### 新功能\n\n- 首页 ASMR 频道（默认不显示，在 设置 › 外观与布局 › 导航布局 › 首页频道 里添加）：\n  - 顶上是「全部收听」「随机」「定时关闭」和频道内搜索（搜 UP 主、触发音）；定时关闭开着时按钮上显示剩余时间。\n  - 按触发音分类：推荐、助眠、耳语、敲击、口腔音、采耳、按摩、翻书、心跳、情景、白噪音；可按综合、最多播放、最新发布、最多收藏排序，按时长筛选。\n  - 自动去掉和 ASMR 无关的视频（游戏实况、翻唱、测评之类），充电专属（只能试听）的不显示。\n  - 点一下视频，就以听视频的方式从这一条开始连着听当前列表，锁屏也不停；正在听的那条封面角上显示「收听中」。长按或 ⋮ 菜单里可以「看视频」「加入待播」。\n  - iPad 和 iPhone Duo 展开时按首页推荐那样的卡片排列。\n\n### 改进\n\n- 听视频起播更快：从头播时音频的索引和开头一次取回；在 Wi-Fi 下会预先取好前后各一个，切过去基本不用等（走流量、低数据模式不预取）。手机 Wi-Fi 实测点下到出声：视频页切听视频约 0.6–0.9 秒，自动连播到下一 P 约 0.5 秒。\n- 视频页播放器下面那排按钮换成官方的图标：字幕是「CC」框（开着字幕时是实心的），全屏是四角框，播放/暂停也换成官方那套。\n- iPhone Duo 展开竖着拿时，视频页（含番剧）收起状态栏，画面和弹幕顶到屏幕最上面，不再空着一条黑带。\n\n### 修复\n\n- 下拉刷新拉得远一点时，列表会上下抽一下（各个列表页都有）；刷新很快就回来时，收回刷新图标那一下也会跳。\n- 1.0.79 起在 App 里看视频时灵动岛一直显示正在播放：撤回了「前台播放也登记到控制中心和锁屏」，改回 1.0.78 的样子（开着后台播放离开 App 后才出现）。1.0.79 说明里关于杜比全景声空间音频（GitHub #55）的那条推测也随之作废。\n- 系统内核播放时，视频需要转码的情况下偶发的闪退。这是偶发问题，本机没能再次复现，是按崩溃日志做的修复。\n- 听视频页点「下一首」时，偶尔整个页面会收起来。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "size": 40195621
+        },
         {
           "version": "1.0.79",
           "date": "2026-12-15T19:03:14Z",
@@ -692,13 +706,6 @@
           "localizedDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n- 评论回复详情页（点「共 N 条回复」进入）：\n  - 推入时不再掉帧。\n  - 返回手势跟手：页面和手指对齐，松手按速度滑出或弹回。\n  - 竖屏评论抽屉和 iPad / Duo 的右侧评论栏也一样（右侧栏还没在真机上试过）。\n- 竖屏评论区的「简介 / 评论」切换：下划线跟着手指滑动，过半就切换，不再等页面停稳才动。\n- 竖屏左滑进 UP 主的视频后弹出的投稿列表改成白底，和评论区一致。\n\n### 修复\n\n- 视频页评论区：在回复详情里往上翻、播放器收成「继续播放」后返回，下面的评论不再空出一大片，返回后也停在收起的位置，不会跳回去。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "size": 38807774,
           "version": "1.0.74"
-        },
-        {
-          "date": "2026-12-11T23:51:31Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼中楼手势返回，评论区不再变暗闪一下。\n  - 点发评论按钮，按钮不再消失、键盘收回后又闪出来。\n  - 楼中楼的「按时间 / 按热度」排版对齐了。\n  - 点进空间页和返回时不再闪出错乱的布局。\n  - 去掉了下拉刷新。\n- 用了主题时，底栏图标偶尔先闪一下系统图标再变回主题图标。\n- 竖屏视频偶尔有画面没声音、要划走再回来才有声（#42）：播放器发现这种情况会自己恢复一次。真正的原因还没确认，更新后仍遇到请反馈。\n- 听视频的 0.75× 和 1.25× 之前会被记成 0.8× 和 1.3×。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "size": 38424180,
-          "version": "1.0.73"
         }
       ]
     },
@@ -959,17 +966,25 @@
       "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
       "category": "social",
       "developerName": "huamurui",
-      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
       "localizedDescription": "ZhihuMinusMinus: lightweight third-party Zhihu client, no ads.",
       "minOSVersion": "15.1",
       "name": "ZhihuMinusMinus",
-      "size": 14945592,
+      "size": 15361147,
       "subtitle": "Lightweight ad-free Zhihu client",
       "tintColor": "#0084ff",
-      "version": "0.10.2",
-      "versionDate": "2026-12-15T06:32:09Z",
+      "version": "0.10.3",
+      "versionDate": "2026-12-16T15:01:43Z",
       "versions": [
+        {
+          "version": "0.10.3",
+          "date": "2026-12-16T15:01:43Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "localizedDescription": "✨ 新增\r\n\r\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\r\n\r\n🔧 优化与修复\r\n\r\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\r\n- 补充 iOS 点击首页标签刷新时的触感反馈。\r\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\r\n- 修复话题「精华」和「等待回答」列表加载异常。\r\n- 修复 Android 打开知乎网页版时可能出现的闪退。\r\n- 更新部分依赖及 README，补充更多界面截图。\r\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\r\n\r\n❤️ 感谢贡献\r\n\r\n感谢 @hhh2210、@NobetaSena 的贡献！\r\n\r\n完整更新记录：v0.10.2...v0.10.3\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
+          "size": 15361147,
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.10.2",
           "date": "2026-12-15T06:32:09Z",
@@ -1223,17 +1238,25 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "minOSVersion": "16.0",
       "name": "i短剧",
-      "size": 55438470,
+      "size": 55789135,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.34-release",
-      "versionDate": "2026-12-15T12:42:01Z",
+      "version": "1.0.36-release",
+      "versionDate": "2026-12-16T11:47:10Z",
       "versions": [
+        {
+          "version": "1.0.36-release",
+          "date": "2026-12-16T11:47:10Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045",
+          "size": 55789135,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.34-release",
           "date": "2026-12-15T12:42:01Z",
@@ -1265,14 +1288,6 @@
           "minOSVersion": "16.0",
           "size": 61597025,
           "version": "1.0.27-release"
-        },
-        {
-          "date": "2026-12-12T10:13:48Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
-          "localizedDescription": "### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：7c78027457014e75b784c3d24fef4049a5b08c8f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48957941970",
-          "minOSVersion": "16.0",
-          "size": 61537895,
-          "version": "1.0.26-release"
         }
       ]
     },
@@ -1748,17 +1763,25 @@
       "bundleIdentifier": "com.rayc.cilicili",
       "category": "entertainment",
       "developerName": "Rone89",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 B 站浏览、动态、视频播放和弹幕体验。",
       "minOSVersion": "26.1",
       "name": "cilicili",
-      "size": 23607783,
+      "size": 24729521,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端",
       "tintColor": "#F06090",
-      "version": "2.2.1",
-      "versionDate": "2026-12-15T14:12:58Z",
+      "version": "2.2.2",
+      "versionDate": "2026-12-16T16:51:21Z",
       "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-16T16:51:21Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
+          "localizedDescription": "## v2.2.2 更新说明（Build 1023）\n\n本版本在 `v2.2.1`（Build `1008`）基础上重点带来 **全新纯本地「每日必看」个性化推荐频道**、**全应用液态玻璃通用按钮单色统一** 以及 **iPad「视频流」入口与横竖屏/分屏完整修复**，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n---\n\n### 一、全新纯本地「每日必看」首页频道\n\n- **端侧多源精选与透明推荐**：\n  - 在首页顶部频道切换菜单新增 **「每日必看」**，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n  - 支持 **推荐风格**（精准贴合 / 均衡精选 / 破圈探索）、**时长筛选**（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 **每区推荐条数** 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n- **高效刷看与回看能力**：\n  - 「今日必看」支持一键 **连刷**（直接进入原生竖屏沉浸连刷播放器，未看优先）与登录态 **批量加入稍后再看**；支持当日候选池 **零网络多词快搜**（标题 / UP 主 / 分区 / 标签）。\n  - 支持 **下拉刷新直接换一批** 以及 **在首页时再点/连点底部「首页」回顶并自动刷新换一批**；已看视频自动标注「已看」角标并支持一键「隐去并补齐」；保留最近 **7 天往期日报** 本地归档随时回看。\n- **本机标签画像、每周周报与定时提醒**：\n  - 提供交互式 **「我的标签画像」**（支持自定义最多 8 个「想看主题词」、最多 4 个「置顶分区」、查看/恢复已屏蔽标签与不感兴趣偏好）与 **「每周观看周报」**（自然周一至周日统计、12 周归档、本周实时预览、纯文字摘要与 3x Retina 自适应深浅色海报图片分享，支持本地 JSON 导出与导入）。\n  - 全应用任意入口观看视频均自动节流回流完播率（严格尊重无痕模式）；支持纯本机 **每日定时提醒通知**，点击通知直达「每日必看」（可在画像页或「我的 → 首页、动态与搜索 → 每日必看」中配置）。\n- **Apple HIG 视觉与交互精修**：\n  - 采用日报刊头卡片结构、自适应有/无边框首页布局（实时跟随单列 / 双列 / 有边框切换）、WCAG AA 达标柔和强调色、全员 ≥44pt 触控热区，以及与推荐/直播页统一的右上角头像按钮 + 播放设置同款单色 `gear` 每日必看设置菜单。\n\n---\n\n### 二、全应用液态玻璃通用按钮单色统一\n\n- 统一清理全应用液态玻璃工具栏、弹窗按钮（推荐依据/标签画像/周报）、收藏与稍后再看排序及底部多选栏、首页与消息中心浮层玻璃提示胶囊、私信玻璃附件/发送图标、评论输入条转发图标以及全屏清透玻璃锁屏图标的主题色染色，回归干净通透的中性单色。\n- 视频详情、视频流与专栏底栏的 **「已点赞 / 已投币 / 已收藏」** 选中态继续保留主题色高亮，兼顾操作反馈辨识度。\n\n---\n\n### 三、修复 iPad 无法进入「视频流」\n\n- 修复 iPad 用户点击首页顶部菜单「视频流」无反应的问题，放行 iPad 全方向与任意窗口尺寸（竖屏、横屏、分屏、台前调度）进入「视频流」，同时保持首页点击普通视频卡片仍进入经典双栏详情页。\n- 同步修复 iPad 旋转与窗口缩放时的「视频流」保活、详情页返回「视频流」入口，以及 iPad（及 iPhone Duo 展开内屏）横屏刷视频流时「播完自动切到下一条」不触发的问题。\n\n---\n\n### 四、产物校验信息\n\n- **对应提交**：`20417a6f`（`main` 分支，标签 `v2.2.2`）\n- **应用版本**：`2.2.2`（Build `1023`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`23.58 MiB` / `24,729,521` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.2-source.zip`（`18.01 MiB` / `18,885,351` bytes；基于标签 `v2.2.2` / `20417a6f` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\nbd57fff242e6ccbfbdfeaf17c4c42a68b0be59c174cf4068da3db01e7808c825  bili-release-unsigned.ipa\n9d77c1091430c20d019cde02483015e43b7000baf2bd970ff048b9363b284f43  cilicili-v2.2.2-source.zip\n```",
+          "size": 24729521,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.2.1",
           "date": "2026-12-15T14:12:58Z",
@@ -1790,14 +1813,6 @@
           "minOSVersion": "26.1",
           "size": 29586153,
           "version": "2.1"
-        },
-        {
-          "date": "2026-12-07T17:12:34Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-          "localizedDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 | 评论」切换器，横屏底栏/右侧竖栏精简为单组 Regular Liquid Glass「返回（支持长按导航历史）+ 加入评论大军悬浮胶囊 + 发弹幕」控件。\n- **右栏专属「评论回复 / 查看对话」原生液态玻璃弹窗**：\n  - 采用原生 SwiftUI `.sheet` + iOS 27 `.presentationPlacement(.trailing)` 实现模态导航栈隔离，左侧视频与简介保持不压暗且可直接交互，彻底修复唤起评论弹窗导致详情页退栈及再次点击视频 `comparisonTypeMismatch` 闪退的问题。\n  - 自动抵消 Duo 右侧 `76pt` 竖栏安全区使评论正文满宽排版；新增分栏中心水平对齐策略（`splitColumnSheetCenterX`），修复 iPadOS 26/27 系统默认 `25pt` 外边距导致评论弹窗整体向左偏移压住视频画面及右侧漏出底层评论文字的问题。\n- **左栏视频下方自适应双档「分P / 合集 / 分集」弹窗**：\n  - 在双栏左栏使用 `.presentationPlacement(.leading)` 弹出自适应双档液态玻璃 Sheet（少量分P紧凑贴底零留白，多集默认停靠于视频正下方 0% 遮挡画面，支持上拉展开第二档至 `82%` 屏高），内置双列 `16:9` 封面紧凑卡片网格、播放中动态波形标识及打开/切换正倒序自动滚动居中定位当前播放集，并锁定左栏水平中心不越过分栏分割线。\n- **评论加载骨架屏窄分栏自适应**：\n  - 重构主评论区 `CommentsSkeletonContent` 与分栏回复弹窗 `CommentLoadingSkeletonRow` 为按可用列宽比例收敛的自适应骨架布局，修复 Duo 横屏窄评论栏下骨架圆形头像与右上角点赞占位色块被左右裁切遮挡的问题。\n\n---\n\n### 二、视频详情页操作按钮计数胶囊、相关推荐与竖屏/外屏限高弹窗\n\n- **新增「显示操作按钮数量」可选开关**：\n  - 在「我的 → 界面与外观 → 视频详情页」的「操作按钮样式」下方新增 **「显示操作按钮数量」** 开关（默认关闭，支持设置脱敏 JSON 备份与恢复）。\n  - 开启后点赞、投币、收藏切换为 **`78×44pt` 固定等宽胶囊**（与首尾 `44×44pt` UP 主头像及「更多」圆钮严格等高，全行五项四段间距严格相等排布；零值或加载中保持等宽胶囊轮廓仅居中显示图标，消除数值变化引发的位移）。\n  - 支持等宽数字翻滚过渡动画、已赞/已收藏实心图标回弹动效，以及点赞/投币/收藏即时乐观 `+1/-1` 更新与 CDN 延迟防回跳对账。\n  - 深度适配双材质语义配色：将 `.biliGlassEffect` 直接挂载于前景胶囊容器避免毛玻璃反压模糊；未选中态在「普通」样式下采用系统 `.secondary` 柔和次级灰（与评论区「热度」按钮一致）、在「液态玻璃」样式下采用系统 `.primary` 清晰主色，免疫浅色播放页白色状态栏 `.dark` 窗口覆盖引发的反白问题。\n- **相关推荐数量扩展为 6 个**：\n  - 视频播放页相关推荐条数由 `5` 条调整为 `6` 条，在单列与宽屏双列网格中均保持整齐双数排布。\n- **竖屏与折叠外屏弹窗严格限制在顶部 16:9 视频下方**：\n  - 为 Duo 折叠外屏、Duo 内屏竖屏与 iPad 竖屏（`.compactStacked`）非竖屏视频下方的分P、评论、评论回复及「查看对话」二级 push 页面统一注入跨 `NavigationStack` 继承的双档贴底限高（`applyManagedStackedBelowVideoDetents`），并在竖向 Duo 折叠外屏覆盖弹窗宿主 `verticalSizeClass = .regular` 及顶栏紧凑关闭/返回按钮，解决外屏评论/对话弹窗可被展开至覆盖全屏以及右侧 `76pt` 竖栏挤压正文宽度的问题。\n\n---\n\n### 三、全形态统一 Apple HIG 液态玻璃评论与回复输入弹窗\n\n- **跨入口、跨屏幕形态统一输入舱尺寸**：\n  - 统一「发主评论 / 主页点评论回复 / 查看回复或对话 Sheet 内点回复 / 动态与专栏评论」全部入口共用同一套键盘正上方居中可读宽度输入舱（普通 iPhone 竖屏 `12pt` 对称边距、Duo 折叠外屏抵消竖栏安全区后全宽对称居中、Duo 展开横屏与 iPad 竖屏 `560pt`、iPad 横屏 `600pt`，6 枚工具按钮完整平铺免横滑），解决原先 Duo 右栏输入框仅 `227pt` 过小及写评论与回复评论弹窗尺寸不一致的问题。\n- **固定上下文顶栏、3 行编辑槽与 `AutoFill` 遮挡抑制**：\n  - 新增固定 `28pt` 上下文顶栏（展示 `发表评论` 或 `回复 @用户名` + 单行原评论引用摘要 + 一键收起按钮）；编辑区升级为 `72pt`（约 3 行）起步至 `144pt` 自动增高凹陷编辑槽（支持中文拼音输入首键即隐动态占位提示）；过滤空焦点时自动弹出的系统 `AutoFill` 气泡遮挡，同时完整保留剪贴板「粘贴」等正常菜单操作。\n\n---\n\n### 四、应用内 GitHub Releases 自动与手动更新检测\n\n- **GitHub Releases 版本检测服务**：\n  - 新增针对 `Rone89/cilicili` 官方仓库的语义化版本比对与更新检测服务，内置 6 小时自动检测冷却与 `If-None-Match`（`ETag` `304`）缓存复用，自动过滤草稿/预发布版本并提取 `.ipa` 附件直链与体积，支持忽略指定版本并在本地升级后自动清理旧标记。\n- **原生更新说明弹窗与「关于」常驻入口**：\n  - 首页首屏稳定后自动静默检查更新；在「我的 → 关于」新增新版胶囊徽标、「检查更新」手动检测行与「启动时自动检查更新」开关。发现新版本时弹出原生液态玻璃更新说明 Sheet，支持浏览更新内容、跳转 GitHub Release、直接下载 `.ipa`、复制链接与忽略当前版本。\n\n---\n\n### 五、播放器手势防误触、旋转隐藏控件动画与动态/全局界面优化\n\n- **底部上滑返回桌面防误触亮度/音量与自动回滚**：\n  - 捕获真实落指起手点 `touchBegan` 消除识别前上漂误差，加宽播放器底部系统手势保护区并在底部 Home 条居中区域阶梯加高（横屏约 `81pt`、竖屏约 `94pt`，同步覆盖非全屏贴底、双栏与直播画面）；当手势被系统接管取消或应用切入后台时，自动将亮度/音量回滚至起手前初值。\n- **横竖屏旋转默认隐藏播放控件与 iOS 原生显隐动画**：\n  - 物理旋转、点击全屏/退出全屏按钮及 180° 翻转过程中与转场完成后均保持播放控件隐藏，不再自动唤醒遮挡画面；修复 SwiftUI 动画事务覆盖问题，为顶部/底部液态玻璃播放控件接入平滑淡入淡出与边缘轻柔位移过渡动画（遵循系统「减弱动态效果」）。\n- **动态页布局样式支持按需隐藏**：\n  - 支持在动态页右上角布局菜单内直接显示/隐藏不需要的样式，或在「我的 → 首页、动态与搜索 → 动态页可选样式」中集中管理（纳入设置备份，至少保留 1 种可见样式）；当仅保留 1 种样式（如仅保留「经典列表」）时自动隐藏动态页右上角样式切换按钮。\n- **全站顶部 Toolbar 按钮统一中性主色**：\n  - 将全站各页面顶部导航栏按钮（历史、稍后再看、收藏夹、消息、私信、动态、直播、UP 主空间、设置编辑、诊断及评论菜单等）统一为 `.primary` 中性主色，消除被全局主题色过度染色的问题（保留语义化红色破坏性按钮）。\n\n---\n\n### 六、导航与稳定性关键修复\n\n- **修复进入直播间立即自动返回 & Duo 折展切换进入视频详情自动退回/右侧栏消失**：\n  - 移除视频详情与直播间 `.appAdaptiveVideoSheet` 在 `NavigationStack` 推入",
-          "minOSVersion": "26.1",
-          "size": 27994435,
-          "version": "2.0.3"
         }
       ]
     },
@@ -1871,17 +1886,25 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "category": "utilities",
       "developerName": "kolbicz",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
       "minOSVersion": "26.0",
       "name": "WQ Files",
-      "size": 3983302,
+      "size": 4009125,
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "tintColor": "#1E8FC7",
-      "version": "0.9.72",
-      "versionDate": "2026-12-14T12:59:46Z",
+      "version": "0.9.73",
+      "versionDate": "2026-12-16T11:50:24Z",
       "versions": [
+        {
+          "version": "0.9.73",
+          "date": "2026-12-16T11:50:24Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.73\n\nFolders can be shown as icons, pictures and videos get thumbnails, and search results can be selected to move or delete several at once. Files that iOS won't let you save now open read-only instead of failing at Save.\n\n## New\n\n- **Icons view:** in any folder, ••• › **List** or **Icons**. Icons is a grid of tiles with the same tap, long-press menu and Select as the list.\n- **Thumbnails:** pictures and videos show a preview in the list, the grid and search results. On by default. Pictures over 40 MB keep their icon.\n- **File kinds:** the list shows each file's kind, such as \"JPEG image\", between its size and date.\n- **Select search results:** in **Search Inside Folders** and **Largest Files**, tap Select, then move or delete several results at once. Deleting works the same way as on a folder screen.\n\n## Changed\n\n- **Files iOS won't let you save open read-only (#101).** Before a viewer opens, WQ Files checks whether the file can be saved, without changing it. If it can't, the text, plist, hex and SQLite viewers open read-only, so an edit no longer fails only when you tap Save. The text and hex viewers say \"read only\" at the top.\n- **Apps during a scan (#109):** tapping an app while a scan runs opens its sheet with **Open Data Folder** and **Copy Bundle ID**, instead of doing nothing. Back up, restore and clear become available when the scan is done. During a backup, restore or clear, taps still wait.\n- **hotd0g setup comes to you (#107):** when hotd0g is the only route, other apps' folders fail and there is no carrier, the startup check opens **Set Up hotd0g Without iCloud** by itself, once per launch. Before, you had to find hotd0g Local Setup in Troubleshooting.\n- **System Data and System Groups (#103)** are hidden when the signature has no App Group. Without one only hotd0g runs, and it can't reach those areas, so on iOS 27 they were offered but failed to open. A note about hotd0g is shown instead.\n\n## Fixed\n\n- **Apps, Cache Cleaner:** while a scan runs, the \"Last scanned\" line no longer shows the previous scan's date, which read like the running one's. It comes back with the old results if you pause.\n- **Cache Cleaner:** with folders or files you added yourself in the list, the heading now says how many items there are, instead of counting them as apps and extensions.\n- **Flow Home:** fixed a memory error in drawing the wave lines on the Flow cards.\n\n## Translations\n\n- The new **List**, **Icons** and **Thumbnails** options and the Apps scan note are translated in every language.\n\n## Docs\n\n- README: on iOS 27.2.1, Library opens in part (#101). hotd0g grants Library and Logs/CrashReporter, but Caches and Preferences are refused by both routes.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "size": 4009125,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.72",
           "date": "2026-12-14T12:59:46Z",
@@ -1913,14 +1936,6 @@
           "minOSVersion": "26.0",
           "size": 3678660,
           "version": "0.9.51"
-        },
-        {
-          "date": "2026-12-07T19:05:23Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
-          "minOSVersion": "26.0",
-          "size": 3618141,
-          "version": "0.9.50"
         }
       ]
     },
@@ -1928,17 +1943,25 @@
       "bundleIdentifier": "com.thebcd69.bcd",
       "category": "games",
       "developerName": "thebcd69",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
       "localizedDescription": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in, powered by Wine, FEX and Metal via DXMT.",
       "minOSVersion": "18.0",
       "name": "BCD",
-      "size": 240217760,
+      "size": 240701010,
       "subtitle": "Windows games on iPhone and iPad",
       "tintColor": "#F070F0",
-      "version": "0.1.1012",
-      "versionDate": "2026-12-14T12:09:20Z",
+      "version": "0.1.1014",
+      "versionDate": "2026-12-16T07:59:10Z",
       "versions": [
+        {
+          "version": "0.1.1014",
+          "date": "2026-12-16T07:59:10Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "localizedDescription": "# BCD 0.1.1014 (Beta)\n\nThis update covers the changes since **0.1.1012**. It adds an in-app aspect ratio mod installer, improves Steam Cloud save handling, and updates the game profiles and runtime paths used by Football Manager 27, Hades, NINJA GAIDEN Σ2, WARRIORS OROCHI 3 Ultimate, and other games.\n\n## Aspect ratio mods\n\n- Open **Mods › Aspect Ratio Mod** on a supported Steam game installed on the device. For entries that support automatic installation, BCD downloads the selected files on demand and verifies their SHA-256 checksums. The catalog contains 208 hosted entries and one external author download.\n- Use **Sync** on supported mods to apply changes to the game's configured resolution. **Remove** restores the files BCD backed up and removes the DLL overrides it added for that mod. Manual entries link to the relevant mod page.\n- BCD checks for conflicting files and DLL settings before applying a mod. Close the game and Steam for Windows and let downloads or file operations finish before installing, syncing, or removing one.\n\n## Arcade, controllers, and settings\n\n- On the iPhone Duo outer screen in portrait, the Arcade side rail docks in the vertical system strip below the clock and status controls. The rail scrolls when space is tight, and the current page stays in place when the rail moves.\n- Added a per-game **SDL2 controller fix (disable raw input)** under **Controls**. This lets affected SDL2 games such as Hades use XInput when their raw-input path ignores the controller.\n- The optional early XInput connection now reserves **player 1** even when the touch controller is assigned to another player. Touch input still goes to its selected player.\n- The **Smaller JIT pool** setting explains that a pool size explicitly set in **All Settings** takes priority. Fixed-address launch logs now distinguish the image size BCD measured from the address range the launch actually reserved.\n- Clarified the Direct3D capability warning on GPUs that lack Metal Tier 2 argument buffers. The Windows Desktop remains available for compatible 2D programs, launchers, and installers.\n\n## Steam Dock and Steam Cloud\n\n- Launching an installed game from Steam settings now applies its saved Dock profile through the same launch path as the Library. This covers settings that could be skipped when starting games such as **Grand Theft Auto V** and **Grand Theft Auto IV** from Steam settings.\n- Added an optional clean-exit setting for games such as **Wandering Sword** and **WITCH ON THE HOLY NIGHT**. BCD returns to the library after the game rendered, the Dock host confirms a normal exit, and the complete process list shows the game has ended.\n- Steam Cloud now rechecks the active account, game session, save location, and local file before writing a download or uploading a save. A transfer stops if its comparison goes stale. Upload on quit waits for consecutive matching save comparisons.\n- When multiple Windows profiles exist, **Balatro** follows Wine's verified roaming folder. Sync history and backups are scoped to that folder, so a new profile gets its own comparison. If BCD cannot verify the folder, it leaves the saves in place.\n- Steam library refresh failures now report the request stage, item count, and elapsed time. Steam Cloud reports when a comparison or transfer was interrupted by an account, game, or save change.\n\n## Game fixes and recommended settings\n\n| Game | Change |\n| --- | --- |\n| Football Manager 27 | Fixed two ARM64EC startup failure paths. One could deadlock during an instruction-cache flush, and the other could crash while calling a memory-copy routine. |\n| S.T.A.L.K.E.R.: Clear Sky | Retries the affected Shader Model 1.4 texture instruction compile through Shader Model 2.0. |\n| Tom Clancy's Ghost Recon Future Soldier | Corrected HLSL register selection when a shader declares bindings for more than one stage, including the tone-mapping compile failure. |\n| Mini Ninjas | Fixed invalid output values in the 32-bit D3DX9 effect compiler's",
+          "size": 240701010,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.1012",
           "date": "2026-12-14T12:09:20Z",
@@ -1970,14 +1993,6 @@
           "minOSVersion": "18.0",
           "size": 239041250,
           "version": "0.1.1000"
-        },
-        {
-          "date": "2026-11-30T09:42:15Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
-          "localizedDescription": "BCD can put the game on an external display while keeping the controls on your device. This release also fixes specific shutdown and startup failures in Reignbreaker, Slay the Spire 2, Unravel and Trine 2, and adds new Auto-Tune options based on the logs players sent.\n\n## TV and external displays\n\n- Connect through AirPlay or a cable and start a game. When iOS provides BCD with an external display, BCD puts the game picture on that screen and keeps the touch controls and session menus on your iPhone or iPad. The picture uses the external screen's bounds and your **Aspect & scaling** setting.\n- Touch input on your device works as a trackpad for the game on the other screen. A connected mouse uses device-side pointer mapping while the picture is on the external display.\n- If the external display disconnects mid-game, the picture moves back to the device. When the game ends, iOS can return to mirroring.\n- To keep regular mirroring during games, choose **Mirror the device** under **Settings › All settings › External display or TV**, or set `tv-output = mirror` in `bcd.cfg`. The setting is read when the display connects.\n\n## Game and launcher fixes\n\n- **Reignbreaker.** BCD returns to the library when the game exits normally and the system Dock host subsequently crashes during shutdown and stays down. The game and the host are checked separately so a running game keeps its session.\n- **Slay the Spire 2.** Fixed a reservation bug in the `pool-window-cut` option. The temporary reservation now stops before the chosen address, leaving room for the JIT pool.\n- **Unravel and the EA app.** When the EA service's 64-bit child fails to map its Windows runtime under BCD's advisory address limit, BCD can retry above that limit if the optional hook zone is disabled.\n- **Trine 2 on Epic Games.** The signed-in launcher reads the effective Auto-Tune settings before deciding whether to hold BCD Host for the game start. This makes the host-start option take effect when supplied by Auto-Tune.\n- **Grand Theft Auto V Enhanced.** For local starts using the Rockstar services option, BCD writes the services batch with the effective game settings before starting Wine.\n- **Sword Art Online: Integral Factor.** Wine can complete a memory protection change when a DLL export name is outside readable memory.\n- **Risk of Rain 2.** The source-built Direct3D 11 renderer skips draws that depend on a graphics pipeline Metal failed to create.\n- **DELTARUNE.** BCD Dock measures the executable window in the selected Steam installation.\n\n## Auto-Tune compatibility options\n\nAuto-Tune offers these settings when it sees the matching failure. Each option applies to the game when enabled.\n\n| Game or launcher | What Auto-Tune can try |\n| --- | --- |\n| F1 2020 in Direct3D 12 | `d3d12-make-resident = 1` can acknowledge supported, already-backed resources when the game keeps calling MakeResident before its first frame. |\n| Cyberpunk 2077 | `oversize-reserve-spread = 1` can move an overlapping 32 GiB reservation beyond the earlier 16 GiB range. The pipeline-library setting is offered separately when startup stalls in CreatePipelineLibrary. |\n| Dead or Alive 4 | Enable AVX emulation when its runtime tries to execute an AVX instruction with AVX disabled. |\n| Borderlands 2 | Try emulated Direct3D 9 when the native launcher exhausts its 32-bit address space. |\n| The EA app | Try a split JIT pool or retry the second pool region, depending on which allocation failed. |\n| Tape to Tape and Spyro Reignited Trilogy | Keep compatible x64 images in their original mappings when image copies are filling the JIT pool. |\n| The Elder Scrolls III: Morrowind | Try the Direct3D 8 path through Direct3D 9 when Wine cannot create the game's OpenGL context. |\n| Trails in the Sky demo | Supply a virtual display path when the launch produced an empty display list and a one-pixel window. |\n| ARC Raiders | Make Wine's optional Windows Installer libraries available when the startup loader needs them. |\n| Age o",
-          "minOSVersion": "18.0",
-          "size": 236294165,
-          "version": "0.1.724"
         }
       ]
     },
@@ -2026,17 +2041,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.2-463/GhostRemote-1.7.2-463.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7453930,
+      "size": 7457780,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.2-463",
-      "versionDate": "2026-12-16T01:55:18Z",
+      "version": "1.7.3-464",
+      "versionDate": "2026-12-16T19:00:49Z",
       "versions": [
+        {
+          "version": "1.7.3-464",
+          "date": "2026-12-16T19:00:49Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
+          "localizedDescription": "iGhostVT 1.7.3-464 keeps running terminals alive across updates on Mac and jailbroken iOS/iPadOS; it connects to devices on any 1.7 release.\n\n- Updating iGhostVT no longer ends open terminals: the helpers hand off live shells, scrollback, and terminal state across an in-place binary reload, and the app reattaches each tab when it comes back. The first update that preserves sessions is the next update from 1.7.3 onward.\n- On Mac, the relaunched app asks the running helper to reload into the verified, notarized update instead of re-registering the LaunchAgent, waiting for the helper to settle before opening tabs so no stray launch tab appears and background update launches do not steal remotely held sessions.\n- On jailbroken iOS and iPadOS, package upgrades keep running shells alive — including upgrades run from inside an iGhostVT terminal — and fall back to a full daemon restart whenever no sessions are open, the launchd plist changes, or the helper cannot reload cleanly.\n- Update confirmations, CLI messages, and remote batch update dialogs reflect when a host keeps its terminals running across an update instead of warning that every session will end.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.3-464-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.3-464.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7457780,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.2-463",
           "date": "2026-12-16T01:55:18Z",
@@ -2068,14 +2091,6 @@
           "minOSVersion": "15.0",
           "size": 7364651,
           "version": "1.6.44-460"
-        },
-        {
-          "date": "2026-11-29T15:20:34Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
-          "localizedDescription": "iGhostVT 1.6.43-456 moves the iPhone's bottom bar down to just above the Home indicator, so the terminal gets more of the screen; it connects to devices on any 1.6 release.\n\n- On an iPhone with a Home indicator, the bottom bar's tabs and buttons sat 26 pt above the indicator. They now end 8 pt above it, and the terminal above them gains the 17 pt.\n- Held sideways, the bar was closer to the terminal's text on the right than on the left. It now stays 16 pt from the screen's left edge and ends 16 pt short of where the terminal's text ends on the right.\n- An iPhone with a Home button, the iPad, the sidebar layout, the accessory bar and the software keyboard are unchanged.\n- Releases now carry their build: this one is tagged `v1.6.43-456`, its files are named `…-1.6.43-456…`, and the package's version is 1.6.43-456. Check for Updates on 1.6.43 offers it. 1.6.42 and earlier do not see it, and update through the APT repository, AltStore, or by hand.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.43-456-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.43-456.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "minOSVersion": "15.0",
-          "size": 7328410,
-          "version": "1.6.43-456"
         }
       ]
     },
@@ -3106,17 +3121,25 @@
       "bundleIdentifier": "com.stik.stikdebug",
       "category": "developer",
       "developerName": "StikDebug",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
       "localizedDescription": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: requires LocalDevVPN and cannot be used inside LiveContainer to enable JIT for that same LiveContainer.",
       "minOSVersion": "17.4",
       "name": "StikDebug",
-      "size": 17353262,
+      "size": 17399661,
       "subtitle": "On-device JIT enabler and device toolbox.",
       "tintColor": "#3B86F7",
-      "version": "3.3.0",
-      "versionDate": "2026-12-10T01:26:49Z",
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:07:23Z",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T06:07:23Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "size": 17399661,
+          "minOSVersion": "17.4"
+        },
         {
           "date": "2026-12-10T01:26:49Z",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
@@ -4223,7 +4246,7 @@
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "category": "entertainment",
       "developerName": "OOIUa",
-      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
       "minOSVersion": "17.0",
@@ -4233,12 +4256,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
       ],
-      "size": 3727769,
+      "size": 4545893,
       "subtitle": "在 iPhone 上发现好剧，随时接着看",
       "tintColor": "#E8463F",
-      "version": "0.2.1",
-      "versionDate": "2026-12-10T05:01:44Z",
+      "version": "0.2.2",
+      "versionDate": "2026-12-16T15:32:44Z",
       "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-16T15:32:44Z",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
+          "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
+          "size": 4545893,
+          "minOSVersion": "17.0"
+        },
         {
           "date": "2026-12-10T05:01:44Z",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
