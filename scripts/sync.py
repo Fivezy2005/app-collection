@@ -127,6 +127,13 @@ TRACKED = [
         "version_from": "tag",
     },
     {
+        "bundleIdentifier": "opensource.pikapika",
+        "repo": "ComicSparks/pikapika",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "ios_nosign",
+        "version_from": "tag",
+    },
+    {
         "bundleIdentifier": "com.github.lingyan000.fluxdo",
         "repo": "Lingyan000/fluxdo",
         "asset_contains": ".ipa",
