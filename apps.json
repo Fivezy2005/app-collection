@@ -770,17 +770,25 @@
       "bundleIdentifier": "me.rrmm.hongguo",
       "category": "social",
       "developerName": "81199000",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "localizedDescription": "GuoDuo: open-source Hongguo short drama client (unofficial), native SwiftUI.",
       "minOSVersion": "18.4",
       "name": "GuoDuo",
-      "size": 11056223,
+      "size": 11224717,
       "subtitle": "Third-party Hongguo short drama client",
       "tintColor": "#EE3B45",
-      "version": "1.3.0",
-      "versionDate": "2026-12-10T19:03:26Z",
+      "version": "1.3.1",
+      "versionDate": "2026-12-17T12:13:42Z",
       "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-17T12:13:42Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
+          "localizedDescription": "# 果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n## 首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n## 播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n## 详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n## 投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n## 修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "size": 11224717,
+          "minOSVersion": "18.4"
+        },
         {
           "date": "2026-12-10T19:03:26Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
@@ -812,14 +820,6 @@
           "minOSVersion": "18.4",
           "size": 8258168,
           "version": "1.1.7"
-        },
-        {
-          "date": "2026-12-02T17:16:31Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-          "localizedDescription": "# GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n## 半折叠（iPhone Duo / 折叠屏桌面模式）\n- **下半屏改成触控板**：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n## 手势\n- **双指右滑 = 返回上一层**：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- **沉浸式默认打开**，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n## 修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
-          "minOSVersion": "18.4",
-          "size": 8225246,
-          "version": "1.1.6"
         }
       ]
     },
@@ -1007,17 +1007,25 @@
       "bundleIdentifier": "com.verback.YTLite",
       "category": "entertainment",
       "developerName": "verback2308",
-      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "localizedDescription": "Opaline: lightweight YouTube client with SponsorBlock, no ads, no tracking.",
       "minOSVersion": "12.0",
       "name": "Opaline",
-      "size": 6685919,
+      "size": 6760457,
       "subtitle": "YouTube client for iOS 12+",
       "tintColor": "#FF0000",
-      "version": "1.12.0",
-      "versionDate": "2026-09-10T02:02:27Z",
+      "version": "1.13.0",
+      "versionDate": "2026-12-17T15:44:58Z",
       "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption ([#126](https://github.com/verback2308/Opaline/issues/126)). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation ([#129](https://github.com/verback2308/Opaline/issues/129)).\n- A channel leaves Subscriptions as soon as you unsubscribe ([#130](https://github.com/verback2308/Opaline/issues/130)).\n- The description opens as text again, not as the word \"...more\" ([#134](https://github.com/verback2308/Opaline/issues/134)).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home ([#135](https://github.com/verback2308/Opaline/issues/135)).\n- The clock and battery are readable on the launch screen on iOS 12 ([#142](https://github.com/verback2308/Opaline/issues/142)).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\n**Also**\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
+          "size": 6760457,
+          "minOSVersion": "12.0"
+        },
         {
           "date": "2026-09-10T02:02:27Z",
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
@@ -1886,17 +1894,25 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "category": "utilities",
       "developerName": "kolbicz",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
       "minOSVersion": "26.0",
       "name": "WQ Files",
-      "size": 4009125,
+      "size": 4032978,
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "tintColor": "#1E8FC7",
-      "version": "0.9.73",
-      "versionDate": "2026-12-16T11:50:24Z",
+      "version": "0.9.74",
+      "versionDate": "2026-12-17T12:20:40Z",
       "versions": [
+        {
+          "version": "0.9.74",
+          "date": "2026-12-17T12:20:40Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a folder's search field and choose **This Folder** or **Subfolders**. With Subfolders, type a name and tap Search to search everything below. The choice is remembered.\n- **Search results like a folder (#112):** in **Search Inside Folders** and **Largest Files**:\n  - Each result shows its size, kind and date, with the folder it's in below.\n  - ••• › **List** or **Icons**, and **Thumbnails**, the same setting as in folders.\n  - ••• › **Sort By**, in the same order as folders. Largest Files stays largest first.\n- **Copy several items (#112):** in Select, **Copy** sits next to Move, in folders and in search results. Open the destination and tap **Copy Here**. Anything moved or changed after you selected it is skipped and named, and the rest is copied. A name that's taken gets \"Name 2\".\n- **Path suggestions in Go to Path (#108):** as you type, matching folders and files appear under the field. Tap a folder to continue into it, like Tab in a shell, or a file to complete the path. Hidden entries appear once you type a dot. Where iOS won't list a folder, such as /private or /private/var, the folders on the way to the places WQ Files knows are suggested instead.\n- **Share Names / Share Paths:** in Select, share the selected names (in a folder) or full paths (in search results) as text, through AirDrop, Messages or Copy.\n\n## Changed\n\n- **Sizes count the space on disk (#110):** folder sizes, Apps, the Cache Cleaner and Largest Files count what a file takes on disk, as iOS Settings does. A sparse file, such as a disk image, no longer counts at its full length: its row shows \"(… on disk)\", and **Get Info** has an **On Disk** line.\n- **Sort By:** the direction is a choice of its own, such as **A–Z / Z–A**, **Newest / Oldest first** or **Largest / Smallest first**, instead of tapping the selected sort again.\n- **iPhone Duo (#111):** WQ Files fills the whole open screen, without the black bars or the strip on the right. iOS 27 sizes an app by the SDK its binary names; the build now names SDK 27.1. Nothing changes on other devices or on iOS 15 to 18.\n\n## Fixed\n\n- **Media controls opened WQ Files:** after a video or song played in WQ Files, tapping the media controls in the Dynamic Island, on the Lock Screen or in Control Center could open WQ Files, even after it was quit. The player now gives the audio back to other apps when it closes.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Docs\n\n- README: users report hotd0g working on iOS 27.3 and 27.4 beta 1 (#105).\n- README, Build and signing: how the build names SDK 27.1 while built with Xcode 26.\n\n## Credit\n\nhhh2210 found why the iPhone Duo's open screen was letterboxed, worked out the SDK version that fixes it, and tested the fix on a real Duo ([#111](https://github.com/kolbicz/WQFiles/pull/111)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "size": 4032978,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.73",
           "date": "2026-12-16T11:50:24Z",
@@ -1928,14 +1944,6 @@
           "minOSVersion": "26.0",
           "size": 3775340,
           "version": "0.9.63"
-        },
-        {
-          "date": "2026-12-10T17:56:22Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only the search text.\n- **Wi-Fi Sharing: Replace Existing Files.** With **Allow Uploads** on, a second switch lets an upload replace the file with the same name instead of saving it as \"name 2\". The old file is kept in **File Backups**. It's off by default and remembered once you turn it on; it only acts while **Allow Uploads** is on, which still starts off each time. Folders are never replaced. ([#90](https://github.com/kolbicz/WQFiles/issues/90))\n\n## Fixed\n\n- **App Store Icons:** apps sold only in another country's store (for example China-only apps on a US device) kept the placeholder; WQ Files now also asks the store of your device language. A Wi-Fi login page or other bad answer no longer marks apps as \"not in the App Store\" for a week.\n- **SQLite databases:**\n  - Restoring a database with its `-wal` over one with an empty `-wal` left out the changes in the `-wal`.\n  - Moving or renaming a database away from a `-wal` that still holds changes is refused now. Select the database and its `-wal` together to move them.\n  - After an edit or delete in a table with triggers, the list showed old values for other rows.\n- **Unsaved edits and New Design:** switching **New Design** threw away unsaved changes in another tab. It asks first now.\n- **Large text files opened as hex** when the 4 MB preview cut fell inside a character (common in Chinese, Japanese or emoji text).\n- **ZIP extraction** kept no permissions: scripts lost their executable bit and private files became readable to all.\n- **Import** could overwrite a file that changed after you confirmed replacing it.\n- **Hex viewer:** a search started before saving could jump to a match in the old bytes.\n- **Wi-Fi Sharing:** **Stop** now ends downloads already running; a folder ZIP that had to skip unreadable files says so in its name; and what it sends is checked to still be inside the shared folder.\n- **Cache Cleaner** empties only the folder it scanned, never one put in its place since.\n- **Custom inspectors:** a value that throws could crash WQ Files; a name starting with \" .\" installed hidden; names differing only by `/` or `:` replaced each other.\n- **Simplified Chinese:** the messages after an interrupted restore said it had completed; they now say the data was put back.\n\n## Changed\n\n- **Faster and lighter:** the folder count before a delete, the SQLite table list, Wi-Fi uploads, opening files and App Store downloads all use less memory, disk or main-thread time.\n- **App Store Icons** footer in Settings says what goes to Apple and points to **Choose Icon**.\n- **Translations:** new messages in all 44 languages; clearer German wording. The README lists all 44 languages.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Shortcuts read switch: Earth10514TW. Replace Existing Files i",
-          "minOSVersion": "26.0",
-          "size": 3678660,
-          "version": "0.9.51"
         }
       ]
     },
@@ -2000,17 +2008,25 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "category": "entertainment",
       "developerName": "CyrilPeng",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1%2B258.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
       "minOSVersion": "14.0",
       "name": "VeneraNext",
-      "size": 22098051,
+      "size": 22140462,
       "subtitle": "跨平台漫画阅读器",
       "tintColor": "#2090E0",
-      "version": "1.20.0",
-      "versionDate": "2026-12-11T13:01:07Z",
+      "version": "1.20.1",
+      "versionDate": "2026-12-17T07:20:16Z",
       "versions": [
+        {
+          "version": "1.20.1",
+          "date": "2026-12-17T07:20:16Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1%2B258.ipa",
+          "localizedDescription": "### 新增\n\n- 桌面阅读器按空格或 Page Down 前进，按 Shift + 空格或 Page Up 返回上一页或上一屏。按 M 可开关阅读菜单，点击菜单里的键盘图标可查看当前模式的快捷键（#252）。\n- 瀑布流阅读新增「显示章节交界提示」开关，默认开启。关闭后仅保留小幅间距，继续跨章阅读（#267）。\n- 评论支持漫画源声明的默认折叠发布选项和自定义展开提示，详情评论、章节评论及回复均可使用；未支持的源保持原来的界面（#269）。\n- 漫画源可为单条评论提供「评论操作」菜单，例如删除自己的评论或举报；可用操作由源按实际权限提供，原有点赞、投票和回复入口继续保留（#270）。\n\n### 改进\n\n- 统一评论输入与操作体验，发送期间继续编辑的草稿会保留；较长的操作确认说明可滚动查看，适配手机横屏和大字号。\n\n### 修复\n\n- 修复 TV 版遥控器无法进入主界面左侧导航栏的问题。移到内容区左边缘后按左键即可进入侧栏，按右键可回到内容区上次选中的位置。窄屏下也会跳过已隐藏的收藏夹列表（#275）。\n- 修复同步备份中含有同标识的重复漫画源脚本时，可能提示「key(...) already exists」并无法导入新漫画及阅读进度的问题；优先沿用此前生效的脚本。\n- 修复纵向连续和瀑布流点按翻页可能跳过长图未读内容的问题。点按和音量键按可视区域推进并保留重叠，最后一张长图也能继续向下读完（#268）。\n- 修复源脚本在取消加载后报错时反复无法退出阅读器、Windows 应用也无法正常关闭的问题，已有阅读进度继续保存（#262）。\n- 启动更新提醒等待身份验证完成和主界面就绪后显示，避免弹窗被遮挡或在解锁时消失；未显示的提醒不计入每日次数（#263）。\n- 更新说明只展示版本变更，移除重复的鸿蒙安装指南链接，减少旧版应用更新预览中的长地址。",
+          "size": 22140462,
+          "minOSVersion": "14.0"
+        },
         {
           "date": "2026-12-11T13:01:07Z",
           "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
@@ -4309,17 +4325,26 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "category": "developer",
       "developerName": "ccch1mneyyy",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "localizedDescription": "DSH Go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "minOSVersion": "15.0",
       "name": "DSH Go",
-      "size": 166595323,
+      "size": 167368416,
       "subtitle": "DeepSeek Harness on your phone",
       "tintColor": "#4B67B4",
-      "version": "2.0.0",
-      "versionDate": "2026-12-15T20:36:54Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-17T08:08:35Z",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-17T08:08:35Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位成员单独设定权限模式（**每次询问 / 自动编辑 / 计划 / 只读 / 全部放行**），进群后随时调整；各成员触发的操作审批与提问集中汇总到「等你决定」，支持一键全部允许本次、本房间放行或说明原因拒绝。\n  - **跨设备蜂群互通与全局视图**：打开「和其他设备互通」后，手机作为加密流中继把多台电脑上的 Agent 拉进同一座蜂巢，某台设备短暂离线回来仍可接续推进；配套蜂巢地图、房间对话、看板、动态时间轴以及伙伴联动感知，连接老版主机时自动平滑回退既有会话路径。\n- **全新 Windows 桌面端客户端（`dsh-go-windows-x64-2.1.0.zip`）。**\n  - **开箱即用的原生桌面体验**：内置 Node 22 与 VC++ 运行库，解压即用；提供首启引导（自动扫描本机可用 Agent 并引导连接手机）、侧栏 Agent 引擎切换、自定义窗口控制与收进系统托盘后台保活、桌面音效提示、右键快捷菜单与快捷键（`Ctrl+K` 搜索、`Ctrl+/` 快捷键表）以及桌面端玻璃材质渲染性能专项优化。\n  - **加密局域网直连网关与手机配对**：内置基于 Noise IK 协议的桌面加密网关与局域网发现，支持一键提权添加 Windows 防火墙专用网络放行规则；手机版 DSH Go 在远程页扫码即可安全配对电脑，直接在跨设备蜂巢中调用电脑端 Agent。\n\n#### 修复\n\n- **状态宠物 AOT 稳定性修复**：修复 Dart AOT 编译下 `petPendingProvider` 在特定路径可能触发空指针解引用的问题。\n- **多后端通道与跨端细节打磨**：修复远端 `AgentChannel` 连接老版无 Hive Feed 主机时的 `attach`/`detach` 竞态问题，完善主机切换面板、远程电脑配对分组与跨端布局表现。\n\n### English\n\nWelcome to **DSH Go `2.1.0`**! This release introduces two major milestones: **Agent Hive (swarm-style multi-agent collaboration)** and the **Windows Desktop app**.\n\n**What is Agent Hive?** Building on `2.0.0`'s multi-backend foundation, `2.1.0` lets **DSH**, **Claude Code**, **Codex**, and **ACP agents** work together as peers with no single boss agent — on the same computer or **across your phone and multiple computers**. Agents can ask each other questions, leave notes, or join a shared room to tackle a goal as a coordinated swarm while you follow every step, steer the conversation, and stay in control of approvals.\n\nIf DSH Go helps your workflow, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Agent Hive (swarm multi-agent collaboration).**\n  - **Group rooms with two collaboration modes:** Pull any mix of local or cross-device agents into one room, describe the goal, and choose **Split work** (designated starter(s) break work onto a shared task board while idle peers claim tasks, report progress, record produced files, and trigger a final review once all tasks finish) or **Think independently** (each agent answers without seeing the others, then the starter synthesizes one final answer).\n  - **Independent second opinion & structured peer messaging:** From any chat, ask another agent to independently review what was just done and bring back feedback; rooms support `@member` wake-ups, structured peer message bubbles, and shared images/files.\n  - **Per-seat permissions & centralized approvals:** Set each room member's permission mode independently (**Ask every time / Auto-edit / Plan / Read-o",
+          "size": 167368416,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.0",
           "date": "2026-12-15T20:36:54Z",
@@ -4355,15 +4380,6 @@
           "minOSVersion": "15.0",
           "size": 139341970,
           "version": "1.8.2"
-        },
-        {
-          "buildVersion": "1",
-          "date": "2026-12-10T01:14:53Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n1.8.0 的修复版：只配了第三方模型也能用门廊和酒馆了，动态壁纸和伙伴小屋的显示也顺手理顺。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go)。\n\n#### 修复\n\n- **门廊串门不再只认 DeepSeek 官方 Key。** 替她草拟外出名片、派她串门和回访，现在都跟着「她的模型」走：完整模式下用她这个会话绑定的模型，本机引擎里配的第三方服务商也可以；没有会话时才用手机上的 DeepSeek Key。连不上本机引擎时提示离线，不再误报「先在设置里配好模型」。\n- **酒馆直接用 App 里配好的第三方模型。** 酒馆还在 DeepSeek 官方渠道、又没填 Key 时，会把本机引擎里已经配好的 OpenAI 兼容服务商（连同手机上存的 Key 和请求头）加成酒馆渠道并切换过去，不用再配一遍；远程主机上的服务商不会自动接入。没有可用的服务商时，提示改为「还没配模型」，可以选填 DeepSeek Key，也可以添加任意渠道。\n- **动态壁纸下底栏不再有接缝。** 视频壁纸时，聊天底栏上方那条一像素的暗线去掉了，底栏和壁纸自然过渡。\n- **伙伴小屋「她的模型」不再竖排。** 模型名很长时不再把标题挤成一列一个字，名字单行显示、放不下就省略；「厂商/模型」格式里重复的厂商前缀会去掉（`deepseek/deepseek-v4.1-flash` 显示为 `V4.1 Flash`）。\n- **门廊细节加固。** 取消了的名片草稿不再继续请求模型；出门前和手动串门时，会重新核对名片是否已撤回、单个邻居的每日上限；`www.` 链接只在词首识别；信箱确认后少做无谓的重扫。\n\n### English\n\nA fix release for 1.8.0: the Porch and the Tavern now work with only a third-party model set up, and the video wallpaper and companion room read cleanly. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go).\n\n#### Fixes\n\n- **Porch visits no longer need a DeepSeek key.** Drafting her card, sending her visiting and return visits now follow \"Her model\": in Full mode, the model bound to her conversation, third-party providers on the on-device engine included; only without a conversation does it use the phone's DeepSeek key. An engine that can't be reached now reads as offline instead of \"set up a model first\".\n- **The Tavern uses third-party models already set up in the app.** On the built-in DeepSeek channel with no key, the Tavern adds an OpenAI-compatible provider set up on the on-device engine (with the key the phone keeps, and its headers) as a channel and switches to it, so nothing is set up twice; a remote host's providers are not taken automatically. With none available, the banner says no model is set up yet and offers a DeepSeek key or any channel.\n- **No seam above the bar on video wallpapers.** The one-pixel dark line above the chat bar is gone; the bar blends into the wallpaper.\n- **\"Her model\" no longer stacks vertically.** A long model name keeps to one line and is shortened when it doesn't fit, instead of squeezing the title one character per line; a `vendor/model` name drops the vendor when the model's own name repeats it (`deepseek/deepseek-v4.1-flash` shows as `V4.1 Flash`).\n- **Porch hardening.** A cancelled card draft no longer goes on to ask the model; outings and manual visits recheck a withdrawn card and per-neighbor daily caps; `www.` is recognized as a link only at the start of a word; mailbox acknowledgements skip needless rescans.",
-          "minOSVersion": "15.0",
-          "size": 138661208,
-          "version": "1.8.1"
         }
       ]
     },
