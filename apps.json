@@ -386,16 +386,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta8/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta9/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 14595338,
+      "size": 14610111,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.1-beta8",
-      "versionDate": "2026-12-16T00:01:11Z",
+      "version": "1.4.1-beta9",
+      "versionDate": "2026-12-18T21:18:19Z",
       "versions": [
+        {
+          "version": "1.4.1-beta9",
+          "date": "2026-12-18T21:18:19Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta9/Quill.ipa",
+          "localizedDescription": "## Update 1.4.1 Beta 9\n\n**Changed:**\n* Quill now notices when it's running on a different device (a new phone or a restored backup) and forgets the old device's UDID instead of trusting it, so signing warnings reflect this device\n* Apple ID signing registers this device's current UDID\n* Install errors that mention \"integrity\" now explain the likely cause and fix\n* New Certificate has an \"Import Both Files at Once\" button, so you can pick the certificate and provisioning file in one file picker\n* Signing, importing and downloading now show progress in a header at the top of the screen, like Feather's download header, instead of a bottom popup (Quill's own update keeps the popup)",
+          "size": 14610111,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.1-beta8",
           "date": "2026-12-16T00:01:11Z",
@@ -427,14 +435,6 @@
           "localizedDescription": "## Update 1.4.0 Beta 8\n\n**New:**\n* Settings is reorganized into Certificates, Signing & Installation, Data and Appearance\n* Signing keeps an app's extensions (share sheets, widgets, Safari extensions) unless you sign with a free Apple ID. Advanced > App Extensions lists them with a switch for each\n* Sources has an Edit button to select and delete several sources, and a Sort By menu (Name, Newest First, Oldest First)\n* Signing, download and update progress now show in a rounded capsule with no timer or percent\n\n**Fixes:**\n* Library Edit no longer leaves an empty space to the left of the trash button",
           "size": 14616382,
           "buildVersion": "201"
-        },
-        {
-          "buildVersion": "201",
-          "date": "2026-12-13T02:33:18Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta7/Quill.ipa",
-          "localizedDescription": "## Update 1.4.0 Beta 7\n\n**New:**\n* The Modify arrow in Signing is grey, and the wrench in Sources opens Make a Source\n* Sources and Library lists show a line only between rows, not above the first or below the last\n* Settings is tidier: one Open Files menu, Developer Logs next to Report an Issue, and Backup & Transfer and Reset together under Advanced\n\n**Fixes:**\n* Copied IPA links are always offered with the Paste button. The Offer Copied IPA Links setting is gone\n* Check Sources is removed from the Sources tools menu\n* Cancelling a signing now stops before the slow signing step instead of finishing anyway",
-          "size": 15517008,
-          "version": "1.4.0-beta7"
         }
       ]
     },
@@ -1639,17 +1639,25 @@
       "bundleIdentifier": "com.zarz.mornye",
       "category": "entertainment",
       "developerName": "zarzet",
-      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "localizedDescription": "Mornye is a Flutter and Rust music app with a full-screen player, hi-res and bit-perfect output, synced word-by-word lyrics, and installable extensions for metadata and audio downloads. Downloads and your own music folders share one local library, and SMB, WebDAV, HTTP or Subsonic servers can stream straight to the phone.",
       "minOSVersion": "16.0",
       "name": "Mornye",
-      "size": 36222344,
+      "size": 39977719,
       "subtitle": "Hi-res music player with downloads",
       "tintColor": "#1E4E4F",
-      "version": "5.5.1",
-      "versionDate": "2026-12-05T19:55:03Z",
+      "version": "5.5.5",
+      "versionDate": "2026-12-18T19:04:29Z",
       "versions": [
+        {
+          "version": "5.5.5",
+          "date": "2026-12-18T19:04:29Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Automatic backups to a folder you choose**: Turn on *Back up automatically* on the Backup page and pick a folder. Mornye saves a backup there daily or weekly when you open the app, keeps the newest 3 and leaves every other file in the folder alone. A folder outside the app keeps your backups when the app is removed or reinstalled. The page shows when the last backup was saved, or why it failed.\n- **Transcripts for podcasts and audiobooks**: Episodes and books now have a *Transcript* in the player, where songs have lyrics. Mornye uses the subtitles a show publishes in its feed or an SRT, VTT or LRC file beside the audio, and *Import Subtitles* opens one of your own. When there are none, *Transcribe on Device* writes them with the Whisper speech model, an optional 60 MB download, and the audio stays on your device. Timed lines light up as they are spoken, and your AI translation service can translate a transcript and show it beside the original. The round button over the text, where the lyrics options sit for songs, holds translation, chapters, text size and timing.\n- **Speed and pitch for each song**: Turn on *Remember for this song* in Speed and pitch and that song plays at its own speed and pitch every time it starts, while other songs keep the usual ones. A pin beside the speed in the player shows a song that has its own. Podcasts and audiobooks get the same switch for a whole show or book.\n- **Albums play straight through with AutoMix**: When the next song is the next track of the same album, AutoMix leaves it unmixed and it follows the way the album was made, without a gap when *Gapless playback* is on. Other songs still mix. Turn off *Play albums straight through* in the AutoMix settings to mix albums too.\n- **See a cover up close**: Tap the cover on an album, playlist or song page, or choose *View Cover* in the playing song's menu, to see the artwork full screen at the largest size Mornye can get. Pinch, double-tap or use the mouse wheel to zoom in, drag to look around, and save or share the picture. Swipe down on a phone, or press Esc or click beside the picture on a computer, to close it.\n- **Search your Library by lyrics**: Type a line you remember in the Library's search and the songs whose saved lyrics contain it show up with the other results. The first search reads every song's lyrics once, which can take a while.\n- **Playlist files from your Library folders**: M3U and M3U8 playlists kept in a Library folder now show under Playlists and play like any other playlist. The playlist page counts the songs it names that the Library does not have.\n- **Folder playlists stay in sync**: A playlist made from a Library folder now adds and removes songs to match the folder each time your Library is scanned.\n- **A see-through player widget on Android**: The home screen widget's settings have a *Transparency* slider. The wallpaper shows through the widget's background while the cover, the text and the buttons stay solid, and a fine edge line keeps its shape. Hold the widget and choose its settings or edit button to set it; *Light* suits a bright wallpaper, *Dark* and *Artwork colors* a dark one. A small widget that its cover fills shows the wallpaper only while a song has no cover.\n- **Player widget in more sizes on Android**: The home screen widget now goes down to one cell and one row, and up to 4 by 4. One cell is the cover with a play button, and one row is a strip with the title. Most sizes show how far the song has played, and at 4 by 4 the widget adds shuffle, repeat, the Loved star, the file's quality and the next song. A widget one column wide and several rows tall shows a square cover instead of a stretched layout. Thanks @Ironmasko.\n- **Lyrics timing for each audio output**: On a phone, the lyrics timing for all songs is now kept for each output, so a car or Bluetooth speaker whose sound arrives late keeps its own delay while the phone's speaker stays in sync. Mornye switches when the out",
+          "size": 39977719,
+          "minOSVersion": "16.0"
+        },
         {
           "date": "2026-12-05T19:55:03Z",
           "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
