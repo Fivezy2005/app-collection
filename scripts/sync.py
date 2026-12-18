@@ -134,6 +134,14 @@ TRACKED = [
         "version_from": "tag",
     },
     {
+        "bundleIdentifier": "nz.zheha.poki",
+        "repo": "JosssphZhou/poki",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Poki-external",
+        "version_from": "tag",
+        "version_pattern": r"Poki-external-([0-9.]+)-",
+    },
+    {
         "bundleIdentifier": "com.github.lingyan000.fluxdo",
         "repo": "Lingyan000/fluxdo",
         "asset_contains": ".ipa",

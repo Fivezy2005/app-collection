@@ -4814,6 +4814,31 @@
           "version": "1.8.31"
         }
       ]
+    },
+    {
+      "bundleIdentifier": "nz.zheha.poki",
+      "category": "utilities",
+      "developerName": "JosssphZhou",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+      "iconURL": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-icon.png",
+      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "minOSVersion": "18.0",
+      "name": "Poki",
+      "size": 155268802,
+      "subtitle": "Open-source iPhone AI agent that uses your phone like you do",
+      "tintColor": "#2B7FFF",
+      "version": "0.5.4",
+      "versionDate": "2026-12-09T14:52:07Z",
+      "versions": [
+        {
+          "date": "2026-12-09T14:52:07Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+          "localizedDescription": "**Poki 0.5.4 Beta 1 Release Notes**\n\n**Gemini Live Voice & Models**\n- Added Gemini Live real-time voice with 8 official voices and independent preferences alongside ChatGPT voice.\n- Added continuous session support past 15 minutes and instant opening capture so your first words are never missed.\n- Added Gemini 4 Hydrogen (default for Gemini voice), Gemini 4 Carbon, and GPT-6.2 Astra.\n- Single-step actions (open app, back, home, single swipe) now complete immediately, saving 3–5 seconds per step, with 96% less image transfer during voice tasks.\n- Tasks over 3 seconds sync live progress for accurate status replies; mid-task interruptions preserve context and allow smooth barge-in.\n\n**Faster Phone Control**\n- Significantly reduced wait overhead across taps, swipes, and app switching for snappier multi-step execution.\n- Accelerated page reading across 10 complex apps including WeChat from 7+ seconds (up to 81 seconds) to ~0.4 seconds.\n\n**UI Responsiveness**\n- Resolved 8 smoothness bottlenecks so typing, scrolling, tab switching, and voice interactions stay fluid in long conversations.\n\n**Auto-Unlock & Streamlining**\n- Enabled Auto-Unlock in **Settings › Auto-Unlock** for hands-free task execution.\n- Fixed an issue where new instructions starting with \"continue\" were mistaken for resuming previous tasks.\n- Removed unused screens for a lighter, more reliable experience.\n\n**Additional Improvements**\n- Added a Clash for iOS setup guide and custom Tailscale endpoint support.\n- Added automatic retry on brief network drops before a reply begins.\n- Improved Screen History reliability with full-clear support, plus smoother search, drafts, and archived chat continuation.\n- Refined customization switching and added Dynamic Type and Reduce Motion support.\n\n**Contributors**\nThanks to everyone who contributed to this release: `@ScottH1122`, `@JosssphZhou`, `@Dreaminmaster`, `@ZhehanZhang`, `@ImSingee`.\n\n**Download**\nhttps://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1 *(iOS build 3043; desktop PokiSetup remains on v0.2.11.)*",
+          "minOSVersion": "18.0",
+          "size": 155268802,
+          "version": "0.5.4"
+        }
+      ]
     }
   ],
   "description": "My personal AltStore / SideStore / Feather source. Auto-synced twice a day from upstream GitHub Releases.",
