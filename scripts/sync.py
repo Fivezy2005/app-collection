@@ -876,6 +876,74 @@ TRACKED = [
         "asset_contains": "-ios-unsigned.ipa",
         "version_from": "tag",
     },
+    {
+        "bundleIdentifier": "com.huami.facet",
+        "repo": "huami1314/Facet",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Facet_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.sngx.getipa",
+        "repo": "sngxpro3/Getipa",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Getipa-unsigned.ipa",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.weiranzhang.Hackers",
+        "repo": "weiran/Hackers",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Hackers.ipa",
+        "version_from": "tag",  # tag v5.6.4+175 -> version 5.6.4+175 (same as PureLive 5.8.0+5152)
+    },
+    {
+        "bundleIdentifier": "com.ireloc.ios",
+        "repo": "copymuse/iReloc",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "iReloc-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "app.altriayu.jellume",
+        "repo": "eater-altria/Jellume",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "-ios-unsigned.ipa",
+        "version_from": "tag",
+        "version_pattern": r"Jellume-([0-9.]+)-ios-unsigned",  # tag is direct-vX.Y.Z+...; version is in the asset name
+    },
+    {
+        "bundleIdentifier": "MikeMichael225.qBitControl",
+        "repo": "Michael-128/qBitControl",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "qBitControl.ipa",
+        "version_from": "tag",
+        "version_pattern": r"release-([0-9.]+)",
+        "version_pattern_on_tag": True,  # version is in the tag (release-1.4.1), not in the asset name
+    },
+    {
+        "bundleIdentifier": "com.dtl21.Recon-Bolt",
+        "repo": "TMaume/Recon-Bolt-Revived",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "-Widgets.ipa",  # release has NoWidgets and Widgets IPAs; AG tracks the Widgets one
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.lollipopkit.toolbox",
+        "repo": "lollipopkit/ServerBox",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "NoSign.ipa",
+        "version_from": "tag",
+        "build_version_pattern": r"ServerBox_v\d+\.\d+\.(\d+)_NoSign",
+    },
+    {
+        "bundleIdentifier": "com.epiboly.legado",
+        "repo": "Aminark/legado-ios",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "legado-ios-",
+        "version_from": "tag",
+        "build_version_pattern": r"-build(\d+)-unsigned",
+    },
 ]
 
 
@@ -979,6 +1047,10 @@ def main():
         # app version (BiliSponsorBlock host version, YouProEXTRA YouTube version).
         if rule.get("version_pattern"):
             m = re.search(rule["version_pattern"], asset["name"])
+            if not m and rule.get("version_pattern_on_tag"):
+                # e.g. qBitControl: the version is in the tag (release-1.4.1),
+                # not in the asset name (qBitControl.ipa).
+                m = re.search(rule["version_pattern"], tag)
             if m:
                 version = m.group(1)
         if rule.get("build_version_pattern"):

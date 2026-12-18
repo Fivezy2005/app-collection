@@ -4887,6 +4887,276 @@
           "version": "0.5.4"
         }
       ]
+    },
+    {
+      "bundleIdentifier": "com.huami.facet",
+      "category": "utilities",
+      "developerName": "huamidev",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+      "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
+      "minOSVersion": "16.0",
+      "name": "Facet",
+      "size": 1621341,
+      "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
+      "tintColor": "#1C1C1E",
+      "version": "0.2.5",
+      "versionDate": "2026-12-16T08:44:08Z",
+      "versions": [
+        {
+          "date": "2026-12-16T08:44:08Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "minOSVersion": "16.0",
+          "size": 1621341,
+          "version": "0.2.5"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.sngx.getipa",
+      "category": "utilities",
+      "developerName": "公众号少年歌行pro",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.5/Getipa-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
+      "minOSVersion": "16.0",
+      "name": "Getipa",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
+      ],
+      "size": 2216940,
+      "subtitle": "轻量版 iOS IPA 商店客户端",
+      "tintColor": "#7030E0",
+      "version": "1.3.5",
+      "versionDate": "2026-12-18T05:42:07Z",
+      "versions": [
+        {
+          "date": "2026-12-18T05:42:07Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.5/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.3.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0",
+          "size": 2216940,
+          "version": "1.3.5"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.weiranzhang.Hackers",
+      "category": "entertainment",
+      "developerName": "Weiran Zhang",
+      "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
+      "minOSVersion": "26.0",
+      "name": "Hackers",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
+      ],
+      "size": 11420255,
+      "subtitle": "A native Hacker News reader for iPhone and iPad",
+      "tintColor": "#1C1C1E",
+      "version": "5.6.4+175",
+      "versionDate": "2026-12-02T12:19:12Z",
+      "versions": [
+        {
+          "date": "2026-12-02T12:19:12Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
+          "localizedDescription": "From Top, open one story’s comments and go back. Open a different story’s article and check that one Back tap returns to Top.",
+          "minOSVersion": "26.0",
+          "size": 11420255,
+          "version": "5.6.4+175"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.ireloc.ios",
+      "category": "utilities",
+      "developerName": "copymuse",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+      "localizedDescription": "iReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用，通过系统 CoreAccessories 创建虚拟外设并以标准 GPS 配件身份注入实时坐标。无需实体外设、电脑、VPN 或 Wi-Fi，可在蜂窝网络下独立运行。",
+      "minOSVersion": "16.0",
+      "name": "iReloc",
+      "size": 6845016,
+      "subtitle": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具",
+      "tintColor": "#007AFF",
+      "version": "1.1.0",
+      "versionDate": "2026-12-10T12:20:10Z",
+      "versions": [
+        {
+          "date": "2026-12-10T12:20:10Z",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+          "minOSVersion": "16.0",
+          "size": 6845016,
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.altriayu.jellume",
+      "category": "entertainment",
+      "developerName": "Altria",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.27.2%2B149-g438b45ba95e6/Jellume-1.27.2-ios-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "minOSVersion": "15.0",
+      "name": "Jellume",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+      ],
+      "size": 22938118,
+      "subtitle": "Jellyfin 和 Emby 媒体库客户端",
+      "tintColor": "#D0E0F0",
+      "version": "1.27.2",
+      "versionDate": "2026-12-18T12:48:55Z",
+      "versions": [
+        {
+          "date": "2026-12-18T12:48:55Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.27.2%2B149-g438b45ba95e6/Jellume-1.27.2-ios-unsigned.ipa",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.27.2+149-g438b45ba95e6",
+          "minOSVersion": "15.0",
+          "size": 22938118,
+          "version": "1.27.2"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "MikeMichael225.qBitControl",
+      "category": "utilities",
+      "developerName": "Michael-128",
+      "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
+      "localizedDescription": "qBitControl is the definitive remote client for managing your qBittorrent downloads on iOS devices. With qBitControl, you can effortlessly add torrents, browse files, monitor your download progress, and manage your torrents, all while enjoying real-time statistics and a native iOS user interface.",
+      "minOSVersion": "16.0",
+      "name": "qBitControl",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc5.webp"
+      ],
+      "size": 4777720,
+      "subtitle": "Remote client for qBittorrent",
+      "tintColor": "#449FFF",
+      "version": "1.4.1",
+      "versionDate": "2026-07-23T18:28:15Z",
+      "versions": [
+        {
+          "date": "2026-07-23T18:28:15Z",
+          "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa",
+          "localizedDescription": "## 📊 Performance & Efficiency\r\n\r\n- **Reduced Data Usage:** Network traffic reduced by **93%** thanks to optimized data syncing.\r\n- **Smooth Charts:** Statistics charts now scroll continuously and smoothly instead of updating every two seconds.\r\n- **Responsive Progress Bars:** Progress indicators now feature fluid animations for a more natural feel.\r\n\r\n## 🛠️ Interface & Usability\r\n\r\n- **Custom Headers:** Specify custom HTTP headers for server connections—offering seamless support for reverse proxies and zero-trust networks (e.g., Cloudflare Access, Authelia).\r\n- **Reworked Server Addition:** Redesigned server setup and edit screens with an updated *Advanced* settings page and deferred saving.\r\n- **Limit Configuration:** Configure precise speed limits, seeding time limits, and share ratios for individual torrents directly in-app.\r\n- **Cleaner Torrent List:** Torrent rows now adapt dynamically to show the most relevant details depending on whether a transfer is downloading, seeding, or paused.\r\n- **Repositioned Add Button:** Moved the \"Add Torrent\" button to the toolbar for cleaner, more intuitive access.\r\n- **Offline Banner:** A clear overlay banner now appears whenever your connection drops.\r\n- **In-App Logs:** Added a built-in log viewer to review and easily share system events directly inside the app.\r\n\r\n## 🐛 Fixes & Refinements\r\n\r\n- **Self-Signed Certificate Support:** Full support for untrusted and self-signed SSL certificates, making it easier to connect to home-hosted servers.\r\n- **Stable RSS Downloads:** Fixed an issue in the RSS view where tapping a row to download a torrent caused the confirmation sheet to glitch and reopen unexpectedly.\r\n- **Connection Timeouts:** Implemented strict network timeouts to prevent the app from hanging indefinitely on the launch screen if a server is unresponsive.\r\n- **Clearer Error Alerts:** If adding a `.torrent` file or magnet link fails, a clear error message now pops up explaining what went wrong.",
+          "minOSVersion": "16.0",
+          "size": 4777720,
+          "version": "1.4.1"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "category": "utilities",
+      "developerName": "TMaume",
+      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "minOSVersion": "16.0",
+      "name": "Recon Bolt Revived",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+      ],
+      "size": 242034478,
+      "subtitle": "Open-source Valorant companion for iOS",
+      "tintColor": "#1D8BFF",
+      "version": "2.6",
+      "versionDate": "2026-12-15T00:56:58Z",
+      "versions": [
+        {
+          "date": "2026-12-15T00:56:58Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor feature, UI, and performance update introducing the **9-chapter Act Wrapped**, per-map **Heat Maps**, **Interactive Line-Ups Map**, **Landscape Desk Companion**, preloaded **Stats**, and the **Tactical** app icon suite.\n\n### Highlights\n\n* **Act Wrapped Overhaul (9 Chapters):**\n  * Rebuilt **Act Wrapped** into 9 interactive chapters covering Chronotype & stamina curves, gunplay mechanics & Body Map, spatial kill/cemetery heatmaps, economy & clutches, annotated RR timeline, squad & nemesis social stats, Store & Recon Bolt Archive, and interactive quizzes.\n  * Added **Hype / Roast** editorial tone switching, **Multi-Account Merge**, and customizable **9:16 Share Cards** (4 card types, 4 visual themes, and optional username hiding).\n* **Per-Map Heat Maps & Preloaded Stats:**\n  * Added a dedicated **Heat Maps** subview in Stats showing kill hotspots and death cemetery callout zones for every played map (excluding Skirmish).\n  * Added background preloading (`StatisticsPreloadCache`) for instant Stats tab rendering without UI pop-in.\n* **Interactive Line-Ups Map:**\n  * Added zoomable tactical minimaps with dynamic screen-space spot clustering and direct video previews.\n* **Landscape Desk Companion:**\n  * Added 2nd-screen landscape Desk Mode for live matches and Agent Select with team Scout switcher, quick agent lock, and Awake screen lock.\n* **App Icons & Release Cards:**\n  * Added the **Tactical** app icon suite (**Tactical Heatmap** as the new default, **Wrapped Gold**, and **Radar Emerald**), moved **Blueprint Blue** into the Blueprint category, and added the `v2.6` Release Share Card.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <file>.ipa`",
+          "minOSVersion": "16.0",
+          "size": 242034478,
+          "version": "2.6"
+        }
+      ]
+    },
+    {
+      "buildVersion": "2129",
+      "bundleIdentifier": "com.lollipopkit.toolbox",
+      "category": "utilities",
+      "developerName": "lollipopkit",
+      "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
+      "minOSVersion": "15.0",
+      "name": "ServerBox",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ],
+      "size": 63395874,
+      "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
+      "tintColor": "#E06060",
+      "version": "1.0.2129",
+      "versionDate": "2026-12-16T15:39:08Z",
+      "versions": [
+        {
+          "buildVersion": "2129",
+          "date": "2026-12-16T15:39:08Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+          "localizedDescription": "### Added\n\n- **Unified connection routing and visual topology canvas:** manage reusable route nodes and credentials across servers, edit multi-hop and failover paths on a visual canvas in Advanced mode, and receive inline host route hints with opt-in Cloudflare Access probing in Simple mode.\n- **Native Cloudflare Access SSH node:** connect directly to SSH hosts behind Cloudflare Access using browser sign-in or Service Tokens without requiring an external `cloudflared` binary.\n- **Cross-platform userspace Tailscale and Tailcat transport:** built-in userspace Tailscale networking with per-server account selection across mobile and desktop, plus native Tailcat SSH transport.\n- **Native macOS widgets:** added macOS desktop widgets for server status readings and charts.\n- **Monitor tmux control mode, half-close streams and trusted proxies:** added tmux control mode window and pane switching on Monitor terminals, half-close support on Monitor stream relays, and `trusted_proxies` configuration for reverse-proxied Monitor instances.\n- **Unified terminal AppBar, OSC 7501 status and custom local shell:** unified the terminal AppBar with customizable title formats and OSC 7501 status indicators, and added custom local terminal shell selection on desktop.\n- **Unified in-app Linux permission setup:** replaced silent `sudo -n` calls with a unified in-app Linux permission setup flow.\n\n### Changed\n\n- **Encrypted-only backup exports:** backup exports are now always encrypted.\n- **Performance, UI and cryptography updates:** start the Agent runtime lazily on first use; optimized startup, status polling, high-core CPU bars, terminal, remote desktop and file transfers; unified UI controls onto shared `fl_lib` components; updated IronRDP and migrated Rust TLS cryptography from `ring` to `aws-lc-rs`.\n\n### Fixed\n\n- **macOS tray behavior and quit handling:** closing the main window now keeps ServerBox running in the menu bar tray, and tray Quit exits cleanly when started minimized or while the About window is open.\n- **Sudo passwords, OpenSSH `%n` host aliases and NVIDIA 575+ telemetry:** honored saved `sudo` passwords across power, disk health and privileged actions (including key remapping during backup restore), preserved OpenSSH `Host` aliases for `%n` expansion, and added support for NVIDIA 575+ power telemetry XML fields.\n- **Sync, backup restore and route data integrity:** resolved two-device sync ping-pong on disjoint tombstones and tied timestamps, preserved local shared node and credential names during LWW merges, atomically cascaded host key and Monitor device cleanup on deletion, and deferred store invalidation until transaction commit.\n- **Terminal dock, Monitor/Mosh gaps and tmux failover:** anchored the narrow-screen session switcher above virtual keys with inline close, fixed Monitor and Mosh terminal gaps along with tmux reconnect failover, and reported mid-stream tunnel truncation as errors.\n- **Stale status banners and local PTY leaks:** prevented false stale-data banners and \"Just now\" stale labels, and fixed PTY startup and Windows ConPTY handle leaks.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**Full Changelog**: https://github.com/lollipopkit/ServerBox/compare/v1.0.2072...v1.0.2129",
+          "minOSVersion": "15.0",
+          "size": 63395874,
+          "version": "1.0.2129"
+        }
+      ]
+    },
+    {
+      "buildVersion": "41",
+      "bundleIdentifier": "com.epiboly.legado",
+      "category": "utilities",
+      "developerName": "Aminark",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
+      "minOSVersion": "15.0",
+      "name": "小浣熊阅读",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
+      ],
+      "size": 32155485,
+      "subtitle": "搜书快一点，读书舒服一点",
+      "tintColor": "#315C50",
+      "version": "0.1.26",
+      "versionDate": "2026-12-18T03:51:55Z",
+      "versions": [
+        {
+          "buildVersion": "41",
+          "date": "2026-12-18T03:51:55Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "minOSVersion": "15.0",
+          "size": 32155485,
+          "version": "0.1.26"
+        }
+      ]
     }
   ],
   "description": "My personal AltStore / SideStore / Feather source. Auto-synced twice a day from upstream GitHub Releases.",
