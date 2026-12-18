@@ -721,17 +721,25 @@
       "bundleIdentifier": "me.rrmm.douduo",
       "category": "social",
       "developerName": "81199000",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "localizedDescription": "DouDuo: open-source third-party Douyin client (unofficial), native SwiftUI.",
       "minOSVersion": "26.0",
       "name": "DouDuo",
-      "size": 22993980,
+      "size": 22991448,
       "subtitle": "Third-party Douyin client",
       "tintColor": "#FE2C55",
-      "version": "3.0.4",
-      "versionDate": "2026-12-16T05:03:28Z",
+      "version": "3.0.5",
+      "versionDate": "2026-12-18T07:54:37Z",
       "versions": [
+        {
+          "version": "3.0.5",
+          "date": "2026-12-18T07:54:37Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
+          "localizedDescription": "# DouDuo 3.0.5\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 优化\n- 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n- 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n## 修复\n- 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n- 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "size": 22991448,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.0.4",
           "date": "2026-12-16T05:03:28Z",
@@ -763,14 +771,6 @@
           "minOSVersion": "26.0",
           "size": 22719774,
           "version": "2.3.0"
-        },
-        {
-          "date": "2026-12-08T08:26:06Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
-          "localizedDescription": "# 抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n## 私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n## 刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n## 手势\n- **双指滑动**：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n## 播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n## 互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n- 直播间进房后，顶部按钮避开灵动岛。\n- 离线推荐页的「重试」不再没反应。\n\n## 关于\n- 新增「关注我们」：点「去关注」在抖多里打开無為的抖音主页。\n- 新增「我们的其他 App」：音多、果多、果多 TV。\n- 关于页图标换成抖多自己的图标。\n\n## 感谢贡献者\n- 直播横屏、纯文字弹幕、自动续火花、视频预加载与弱网优化、续火花「对方可见才算成功」和私信卡顿优化，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#102](https://github.com/81199000/DouDuo/pull/102)、[#103](https://github.com/81199000/DouDuo/pull/103)），谢谢！\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "minOSVersion": "26.0",
-          "size": 22620807,
-          "version": "2.2.0"
         }
       ]
     },
@@ -778,17 +778,25 @@
       "bundleIdentifier": "me.rrmm.hongguo",
       "category": "social",
       "developerName": "81199000",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "localizedDescription": "GuoDuo: open-source Hongguo short drama client (unofficial), native SwiftUI.",
       "minOSVersion": "18.4",
       "name": "GuoDuo",
-      "size": 11224717,
+      "size": 11228658,
       "subtitle": "Third-party Hongguo short drama client",
       "tintColor": "#EE3B45",
-      "version": "1.3.1",
-      "versionDate": "2026-12-17T12:13:42Z",
+      "version": "1.3.2",
+      "versionDate": "2026-12-18T06:19:07Z",
       "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-18T06:19:07Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
+          "localizedDescription": "# 果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n## 发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n## 播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "size": 11228658,
+          "minOSVersion": "18.4"
+        },
         {
           "version": "1.3.1",
           "date": "2026-12-17T12:13:42Z",
@@ -820,14 +828,6 @@
           "minOSVersion": "18.4",
           "size": 10461903,
           "version": "1.1.8"
-        },
-        {
-          "date": "2026-12-05T16:42:50Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
-          "localizedDescription": "# GuoDuo 1.1.7 · 播放更稳 + 设置焕新\n\n## 播放\n- **播放时屏幕不再自动熄灭**，重新开始播放后也会保持常亮。\n- **本季播完自动接下一季**；如果下一季还没上线，会给出提示。\n\n## 详情\n- 还没有分集的季显示「待上线」，不能再点进去。\n\n## 设置\n- **设置页换成苹果设置的风格**：分组底色、灰色图标，开关用绿色。\n- 菜单里当前选中的值改为中性灰，只有开关保留强调色，界面更清爽。\n\n## 修复\n- 切到微信等其他 App 再切回来，看剧不会再黑屏。",
-          "minOSVersion": "18.4",
-          "size": 8258168,
-          "version": "1.1.7"
         }
       ]
     },
@@ -1156,17 +1156,25 @@
       "bundleIdentifier": "dev.huichen.atlas",
       "category": "utilities",
       "developerName": "Ckxkx",
-      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
       "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
       "minOSVersion": "17.0",
       "name": "Account Atlas",
-      "size": 4960117,
+      "size": 8885860,
       "subtitle": "记录邮箱和手机号绑定的各类账号",
       "tintColor": "#0A84FF",
-      "version": "2.9",
-      "versionDate": "2026-12-07T08:20:35Z",
+      "version": "3.0.1",
+      "versionDate": "2026-12-18T08:16:07Z",
       "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-18T08:16:07Z",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+          "localizedDescription": "## 更新内容\n\n- 3.0.1：iOS 切换深色/浅色不再黑屏（窗口底色只设在 App 自己的窗口，不再涂到系统的文字特效/键盘窗口；年报不再用 preferredColorScheme；截图失败时不再闪黑）；分享图与年报可直接保存到相册，iOS 分享的是图片本身（可存储图像），安卓年报分享图不再只有一个小点、分享带 ClipData；同步页可验证面容/指纹后查看并拷贝同步密码（iOS / 安卓）；安卓「我的」里外观、App 图标、重新锁定的菜单改在行右侧弹出。网页不变\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v3.0...v3.0.1",
+          "size": 8885860,
+          "minOSVersion": "17.0"
+        },
         {
           "date": "2026-12-07T08:20:35Z",
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
@@ -1779,17 +1787,25 @@
       "bundleIdentifier": "com.rayc.cilicili",
       "category": "entertainment",
       "developerName": "Rone89",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 B 站浏览、动态、视频播放和弹幕体验。",
       "minOSVersion": "26.1",
       "name": "cilicili",
-      "size": 24729521,
+      "size": 25320689,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端",
       "tintColor": "#F06090",
-      "version": "2.2.2",
-      "versionDate": "2026-12-16T16:51:21Z",
+      "version": "2.2.3",
+      "versionDate": "2026-12-18T13:23:52Z",
       "versions": [
+        {
+          "version": "2.2.3",
+          "date": "2026-12-18T13:23:52Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+          "localizedDescription": "## v2.2.3 更新说明（Build 1040）\n\n本版本在 `v2.2.2`（Build `1023`）基础上聚焦 **点播与直播全链路加载提速**、**合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复**、**个人空间「投稿」分类查看** 以及 **每日必看性能与体验精修**，累计合入 Build `1024`–`1040` 共 17 个迭代构建。\n\n---\n\n### 一、点播与直播全链路加载提速\n\n- **直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）**：\n  - 新增 `LiveHLSLocalPrefetchProxy` 本地回环 fMP4 预取代理与多节点熔断追踪（`LiveHLSNodeHealthTracker`）。\n  - 探活（`LiveStreamCandidateFastProber`）与本地预取代理共享持久化 `URLSession` 连接池（`URLSessionLiveHLSFetcher.shared`），消除重复 DNS + TCP + TLS 冷握手。\n  - 探活胜出后**零丢弃复用 `.m3u8` 播放列表**，并在点击进入直播间的过渡动画期提前并发预取 `EXT-X-MAP`（`init.mp4`）与末尾 3 个 `.m4s` 分片；`AVPlayer` 首帧请求直接从内存 `<1ms` 秒回。\n  - 直播取流 `fetchLiveStreamInfo` 升级为 `web` -> `android` 错峰对冲策略，保留 HEVC 线路并降低弱网并发竞争。\n- **点播代理与多阶段调度升级**：\n  - 新增代理层中途假死断点续传、全周期 Deadline 对冲、三级优先级调度队列与按需多节点分块并行下载，明显改善拖动与弱网起播体验。\n\n---\n\n### 二、选集体验升级与观看记录番剧链路修复\n\n- **合集 / 分P / 番剧选集 Apple HIG 重构**：\n  - 详情页选集入口卡升级为双行卡片：首行展示真实合集名与 WCAG 达标进度徽章，次行支持「上一集 / 下一集」快捷切换。\n  - 选集弹窗新增多章节横向切换胶囊、顶部单行无标题 Liquid Glass 搜索栏（与关闭、`定位当前`、`正/倒序` 同行排布）、单色「定位当前」按钮以及封面底部 3pt 本机已看进度条。\n- **观看记录打开番剧完整修复**：\n  - 通过 `/x/web-interface/view` 返回的 `redirect_url`（`/bangumi/play/ep...`）自动还原 PGC 身份，并避免将普通合集顶层 `season_id` 误判为番剧；详情升级为 PGC 后即时取消无效推荐加载并切换为番剧分集区。\n  - 番剧进度上报升级为 `type=4` 并附带 `epid` / `sid`；同时引入老观看记录标签/官方账号预判与本机 `bvid -> PGC` 持久缓存，实现从观看记录打开已看番剧 **0ms 首帧即展示紧凑「分集」占位卡片**，消除普通投稿相关推荐闪烁与「暂无相关推荐」。\n\n---\n\n### 三、个人空间与每日必看优化\n\n- **个人空间「投稿」分类查看与底栏修复**：\n  - 支持在 UP 主空间「投稿」Tab 下按 **视频 / 充电专属 / 图文 / 合集 / 系列** 分类筛选浏览，支持充电专属角标叠加、独立分页排序与直达原生图文阅读页。\n  - 修复个人空间底部工具栏分段切换器溢出折叠为更多按钮的问题。\n- **每日必看性能根治与双页重构**：\n  - 根治「我的标签画像」与「每周观看周报」因高频同步磁盘 JSON 解码导致的卡顿（引入内存缓存 + 后台防抖落盘 + 异步快照），并完成 Apple HIG 双页布局重构。\n  - 移除每日必看定时提醒功能及历史提醒配置。\n\n---\n\n### 四、播放器交互与设置备份修复\n\n- **长按一键三连同步**：长按点赞触发一键三连后，再点击收藏按钮拉起收藏夹弹窗可正确同步最新收藏状态。\n- **横屏全屏隐藏系统音量条**：将未裁剪的 `MPVolumeView` 锚定到窗口，彻底隐藏横屏全屏上下滑调节音量时弹出的系统音量 HUD。\n- **设置备份导入导出修复**：修复导出 JSON 备份文件在 iOS 系统文件管理器中无法选中的问题，新增 UIKit `asCopy` 选择器、本地备份目录管理与剪贴板恢复支持。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`3c0907b2`（`main` 分支，标签 `v2.2.3`）\n- **应用版本**：`2.2.3`（Build `1040`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`24.15 MiB` / `25,320,689` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.3-source.zip`（`18.11 MiB` / `18,987,194` bytes；基于标签 `v2.2.3` / `3c0907b2` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86  bili-release-unsigned.ipa\nd20c619833b5bf7e1200612d7f7d4ef6a39d68167b229757936fe2ed04ea65db  cilicili-v2.2.3-source.zip\n```",
+          "size": 25320689,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-16T16:51:21Z",
@@ -1821,14 +1837,6 @@
           "minOSVersion": "26.1",
           "size": 22859361,
           "version": "2.1.1"
-        },
-        {
-          "date": "2026-12-10T10:05:42Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-          "localizedDescription": "## v2.1 更新说明（Build 797）\n\n本版本在 `v2.0.3`（Build `569`）基础上累计推进 85 个提交，带来 **全应用 17 阶段深度性能与功耗优化**、**Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）**、**竖屏视频默认 16:9 窗口与评论体验升级**，以及 **iPhone Duo 内外屏状态栏与多形态适配修复**。\n\n---\n\n### 一、全应用性能与功耗深度优化（Phase 1–17）\n\n- **图片加载与内存缓存管线升级**：\n  - 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 `mmap` 快速磁盘缓存（含 `fileKey` 有界记忆化）、单主机收敛与 `AVIF` 优先回退，实现卡片滑动出图零主线程 `Task` 延迟。\n  - 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 `URLComponents` 解析开销，`sourcePixelSizes` 去除 `NSValue` 装箱。\n- **冷启动与网络请求加速**：\n  - Keychain 凭据合并读取、零 `MainActor` 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。\n  - API 请求拼接、Cookie 提取、PlayURL 过期检测与 WBI 缓存键全面切换零 `URLComponents` 快路径，GET 请求合并键改为流式增量 `SHA-256`，全仓共享 `JSONDecoder` / `JSONEncoder`。\n- **视频起播、弹幕渲染与智能防挡降耗**：\n  - 新增热内存 Range 缓存与跨 CDN HLS 片段复用，零拷贝解析 `SIDX` / `fMP4` / `M3U8` 代理流；字幕查找切换 `O(1)` 游标，隔离播放器与直播间状态广播，显著降低持续播放时的 CPU 占用与发热。\n  - 弹幕智能防挡：SVG 路径升级为流式零分配字节扫描器；移动端位图遮罩（`.mobMaskBitmap`）升级为 8-bit A8 256 项查表解包，**遮罩内存与显存纹理占用直降 4 倍**。\n  - 弹幕 XML 解析升级为流式 UTF-8 字节扫描（异常格式自动回退 Foundation `XMLParser`），本地 SponsorBlock 重构为单遍扫描，直播 WebSocket 升级为零数组拆包与 `Substring` 命令切片。\n- **评论、动态与文本渲染加速**：\n  - 评论 gRPC 解码全面切换零拷贝指针 `BiliProtoReader.withPinnedData`，配合 UIKit 评论表预估行高缓存与预加载大幅提升热门评论区滑动流畅度。\n  - 全应用 167 处 `String.trimmedNil` 切换零 Foundation 桥接快路径；评论时间戳、链接、富文本与 `BiliContentFilter`（商品/抽奖/动态广告过滤）改为零分配 UTF-8 扫描与单遍 64 槽桶查表；`DynamicJSONValue` 改为频率优先预分配解码。\n\n---\n\n### 二、视频详情页、竖屏播放与评论区体验升级\n\n- **新增「竖屏视频默认 16:9 窗口」开关（默认开启）**：\n  - 进入竖屏视频默认停靠顶部 16:9 播放窗口，下拉可平滑放大至完整竖屏画面，上拉最小收缩回顶部 16:9 区域（可在「我的 → 详情与评论」按需关闭）。\n- **评论弹窗与树状回复体验优化**：\n  - 评论弹窗默认启用限高（转为内置默认能力并清理旧配置项）；修复竖屏视频缩至最小画面时评论、分P、播放设置弹窗顶部与视频下缘存在缝隙的问题，并在紧凑 iPhone 上统一单档贴合视频下缘。\n  - 收敛评论回复弹窗头栏控件，支持树状视图点击回复直跳定位；评论总数并入顶部输入胶囊，移除二级评论弹窗冗余底部回复栏。\n  - 修复评论区在激活、回复补拉与快速滚动时偶发的行高裁切与内容错位问题。\n- **视频简介与操作栏精修**：\n  - 移除展开简介区中的 BV 号胶囊、UP 主粉丝数胶囊与底部圆角卡片容器，让简介正文直接自然呈现（「更多 `...`」菜单仍保留「复制 BV 号」功能）。\n  - 液态玻璃操作按钮数量角标置顶显示且未选中图标还原中性配色；默认开启竖屏弹幕显示（`hidesInPortrait` 默认关闭）。\n\n---\n\n### 三、Apple HIG 全页面精修与稳定性修复\n\n- **导航栏、首页与标题排版**：\n  - 首页右上角升级为同心液态玻璃头像与原生 `UIBarButtonItem.badge` 未读红点（点击直达消息中心），统一 44pt 左上标题滚动切换器与 `.automatic` 原生顶部边缘。\n  - 修复首页连续多次下拉刷新时无法拉取新内容的问题。\n  - 将 `StableVideoTitleText` 迁移至 TextKit 1 并结合字节级 CJK 检测，彻底修复中文视频标题提前换行与整词挤出问题；开启视频封面时长显示时隐藏动态视频封面重叠播放图标。\n- **视觉主题与全模块 HIG 一致性**：\n  - 浅色主题采用 WCAG AA 达标的强调色（`#E54B78`），统一明暗模式对比度、浅色弹窗外观同步与全屏看图器安全区避让；系统性打磨搜索、动态、直播、UP 主空间、私信消息、个人片库与设置子页的排版层次、触控热区、无障碍播报与破坏性操作二次确认。\n- **播放器崩溃修复（#76 / #77）**：\n  - 确保全屏舞台挂载始终在同一 `UIWindow` 内完成，避免跨窗口容器迁移触发 `UIViewControllerHierarchyInconsistency` 闪退。\n\n---\n\n### 四、iPhone Duo 内外屏与 iPad 适配完善\n\n- **Duo 外屏默认隐藏状态栏**：修复 iPhone Duo 外屏未默认隐藏顶部时间与信号信息的问题，内屏与外屏浏览页、视频详情页及动态详情页均统一默认隐藏状态栏（普通非 Duo 机型保持显示）。\n- **外屏与横屏分栏细节优化**：统一 Duo 导航栏方向设置并支持隐藏右侧竖栏发弹幕按钮；优化外屏评论区右侧 78pt 避让与仅点赞按钮偏移、外屏设置页居中边距与宽屏评论多图宽度上限；修复退出全屏后外屏播放设置弹窗遮挡视频或控制器异常游离的问题。\n\n---\n\n### 五、产物校验信息\n\n- 对应提交：`110e687c`（`main` 分支）\n- 应用版本：`2.1`（Build `797`）\n- 最低系统要求：`iOS 26.1+`\n- 未签名 IPA：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- SHA-256 校验值：\n  ```\n  0975e70e5a57a6d30d0a5896ec4cf99cb02346b0575eebd7fa119dc351f20e18  bili-release-unsigned.ipa\n  ```",
-          "minOSVersion": "26.1",
-          "size": 29586153,
-          "version": "2.1"
         }
       ]
     },
@@ -4851,17 +4859,25 @@
       "bundleIdentifier": "nz.zheha.poki",
       "category": "utilities",
       "developerName": "JosssphZhou",
-      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+      "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
       "iconURL": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-icon.png",
       "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
       "minOSVersion": "18.0",
       "name": "Poki",
-      "size": 155268802,
+      "size": 156220183,
       "subtitle": "Open-source iPhone AI agent that uses your phone like you do",
       "tintColor": "#2B7FFF",
-      "version": "0.5.4",
-      "versionDate": "2026-12-09T14:52:07Z",
+      "version": "0.5.5",
+      "versionDate": "2026-12-18T09:58:52Z",
       "versions": [
+        {
+          "version": "0.5.5",
+          "date": "2026-12-18T09:58:52Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
+          "localizedDescription": "# Poki 0.5.5\n\nBuild 3047. Poki Setup 0.2.11.\n\n### Added\n- Added Fast Voice mode in **Settings > Voice Interaction**. You can switch between real-time transcribe-and-act execution and Standard Voice back-and-forth conversation, with grouped mode, transcription, and model settings.\n- Added three streaming transcription providers for Fast Voice: Soniox (with installed app name hotwords), Alibaba Cloud Bailian, and On-Device Dictation with no API key required.\n- Added live captions while Poki is open in Fast Voice, continuous multi-command listening in one session, and mid-task voice barge-in that cancels queued actions not yet sent to your iPhone without ending the voice session.\n- Added local instant handling for exact app opens and iOS version questions without a model round-trip.\n- Added an AltStore Classic source preview workflow for published Beta releases.\n\n### Changed\n- Fast Voice pre-warms automation on microphone start, streams same-screen actions concurrently, recognizes native keyboard layout and Send keys directly, and dispatches model actions without extra Poki risk blocks or redundant post-action rechecks. System and third-party app authorization prompts remain unchanged.\n- Fast Voice no longer stops at a 15-turn limit while a continuous task makes progress. Counted and finite scroll requests stop on target or when the feed stops moving.\n- Deferred Keychain vault sync, system app icon lookups, 3D bear preload, and foreground maintenance until after the first frame so Poki launches faster and keeps Home smooth at 120Hz.\n- Attached a run-loop source to off-main-thread XCTest waits so requests wake as soon as answers arrive instead of sleeping for 100 ms per call.\n- Reduced model and screenshot latency for GPT-6.1 Terra and fast non-reasoning OpenAI models by disabling unnecessary reasoning, reusing session prompt cache keys, using `auto` image detail with 1:1 coordinate fidelity, passing upright full-viewport JPEGs through without re-encoding, and sorting OpenRouter Fast Voice routes by latency.\n- Reduced idle battery use by releasing local background services and deferring socket checks in local-only standby, sleeping Screen History until an event arrives while held, and supporting mounted-only in-process startup.\n- Unified the Poki Voice entry across Control Center, the Action Button, and Siri greetings, and updated computer install verification so Poki Setup no longer waits for phone automation before confirming an install.\n- Pinned stable Xcode and official iOS SDK verification for external release builds.\n\n### Fixed\n- Aligned screenshots, viewport crops, and touch coordinates with the foreground app's actual portrait or landscape orientation, and rejected stale captures from a prior rotation.\n- Waited for two matching screenshots 0.1 s apart before ending settle pauses or sending follow-up taps so alerts and screen transitions do not swallow touches.\n- Tapped SwiftUI Toggle rows and stretched UISwitch controls where the switch is drawn rather than the row center, constrained picker wheel gestures to the target column, protected taps from Dynamic Island and bottom safe-area clipping, and recovered stalled accessibility reads with a bounded snapshot.\n- Preserved cursor position and text selection when a draft updates (#954), stopped lagged SwiftUI re-renders from rewinding committed Chinese during Pinyin composition, and prevented uncommitted Pinyin text from being sent.\n- Captured opening speech before Soniox connects and during direct app launches, split back-to-back Soniox commands cleanly across turn boundaries, yielded the microphone to external media without cancelling active tasks, rebuilt silent foreground capture once without reconnecting, stopped Fast Voice when a requested app is not in the foreground, and guided first-time background voice authorization back to Poki.\n- Fixed conversation titles overlapping the header boundary, resolved shared app-group storage cleanly after third-party re-signing, clari",
+          "size": 156220183,
+          "minOSVersion": "18.0"
+        },
         {
           "date": "2026-12-09T14:52:07Z",
           "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
