@@ -502,17 +502,25 @@
       "bundleIdentifier": "app.anich",
       "category": "entertainment",
       "developerName": "Sle2p",
-      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "localizedDescription": "AniCh: online anime player with super-resolution, multi-source danmaku, tracking and offline cache.",
       "minOSVersion": "12.0",
       "name": "AniCh",
-      "size": 41666992,
+      "size": 41738581,
       "subtitle": "Anime player with super-resolution and danmaku",
       "tintColor": "#F0E0D0",
-      "version": "1.5.31",
-      "versionDate": "2026-12-16T05:56:05Z",
+      "version": "1.5.32",
+      "versionDate": "2026-12-19T13:42:45Z",
       "versions": [
+        {
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "localizedDescription": "- 新增热度、评分排序\r\n- 新增季度筛选\r\n- 新增最近更新加载更多功能\r\n- 修复共享元素过渡动画异常的问题\r\n- 修复弹弹PLAY弹幕获取失败的问题\r\n- 重构反馈功能\r\n- 适配应用协议\r\n~~~\r\nanich://bangumi/32186\r\nanich://b/32186\r\nanich://play/32186/1\r\nanich://search/进击的巨人\r\nanich://site/bgm/454684\r\nanich://open?site=tmdb&id=224207\r\nani://b/32186\r\nanime://b/32186\r\nac://b/32186\r\nch://b/32186\r\n~~~",
+          "size": 41738581,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.5.31",
           "date": "2026-12-16T05:56:05Z",
@@ -1983,17 +1991,25 @@
       "bundleIdentifier": "com.thebcd69.bcd",
       "category": "games",
       "developerName": "thebcd69",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
       "localizedDescription": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in, powered by Wine, FEX and Metal via DXMT.",
       "minOSVersion": "18.0",
       "name": "BCD",
-      "size": 240701010,
+      "size": 266956739,
       "subtitle": "Windows games on iPhone and iPad",
       "tintColor": "#F070F0",
-      "version": "0.1.1014",
-      "versionDate": "2026-12-16T07:59:10Z",
+      "version": "0.1.1023",
+      "versionDate": "2026-12-19T12:40:38Z",
       "versions": [
+        {
+          "version": "0.1.1023",
+          "date": "2026-12-19T12:40:38Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+          "localizedDescription": "# BCD 0.1.1023 (Beta)\n\n> **Updating from an earlier build:** Your installed games (local, Steam, Epic, GOG, itch.io, EA), `Documents`, saves, and per-game settings carry over automatically—no reinstall or prefix reset is required. If you previously added manual tweaks for a game that failed on an older build, try **Reset to Recommended** with **Auto-tune** enabled. **LocalDevVPN** remains the primary JIT method; WireGuard stays available if you do not have LocalDevVPN.\n\nThis update covers the changes since **0.1.1014**. It upgrades BCD's runtime to **Wine 12.0-rc2**, **FEX 2612.1**, and **Metal Shader Converter 4.0 beta 4** as a single unified engine, adds Direct3D 12 and ARM64EC stability fixes, and improves Steam local network transfers.\n\n## Runtime upgrade (Wine 12.0-rc2, FEX 2612.1, Metal Shader Converter 4.0 beta 4)\n\n- **Wine 12.0-rc2** replaces Wine 11.4 as BCD's sole runtime, bringing updated Windows system libraries, networking/TLS (`winhttp` / `schannel` / `crypt32`), and broader API coverage. Online services that previously failed TLS handshakes, such as **Fallout 4** Creation Club, can now connect normally.\n- **FEX 2612.1** replaces FEX 2607 across ARM64EC and WoW64 (`xtajit64` / `xtajit`), adding JIT generation race guards, accurate iOS host core count reporting, and translation/locking improvements that improve frame rates in CPU-heavy titles.\n- **Metal Shader Converter 4.0 beta 4** replaces 4.0 beta 2 for Direct3D 12 shader translation on iOS ARM64.\n- **Automatic prefix upgrade.** On first launch after updating from Wine 11.4, BCD refreshes the Windows system files and registry automatically while keeping your existing games, saves, `Documents`, and per-game settings intact.\n\n## Direct3D 12, Metal, and graphics\n\n- **Cross-queue Direct3D 12 fence ordering.** Fixed a race where a queue waiting on another queue and signaling a fence without its own command buffer could advance the fence early. This resolved a Metal argument-validation crash (`0x80000101`) observed during gameplay in **Ghost of Tsushima DIRECTOR'S CUT**.\n- **Thread-safe Metal residency sets.** Serialized concurrent `MTLResidencySet` updates in `winemetal` to prevent `AGXMetal` crashes under multi-threaded resource streaming.\n- **Shader and Vulkan updates.** Updated Wine 12 Shader Model 1.4 (`ps_1_4`), Shader Model 3 loop bytecode, and Shader Model 4 translation compatibility. Patched MoltenVK no longer requires a Metal 4 gate in the per-game Vulkan selector; only KosmicKrisp requires Metal 4 (iOS 26 or newer).\n\n## ARM64EC, Wine 12 core, and compatibility fixes\n\n- **ARM64EC exception stack layout.** Moved `ec_state()` past Wine 12's full `struct xcontext` so C++ / SEH exception unwinding no longer overwrites stack bounds. This resolved a startup crash in **Ghost of Tsushima DIRECTOR'S CUT** (`DStorageCore.dll`).\n- **`RtlPcToFileHeader` trampoline protection.** Preserved BCD's trampoline on the final 16 KB `.text` page of Wine 12 `ntdll.dll` when `VirtualProtect` is called on nearby functions. This resolved an illegal-instruction startup crash (`0xc000001d`) seen in **Marvel's Spider-Man 2** and other games or modules that hook `ntdll.dll`.\n- **Launch handoff and system fixes.** Fixed Wine 12 Dock `systemDrive` paths so the launch progress screen transitions into the game automatically, shipped the missing 64-bit OLE Automation type library (`stdole2.tlb`), added a WoW64 NULL-SID guard in `security.c`, and batched Wine 12 registry writes with write-error checking before replacing saved hives.\n- **Optional Wine 12 features.** Added an opt-in **GameInput v0** bridge backed by XInput (add `gameinput` to `env.MADEIRA_OPTIN_DLLS`), improved 32-bit WMV/ASF and WoW64 `winedmo` media dispatch, and added optional 64-bit embedded HTML (Gecko) setup.\n\n## Steam local network transfers, Arcade, and diagnostics\n\n- **Steam local network transfers.** Deduplicated fixed-IP, Steam-relayed, and client-ID peer probes so the same PC is not queried twice, and clarified sess",
+          "size": 266956739,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.1014",
           "date": "2026-12-16T07:59:10Z",
@@ -2025,14 +2041,6 @@
           "minOSVersion": "18.0",
           "size": 239422382,
           "version": "0.1.1005"
-        },
-        {
-          "date": "2026-12-04T04:32:18Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
-          "localizedDescription": "# BCD 0.1.1000 (Beta)\n\nBCD moves from alpha to beta with a new Arcade interface, a Store catalog, Steam achievements, local mod management, compatibility reports and additional game compatibility improvements. This release includes all changes since BCD 0.1.724.\n\n## Store, achievements and mods\n\n- Browse games from connected stores in Arcade’s **Store** tab. Filter by provider, search your catalog, sort by title and open a game’s existing details and install flow.\n- Open a Steam game’s **Achievements** to see icons and descriptions. Account progress is shown when Steam provides it.\n- **Mods** opens Steam Workshop for eligible games. For verified Steam installations on this device, import a file, folder or ZIP at a new path without overwriting existing files. Each file can be up to 16 MiB and each mod up to 32 MiB. Disable or re-enable imports, or remove them while preserving changed or added files.\n- **Compatibility** lets you save a result on your device and choose whether to submit it for review. The page can also display reviewed community results when they become available.\n- Arm an optional two- or four-hour gameplay measurement and start, pause or finish it from the in-game menu. It measures game frame submissions, not physical display refreshes; gaps of two seconds or more are excluded. Results include average FPS, 1% low and high FPS, sampled time and device information. A local chart shows FPS over time, and you can choose whether to include the summary in a compatibility report.\n\n## Arcade\n\nBCD introduces the redesigned Arcade interface. To switch back, choose **Settings › Appearance › Interface design › Classic (727)**.\n\n## Steam downloads\n\n- On iOS 26 and later, an active Steam download can continue when you leave BCD if iOS grants background time. Its Live Activity picks up the current game and byte count when background time begins after the transfer has started.\n- When iOS pauses a transfer, returning to BCD resumes the queue in its original order. Games you paused yourself stay paused.\n\n## Input and compatibility\n\n- Touch trackpad, mouse-look and Aim each have an optional acceleration setting. The Duo lower touchpad uses the trackpad setting in relative mode.\n- Turing Complete has an updated Zink compatibility profile and a scoped executable-page recheck for a startup failure.\n- A Wine device-name conversion now terminates its output within the allocated buffer.\n\n## Game and launcher fixes\n\n- **Sonic Rumble Party and Sword Art Online: Integral Factor.** BCD validates the readable range of a reused Windows image before copying it into the JIT pool. This prevents the copy from stalling on a page the image no longer owns.\n- **Mass Effect 2.** BCD keeps the session open after the EA launch stub hands off when its launcher helper is still running.\n- **Bendy and the Dark Revival.** Windows processes keep the iOS process name intact, avoiding a native crash caused by a stale process-name pointer during system calls.\n- **Pentiment.** An optional 64-bit Windows Speech library is available at the path the game uses for speech initialization.\n- **BioShock Remastered.** BCD can request an owned shared depot through the installing app after a manifest refusal under the depot's owner app. Valve issues the key and download permission to the signed-in account.\n- **OpenCode.** The Windows memory allocator rejects a soft reservation whose requested offset cannot be tracked.\n- **Hello Neighbor.** ARM64EC thread startup handles an exhausted lookup-cache allocation through normal cleanup.\n- **BioShock.** The 32-bit Shader Model 4 compiler supports half-precision addition and multiplication; a separate clip-distance shader issue is still diagnosed independently.\n- **SnowRunner.** DXMT applies texture limits to internal two-dimensional requests and swap-chain resizes. Failed Metal texture allocations are excluded from the live texture count.\n- **Ori and the Blind Forest.** WoW64 keeps enough repeated self-modifying-code messages for ",
-          "minOSVersion": "18.0",
-          "size": 239041250,
-          "version": "0.1.1000"
         }
       ]
     },
@@ -4844,7 +4852,7 @@
       "bundleIdentifier": "opensource.pikapika",
       "category": "entertainment",
       "developerName": "ComicSparks",
-      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.31/pikapika-v1.8.31-ios_nosign-flutter_3.38.4.ipa",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "localizedDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and transferring downloads between devices.",
       "minOSVersion": "13.0",
@@ -4855,12 +4863,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
       ],
-      "size": 22234580,
+      "size": 22241531,
       "subtitle": "Ad-free Bika manga client for iOS and other platforms",
       "tintColor": "#F080A0",
-      "version": "1.8.31",
-      "versionDate": "2026-12-14T20:47:41Z",
+      "version": "1.8.32",
+      "versionDate": "2026-12-19T12:08:32Z",
       "versions": [
+        {
+          "version": "1.8.32",
+          "date": "2026-12-19T12:08:32Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更",
+          "size": 22241531,
+          "minOSVersion": "13.0"
+        },
         {
           "date": "2026-12-14T20:47:41Z",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.31/pikapika-v1.8.31-ios_nosign-flutter_3.38.4.ipa",
@@ -4933,7 +4949,7 @@
       "bundleIdentifier": "com.sngx.getipa",
       "category": "utilities",
       "developerName": "公众号少年歌行pro",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.6/Getipa-unsigned.ipa",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
       "minOSVersion": "16.0",
@@ -4942,12 +4958,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
       ],
-      "size": 2483267,
+      "size": 3195803,
       "subtitle": "轻量版 iOS IPA 商店客户端",
       "tintColor": "#7030E0",
-      "version": "1.4.6",
-      "versionDate": "2026-12-19T05:07:02Z",
+      "version": "1.5.6",
+      "versionDate": "2026-12-19T16:45:41Z",
       "versions": [
+        {
+          "version": "1.5.6",
+          "date": "2026-12-19T16:45:41Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.5.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "size": 3195803,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.4.6",
           "date": "2026-12-19T05:07:02Z",
@@ -5032,7 +5056,7 @@
       "bundleIdentifier": "app.altriayu.jellume",
       "category": "entertainment",
       "developerName": "Altria",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.0%2B151-g214e5e9854d6/Jellume-1.29.0-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1%2B157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "minOSVersion": "15.0",
@@ -5043,12 +5067,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ],
-      "size": 23230950,
+      "size": 21904389,
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "tintColor": "#D0E0F0",
-      "version": "1.29.0",
-      "versionDate": "2026-12-18T16:55:44Z",
+      "version": "1.30.1",
+      "versionDate": "2026-12-19T13:23:40Z",
       "versions": [
+        {
+          "version": "1.30.1",
+          "date": "2026-12-19T13:23:40Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1%2B157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.1+157-gcb0ba2691577",
+          "size": 21904389,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.29.0",
           "date": "2026-12-18T16:55:44Z",
