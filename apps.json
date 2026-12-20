@@ -1327,17 +1327,25 @@
       "bundleIdentifier": "com.armsx2.ios",
       "category": "games",
       "developerName": "ARMSX2",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "localizedDescription": "A free and open-source PlayStation 2 (PS2) emulator based on PCSX2, with native ARM64 JIT recompilers. Play PS2 games on your phone, PC, or gaming handheld.",
       "minOSVersion": "17.0",
       "name": "ARMSX2",
-      "size": 42483616,
+      "size": 43185569,
       "subtitle": "PlayStation 2 emulator for ARM64",
       "tintColor": "#3CAEFF",
-      "version": "nightly-20261214",
-      "versionDate": "2026-12-14T05:14:54Z",
+      "version": "nightly-20261220",
+      "versionDate": "2026-12-20T11:08:48Z",
       "versions": [
+        {
+          "version": "nightly-20261220",
+          "date": "2026-12-20T11:08:48Z",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Achievements: fix a crash when a game closes after its last unlock\n- ARM64: Cancel equal VU0 lanes across distinct VSUB operands\n- GameDB: Count new pictures in Budokai Tenkaichi 3 battles\n- GIF: Reclaim path 1 wrap padding once previous programs drain\n- RGB theme: stop rebuilding the whole app every frame\n- Keep the overload decision through retraining and suspend display callbacks\n- Use sustained guest speed to leave FIFO under heavy load\n- Frame generation: Half Precision says it only applies to older DLLs\n- Keep the Android presentation queue while panel timing retrains\n- Frame generation strings in every language\n- Frame generation in the Play build\n- Frame generation: shade generated frames at the real frame's Shader Resolution size\n- Frame generation: LSFG 4's cost without the PC figure\n- Frame generation: say what LSFG 4 is better at and what it costs\n- Licences: DXVK's shader translator, used by frame generation\n- Frame generation: no false half-precision warning on Lossless Scaling 3.3\n- Frame generation: the game's own frame on a turned screen\n- Frame generation: keep the overlay out of the frames it interpolates\n- Frame generation: read every shader at import and say what the file has\n- Frame generation: half precision on by default, as in ARMSX3\n- Frame generation: say under the model row when the DLL has no LSFG 4\n- PerformanceMetrics: Include the floating-point abs declaration\n- Core: Align temporary 128-bit memory operands\n- VMManager: Close the save selector when the fullscreen UI keeps the GS open\n- GameDB: Restore the SCPS-15097 card filter and correct the Meiro King title\n- Qt: Keep the original memory card suffix on rename\n- Memcard: Preserve compact card data across file and folder conversion\n- GS: Validate replacement texture storage and clean up PNG failures\n- GS: Bound row table offsets on wide four-bit uploads\n- Updater: keep the offer's buttons on short screens\n- VIF: Reserve both tail words when gathering split UNPACK data\n- CDVD: Bound byte reads and DMA by the active CD sector\n- Common: Require complete image extensions when selecting a codec\n- CDVD: Discard buffered sectors on backward seeks\n- ARM64: Keep link and coprocessor hazards in the branch delay slot\n- Frame generation: give the release core the DXBC translator\n- Frame generation: LSFG 4\n- GS: frame generation runs before the RetroArch shader chain (#1191)\n- Implemented a number of improvements from EmuCoreX.  Thanks to Sashkinbro for the ideas.\n- GS/HW: Floor TFX output color/alpha\n- GS: Keep the completed movie buffer through temporary display changes\n- iOS: add the settings Android has that iOS was missing\n- iOS: add the Custom aspect ratio and its Custom Ratio slider\n- iOS: add the 21:9, 20:9 and 19.5:9 aspect ratios Android has\n- Run Android and Linux fast-forward at 1x without display pacing\n- iOS: Graphics Capture row in the pause",
+          "size": 43185569,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "nightly-20261214",
           "date": "2026-12-14T05:14:54Z",
@@ -1369,14 +1377,6 @@
           "minOSVersion": "17.0",
           "size": 41576863,
           "version": "nightly-20261210"
-        },
-        {
-          "date": "2026-12-08T09:04:05Z",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- GS/HW: a draw's depth lookup no longer deletes the draw's colour target\n- GS/HW: skip the depth range check when the depth target is not found yet\n- EE interpreter: make ExitExecution a request the CPU thread takes\n- GS/Vulkan: keep frame generation off when its failure cannot be saved\n- GS/Vulkan: let the user retry frame generation, and stop forcing FIFO when it cannot run\n- GS/Vulkan: turn frame generation off on a GPU that it makes fail\n- Android: library achievements show their Missable, Progression and Win badges\n- Android: with Bonus Sets on, the library shows a game's bonus sets\n- Android: a Bonus Sets switch in the RetroAchievements settings\n- Android: a game's bonus sets get their own tab, and counts are its own set's\n- Android: offer our Turnip pack on the Adreno 825, 845 and 850\n- Android: disc covers never take another game's save icon\n- Android: the EyeToy sees through the device's camera\n- Android: export and import every game's settings, checked against the build\n- PS2 Mode: keep draws without a depth test off the near clip plane\n- MTVU: reserve ring space for many items at once\n- VIF: give VIF1 its own decode loop with the transfer position in locals\n- GIF: GIF_STAT reads P2Q and P3Q clear\n- VIF1: FQC reads 0 while the VIF keeps up with a transfer from memory\n- tests: a sink for the GIF unit's completed GS packets\n- iOS: make the EE Core switch turn the EE recompiler off\n- iOS: size the default touch pad for the screen it is on\n- iOS: keep the keyboard out of the game screen's safe area\n- iOS: draw pad buttons where they take touches\n- iOS: pad editor opens in landscape with the right area and tabs\n- GS: trust our Turnip's in-pass read ordering on Adreno 6xx by generation\n- Android: regenerate the PGO profile on the source with the VIF accuracy changes, MTVU ring batching and EE call/return pairs\n- RetroAchievements: options and game list scroll apart\n- RetroAchievements: library progress and every game's whole set\n- EE rec: keep call/return pairs on the host stack instead of a ring\n- tests: guest call and return shapes for the EE recompiler\n- SPR: a scratchpad transfer does not hold the EE for VU0's program\n- VU0: a finish never moves the EE clock back\n- VU0: a start gives the recompiled program the STATUS it was set to\n- eerunner: frame hashes cover VU0's registers, flags and clock\n- VIF: the W lane of V2 and V3 follows the stream's 64-bit units\n- VIF: filling writes hold the first two components of the next element\n- VIF: carry the words after an unpack's data to the VU1 thread\n- VIF: mode 3 sets the row of a write-protected lane\n- VIF: V4-5 in modes 2 and 3 sets the row to the unpacked value\n- VIF: STROW and STCOL data lands two words at a time; NUM reads 1 while it waits\n- VIF: FBRST.RST clears STAT.MRK on VIF0\n- MTVU: keep the EE's ring fields off the line of the VU thread's read position\n- MTVU: the EE",
-          "minOSVersion": "17.0",
-          "size": 41423407,
-          "version": "nightly-20261208"
         }
       ]
     },
@@ -1934,17 +1934,25 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "category": "utilities",
       "developerName": "kolbicz",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
       "minOSVersion": "26.0",
       "name": "WQ Files",
-      "size": 4056626,
+      "size": 4250537,
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "tintColor": "#1E8FC7",
-      "version": "0.9.75",
-      "versionDate": "2026-12-18T17:00:09Z",
+      "version": "0.9.80",
+      "versionDate": "2026-12-20T15:32:46Z",
       "versions": [
+        {
+          "version": "0.9.80",
+          "date": "2026-12-20T15:32:46Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest r",
+          "size": 4250537,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.75",
           "date": "2026-12-18T17:00:09Z",
@@ -1975,14 +1983,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works.\n- **Go to Path history:** Go to Path is now a sheet. Under the path field it lists the last 20 paths you opened there, newest first: tap one to open it again; remove one with its ×, a swipe or a long press.\n- **Go to Path locations:** the same sheet lists the roots the sandbox escapes reach, to jump straight there: `/private/var/mobile/Containers`, `Media` and `Library` (Library on iOS 26 and later).\n\n## Changed\n\n- **New installations start with Flow:** the Flow Home layout, Favorites at the top and Reopen Last Folder off. Updates keep the settings you have.\n- **Favorites in Flow:** they are cards that match Flow's Tools buttons, with a star and the folder name. VoiceOver reads their names.\n\n## Fixed\n\n- **iOS 15: Cache Cleaner and other changes failed (#102).** iOS 15 refuses the step-by-step folder walk WQ Files uses to rule out symbolic links, so cleaning, deleting and saving ended in \"Operation not permitted\". WQ Files now opens the folder in one call and checks that its real path is exactly the one requested. Tested on iPadOS 15.8.8: the Cache Cleaner freed 3.98 GB. iPadOS 27.0.1 is unchanged.\n- **Exclude:** excluding an app sometimes seemed to do nothing until you tapped it a second time; Apps and the Cache Cleaner redrew with the old list. Now it takes effect at once.\n- **Cache Cleaner:**\n  - Including an excluded app again no longer re-selects caches you had unchecked by hand, so the next Clean can't delete what you kept.\n  - Long-pressing a row restored from a damaged or older scan could crash the app; that row's menu is now refused, as cleaning already was.\n  - A folder or file you added no longer shows as \"(null)\" when its app can't be identified.\n- **Apps:** a pending **Restore Now** could be skipped when a backup refresh finished after a new scan had started.\n- **Favorites:** a damaged saved favorite could crash the start screen; it's now skipped.\n- **Themes:** exporting a theme with a long name containing emoji could produce a name that can't be saved.\n- **Crash reports:** recording a crash could itself hang the app. The report now takes the registers straight from the crash instead of building a backtrace.\n\n## Translations\n\n- Now translated in every language:\n  - the hotd0g **Access Route** and **Local Setup** dialogs\n  - the Troubleshooting footer in Settings\n  - restore failures\n  - the playback failure reasons under \"Cannot play\"\n  - the \"iOS not supported\" screen\n  - the Home layout names **Flow** and **Minimal**\n  - the new Go to Path **Locations** section\n- File names and paths in dialogs are no longer translated by mistake. For example, a file called \"Data\" showed as \"Dati\" in Italian.\n\n## Docs\n\n- [How to sideload WQ Files](https://github.com/kolbicz/WQFiles/blob/main/docs/sideloading.md) properly.\n\n## Credit\n\nSandbox escapes: wors",
           "size": 3983302,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.71",
-          "date": "2026-12-13T16:35:50Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in [0.9.70](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70): no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
-          "size": 3893984,
           "minOSVersion": "26.0"
         }
       ]
@@ -4405,17 +4405,26 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "category": "developer",
       "developerName": "ccch1mneyyy",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "localizedDescription": "DSH Go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "minOSVersion": "15.0",
       "name": "DSH Go",
-      "size": 170557456,
+      "size": 171337977,
       "subtitle": "DeepSeek Harness on your phone",
       "tintColor": "#4B67B4",
-      "version": "2.1.2",
-      "versionDate": "2026-12-19T00:58:31Z",
+      "version": "2.2.0",
+      "versionDate": "2026-12-20T14:20:57Z",
       "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-20T14:20:57Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\r\n\r\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip)（98.6 MiB）。\r\n\r\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\r\n\r\n**Install on your phone: download [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk).**\r\n\r\n**Windows Desktop one-click installer (recommended): download [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)** (67.0 MiB, includes one-click install and in-app auto-updates); portable archive: [`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip) (98.6 MiB).\r\n\r\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\r\n\r\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\r\n\r\n### 中文\r\n\r\n这是 `2.1.2` 之后的一次重量级跨网协同与插件生态升级：为蜂巢带来零依赖自建盲中继、WebRTC P2P 直连升级、无需安装 DSH 的内置 DSH Remote 接入以及桌面端 SSH 蜂巢；原生插件协议升级至 **NA v1.5**，全面打通全接缝本体 UI 插槽、外部 Agent 对话页原生 UI 平权、离线轻沙箱画布与声明式主题包；并打通手机操控与插件 MCP 的多后端共享。\r\n\r\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\r\n\r\n#### 新功能\r\n\r\n- **跨网自建中继与 P2P 直连、内置 DSH Remote 接入与桌面端 SSH 蜂巢。**\r\n  - **免登录自建盲中继与 P2P 升级**：新增零依赖加密盲中继服务（`services/gateway-relay`，支持 Node 22 / Docker 与 Cloudflare Workers Durable Objects），端到端 Noise IK 加密透传、中继节点不可见明文，配对链接支持携带中继地址（`&r=`）并支持配对后随时修改；跨网连通后自动在加密通道内升级为 WebRTC P2P 直连降低延迟（鸿蒙端保持纯中继路径）。\r\n  - **桌面端内置 DSH Remote（免装 DSH）**：桌面独立 `agent-host` 原生集成 `ds-harness-remote` v1 接入，支持邮箱密码 + 2FA、OAuth 扫码、8 位配对码及自建服务端，无需在电脑预装 DSH 即可跨网使用外部 Agent 并参与多主机并发蜂巢。\r\n  - **同公钥统一路由与多源蜂巢**：手机端按主机身份公钥自动合并局域网配对电脑与同机 DSH Remote 主机，自动按「局域网 → 自建中继 / P2P → DSH Remote」智能回退；单码统一扫描、支持离线主机移除与局域网/跨网可见范围标识。\r\n  - **桌面端与移动端 SSH 蜂巢**：桌面端新增 SSH 主机卡片，双端均支持将 SSH 主机（含「仅外部 Agent、不装 DSH」模式）一键接入蜂巢（开启前强制 TOFU 主机指纹确认），并补齐移动端配对电脑的中继与 SSH 编辑入口。\r\n- **NA v1.5 插件自由度拓展与外部 Agent 原生 UI 平权。**\r\n  - **全接缝本体 UI 插槽**：新增设置中心分组、对话顶栏、空态起始卡、快捷面板、侧边抽屉、终端工具条、概览卡及文件 / 产物 / Diff 上下文入口；所有接缝带来源插件徽标并支持在设置中自由显隐与置顶。\r\n  - **外部 Agent 对话页全平权**：Claude Code、Codex 与各类 ACP 智能体对话页现可同等使用原生插件插槽、自定义 `/` 斜杠指令、`@` 提及、零 WebView 声明式围栏卡片与常驻 Dock。\r\n  - **新交互效果、钩子、存储与画布/主题包**：新增 `attach` / 带参 `open` / `prompt` 效果、生命周期钩子、可选发送前钩子（默认关闭、超时自动放行并带市场风险标识）、插件私有 KV 存储与桌面端文件能力；支持声明式主题包（全仓 WCAG 4.5:1 对比度兜底）与离线本地轻沙箱画布（无 WebView 平台自动回退至原生面板，并与网页版插槽自动去重）。\r\n- **多后端 MCP 共享与插件门控的 Android 底层能力基建。**\r\n  - **多后端 MCP 共享**：打通 `dsh-go-bridge` 的手机操控 MCP（`phone`）与插件注册的 MCP 服务共享，Claude Code、Codex、Antigravity、Gemini、OpenCode、Qwen 及自定义 ACP 等外部后端现均可直接调用手机操控与插件 MCP 工具。\r\n  - **插件门控的 Android 通用 Root 基建（默认不自带、不开启）**：DSH Go 应用本身**不附带 Root 能力，也不默认开放 Root 权限**，App 侧对 Root 权限保持严格限制与中性协议门控（停用/卸载对应插件或进入安全模式时立即回收全部授权与进程）；本次仅预留底层插件门控基建，如有进阶需求请在充分了解系统与数据风险的前提下自行探索。\r\n\r\n#### 修复\r\n\r\n- **外部 Agent 活跃回合停止键修复。** 修复 Claude 等外部 Agent 正在流式输出时因日志窗口裁剪或状态同步遗漏导致状态误回空闲、输入框停止按钮消失的问题，确保活跃回合始终可稳定显示停止键并可靠取消。\r\n- **桌面端工作区选择兜底修复。** 修复桌面端连接本机引擎添加工作区遇到 `pickerUnavailable` 卡在报错页且无法手动输入路径的问题，本机连接现自动回退至系统文件夹选择窗口，同时支持直接输入路径创建工作区。\r\n- **DeepSeek 缺 API Key 一键切账号线路。** 修复已登录 DeepSeek 账号但旧对话停留在 API Key 线路导致反复报缺凭据的问题；账号线路存在同名模型时，提示行直接提供一键「改用 DeepSeek 账号」并自动重发本轮。\r\n\r\n### English\r\n\r\nThis release follows `2.1.2` with major cross-network Agent Hive upgrades and a leap forward for the native plugin ecosystem: zero-dependency self-hosted blind relays with WebRTC P2P direct upgrades, built-in DSH Remote support without installing DSH, desktop SSH Hive hosting, the **",
+          "size": 171337977,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.1.2",
           "date": "2026-12-19T00:58:31Z",
@@ -4449,15 +4458,6 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - 大幅降低本机直连与远程连接的无效空轮询频率，隐藏状态下的 WebView 与 3D 舞台自动暂停渲染，同步压低酒馆大角色卡的堆内存驻留——手机发热、掉帧、续航与冷启动速度全面跃升。\n- **按马达档位定制触感与动效仪式感。**\n  - **智能分档马达触感**：自动识别线性马达与转子马达，线性马达尽享输出轻震、工具流转与滑块每格清脆刻度；转子马达保留干净利落的点按、开关与完成单震，不再糊成一片嗡嗡声。同时为常用控件、底部弹窗下拉过关闭线与下拉刷新越线补齐精准越限触感。\n  - **边缘渐隐与完成打勾体验**：加载百分比、热力图计数等滚动数字与横向滚动标签条新增边缘柔和渐隐与微动态模糊；环境准备、更新校验、插件/模型/工坊下载安装、DeepSeek 导入与分享保存完成打勾时，同步奉上清脆的「完成」音效与先轻后重完成震动。\n  - **更顺手的聊天输入框**：合并语音与发送键，为 `+` 键环绕实时**上下文占用环**（展开面板直观查看已用容量）；宽屏/横屏编辑多行草稿时自动铺满整行宽度、功能键自动排至下方，输入长指令更舒展。\n\n#### 修复\n\n- **远程主机与多后端兼容加固。** Windows 远程主机托管启动全面改走 Git Bash，彻底规避命令行转义异常；旧版 Claude Code 兼容借用 MCP 服务，且单个后端启动失败不再影响整台主机运行；鸿蒙远程后台保活补齐 `submode` 并默认开启。\n- **日常对话与伴生细节修复。** 新建对话不再被失效的默认预设卡住，请求失败时可展开查看原始错误信息；切换模型后即时清理旧的伴生辅助能力缓存；读取不到自定义渠道时给出更准确的提示；strict 模式下新建记忆不再因空字符串可选参数失败。\n\n再次感谢大家一路以来的反馈与陪伴！如果你喜欢 `2.0.0` 带来的新体验，别忘了去 [GitHub 点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 或分享给身边的朋友～\n\n### English\n\nWelcome to **DSH Go `2.0.0`** — our biggest milestone release yet! DSH Go evolves from a mobile DSH client into a **unified mobile multi-",
           "size": 166595323,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.9.2",
-          "date": "2026-12-13T19:56:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `1.9.1` 之后的修复版：远程连接切换网络后能自己恢复；升级后因残留锁起不来的剩余几种情况也能自动处理；MCP 服务器和连接器账号的设置全部搬进了 App。如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **MCP 和连接器全部在 App 里设置。** 主机设置里的 MCP 服务器现在也能在 插件 → 连接器与 MCP 里直接添加和编辑，包括**工具加载方式、各项超时、断线重连**和已有 OAuth 服务器的选项；飞书、钉钉等官方连接器和自定义 OAuth 服务器的**账号**可以在各自的页面里直接连接、取消或退出，不再跳转网页版。\n\n#### 修复\n\n- **切换网络后远程连接自动恢复。** 远程连接用着时把 Wi-Fi 切到移动数据，断开后不会再停住不动，会自己退避重连并恢复对话同步。\n- **升级后引擎卡在残留锁上的剩余情况。** 手机重启后进程号被别的程序复用、以及 DSH `0.2.2` 留下的旧格式锁，现在都能被识别并接管，本机引擎不会再一直等到超时；安全模式里「恢复上次可用配置」也能读懂新的锁记录。\n\n### English\n\nA fix release following `1.9.1`: remote connections now recover on their own after a network switch, the remaining stale-lock cases that kept the engine from starting after an upgrade are handled automatically, and MCP server and connector account settings now live entirely in the app. If DSH Go helps you, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **MCP and connectors, fully in the app.** MCP servers from the host settings can now be added and edited in **Plugins → Connectors & MCP**, including **tool loading, timeouts, reconnection**, and options for existing OAuth servers. **Accounts** for official connectors such as Feishu and DingTalk, and for custom OAuth servers, can be connected, cancelled, or signed out right on their own pages, with no trip to the web UI.\n\n#### Fixes\n\n- **Remote connections recover after a network switch.** Switching from Wi-Fi to mobile data during a remote session no longer leaves the connection stuck; it backs off, reconnects, and resumes syncing.\n- **Remaining stale-lock cases after upgrading.** Locks whose process ID was reused after a phone restart, and old-format locks left by DSH `0.2.2`, are now recognized and taken over, so the local engine no longer waits until it times out; **Restore last working configuration** in safe mode also understands the new lock record.",
-          "size": 159356049,
           "buildVersion": "1",
           "minOSVersion": "15.0"
         }
@@ -4932,17 +4932,25 @@
       "bundleIdentifier": "com.huami.facet",
       "category": "utilities",
       "developerName": "huamidev",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
       "minOSVersion": "16.0",
       "name": "Facet",
-      "size": 1621341,
+      "size": 2607200,
       "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
       "tintColor": "#1C1C1E",
-      "version": "0.2.5",
-      "versionDate": "2026-12-16T08:44:08Z",
+      "version": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
       "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOG_ZH-CN.md)\n\n### Highlights\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): disables the 10-minute automatic revert back to “Contacts Only” via `OverrideTimeLimitEveryoneMode` in `com.apple.sharingd.plist` across all regions (including Mainland China models) — **takes effect immediately with no reboot or respring required**, with optional immediate “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing Unlock** (Tools → Watch Pairing): bidirectional `NanoRegistry` compatibility unlock (`maxPairingCompatibilityVersion`, `minPairingCompatibilityVersion`, `minPairingCompatibilityVersionWithChipID`, `minQuickSwitchCompatibilityVersion`, and EOL chip-ID blocklist reset) so lower-iOS iPhones can pair newer watchOS models without updating iOS, and newer iOS can revive retired Apple Watch models (existing Watch data preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card plus binary-verified `.GlobalPreferences` switches (**no KRW needed; applies on Refresh SpringBoard**) — including **per-surface specular rim removal** (Dock only, Folders only, Widgets only, or everywhere while keeping glass refraction), clear-glass drop-shadow removal, classic Dock fallback, flat icons, **forcing Liquid Glass onto older SDK apps**, **overriding developer `Info.plist` Liquid Glass opt-outs (`IgnoreSolariumOptOut`)**, and custom highlight/border opacity sliders.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): inspects `com.apple.CarPlayWallpaper` Dark & Light `.cpbitmap` cache slots, previews current wallpapers, and replaces single or batch Dark/Light slots in place at exact native dimensions (reconnect CarPlay to apply; untouched backups kept automatically).\n- **Verified iOS 27.0+ System Tweaks** (apply on Refresh SpringBoard): **numeric cellular RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center**, **permanent “No SIM Card Installed” alert suppression**, **force all apps to support window resizing**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notifications during screen sharing, haptic tap on Raise to Wake, and unlock hidden internal system widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with durable backups and readback verification, save themes locally, and restore original artwork.\n- **Wallet Card Face 50+ built-in gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, one-tap bulk apply across all Wallet cards, and `.json` skin pack import/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary/secondary SIM badge labels (#68), named status bar presets, full settings/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Hardening & Fixes\n\n- **Boot-safe system file write hardening**: added strict per-key `SystemStatus.framework` subclass preflight validation and live `STStatusBarData` unarchive verification before touching `StatusBarOverrides.archive`, eliminated premature `O_TRUNC` across file writers, and added transactional byte-for-byte readback verification with automatic rollback on mismatch.\n- **Accurate per-domain activation & live reload**: automatically posts Darwin reload notifications after plist edits — AirDrop activates immediately, Camera and Safari switches apply on app relaunch, and Liquid Glass / System Tweaks offer one-tap Refresh SpringBoard.\n- **Fixed iOS 17 / 18 `NSFileProviderErrorDomain -1005` on Library grants** (#66, #69, #81) via automatic PhotosFileProvider fallback.\n-",
+          "size": 2607200,
+          "minOSVersion": "16.0"
+        },
         {
           "date": "2026-12-16T08:44:08Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
@@ -4957,7 +4965,7 @@
       "bundleIdentifier": "com.sngx.getipa",
       "category": "utilities",
       "developerName": "公众号少年歌行pro",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
       "minOSVersion": "16.0",
@@ -4966,12 +4974,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
       ],
-      "size": 3195803,
+      "size": 3251108,
       "subtitle": "轻量版 iOS IPA 商店客户端",
       "tintColor": "#7030E0",
-      "version": "1.5.6",
-      "versionDate": "2026-12-19T16:45:41Z",
+      "version": "1.5.7",
+      "versionDate": "2026-12-20T16:22:45Z",
       "versions": [
+        {
+          "version": "1.5.7",
+          "date": "2026-12-20T16:22:45Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.5.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "size": 3251108,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.5.6",
           "date": "2026-12-19T16:45:41Z",
@@ -5329,17 +5345,25 @@
       "bundleIdentifier": "com.armsx2.ios.nightly",
       "category": "games",
       "developerName": "ARMSX2",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
       "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX2/nightly-20261214/platforms/ios/assets/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "localizedDescription": "PlayStation 2 模拟器的 iOS 每日构建版。上游仅发布预览构建，版本可能变化或不稳定；未签名安装包来自上游 GitHub Release。\n\n开源协议：GPL-3.0　·　项目主页：https://github.com/ARMSX2/ARMSX2",
       "minOSVersion": "17.4",
       "name": "ARMSX2 Nightly",
-      "size": 42483616,
+      "size": 43185569,
       "subtitle": "PlayStation 2 模拟器（每日构建）",
       "tintColor": "#D95F59",
-      "version": "2.6.1-nightly.20261214.0451",
-      "versionDate": "2026-12-14T05:14:57Z",
+      "version": "nightly-20261220",
+      "versionDate": "2026-12-20T11:08:48Z",
       "versions": [
+        {
+          "version": "nightly-20261220",
+          "date": "2026-12-20T11:08:48Z",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Achievements: fix a crash when a game closes after its last unlock\n- ARM64: Cancel equal VU0 lanes across distinct VSUB operands\n- GameDB: Count new pictures in Budokai Tenkaichi 3 battles\n- GIF: Reclaim path 1 wrap padding once previous programs drain\n- RGB theme: stop rebuilding the whole app every frame\n- Keep the overload decision through retraining and suspend display callbacks\n- Use sustained guest speed to leave FIFO under heavy load\n- Frame generation: Half Precision says it only applies to older DLLs\n- Keep the Android presentation queue while panel timing retrains\n- Frame generation strings in every language\n- Frame generation in the Play build\n- Frame generation: shade generated frames at the real frame's Shader Resolution size\n- Frame generation: LSFG 4's cost without the PC figure\n- Frame generation: say what LSFG 4 is better at and what it costs\n- Licences: DXVK's shader translator, used by frame generation\n- Frame generation: no false half-precision warning on Lossless Scaling 3.3\n- Frame generation: the game's own frame on a turned screen\n- Frame generation: keep the overlay out of the frames it interpolates\n- Frame generation: read every shader at import and say what the file has\n- Frame generation: half precision on by default, as in ARMSX3\n- Frame generation: say under the model row when the DLL has no LSFG 4\n- PerformanceMetrics: Include the floating-point abs declaration\n- Core: Align temporary 128-bit memory operands\n- VMManager: Close the save selector when the fullscreen UI keeps the GS open\n- GameDB: Restore the SCPS-15097 card filter and correct the Meiro King title\n- Qt: Keep the original memory card suffix on rename\n- Memcard: Preserve compact card data across file and folder conversion\n- GS: Validate replacement texture storage and clean up PNG failures\n- GS: Bound row table offsets on wide four-bit uploads\n- Updater: keep the offer's buttons on short screens\n- VIF: Reserve both tail words when gathering split UNPACK data\n- CDVD: Bound byte reads and DMA by the active CD sector\n- Common: Require complete image extensions when selecting a codec\n- CDVD: Discard buffered sectors on backward seeks\n- ARM64: Keep link and coprocessor hazards in the branch delay slot\n- Frame generation: give the release core the DXBC translator\n- Frame generation: LSFG 4\n- GS: frame generation runs before the RetroArch shader chain (#1191)\n- Implemented a number of improvements from EmuCoreX.  Thanks to Sashkinbro for the ideas.\n- GS/HW: Floor TFX output color/alpha\n- GS: Keep the completed movie buffer through temporary display changes\n- iOS: add the settings Android has that iOS was missing\n- iOS: add the Custom aspect ratio and its Custom Ratio slider\n- iOS: add the 21:9, 20:9 and 19.5:9 aspect ratios Android has\n- Run Android and Linux fast-forward at 1x without display pacing\n- iOS: Graphics Capture row in the pause",
+          "size": 43185569,
+          "minOSVersion": "17.4"
+        },
         {
           "buildVersion": "261",
           "date": "2026-12-14T05:14:57Z",
@@ -5913,17 +5937,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 19490253,
+      "size": 19513768,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.6",
-      "versionDate": "2026-12-19T17:53:46Z",
+      "version": "0.4.7",
+      "versionDate": "2026-12-20T12:33:54Z",
       "versions": [
+        {
+          "version": "0.4.7",
+          "date": "2026-12-20T12:33:54Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.7-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.7-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 搜索中文输入法、空降助手、老电视图标与夸克源断流修复** **TV 版搜索** 升级为支持系统输入法（IME）的真实输入框，可直接使用电视输入法、语音或蓝牙键盘输入中文（方向键聚焦不自动弹软键盘遮挡页面，按确认键、飞鼠点击或键盘直输进入编辑态，返回键先收起输入法，兼容原有 T9 / 全键盘 / 手机推送及 API 22 老电视，#1203）。**B 站空降助手（SponsorBlock）** 正式登陆 Android TV 与手机端（#1140）。修复 **Android TV 夸克等网盘源** 快进快退报 `ERROR_CODE_IO_NETWORK_CONNECTION_FAILED（ProtocolException: unexpected end of stream）`：Go 代理断流自动按断点续发 Range（最多 3 次），TV 播放器对已起播中途断流自动按当前进度重解析续播（每 2 分钟最多 3 次防循环，#1198）。全面排查 Android 6.0 老电视字形表，将右上角搜索图标 `⌕` 及全量 40+ 个老电视缺失符号替换为应用内矢量图标（`Glyph`）或纯文字，根治小米电视等机型豆腐块问题（#1200）。修复 RK3128 等盒子硬解误拦竖屏 1080P 降级 360P（#1150）；新增 TV 抖音清屏隐藏底部进度条开关（#1157）；修复影视片库切换分类侧栏抢焦点（#1162）与展开筛选遥控器焦点跳走（#1166）。\n- **Android 手机 / 平板体验增强与 B 站 / 红果 / WebDAV 修复** 修复手机短视频流「自动连播下一集」不自动切下一条的回归（#1144）；手机 **B 站** 恢复简介自由复制（#1133）、图文动态新增查看评论区（#1134）、双击发现与右上角刷新保留原内容并回到顶部（#1135 #1136）。离线下载页支持一键删除整部剧集文件（#1145）；红果短剧新增关闭切集「第 N 集」提示开关（#1155）；WebDAV 备份同步正式带上影视订阅源（#1143）；同步上线「无痕模式」（#1151）、「进入时刷新」（#1154）及影视隐藏「网盘」页设置（#1152）。\n- **iOS / iPadOS 起播提速与跨端内核修复** **iOS / iPadOS 红果短剧** 点击卡片立即展示播放页并并行化选集与详情拉取，实测起播耗时大幅缩短（Android 同步受益，#1148）；修复 iOS / Android 重启后已安装插件（如央视直播）从首页与聚合直播入口消失的问题（#1149）；修复跨端同步红果进度播放仍走本地旧进度（#1156）；内置 **小红书插件** 升级至 `v0.2.8`（修复微信/App 二合一扫码登录并新增 Cookie 导入，#1153）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+          "size": 19513768,
+          "minOSVersion": "17.0"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-19T17:53:46Z",
@@ -6404,17 +6436,25 @@
       "bundleIdentifier": "tv.twitch",
       "category": "entertainment",
       "developerName": "gunnerkidBT / TwitchAdBlock contributors",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.37/tv.twitch-32.5-TwitchAdBlock-0.1.37.ipa",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38.ipa",
       "iconURL": "https://github.com/gunnerkidBT.png",
       "localizedDescription": "TwitchAdBlock 维护者发布的无额外插件修改版；使用第三方改包登录有账号及隐私风险。\n\n上游项目：https://github.com/gunnerkidBT/TwitchAdBlock",
       "minOSVersion": "16.4",
       "name": "TwitchAdBlock",
-      "size": 200766430,
+      "size": 200810598,
       "subtitle": "社区改版 Twitch 客户端",
       "tintColor": "#BB674C",
-      "version": "32.5-0.1.37",
-      "versionDate": "2026-12-18T18:03:18Z",
+      "version": "32.5-0.1.38",
+      "versionDate": "2026-12-20T15:05:55Z",
       "versions": [
+        {
+          "version": "32.5-0.1.38",
+          "date": "2026-12-20T15:05:55Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38.ipa",
+          "localizedDescription": "## What's New\n\n**Fix for the app not responding after deleting a chat message.** On some phones an invisible pop-up could stay over the screen and catch every tap. It no longer catches taps, and it closes by itself.\n\n**Deleted messages stand out.** With Keep Deleted Messages on, a message a moderator deletes now gets a red highlight, and so do the messages of someone who gets timed out or banned. The grey note saying what happened is still there. Moderators with Twitch's own setting on Detailed get the red behind Twitch's crossed-out text, and no grey note, since Twitch already says who did it. Prefer them faded and crossed out? Pick it in **Deleted Message Style**, right under Keep Deleted Messages.\n\n**Hides the Bonus Round banner.** Twitch's new sponsored gift banner above chat (\"Marvel Rivals is gifting!\", levels and rewards) now goes away with Hide Community Highlights → Hype Trains.\n\n**Removes the ad strip under the video.** The thin sponsored bar between the video and chat, marked \"Ad\", is now removed with Ad Block on.\n\n**Search in settings.** A search box at the top of the TwitchMods page finds any setting by name or description. Tap a result to go straight to it.\n\n**Settings in Spanish and Traditional Chinese.** The TwitchMods pages follow the language Twitch is in. Every other language still gets English.\n\n**7TV name paints in past broadcasts.** With 7TV Name Paints on, names in the chat replay of a VOD get their paint too. 7TV badges still only show in live chat.\n\n**Past broadcast chat no longer starts late.** In some past broadcasts the chat replay could stay empty or stop for a minute or more, even though the video played. It now keeps up with the video.\n\n**Emotes next to Russian, Japanese and other non-English text in past broadcasts.** They could cover the wrong letters in chat replay. They now sit exactly where the emote's name was, and the first messages get their 7TV emotes too.\n\n**Your own emotes work the first time you open a live channel.** The first time you watched a channel, its 7TV emotes could stay as plain text in the messages you sent, until you opened the channel again.\n\n**Less work in the background.** TwitchMods does less for every chat message, page load and scroll, so it takes a bit less of the phone's processor.\n\n**7TV badges no longer cover Twitch badges.** The 7TV badge now has its own space next to the others, at the same size and height.\n\n**Replies keep their own paint.** Someone replying to a person with a 7TV paint or badge could show up with that person's paint for a message or two.\n\n## Downloads\n\n| File | Description |\n|------|-------------|\n| `tv.twitch-32.5-TwitchAdBlock-0.1.38.ipa` | Sideload IPA (AltStore / SideStore / Feather), includes the Safari extension |\n| `tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa` | Sideload IPA without app extensions (TrollStore, or if you're out of app IDs) |\n| `com.level3tjg.twitchadblock_0.1.38_iphoneos-arm.deb` | Rootful deb (unc0ver / checkra1n) |\n| `com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64.deb` | Rootless deb (Dopamine / palera1n) |",
+          "size": 200810598,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "32.5-0.1.37",
           "date": "2026-12-18T18:03:18Z",
