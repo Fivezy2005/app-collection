@@ -1025,13 +1025,6 @@ TRACKED = [
         "version_from": "tag",
     },
     {
-        "bundleIdentifier": "com.shermanko.FullGram",
-        "repo": "shermanko/FullGram",
-        "asset_contains": ".ipa",
-        "asset_must_contain": "Telegram.ipa",
-        "version_from": "tag",  # tag build-3861 is the build number; laincat showed Telegram version 13.3
-    },
-    {
         "bundleIdentifier": "com.henge.app",
         "repo": "Leviidev/Henge",
         "asset_contains": ".ipa",

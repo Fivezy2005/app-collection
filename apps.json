@@ -5669,40 +5669,6 @@
       ]
     },
     {
-      "bundleIdentifier": "com.shermanko.FullGram",
-      "category": "entertainment",
-      "developerName": "shermanko / FullGram",
-      "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
-      "iconURL": "https://github.com/shermanko.png",
-      "localizedDescription": "FullGram 社区维护的 Telegram 客户端；登录前请考虑会话数据与账号安全。\n\n上游项目：https://github.com/shermanko/FullGram",
-      "minOSVersion": "15.0",
-      "name": "FullGram",
-      "size": 83210313,
-      "subtitle": "非官方 Telegram 客户端",
-      "tintColor": "#4963BD",
-      "version": "build-3861",
-      "versionDate": "2026-12-05T19:50:35Z",
-      "versions": [
-        {
-          "version": "build-3861",
-          "date": "2026-12-05T19:50:35Z",
-          "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
-          "localizedDescription": "FullGram 1.7.1 — обновление с исправлениями, сборка 3861.\n\n- Исправлена отмена загрузки миниатюр рамок при быстром переключении и прокрутке.\n- Сокращена повторная загрузка миниатюр эффектов профиля.\n- Убраны лишние обновления подсветки ника при повторной разметке интерфейса.\n- Таймер сна обновляется при смене минуты и завершении отсчёта вместо ежесекундного опроса.\n- Снижено потребление памяти при упаковке IPA и проверке артефакта сборки.\n\nСборка GitHub Actions и проверки исходников завершились успешно. Проверка на реальном iPhone не проводилась.\n\n[Скачать FullGram 1.7.1 — IPA](https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa)",
-          "size": 83210313,
-          "minOSVersion": "15.0"
-        },
-        {
-          "buildVersion": "3861",
-          "date": "2026-12-05T19:50:35Z",
-          "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
-          "localizedDescription": "FullGram 1.7.1 — обновление с исправлениями, сборка 3861.\n\n- Исправлена отмена загрузки миниатюр рамок при быстром переключении и прокрутке.\n- Сокращена повторная загрузка миниатюр эффектов профиля.\n- Убраны лишние обновления подсветки ника при повторной разметке интерфейса.\n- Таймер сна обновляется при смене минуты и завершении отсчёта вместо ежесекундного опроса.\n- Снижено потребление памяти при упаковке IPA и проверке артефакта сборки.\n\nСборка GitHub Actions и проверки исходников завершились успешно. Проверка на реальном iPhone не проводилась.\n\nСкачать FullGram 1.7.1 — IPA",
-          "minOSVersion": "15.0",
-          "size": 83210313,
-          "version": "13.3"
-        }
-      ]
-    },
-    {
       "bundleIdentifier": "com.henge.app",
       "category": "utilities",
       "developerName": "Leviidev",
