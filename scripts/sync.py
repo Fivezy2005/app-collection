@@ -978,7 +978,8 @@ TRACKED = [
         "repo": "ARMSX2/ARMSX3",
         "asset_contains": ".ipa",
         "asset_must_contain": "ARMSX3-",
-        "version_from": "tag",  # tag is ios-0.0.5; version is in the asset name
+        "version_from": "tag",  # tag is ios-0.0.5; version is in the asset name; /releases/latest is Android-only, scan recent releases for the iOS one
+        "latest_matching_release": True,
         "version_pattern": r"ARMSX3-([0-9.]+)\.ipa",
     },
     {
@@ -1065,8 +1066,9 @@ TRACKED = [
         "bundleIdentifier": "com.pilipala.marcoMovie",
         "repo": "Pilipala9919/MarcoMovie",
         "asset_contains": ".ipa",
-        "asset_must_contain": "MarcoMovie-",
-        "version_from": "tag",  # tag is ios-v0.8.17; version is in the asset name
+        "asset_must_contain": "ios-iphone-ipad-unsigned.ipa",
+        "version_from": "tag",  # tag is ios-v0.8.17; version is in the asset name; /releases/latest is Android-only, scan recent releases for the iOS one; pin the iphone-ipad variant (the ios14 one is bigger and would win the largest-file pick)
+        "latest_matching_release": True,
         "version_pattern": r"MarcoMovie-([0-9.]+)-ios",
     },
     {
@@ -1095,7 +1097,8 @@ TRACKED = [
         "repo": "margbug01/MyDouyin",
         "asset_contains": ".ipa",
         "asset_must_contain": "mydouyin-ios-",
-        "version_from": "tag",  # tag is mobile-v0.4.6; version is in the asset name
+        "version_from": "tag",  # tag is mobile-v0.4.6; version is in the asset name; /releases/latest is desktop-only, scan recent releases for the iOS one
+        "latest_matching_release": True,
         "version_pattern": r"mydouyin-ios-([0-9.]+)-unsigned",
     },
     {
