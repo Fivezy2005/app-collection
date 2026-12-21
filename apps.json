@@ -212,21 +212,30 @@
       ]
     },
     {
-      "buildVersion": "21.50.4",
+      "buildVersion": "21.51.1",
       "bundleIdentifier": "com.google.ios.youtube",
       "category": "entertainment",
       "developerName": "itzzace",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "YTKACE 1.1.9 on YouTube 21.47.6. Open-source YouTube enhancer with downloads, SponsorBlock, background playback. Requires iOS 17+.",
       "minOSVersion": "17.0",
       "name": "YTKACE",
-      "size": 146182910,
+      "size": 146933347,
       "subtitle": "YouTube with downloads, SponsorBlock and background play",
       "tintColor": "#FF0000",
-      "version": "1.2.2",
-      "versionDate": "2026-12-13T21:15:42Z",
+      "version": "1.3.0",
+      "versionDate": "2026-12-21T20:15:04Z",
       "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-21T20:15:04Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
+          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.51.1\n• Captions in PiP\n• Rename player buttons: tap a button in the button editor, including YouTube's own ⋯ items and Loop's \"On\"\n• Swipe to the next Short with comments open (Close Comments or Keep Comments)\n• Experiments page: turn YouTube's test features on or off, with search and topic filters\n• Remove Members-Only Videos\n• Remove Upcoming Streams\n• Remove Channel List on Subscriptions\n• Remove Join Button\n• Remove the ⓘ, sort and community buttons at the top of comments\n• Keep Previews Muted\n• Keep Tab Bar Visible\n• Disable Hints\n• Open Copied Link\n• Mute, Share and Copy Link player buttons\n• Original Audio: play the video's own language instead of an AI dub\n• Lock Hold Speed and Turn Off Hold to Speed Up\n• Turn Off Chapter Snapping\n• Time Left and 24-Hour End Time\n• Remove Fullscreen Title\n• Pinch zoom can be turned off\n• Queue: Only Add Queued Videos and Remove Watched from Queue\n• Shorts: remove the Shorts menu, ✦, Mute, More, channel, Subscribe, video title, links, progress bar, comment box and top bar\n• Shorts settings reorganized into Top Bar, Side Buttons, Video Info and When Paused\n• SponsorBlock: Mute segments, Duration Without Segments, Full Video Label, and see or replace your User ID\n• New tab choices: Movies, Courses, Playables and Charts\n• iPhone Duo Laptop OLED Black\n• Hide Premium Promos now also hides Get Premium on the You page and the Premium shelf on Home\n• Remove Mixes, Remove Posts and Remove Horizontal Shelves catch more, including news shelves\n• Loop now uses YouTube's own repeat, so videos play to the very end\n• Round account photos and faster gear submenus in Glass Menus\n\nFixed:\n• Feed jumping when ads were removed\n• Loop stopping after a while\n• Blank You tab after renaming it\n• Quality menu not reopening\n• Captions turning back on with Always Off\n• Remove Live on Home\n• Remove Notifications Button hiding a Notifications tab\n• Shorts auto-scroll skipping Shorts\n• Glass sheets cut off (one row and long sheets), in light mode, too wide in landscape, and the account switcher rows\n• Glass tab bar fill on quick drags\n• Back button and Accounts sharing one glass\n• Player buttons in light mode\n• Live pill text with glass player controls\n• Low Contrast on Shorts\n• iPad fullscreen bar\n• More videos cards covering the fullscreen buttons\n• App icon with a changed bundle ID, and the picker showing the current icon\n• Premium pop-ups still showing\n• TV Streams playing a dub instead of the original audio\n• Avoid Camera Hole leaving a 1pt gap\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.3.0_YouTube_21.51.1.ipa` for iOS 17 and newer\n• `YTKACE_1.3.0_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "size": 146933347,
+          "buildVersion": "21.51.1",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.2",
           "date": "2026-12-13T21:15:42Z",
