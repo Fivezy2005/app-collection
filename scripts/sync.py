@@ -370,13 +370,6 @@ TRACKED = [
         "version_from": "tag",
     },
     {
-        "bundleIdentifier": "com.thebcd69.bcd",
-        "repo": "thebcd69/bcd-games",
-        "asset_contains": ".ipa",
-        "asset_must_contain": "BCD.ipa",
-        "version_from": "tag",
-    },
-    {
         "bundleIdentifier": "com.github.cyrilpeng.veneranext",
         "repo": "CyrilPeng/Venera-Next",
         "asset_contains": ".ipa",
