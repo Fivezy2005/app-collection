@@ -402,16 +402,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta9/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2-beta1/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 14610111,
+      "size": 14616356,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.1-beta9",
-      "versionDate": "2026-12-18T21:18:19Z",
+      "version": "1.4.2-beta1",
+      "versionDate": "2026-12-22T01:01:49Z",
       "versions": [
+        {
+          "version": "1.4.2-beta1",
+          "date": "2026-12-22T01:01:49Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2-beta1/Quill.ipa",
+          "localizedDescription": "## Update 1.4.2 Beta 1\n\n**New:**\n* The Library warns when a certificate is revoked, expired or about to expire, and re-signs the affected apps in one tap\n* An arrow beside Get on a source app page lists older versions, and Version History has a Get button on each one\n* The first time an install fails, a short checklist covers VPN, certificate and Developer Mode. It only shows once\n* Shake your iPhone after deleting apps in the Library to bring them back\n\n**Changed:**\n* Signing now warns when Remove Provisioning is on, which leaves out the provisioning profile and usually makes iOS refuse the app with an integrity error",
+          "size": 14616356,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.1-beta9",
           "date": "2026-12-18T21:18:19Z",
@@ -442,14 +450,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta2/Quill.ipa",
           "localizedDescription": "## Update 1.4.1 Beta 2\n\n**Changed:**\n* Signing, importing and downloading now show the same popup as installing, with the app icon filling in as a pie, instead of the rounded capsule",
           "size": 14591646,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.0-beta8",
-          "date": "2026-12-13T18:23:52Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.0-beta8/Quill.ipa",
-          "localizedDescription": "## Update 1.4.0 Beta 8\n\n**New:**\n* Settings is reorganized into Certificates, Signing & Installation, Data and Appearance\n* Signing keeps an app's extensions (share sheets, widgets, Safari extensions) unless you sign with a free Apple ID. Advanced > App Extensions lists them with a switch for each\n* Sources has an Edit button to select and delete several sources, and a Sort By menu (Name, Newest First, Oldest First)\n* Signing, download and update progress now show in a rounded capsule with no timer or percent\n\n**Fixes:**\n* Library Edit no longer leaves an empty space to the left of the trash button",
-          "size": 14616382,
           "buildVersion": "201"
         }
       ]
@@ -2121,17 +2121,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7457780,
+      "size": 7459039,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.3-464",
-      "versionDate": "2026-12-16T19:00:49Z",
+      "version": "1.7.4-465",
+      "versionDate": "2026-12-22T01:39:55Z",
       "versions": [
+        {
+          "version": "1.7.4-465",
+          "date": "2026-12-22T01:39:55Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+          "localizedDescription": "iGhostVT 1.7.4-465 completes iDroid adaptation across `ighostvtd` peer authentication, PTY session startup, and package architecture detection; it connects to devices on any 1.7 release.\n\n- **iDroid adaptation (`ighostvtd` peer authentication).** Adds a generic, zero-regression whole-bundle container-mirror fallback in `PeerAuthenticator` for environments where `/var/jb/Applications/iGhostVT.app` is mirrored verbatim into `/private/var/containers/Bundle/Application/<UUID>/iGhostVT.app`: after verifying audit-token credentials and the client entitlement, `ighostvtd` requires the container bundle to be root-owned, non-group/world-writable, and an exact file-tree and SHA-256 mirror of `<installRoot>/Applications/iGhostVT.app`. Standard rootless, RootHide, and macOS Catalyst installs stay on their original paths unchanged.\n- **PTY exec-report resilience.** Updates `PTYSession` exec-report waiting to poll both the report pipe and PTY master alongside child image-path checks, preventing terminal connection hangs on kernel shims (such as iDroid's `ikernel`) where guest `execve` does not close `FD_CLOEXEC` descriptors while preserving immediate `POLLHUP` behavior on XNU.\n- **Package architecture detection.** Recognizes root-owned container mirrors of `/var/jb/Applications/iGhostVT.app` as `iphoneos-arm64` in `UpdateCheck` without affecting sideloaded or TrollStore installs.\n\nVerified on iDroid (iOS 27.2.1 rootless, live zsh terminal sessions) and RootHide virtual iPhones (iOS 26.4 and iOS 26.5), alongside the full PTY, container-mirror, and relay harnesses.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.4-465-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.4-465.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7459039,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.3-464",
           "date": "2026-12-16T19:00:49Z",
@@ -2163,14 +2171,6 @@
           "minOSVersion": "15.0",
           "size": 7341174,
           "version": "1.6.44-461"
-        },
-        {
-          "date": "2026-12-09T18:18:46Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
-          "localizedDescription": "iGhostVT 1.6.44-460 rolls the latest 1.6.43 fixes into 1.6.44 — independent per-window sidebar state, refined Mac Settings sheets, and balanced Live Activity row widths; it connects to devices on any 1.6 release.\n\n- Sidebar visibility, width, and collapsed device groups are kept per window instead of shared across every open window, while newly opened windows inherit your last-used layout.\n- In Settings on the Mac, the MCP Server sheet aligns its Address label with the first address and places Forget All on the bottom-left footer opposite Done; Accessible Devices drops the duplicate aggregate progress bar and shows Check for Updates only when an updatable device is selected and can be checked.\n- Live Activity session rows balance the title and directory widths so both stay legible alongside each other.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.44-460-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.44-460.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "minOSVersion": "15.0",
-          "size": 7364651,
-          "version": "1.6.44-460"
         }
       ]
     },
@@ -3613,17 +3613,25 @@
       "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
       "category": "games",
       "developerName": "999sian",
-      "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
+      "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
       "localizedDescription": "A native port of Super Smash Bros. Melee (NTSC-U 1.02) built from the decompilation project, with modern rendering and quality-of-life options. You must provide your own dump of the original game disc to play; no game data is included.",
       "minOSVersion": "14.0",
       "name": "Melee-PC",
-      "size": 10181174,
+      "size": 10361784,
       "subtitle": "Native port of Super Smash Bros. Melee",
       "tintColor": "#F08040",
-      "version": "0.4.2",
-      "versionDate": "2026-10-21T00:08:51Z",
+      "version": "0.5.0",
+      "versionDate": "2026-12-21T22:39:21Z",
       "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-21T22:39:21Z",
+          "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
+          "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\n\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\nthese artifacts** — the port reads everything, including its font atlases, from\nthe image you supply at runtime.\n\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\nGALP01) image boots experimentally, running the USA game code on PAL data with\nEnglish (UK) text.\n\n<!-- Published verbatim by the release job (gh release create --notes-file).\n     Per release: replace Highlights and Fixes, refresh Known issues and\n     Requirements, link earlier releases, and update the feature status table\n     in README.md (it is the single source\n     of truth for what works; nothing here may contradict it). -->\n\n## Highlights\n\n- **Kirby crash fixed.** Kirby wearing the Donkey Kong, Jigglypuff, Mewtwo or\n  Falco copy ability crashed as soon as he took knockback (#147). This was the\n  cause of most v0.4.2 access-violation crash reports (#178, #179, #180, #184,\n  #190, #191, #193).\n- **Adventure mode:** Ice Climbers now appear on Icicle Mountain (#150, #181),\n  and an enemy dropping a trophy no longer crashes the game (#149).\n- **Crash fixes:** Stamina Mode when a stage is picked (#169), Link's bow and\n  arrow (#195), Kirby's Chef sausages (#158), Kirby's up and back throws\n  freezing mid-air (#151), and saving on iOS (#161).\n- **New settings:** C-stick attacks in single-player modes (Gameplay, off by\n  default, #167); a DSU (Cemuhook) client for NSO GC Driver, DS4Windows and\n  other DSU servers (Controls, off by default, #139); Interface size up to\n  200%, and the launcher now sizes correctly on HiDPI displays (#154, #146).\n- **Upstream sync:** the decompilation is synced to doldecomp/melee\n  `cf1955f4c` (31 commits), aurora to `f77492f` (43 commits: a new present\n  path, controller profiles and GX fixes), and SDL to its 3.5 development\n  head.\n\n## Fixes\n\n- Graphics: textures drawn from a stale EFB copy, such as Jigglypuff's eyes on\n  Big Blue (#157, #156); the line behind the winner on the results screen (#153, #130);\n  Ganondorf's Warlock Punch glow turning green (#160); Kirby's Falcon and\n  Ganondorf hats untextured during the punch (#159).\n- Gameplay: Coin Battle and the Spare Change event's coins can be collected\n  again (#168, #162); a fighter's move ID was byte-swapped on little-endian\n  hosts, so, e.g., Samus's bomb could hit her while shielding (#152).\n- Input: each game tick now reads the GameCube adapter's and DSU's newest\n  report. Before, they reached the game on the frame boundary's clock, so a\n  one-frame input such as a pivot could be read twice or skipped (#174).\n  Keyboard input is unchanged.\n- Menus: the Name Entry screen animates out and disappears after B (#148); in\n  the F1 menu, Up and Down wrap within a settings page instead of leaving it\n  (#143).\n- Browser: no hang leaving stage select (#166); audio through an AudioWorklet\n  and the browser's preferred canvas format (#165); controllers read after the\n  frame's pacing sleep, about a frame less input lag (#164); a microsecond\n  clock for SDL and a fixed ARQ in-flight count (#163).\n- iOS: the game code's `printf`-style calls no longer cross the GCC/Clang\n  calling-convention boundary, which crashed creating a save (#161). A\n  link-time check keeps new ones from slipping back.\n- A failed assert or panic is now written to `melee-pc.log`; before, the game\n  exited with code 3 and nothing in the log (#189).\n- The Stamina stage test, which would have caught #169, is back in the test\n  suite; new regression tests cover #151, #152 and #195.\n\n## Known issues\n\nOpen reports are tracked on the [issue tracker](https://github.com/999sian/melee-pc/issues);\nthe numbers below link there.\n\n**All platforms**\n\n- A crash on the results screen with four Mr. Game & Watch is under\n  investigation (#188).\n- Two bars drawn at the top left in battle (#130) remain under investigation;\n  the results-screen line and Kirby's throws f",
+          "size": 10361784,
+          "minOSVersion": "14.0"
+        },
         {
           "date": "2026-10-21T00:08:51Z",
           "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
