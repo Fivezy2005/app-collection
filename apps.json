@@ -916,17 +916,25 @@
       "bundleIdentifier": "app.asxw.s001.ios",
       "category": "social",
       "developerName": "AsrielXuwu",
-      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
       "localizedDescription": "Swift C001APK: native SwiftUI Coolapk client with Liquid Glass UI.",
       "minOSVersion": "26.0",
       "name": "Swift C001APK",
-      "size": 10450528,
+      "size": 11329022,
       "subtitle": "Native Coolapk client",
       "tintColor": "#0FC060",
-      "version": "2.5.2",
-      "versionDate": "2026-12-12T09:51:33Z",
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T02:08:57Z",
       "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T02:08:57Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+          "localizedDescription": "## Swift C001APK（S001）v3.0.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v3.0.0`\n- **Commit**：`821b06f` — v3.0.0 - 现已可发布几乎所有类型的动态 - 话题/数码设备/应用/看看号等详情页可直接发布动态 - 调整分类滚轮/提示线的触控范围，增加分类滚轮/提示线默认收起不自动展开的选项，可调节提示线上下高度 - 优化发布动态按钮，新增收起/展开键盘按钮 - 优化动态中可跳转内容触发范围 - 修复应用详情页评论不加载的问题 - 优化发动态/评论/转发等弹窗中按钮的强调色\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v3.0.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.5.2...v3.0.0",
+          "size": 11329022,
+          "minOSVersion": "26.0"
+        },
         {
           "date": "2026-12-12T09:51:33Z",
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
@@ -958,14 +966,6 @@
           "minOSVersion": "26.0",
           "size": 10354082,
           "version": "2.2.7"
-        },
-        {
-          "date": "2026-12-02T20:54:48Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.3...v2.2.5",
-          "minOSVersion": "26.0",
-          "size": 14720338,
-          "version": "2.2.5"
         }
       ]
     },
@@ -1507,17 +1507,25 @@
       "bundleIdentifier": "mumu.pduola.WQManager",
       "category": "utilities",
       "developerName": "hseons",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/WQManager-0.7.2.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
       "localizedDescription": "一款面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具，无需越狱。可把某个 App 的数据目录打包成可校验的备份并写回原 App，也能只清理所选 App 的缓存与临时目录。所有数据都在本机处理，没有账号、没有统计、没有云端。",
       "minOSVersion": "26.0",
       "name": "WQManager",
-      "size": 1725248,
+      "size": 1800338,
       "subtitle": "无需越狱的 App 数据备份与缓存清理工具",
       "tintColor": "#242529",
-      "version": "0.7.1",
-      "versionDate": "2026-12-10T10:02:06Z",
+      "version": "0.7.2",
+      "versionDate": "2026-12-22T04:30:47Z",
       "versions": [
+        {
+          "version": "0.7.2",
+          "date": "2026-12-22T04:30:47Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/WQManager-0.7.2.ipa",
+          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升级提示**\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
+          "size": 1800338,
+          "minOSVersion": "26.0"
+        },
         {
           "date": "2026-12-10T10:02:06Z",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
@@ -1737,17 +1745,25 @@
       "bundleIdentifier": "org.moviepilot.app",
       "category": "entertainment",
       "developerName": "jxxghp",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
       "minOSVersion": "17.0",
       "name": "MoviePilot",
-      "size": 33169181,
+      "size": 33687885,
       "subtitle": "MoviePilot 的 iOS 原生客户端",
       "tintColor": "#8844F6",
-      "version": "2.1.4",
-      "versionDate": "2026-12-17T05:52:12Z",
+      "version": "2.1.5",
+      "versionDate": "2026-12-22T02:16:07Z",
       "versions": [
+        {
+          "version": "2.1.5",
+          "date": "2026-12-22T02:16:07Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-unsigned.ipa",
+          "localizedDescription": "MoviePilot **2.1.5** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **更多与设置界面重构**。三端重构「更多」与设置首页，按五组聚焦分类对齐 Web 菜单结构；精简外观设置与插件详情入口，移除订阅页右上角重复的默认订阅规则入口，并统一 Android 与鸿蒙的下拉刷新交互。\n- **智能助手设置对齐 Web**。三端补齐供应商预设、字典、OAuth 授权、连接测试与 MCP 设置；改进历史会话恢复与提示卡片样式，支持撤回未发出的消息，并优化 iOS 输入栏按钮对比度与图片/文件原生选择器。\n- **插件市场与插件渲染**。原生插件市场支持刷新上游仓库并统一状态机；三端统一已安装插件的来源绑定与「关于与来源绑定」面板；优化插件卡片通透渐变，补齐动态 JSON 页面原生渲染、安全 CSS 解析与响应式栅格。\n- **搜索、发现与登录**。站点资源搜索支持流式实时展示结果；Android 发现页刷新补齐继续观看与最新入库，iOS 优化发现页顶部软边缘过渡；三端登录页重设计为一屏紧凑布局并统一连接页视觉。\n- **iOS 字幕与弹幕修复**。字幕改为先描边后填充，弹幕改为单图层先描边后填充，消除字形内部黑线污染；统一字幕字体、文件管理与蓝光光盘导入为 UIKit 原生选择器。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.1.5` | `MoviePilot-2.1.5-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.1.5` | `MoviePilot-2.1.5-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Android（推荐）** | `2.1.5` | `MoviePilot-2.1.5-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.5` | `MoviePilot-2.1.5-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.5` | `MoviePilot-2.1.5-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `51`（Android 版本代码 `2010551`，HarmonyOS 版本代码 `2010551`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[21ff8b31fe3a2f9fc7ed36406aa7d91405807aab](https://github.com/jxxghp/MoviePilot-App/commit/21ff8b31fe3a2f9fc7ed36406aa7d91405807aab)。",
+          "size": 33687885,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1.4",
           "date": "2026-12-17T05:52:12Z",
@@ -1779,14 +1795,6 @@
           "minOSVersion": "17.0",
           "size": 53645556,
           "version": "2.1.1"
-        },
-        {
-          "date": "2026-12-02T23:36:18Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.0`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **播放体验全面升级**：章节列表支持 16:9 缩略图，Android 采用右侧章节抽屉，iOS 修复部分设备起播卡住与音频会话激活问题，三端补齐海报缩放与发现页视觉转场。\n- **多实例文件与整理流程**：文件浏览、媒体识别与整理支持实例级身份隔离，避免跨服务器误操作；管理员可在设置中查看服务器更新状态。\n- **插件与通知能力增强**：插件市场增加多维筛选，Android 支持通知驱动的按需刷新，iOS 通知扩展可展示海报、站点和插件图标。\n- **订阅工作台优化**：订阅编辑固定顶栏并独立滚动，搜索与筛选栏按需展开，取消操作移至表单底部独立展示；订阅文件详情支持跳转影片详情页。\n- **跨端认证与系统兼容性修复**：继续保留三端原生通行密钥、中文路径/IPv6/反代子路径规范化，以及 HarmonyOS 深浅色模式和应用图标兼容修复。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.0` | `MoviePilot-2.1.0-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.1.0` | `MoviePilot-2.1.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.0` | `MoviePilot-2.1.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.0` | `MoviePilot-2.1.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `46`（Android 版本代码 `2010046`，HarmonyOS 版本代码 `2010046`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[dbf0798c1128401e0d8c7daf2a2609826a22f1f2](https://github.com/jxxghp/MoviePilot-App/commit/dbf0798c1128401e0d8c7daf2a2609826a22f1f2)。",
-          "minOSVersion": "17.0",
-          "size": 53444096,
-          "version": "2.1.0"
         }
       ]
     },
@@ -3647,17 +3655,25 @@
       "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
       "category": "social",
       "developerName": "Eslzzyl",
-      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
       "localizedDescription": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。",
       "minOSVersion": "17.0",
       "name": "Pixiv-SwiftUI",
-      "size": 13400842,
+      "size": 13402745,
       "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端",
       "tintColor": "#13A1FD",
-      "version": "0.17.1",
-      "versionDate": "2026-12-21T02:55:32Z",
+      "version": "0.17.2",
+      "versionDate": "2026-12-22T03:33:47Z",
       "versions": [
+        {
+          "version": "0.17.2",
+          "date": "2026-12-22T03:33:47Z",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "localizedDescription": "此版本仅涉及 macOS 的两个问题修正，iOS 用户可以跳过。\r\n\r\n修复：\r\n- 插画详情页和预览窗口画质不一致时的崩溃\r\n- 预览窗口加载进度圆环和图片信息重叠的问题\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.1...v0.17.2",
+          "size": 13402745,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.17.1",
           "date": "2026-12-21T02:55:32Z",
