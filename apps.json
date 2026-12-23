@@ -164,16 +164,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "lemonteaau",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5923/PiliPlus-custom-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5926/PiliPlus-custom-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
       "name": "PiliPlus 海外加速版",
-      "size": 25168151,
+      "size": 25304150,
       "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
       "tintColor": "#FB7299",
-      "version": "2.2.1-fork.5923",
-      "versionDate": "2026-12-16T06:04:48Z",
+      "version": "2.2.1-fork.5926",
+      "versionDate": "2026-12-23T13:40:53Z",
       "versions": [
+        {
+          "version": "2.2.1-fork.5926",
+          "date": "2026-12-23T13:40:53Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5926/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "## 本版修改\n\n- 冷启动后首页推荐直接显示，不用再等骨架屏：每次打开后会在后台多取一批推荐和前几张封面存到本地，下次打开第一时间就能看到，而且是没看过的新内容。屏蔽词、拉黑用户照常生效；切换过账号或推荐来源、或者超过 3 天没打开时，仍然联网获取。不需要的话可以在 设置 → 推荐流设置 里关掉“提前准备下次启动的推荐”。\n- 没有网络时打开 App，首页会先显示上次存下的推荐；一条都没有时会提示连接错误并可以重试，不再一直停在骨架屏。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux。iOS 版是在本地 Mac 上打包的，其它平台由 GitHub Actions 构建。\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/72422c23d816e7d0b227f43f8917b04a1e2c2dd2) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/d6cf16cfe3f4b5c4dd65ea1a773562804f94d127)",
+          "size": 25304150
+        },
         {
           "version": "2.2.1-fork.5923",
           "date": "2026-12-16T06:04:48Z",
@@ -201,13 +208,6 @@
           "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 修复 iOS 上暂停一段时间（比如锁屏后）再继续播放时，画面卡住，甚至自动切到下一个视频的问题。原因是 iOS 挂起应用时会收回线程撕裂者本地代理的端口，现在恢复播放前会先检查并重新接上。\n- 播放意外中断时，不再当成“播放完成”去自动连播，而是在中断的位置重新加载，届时会提示“播放中断，正在重新加载”。\n- 更新提示新增“跳过此版本”按钮：跳过后，在上游发布更新的版本之前不再自动弹出更新提示；手动检查更新时照常显示。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/217fb54f51f6764176319bbdedab2a7522d75401) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/6d0b66e227a489048e66d2bbd663301cc0f78e05)",
           "size": 25139164,
           "version": "2.2.1-fork.5872"
-        },
-        {
-          "date": "2026-11-22T09:41:17Z",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5870/PiliPlus-custom-ios-unsigned.ipa",
-          "localizedDescription": "PiliPlus 海外加速版 2.2.1-fork.5870，基于上游 PiliPlus 2.2.1，内置 BTR 多线程下载。Unsigned IPA for AltStore / SideStore signing.",
-          "size": 25144060,
-          "version": "2.2.1-fork.5870"
         }
       ]
     },
@@ -285,16 +285,24 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
       "name": "Erosion-CN",
-      "size": 7186804,
+      "size": 7195573,
       "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
       "tintColor": "#CF7D46",
-      "version": "1.0.12",
-      "versionDate": "2026-12-23T05:14:41Z",
+      "version": "1.0.13",
+      "versionDate": "2026-12-23T14:54:03Z",
       "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-23T14:54:03Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` container, replacing the crash with a pre-flight check and clear resigning instructions.\n- Moved initial `MobileGestalt` sandbox authorization off the main thread with an inline progress indicator (#121), and displayed the backed-up OS build number (e.g. `24C101`) in the Factory Backup row.\n- Added Cainiao (`com.cainiao.cnwireless`) video splash-ad cache blocking rule (#120).\n- Synced built-in `AppleFlow v1.0.5` routing rules across `< 27.3` and `27.3+`.\n\n### 构建校验 / Checksum\n- File: `Erosion_v1.0.13_Bilingual.ipa` (`7195573` bytes)\n- SHA-256: `015f6af2783d0b82c895d01058bff4332be1438d890722b4dce3f3871cf3d477`",
+          "size": 7195573,
+          "buildVersion": "32"
+        },
         {
           "version": "1.0.12",
           "date": "2026-12-23T05:14:41Z",
@@ -326,14 +334,6 @@
           "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
           "size": 7088180,
           "version": "1.0.9"
-        },
-        {
-          "buildVersion": "32",
-          "date": "2026-11-28T02:48:12Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-          "size": 7081576,
-          "version": "1.0.8"
         }
       ]
     },
@@ -1295,17 +1295,25 @@
       "bundleIdentifier": "com.local.STV",
       "category": "entertainment",
       "developerName": "my-name-is-alan",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "minOSVersion": "16.0",
       "name": "i短剧",
-      "size": 55802529,
+      "size": 55813536,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "tintColor": "#F05060",
-      "version": "1.0.37-release",
-      "versionDate": "2026-12-20T19:11:12Z",
+      "version": "1.0.38-release",
+      "versionDate": "2026-12-23T06:35:37Z",
       "versions": [
+        {
+          "version": "1.0.38-release",
+          "date": "2026-12-23T06:35:37Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "localizedDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
+          "size": 55813536,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.37-release",
           "date": "2026-12-20T19:11:12Z",
@@ -1336,14 +1344,6 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
           "localizedDescription": "### 更新内容\n\n- **iOS 16 首页顶栏点击失灵与分页卡顿修复**：\n  - 修复 iOS 16 `TabView(.page)` 切换来源时因缺少 `visited` 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n  - iOS 16 下移除顶栏横向 `ScrollView` 内按钮的 `.contextMenu` 竞争手势与多余隐式动画，恢复轻点秒切。\n- **全 App 顶栏去模糊渐变与平滑滚动收起（iOS）**：\n  - 移除顶栏丑陋的 `.ultraThinMaterial` 模糊渐变雾与 `.scrollEdgeEffectStyle(.soft)` 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n  - 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n  - 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n- **二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）**：\n  - 移除会误改栈顶首页 `hidesBottomBarWhenPushed` 的 `HideBottomBarHelper` 与外层延迟锁，改用 iOS 18/26/27 原生 `UITabBarController.setTabBarHidden(_:animated:)` 统一接管进出动画，并提前 iOS 16–25 自定义底栏的返回回调时机，实现进二级页必隐藏、点返回或右滑松手瞬间滑出。\n- **漫画阅读器操作逻辑全面重构（iOS）**：\n  - 新增插件漫画章节正序自动规范化，彻底修复倒序章节导致「上一话 / 下一话」颠倒的问题。\n  - 新增「自动下一话」开关（默认开启，顶栏一键切换），支持竖屏条漫触底防抖无缝自动切话，以及左右翻页模式首末页点左右 1/3 无缝衔接上一话末页 / 下一话首页。\n  - 新增阅读器内章节目录抽屉（支持正序/倒序与当前话定位）；修复切章不重置缩放、重复跳旧页码、阅读进度越界及切章闪现上一话旧图等问题。\n\n---\n- **iOS**：包内版本 1.0.32 build 33（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.32-android（versionCode 132）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：39c92fd61877ae329db3c741b81982d9c1ddcdbc\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49355682951",
           "size": 62514322,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.28-release",
-          "date": "2026-12-13T15:56:56Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼容性错误分流处理。\n- **音乐模块 Coda × iDuanJu 全量重构（Android）**：\n  - 同步全新四 Tab 架构（推荐 · 探索 · 典藏 · 音乐库）、悬浮液态玻璃导航与 API 34 局部 Backdrop 防环崩溃修复、3D 典藏 Cover Flow、14 宫格情绪电台、全屏流光播放页与真实系统音量条同步、迷你播放条上滑展开 / 左滑关闭及详情页视觉升级。\n- **TVBox 导入流程简化与排错提示优化（Android）**：\n  - 一键导入：支持剪贴板订阅 / 配置自动识别直导、统一来源选择弹窗与本地文件多选（一次同时选中配置 JSON 与配套 `.jar` 自动配对）。\n  - 本地 `./xxx.jar` 自动配对：配置缺少本地库时在导入后、配置页、TVBox 主页及报错提示处直接提供「去导入本地文件」入口，自动按配置引用的文件名配对并重新加载。\n  - 报错人话化：`NoClassDefFoundError` / `NoSuchMethodError` 等不兼容报错补充「这份配置的 spider 与当前 App 版本不配套，建议更换配置源」提示。\n- **稳定性修复（Android）**：\n  - 修复长按底部导航栏左右拖动并放手切至「小说」Tab 时因 Dalvik 寄存器越界触发的 `VerifyError` 闪退。\n\n---\n- **iOS**：包内版本 1.0.28 build 29（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.28-android（versionCode 128）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f1030b0052efcdf529b718223c27e4ec3080a06f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49126455886",
-          "size": 61604786,
           "minOSVersion": "16.0"
         }
       ]
@@ -1475,17 +1475,25 @@
       "bundleIdentifier": "com.zephyr.breeze",
       "category": "entertainment",
       "developerName": "deretame",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
       "localizedDescription": "使用 Flutter 构建的跨平台漫画阅读器，漫画源以插件形式提供，内置插件商店，支持本地与云收藏。",
       "minOSVersion": "15.0",
       "name": "Breeze",
-      "size": 29177806,
+      "size": 29619872,
       "subtitle": "使用 Flutter 开发的插件化漫画阅读器",
       "tintColor": "#E03030",
-      "version": "3.1.4",
-      "versionDate": "2026-12-14T03:13:46Z",
+      "version": "3.1.5",
+      "versionDate": "2026-12-23T10:23:15Z",
       "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-23T10:23:15Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.5]\n\n### 功能更新\n\n- 书架新增滑动多选与批量整理功能：多选模式下支持从卡片右上角拖拽滑动连续选择，也可通过长按或右键菜单直接起手拖选；新建文件夹时支持实时预览效果并从当前目录挑选内容直接加入；同时支持「解散文件夹」功能，解散后保留内部漫画与子文件夹并移回上级目录 by [wCSnDb](https://github.com/wCSnDb)\n- 收藏与下载书架新增「文件夹排序」功能，支持拖动或置顶手动调整当前目录的文件夹顺序，也可一键恢复默认排序（支持云同步）\n- 书架目标文件夹选择弹窗支持搜索文件夹并展示文件夹封面\n- 书架筛选新增「隐藏文件夹及内部漫画」开关，开启后可同时隐藏文件夹及其内部的漫画条目\n- 新增批量取消下载功能：下载任务页顶栏新增「取消全部」按钮，漫画分组卡片新增「取消该漫画的全部任务」按钮，漫画详情页多选底栏新增「取消下载」按钮，可批量取消下载中或排队中的章节 by [StarGazer114](https://github.com/StarGazer114)\n- 漫画详情页长按收藏按钮添加未收藏漫画时，默认勾选根目录，可直接确认收藏\n\n### 修复\n\n- 修复从第一话连续阅读至最后一话（或到达首末话边界）时列表意外跳回第一页的问题\n- 修复本地导入的漫画从收藏和历史记录中无法正常打开的问题，并在收藏页隐藏本地漫画不支持的下载入口\n- 修复云同步后空书架未自动刷新、部分情况下同步异常跳过，以及云端暂无漫画数据时手动同步误报成功的问题\n- 修复快速退出或切换漫画时阅读进度偶发未保存，以及下载状态与队列调度异常的问题\n- 修复首章尚未记录时取消下载无效、取消指定任务时误取消正在下载任务，以及取消后进度回写导致任务重新出现的问题 by [StarGazer114](https://github.com/StarGazer114)\n\n### 优化\n\n- 优化下载期间的阅读性能，提升流畅度 by [StarGazer114](https://github.com/StarGazer114)\n- 优化部分界面性能与列表滑动流畅度\n- 优化书架增删与整理时的列表交互，原地更新封面与数量并伴随补位过渡动画 by [wCSnDb](https://github.com/wCSnDb)\n- 为书架进入与退出文件夹添加双向过渡动画\n\n### ui调整\n\n- 调整目标文件夹选择弹窗中「新建文件夹」入口位置，移至根目录行右侧，与子文件夹行的新建按钮样式保持一致\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.5.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/windows-installer-v3.1.5.exe) |\n| **macOS** | [Breeze-macOS-v3.1.5.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-macOS-v3.1.5.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.5.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/app-arm64-v8a-release-v3.1.5.apk) |\n| **iOS** | [Breeze-iOS-v3.1.5.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa) |\n| **Linux** | [breeze-v3.1.5.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/breeze-v3.1.5.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.5_amd64-v3.1.5.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/breeze_3.1.5_amd64-v3.1.5.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.5.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-ohos-arm64-v3.1.5.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
+          "size": 29619872,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.1.4",
           "date": "2026-12-14T03:13:46Z",
@@ -1516,17 +1524,25 @@
       "bundleIdentifier": "mumu.pduola.WQManager",
       "category": "utilities",
       "developerName": "hseons",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/WQManager-0.7.2.ipa",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
       "localizedDescription": "一款面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具，无需越狱。可把某个 App 的数据目录打包成可校验的备份并写回原 App，也能只清理所选 App 的缓存与临时目录。所有数据都在本机处理，没有账号、没有统计、没有云端。",
       "minOSVersion": "26.0",
       "name": "WQManager",
-      "size": 1800338,
+      "size": 1830324,
       "subtitle": "无需越狱的 App 数据备份与缓存清理工具",
       "tintColor": "#242529",
-      "version": "0.7.2",
-      "versionDate": "2026-12-22T04:30:47Z",
+      "version": "0.7.3",
+      "versionDate": "2026-12-23T08:08:16Z",
       "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2026-12-23T08:08:16Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
+          "localizedDescription": "**WQManager 0.7.3 与 HDManager 0.7.3**\n\n- 备份和恢复校验无法创建目录枚举器时返回错误，不再把枚举失败当成空目录。\n- 恢复写入失败后，自动回滚前再次核对目标容器和 App 运行状态；若目标正在运行，或状态未知且用户未确认关闭，保留恢复日志和安全备份，待关闭 App 后再修复。\n- 读取目录和校验文件遇到权限错误时重试授权。\n- 完整查找后未找到名称库的结果缓存一天，手动刷新可立即重试；共享容器列表在后台解析名称，滚动时不再同步查库。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.3.ipa` | WQManager 0.7.3（构建 13），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.3.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.3-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.3.ipa` | HDManager 0.7.3（构建 15），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.3.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.3-dSYM.zip` | HDManager 调试符号 |\n\n```\n4680d544a44b66a7a9eb721210d0915427673c71d76ab2c574d162ed4979331b  WQManager-0.7.3.ipa\n128e28e571e720069c0923f981f14e29a7a55b89c49b66806fb8858f394a867f  HDmanager-0.7.3.ipa\n```\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。",
+          "size": 1830324,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.7.2",
           "date": "2026-12-22T04:30:47Z",
@@ -1967,17 +1983,25 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "category": "utilities",
       "developerName": "kolbicz",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
       "minOSVersion": "26.0",
       "name": "WQ Files",
-      "size": 4304521,
+      "size": 4370774,
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "tintColor": "#1E8FC7",
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T14:59:39Z",
       "versions": [
+        {
+          "version": "0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\n## New\n\n- **Merge folders when moving (#134):** when a folder with the same name is already there, **Move Here** now asks. Before, it refused the move.\n  - **Merge and Replace** works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n  - Replaced files are backed up first, together in one backup.\n  - The move is checked before anything changes. If it fails later, everything is put back as it was.\n  - The files of a SQLite database move together. A database that's in use isn't moved.\n  - Close the app that uses the files first.\n- **Lock a file (#101):** touch and hold a file, choose **Get Info** and tap **Locked**. Until you unlock it, the file can't be changed, replaced, renamed or deleted, not even by iOS unless it removes the lock.\n  - A tester's locked file in Library/Caches kept its changes after a restart on iOS 27.3.1.\n  - It works for files, not folders. iOS may refuse to lock some files.\n  - The app or iOS service that uses the file may stop working correctly.\n  - Copies and backups of a locked file aren't locked. Cache Cleaner still removes locked files.\n- **Delete Permanently (#135):** next to **Delete**. It keeps no copy in Backups, so it asks a second time. Backups made earlier stay.\n- **Search in plist files (#126):** the search field in the plist editor finds keys and values at every level below the one you're in, up to 500 matches. Tap a match to go to it.\n- **Names for backups (#139):** tap an app in Apps and choose **Rename Backup…**, or touch and hold a backup in App Backups and choose **Rename**. The name is shown with the date, so backups of several accounts are easy to tell apart.\n  - The name stays with the backup when you share it and import it on another device with this version.\n  - Backups from old versions without a backup manifest can't be named.\n- **Names for Favorites (#136):** touch and hold a Favorite and choose **Rename**. The folder itself isn't renamed. Leave the name empty to show the original one again.\n- **Load Apps Automatically (#138):** turn it off in Settings and Apps and App Data no longer read every app when you open them. They show the last list, or stay empty, until you pull down. It's on by default.\n\n## Improved\n\n- **ZIPs over 4 GB (#137):** Compress and sharing a backup or folder no longer stop at 4 GB, and single files can be larger too. A ZIP can hold up to 100,000 items instead of 65,535. The ZIP needs enough free space on the device.\n- **Show in Folder (#135):** an arrow at the top right opens the folder above. Back still leads to the results.\n- **Move and Copy (#135):** the note on how to continue appears only the first time.\n- **Rename (#138)** is first in the touch and hold menu.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nTEKHD asked for ZIPs over 4 GB ([#137](https://github.com/kolbicz/WQFiles/issues/137)). whatthesigmafeinfin asked to merge folders when moving, and tested it ([#134](https://github.com/kolbicz/WQFiles/issues/134)). jhzhang09 asked for locking files, and tested it ([#101](https://github.com/kolbicz/WQFiles/is",
+          "size": 4370774,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.90",
           "date": "2026-12-22T12:24:13Z",
@@ -2008,14 +2032,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a folder's search field and choose **This Folder** or **Subfolders**. With Subfolders, type a name and tap Search to search everything below. The choice is remembered.\n- **Search results like a folder (#112):** in **Search Inside Folders** and **Largest Files**:\n  - Each result shows its size, kind and date, with the folder it's in below.\n  - ••• › **List** or **Icons**, and **Thumbnails**, the same setting as in folders.\n  - ••• › **Sort By**, in the same order as folders. Largest Files stays largest first.\n- **Copy several items (#112):** in Select, **Copy** sits next to Move, in folders and in search results. Open the destination and tap **Copy Here**. Anything moved or changed after you selected it is skipped and named, and the rest is copied. A name that's taken gets \"Name 2\".\n- **Path suggestions in Go to Path (#108):** as you type, matching folders and files appear under the field. Tap a folder to continue into it, like Tab in a shell, or a file to complete the path. Hidden entries appear once you type a dot. Where iOS won't list a folder, such as /private or /private/var, the folders on the way to the places WQ Files knows are suggested instead.\n- **Share Names / Share Paths:** in Select, share the selected names (in a folder) or full paths (in search results) as text, through AirDrop, Messages or Copy.\n\n## Changed\n\n- **Sizes count the space on disk (#110):** folder sizes, Apps, the Cache Cleaner and Largest Files count what a file takes on disk, as iOS Settings does. A sparse file, such as a disk image, no longer counts at its full length: its row shows \"(… on disk)\", and **Get Info** has an **On Disk** line.\n- **Sort By:** the direction is a choice of its own, such as **A–Z / Z–A**, **Newest / Oldest first** or **Largest / Smallest first**, instead of tapping the selected sort again.\n- **iPhone Duo (#111):** WQ Files fills the whole open screen, without the black bars or the strip on the right. iOS 27 sizes an app by the SDK its binary names; the build now names SDK 27.1. Nothing changes on other devices or on iOS 15 to 18.\n\n## Fixed\n\n- **Media controls opened WQ Files:** after a video or song played in WQ Files, tapping the media controls in the Dynamic Island, on the Lock Screen or in Control Center could open WQ Files, even after it was quit. The player now gives the audio back to other apps when it closes.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Docs\n\n- README: users report hotd0g working on iOS 27.3 and 27.4 beta 1 (#105).\n- README, Build and signing: how the build names SDK 27.1 while built with Xcode 26.\n\n## Credit\n\nhhh2210 found why the iPhone Duo's open screen was letterboxed, worked out the SDK version that fixes it, and tested the fix on a real Duo ([#111](https://github.com/kolbicz/WQFiles/pull/111)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "size": 4032978,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.73",
-          "date": "2026-12-16T11:50:24Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.73\n\nFolders can be shown as icons, pictures and videos get thumbnails, and search results can be selected to move or delete several at once. Files that iOS won't let you save now open read-only instead of failing at Save.\n\n## New\n\n- **Icons view:** in any folder, ••• › **List** or **Icons**. Icons is a grid of tiles with the same tap, long-press menu and Select as the list.\n- **Thumbnails:** pictures and videos show a preview in the list, the grid and search results. On by default. Pictures over 40 MB keep their icon.\n- **File kinds:** the list shows each file's kind, such as \"JPEG image\", between its size and date.\n- **Select search results:** in **Search Inside Folders** and **Largest Files**, tap Select, then move or delete several results at once. Deleting works the same way as on a folder screen.\n\n## Changed\n\n- **Files iOS won't let you save open read-only (#101).** Before a viewer opens, WQ Files checks whether the file can be saved, without changing it. If it can't, the text, plist, hex and SQLite viewers open read-only, so an edit no longer fails only when you tap Save. The text and hex viewers say \"read only\" at the top.\n- **Apps during a scan (#109):** tapping an app while a scan runs opens its sheet with **Open Data Folder** and **Copy Bundle ID**, instead of doing nothing. Back up, restore and clear become available when the scan is done. During a backup, restore or clear, taps still wait.\n- **hotd0g setup comes to you (#107):** when hotd0g is the only route, other apps' folders fail and there is no carrier, the startup check opens **Set Up hotd0g Without iCloud** by itself, once per launch. Before, you had to find hotd0g Local Setup in Troubleshooting.\n- **System Data and System Groups (#103)** are hidden when the signature has no App Group. Without one only hotd0g runs, and it can't reach those areas, so on iOS 27 they were offered but failed to open. A note about hotd0g is shown instead.\n\n## Fixed\n\n- **Apps, Cache Cleaner:** while a scan runs, the \"Last scanned\" line no longer shows the previous scan's date, which read like the running one's. It comes back with the old results if you pause.\n- **Cache Cleaner:** with folders or files you added yourself in the list, the heading now says how many items there are, instead of counting them as apps and extensions.\n- **Flow Home:** fixed a memory error in drawing the wave lines on the Flow cards.\n\n## Translations\n\n- The new **List**, **Icons** and **Thumbnails** options and the Apps scan note are translated in every language.\n\n## Docs\n\n- README: on iOS 27.2.1, Library opens in part (#101). hotd0g grants Library and Logs/CrashReporter, but Caches and Preferences are refused by both routes.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
-          "size": 4009125,
           "minOSVersion": "26.0"
         }
       ]
@@ -2741,17 +2757,25 @@
       "bundleIdentifier": "com.wqguard.app",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
       "localizedDescription": "面向 iOS 26.2+ / iOS 27.x 的零依赖、100% 物理只读沙盒逃逸检测引擎、Mach-O 静态二进制审计与多端固件 CVE 防护系统",
       "minOSVersion": "16.0",
       "name": "WQGuard",
-      "size": 2952060,
+      "size": 3027285,
       "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具",
       "tintColor": "#00C7A5",
-      "version": "1.4.0",
-      "versionDate": "2026-12-22T18:52:31Z",
+      "version": "1.4.2",
+      "versionDate": "2026-12-23T14:39:25Z",
       "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-23T14:39:25Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "localizedDescription": "### 更新内容\n\n- 新增 `CVE-2026-114015` 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、`wloc-mitm` 与 `boringfail` 载荷、`com.apple.private.necp*` / `neagent*` 私有网络拦截权限，以及侧载 `NetworkExtension` 隧道配合 `/clls/wloc` 的本机回环劫持元组（支持 Go `__rodata`、Rust `__const` 非 NUL 字符串表及跨组件拆分包）。\n- 新增侧载全机流量隧道前置提醒（`NetworkExtension:SideloadedTunnel`，留意级），无需声明 App Groups 即可识别含 `packet-tunnel-provider`、`allow-vpn`、`com.apple.networkextension.*` 或 `NEPacketTunnelProvider` 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT `NEHotspot*` 配网应用均保持零误报。\n- 新增 `installation_proxy`（`PluginKitPlugins`）与 `xcrun devicectl`（`appExtensions` / `ExtensionKit`）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 `.systemextension` 嵌套包兼容。\n- 调整多端防 Brotli 溢出护盾规则与测试套件版本至 `v1.4.2`（`Build 31`，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\n\n### Release Notes (English)\n\n- Added high-risk static and registry detection for `CVE-2026-114015` on-device TLS MITM payloads, covering malformed X.509 leaf `TBSCertificate` stripping routines, `wloc-mitm` and `boringfail` indicators, restricted `com.apple.private.necp*` / `neagent*` entitlements, and split-component `NetworkExtension` + `/clls/wloc` local loopback hijack tuples across Mach-O, Go `__rodata`, and Rust `__const` sections.\n- Added caution-tier detection (`NetworkExtension:SideloadedTunnel`) for non-App-Store and non-TestFlight sideloaded apps and extensions declaring full-traffic tunnel capabilities with zero App Groups, while keeping verified App Store / TestFlight VPN clients, Apple system services, and IoT `NEHotspot*` helpers free of false positives.\n- Extended `LockdownInstProxyClient` and `InstalledAppRegistryScanner` to parse `PluginKitPlugins`, `ExtensionKit` extension attributes, and `devicectl` `appExtensions` snapshots, alongside self-sealed `.systemextension` nested bundle support.\n- Updated multi-client Brotli downgrade shields and test suites to `v1.4.2` (`Build 31`, 1,040 passing tests across 53 XCTest suites).\n\n### 产物校验 (SHA-256)\n\n| 文件 | 大小 / 平台 | SHA-256 |\n|---|---|---|\n| `WQGuard_v1.4.2.ipa` | 2.9 MB | `7e1e7f160a45b4e9a5153053ff30a229f1d77ab043c102165b7e98c9dc356ba3` |\n| `WQGuard-Brotli-Shield.sgmodule` | Surge | `9c3853cba95335fc32e74cc08e34eb8f9a29856a02dc3b2e3993e2a2ec72f0e3` |\n| `WQGuard-Brotli-Shield.module` | Shadowrocket | `e696f07d38d1e7a30a845d71f81c15bdeec26f70d0a9c3d29f9692fd4cae1c4f` |\n| `WQGuard-Brotli-Shield.conf` | Quantumult X | `5d14a68211afd8d19c529d32294c8f178e9f3966c41fc2da48bb18b8bb13ba3f` |\n| `WQGuard-Brotli-Shield.plugin` | Loon | `da34c10c7a79e2e980fe8e61f901ede115dee8bccfe8301843be45f09ad3e8ad` |\n| `WQGuard-Brotli-Shield.stoverride` | Stash | `0cbae7d5c380e6655ee8b8e74c213c0f9ee9dffcefa9a2f1f6f55a0be831432f` |",
+          "size": 3027285,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-22T18:52:31Z",
@@ -2890,17 +2914,25 @@
       "bundleIdentifier": "com.twindesk.ios",
       "category": "utilities",
       "developerName": "Inuka Asith",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
       "minOSVersion": "16.0",
       "name": "TwinDesk",
-      "size": 4517062,
+      "size": 5707204,
       "subtitle": "Use your iPhone and your computers as one desk",
       "tintColor": "#5E5CE6",
-      "version": "3.3.5",
-      "versionDate": "2026-12-15T04:14:39Z",
+      "version": "3.4.0",
+      "versionDate": "2026-12-23T14:10:53Z",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-23T14:10:53Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+          "localizedDescription": "## TwinDesk 3.4.0: Make it yours. Plugins, Automations, themes and a fully customizable TwinDesk\r\n\r\nEverything in TwinDesk is now yours to change. A **plugin store** adds whole features: **AI agents** that use your phone as far as you allow, a **command palette** for everything, eight new **crossing animations**, **phone games on your keyboard**, **automations** and more. **Themes** change the look. **Home, the sidebar and the pages** are yours to arrange, on the computer and on the phone. And **Share by QR code** sends files to any device on your network, even one without TwinDesk.\r\n\r\n![TwinDesk 3.4](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v34-hero.jpg)\r\n\r\n## ⬇️ Get TwinDesk 3.4.0\r\n\r\nPick your device. Every computer and phone you pair should run 3.4.0; an older one still connects, and a new feature turns on once both sides have it.\r\n\r\n#### Standard\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-Setup-3.4.0.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-Setup-3.4.0-arm64.exe) | Windows 10 or 11 (ARM: Windows 11 on ARM) |\r\n| 🍎 **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-arm64.dmg) · [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-x64_Intel.dmg) | macOS 13 Ventura or newer |\r\n| 🤖 **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-full.apk) · [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0.apk) | Android 10 or newer (wireless debugging: 11). Full adds notification access, SMS and Accessibility |\r\n| 📺 **Android TV** | [TwinDesk TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-TV-3.4.0.apk) | Android TV 7.0 or newer |\r\n| 📱 **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa) | iOS and iPadOS 16 or newer, sideloaded |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-amd64.deb) · [.deb ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-arm64.deb) · [AppImage x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-x86_64.AppImage) · [AppImage ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-arm64.AppImage) | .deb: Debian, Ubuntu and their family. AppImage: most 64-bit distributions |\r\n| 🌐 **Any browser** | Turn on **TwinDesk Web** on a computer, then open `twindesk.local` | Any recent browser |\r\n\r\n#### Pro (free)\r\n\r\nEverything in Standard, plus a system service, so the mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and (System-wide) the login screen. Pro adds biometric unlock from your phone and can manage the mesh. It installs over Standard.\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-Setup-3.4.0.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-Setup-3.4.0-arm64.exe) | Windows 10 or 11 |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-amd64.deb) · [.deb ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-arm64.deb) · [AppImage x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-x86_64.AppImage) · [AppImage ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-arm64.AppImage) | As Standard |\r\n\r\n#### Portable\r\n\r\nNo install. Without administrator rights it does everything that doesn't need them; run as administrator it also sets up the fire",
+          "size": 5707204,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.3.5",
           "date": "2026-12-15T04:14:39Z",
@@ -2932,14 +2964,6 @@
           "minOSVersion": "16.0",
           "size": 4283611,
           "version": "3.3.1"
-        },
-        {
-          "date": "2026-12-03T16:10:29Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk.ipa",
-          "localizedDescription": "## TwinDesk 3.3.2: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\n### 🩹 What 3.3.2 fixes\r\n\r\n- **Photos: the viewer opened below the grid instead of over the window** (#413), on the Mac, Windows, Linux and Multi-device.\r\n- **Windows: \"Location is not available\" for the phone's drive at every connect** (#415). The phone's shared folder now mounts quietly by itself; **Open** still shows it.\r\n- **Photos › Copy did nothing on the computer** (#414). The picture now goes on the clipboard.\r\n- **Windows: the copy shortcut with files selected on the desktop** (#410) copies them, as it does in File Explorer.\r\n- **Android: says when Android blocks TwinDesk from the Wi-Fi network** (#411). When Android 17 refuses every discovery packet (Nearby devices not allowed, often after updating from 3.3.0), Overview says so and opens TwinDesk's permissions. Before, the packets were dropped silently.\r\n- **Windows: an iPhone's Bluetooth link stays up beside Wi-Fi**, and the computer's invites now reach a linked iPhone, so it comes back after the background.\r\n- **iPhones and Windows PCs whose Bluetooth can't advertise**: some Windows adapters abort advertising every time, so the iPhone never found the PC. The iPhone now advertises for such a computer and Windows links to it. Update the iPhone app and the Windows app.\r\n- **Multi-device portals: back through any portal**, landing on that portal's own stretch, and a new *When to hold the keys* (going there, coming back or both) on the Cursor portals card (#401, #408 by @pengusto).\r\n- **Android screen viewer: zoom in Touchpad mode on any screen** (#390 by @alexlsilva7). Pinch to enlarge even when the computer can't send a sharper picture, three fingers to pan.\r\n\r\n#### And from 3.3.1\r\n\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found through Windows' own brightness control.\r\n- **The Cursor portals card shows on the Mouse page** (#398, #399 by @pengusto), in Multi-device on the Mac and on every Windows and Linux Mouse page. The Jump to a device card is translated (#400 by @pengusto).\r\n- **Shortcuts from Logi Options+, Stream Deck and similar tools keep their modifiers** when they go to another computer from a Mac (#396, #397 by @hughesyadaddy).\r\n- **Windows: the pointer keeps up with fast moves** on the fast input lane (#392, #393 by @hughesyadaddy).\r\n\r\nEverything else is 3.3.0, below.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.3](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-hero.jpg)\r\n\r\n3.3 rebuilds **Multi-device** around what each device can do. Every screen goes where you drag it, a shortcut jumps the pointer to any monitor, a manager computer looks after the others, and your phone unlocks them. The **File Shelf** holds files on their way somewhere, the **Deck** becomes a desk dashboard, and **controllers**, **photos** and the **phone's internet** can now be shared too.\r\n\r\n### ⬇️ Download\r\n\r\n#### TwinDesk Standard Edition\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk-Setup-3.3.2.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk-Setup-3.3.2-arm64.exe) |\r\n| **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk-3.3.2-arm64.dmg) \\| [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk-3.3.2-x64_Intel.dmg) \\| Homebrew: `brew install --cask inukaasith/twindesk/twindesk` |\r\n| **Android** | [Full](https://github.com/InukaAsith/Twin",
-          "minOSVersion": "16.0",
-          "size": 4315771,
-          "version": "3.3.2"
         }
       ]
     },
@@ -5244,11 +5268,11 @@
       ]
     },
     {
-      "buildVersion": "2155",
+      "buildVersion": "2205",
       "bundleIdentifier": "com.lollipopkit.toolbox",
       "category": "utilities",
       "developerName": "lollipopkit",
-      "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_NoSign.ipa",
+      "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2205/ServerBox_v1.0.2205_NoSign.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
       "minOSVersion": "15.0",
@@ -5261,12 +5285,21 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
       ],
-      "size": 67842051,
+      "size": 75413738,
       "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
       "tintColor": "#E06060",
-      "version": "1.0.2155",
-      "versionDate": "2026-12-20T09:27:01Z",
+      "version": "1.0.2205",
+      "versionDate": "2026-12-23T16:14:14Z",
       "versions": [
+        {
+          "version": "1.0.2205",
+          "date": "2026-12-23T16:14:14Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2205/ServerBox_v1.0.2205_NoSign.ipa",
+          "localizedDescription": "### Added\n\n- **Plugins:** cron, users, services, firewall, storage, sensors, GPU, battery, shares, iperf, processes and benchmark are now signed plugins that ship with the app and can be turned off or updated on their own. Browse the catalog under Settings → Plugins, add other catalog sources, and turn on automatic updates for official plugins.\n- **Upgrade the Monitor from the server page:** a server whose Monitor is out of date says so on its detail page, and the upgrade runs from there with its log.\n- **More file actions over the Monitor:** extract archives, edit in a terminal editor, upload and download on servers reached through the Monitor, and use the sudo key in their terminals.\n- **Run several snippets on several servers:** choose the order and whether to stop on an error, follow progress by server and step, retry what failed, or continue in a terminal.\n- **Wake terminals for synced input:** turning on input sync in a workspace shows which terminals are not connected and can wake them one by one or together.\n- **Terminal shortcuts and sorting:** optional Ctrl+C to copy a selection and Ctrl+A to select all; the terminal page can sort by server order or by when a server was added.\n- **Connection timeout setting:** 1 to 120 seconds, 15 by default, for every kind of connection.\n- **Back to Simple mode:** a server set up in Advanced mode can return to Simple mode, choosing the route to keep.\n- **Winter icon and snow:** a snowy app icon on iOS and Android, and optional snow on the home page that piles up on the bottom bar. Both are offered from December to February; the snow is off by default.\n\n### Changed\n\n- **ProxyCommand needs your approval on each device:** after updating, a server reached only through a ProxyCommand stays disconnected until you connect to it once by hand and approve the command. Commands that arrive through sync or a backup are asked about as well.\n- **Benchmarks start over:** benchmark results saved by earlier versions are not carried into the benchmark plugin.\n- **Post-quantum encryption for backups and sync:** new keys use ML-KEM-768 with X25519. An existing sync key is upgraded when you choose to; update your other devices first, since earlier versions cannot read what the upgraded key protects.\n- **Ready for Monitor 0.6.0:** the coming Monitor 0.6.0 only accepts this version of the app or later. Update the app on every device before upgrading the Monitor.\n- **API tokens and MCP policy ask for the password:** changing a Monitor API token or the global MCP policy now requires the account password.\n- **About page and status layout:** the About page is redesigned with its own update check, and the Crisp status layout is removed.\n\n### Fixed\n\n- **Security hardening:** stricter checks on file names and paths in transfers, archives, backups and shared folders, on plugin network access, and on snippets and agent credentials; updated Rust dependencies with known advisories.\n- **Sync and restore keep the server order:** restoring on another device also reconnects per-server settings, history and snippets to the right servers.\n- **Files written with sudo:** saving through sudo keeps the file's owner and permissions, and downloads keep their ordinary names.\n- **Servers with another way in keep refreshing:** a route that cannot be used in the background no longer stops the others from being tried.\n- **Status cards stuck at the wrong height:** cards no longer stay cut off or oversized after switching tabs.\n- **iOS terminal font:** a picked font file is kept after restarting the app.\n- **Theme store preview:** the preview no longer shows an extra row of colors.\n- **Untranslated labels:** the remaining English labels on the server page are translated in every language.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**Full Changelog**: https://github.com/lollipopkit/ServerBox/compare/v1.0.2155...v1.0.2205",
+          "size": 75413738,
+          "buildVersion": "2205",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.2155",
           "date": "2026-12-20T09:27:01Z",
@@ -5599,17 +5632,25 @@
       "bundleIdentifier": "com.cupo.x",
       "category": "entertainment",
       "developerName": "kbykb",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.31/CupO-X-v1.0.31-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "CupO-X",
-      "size": 16890334,
+      "size": 16990294,
       "subtitle": "影音娱乐 · 上游 kbykb",
       "tintColor": "#4E8DF5",
-      "version": "1.0.31",
-      "versionDate": "2026-12-22T20:43:47Z",
+      "version": "1.0.32",
+      "versionDate": "2026-12-23T13:26:30Z",
       "versions": [
+        {
+          "version": "1.0.32",
+          "date": "2026-12-23T13:26:30Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
+          "localizedDescription": "## 更新亮点\n\n- **4K 字幕全链路重做与外挂字幕打通**：新增位图/文本字幕混合渲染路由（彻底解决位图字幕不显示且防止重影与 Android 缺字豆腐块），全面接回夸克/UC/百度网盘同目录及 `Subs/` 与 CatVod 外挂字幕（走本机鉴权代理并自动将 GBK/UTF-16 转为 UTF-8），支持简中优先与用户语言偏好记忆、字幕时间轴偏移（`±0.5s`）、字号与底边高度调节、手动挂外挂字幕，Apple 杜比 Native EDR 模式新增一键切至 `libmpv` 启用完整字幕；\n- **播放内核与容错全面升级**：修复本地代理将 DASH `.mpd` 误判为 HLS 报 502；新增网盘/CDN 直链过期自动无感刷新并续播原进度、点播（VOD）打开失败自动顺延下一条可用线路；音频放开 130% 音量增益、音画同步偏移（`±0.1s`）与 2.0/自动声道切换；\n- **追剧与五端操控体验补齐**：新增按剧记忆片头/片尾自动跳过、MKV 章节菜单、下一集 5 秒可取消倒计时与静默预解析；手机端补齐长按 2x 倍速与屏幕锁防误触，桌面补全倍速/字幕微调/切轨快捷键，TV 端支持左右长按加速快进与直播数字键换台；进度条拖动与续播改用精确定位，播放器实时展示硬解/软解状态并接入 Android 来电/音频焦点自动暂停。",
+          "size": 16990294,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.31",
           "date": "2026-12-22T20:43:47Z",
@@ -5965,17 +6006,25 @@
       "bundleIdentifier": "com.guohuiyuan.musicdl",
       "category": "entertainment",
       "developerName": "guohuiyuan",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
       "localizedDescription": "提供多来源音乐搜索与下载，请仅获取获授权的内容。\n\n上游项目：https://github.com/guohuiyuan/go-music-dl",
       "minOSVersion": "13.0",
       "name": "MusicDL",
-      "size": 15677617,
+      "size": 15698189,
       "subtitle": "音乐搜索与下载",
       "tintColor": "#B45384",
-      "version": "1.1.11",
-      "versionDate": "2026-12-19T10:30:02Z",
+      "version": "1.1.12",
+      "versionDate": "2026-12-23T11:53:17Z",
       "versions": [
+        {
+          "version": "1.1.12",
+          "date": "2026-12-23T11:53:17Z",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "## Changelog\n* f74a1292706fbedb8f117f01f1301875af2289fe Build CLI archives alongside macOS installers instead of waiting for Mac runners\n* 32e1722bfbcbd39ee957edd31317d01602796aef Isolate parallel FFmpeg downloads in separate PowerShell processes\n* fe1a6db848bce685c4b645fd0508e76957253097 Parallelize release builds, cache target-specific tools and verify packages before attaching assets\n* c82c5f82bd6bbc05bcaa8e6f90e828177457121f chore: update application version to 1.1.12\n* 8a5193146f9493ce561a140b68edeb851285eb79 feat(docker): 支持 PUID、PGID 和 UMASK 配置下载目录权限 (#317)\n* 41ccd6616cd426a34861fdbff426e77533c0a382 feat(download): 支持歌词保存格式和专辑 M3U8 开关，修复下载重名冲突\n* cbafcbdf3a57b7329cc4aa80c68894a1665f0e67 feat(download): 支持自定义文件名中的多歌手连接符 (#320)\n* 2230a35acad5b78edf67eb751a380f872e600f6a fix(core): fall back when download template produces an empty filename stem (#312)\n* f1390811ecc4616b03e6b4a18ff4d1a903fa3719 fix(core): isolate album search provider panics (#319)\n* 56b82291568189f1d917e1e82f2cf9e83a0505f1 fix(core): preserve spaced repeated LRC timestamps and strip inline enhanced tags (#315)\n* 3045950bfb37c318f7537975b75f31501ec809d1 fix(lyrics): 兼容重复时间戳之间的全角空格\n* 9048656886f2d280dbd446e16714a0b7065a54e4 fix(qq): 更新 music-lib 并在登录后复用会员状态和音质探测结果 (#316)\n* a38a6c231112a3dac0102f98d2e80a5e3ab05060 perf(search): 限制专辑搜索等待时间并优先返回已完成的结果 (#318)",
+          "size": 15698189,
+          "minOSVersion": "13.0"
+        },
         {
           "buildVersion": "501",
           "date": "2026-12-19T10:30:02Z",
@@ -5991,17 +6040,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 17582469,
+      "size": 17674596,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.12",
-      "versionDate": "2026-12-22T17:15:35Z",
+      "version": "0.4.13",
+      "versionDate": "2026-12-23T09:22:50Z",
       "versions": [
+        {
+          "version": "0.4.13",
+          "date": "2026-12-23T09:22:50Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.13-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.13-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音：图集、屏蔽作者和跳过广告（安卓 / iOS）** 推荐、关注、作者主页、搜索和收藏里都能看图集，手动翻到哪张就停在哪张（#1388）。新增「屏蔽作者」，屏蔽后两个推荐流里不再出现他的作品，在设置里可以取消；设置里可以打开「跳过广告带货」，默认关闭，电视也有（#1373）。\n- **安卓抖音** 从视频进作者主页会停在正在看的视频，上下都能接着看（#1399）。横屏播放时按钮几秒后自动隐藏，轻点画面就回来（#1410）。\n- **iOS 抖音** 私信成了普通标签，从推荐页左滑就能到，从屏幕右侧起手左滑仍是进作者主页。切换频道再回来会停在原来的位置，视频接着放（#1418）。\n- **影视：网盘扫码和搜索** 播放需要登录网盘的线路时，二维码直接显示在安卓电视或手机上，扫码后自动继续播放，需要同时更新伴侣。修复部分源搜索后打不开影片，搜索结果会标出来自哪个源（#1411）。配合新版伴侣，Docker 上的加密影视源可以正常加载（#1413）。\n- **番茄小说** 滚动阅读到章末，再往上滑一下松手就进下一章（#1408）。「最近在读」里可以移除一本书，书架和进度都保留（#1409）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.13-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 17674596,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.12",
           "date": "2026-12-22T17:15:35Z",
@@ -6033,15 +6090,6 @@
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.7-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.7-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 搜索中文输入法、空降助手、老电视图标与夸克源断流修复** **TV 版搜索** 升级为支持系统输入法（IME）的真实输入框，可直接使用电视输入法、语音或蓝牙键盘输入中文（方向键聚焦不自动弹软键盘遮挡页面，按确认键、飞鼠点击或键盘直输进入编辑态，返回键先收起输入法，兼容原有 T9 / 全键盘 / 手机推送及 API 22 老电视，#1203）。**B 站空降助手（SponsorBlock）** 正式登陆 Android TV 与手机端（#1140）。修复 **Android TV 夸克等网盘源** 快进快退报 `ERROR_CODE_IO_NETWORK_CONNECTION_FAILED（ProtocolException: unexpected end of stream）`：Go 代理断流自动按断点续发 Range（最多 3 次），TV 播放器对已起播中途断流自动按当前进度重解析续播（每 2 分钟最多 3 次防循环，#1198）。全面排查 Android 6.0 老电视字形表，将右上角搜索图标 `⌕` 及全量 40+ 个老电视缺失符号替换为应用内矢量图标（`Glyph`）或纯文字，根治小米电视等机型豆腐块问题（#1200）。修复 RK3128 等盒子硬解误拦竖屏 1080P 降级 360P（#1150）；新增 TV 抖音清屏隐藏底部进度条开关（#1157）；修复影视片库切换分类侧栏抢焦点（#1162）与展开筛选遥控器焦点跳走（#1166）。\n- **Android 手机 / 平板体验增强与 B 站 / 红果 / WebDAV 修复** 修复手机短视频流「自动连播下一集」不自动切下一条的回归（#1144）；手机 **B 站** 恢复简介自由复制（#1133）、图文动态新增查看评论区（#1134）、双击发现与右上角刷新保留原内容并回到顶部（#1135 #1136）。离线下载页支持一键删除整部剧集文件（#1145）；红果短剧新增关闭切集「第 N 集」提示开关（#1155）；WebDAV 备份同步正式带上影视订阅源（#1143）；同步上线「无痕模式」（#1151）、「进入时刷新」（#1154）及影视隐藏「网盘」页设置（#1152）。\n- **iOS / iPadOS 起播提速与跨端内核修复** **iOS / iPadOS 红果短剧** 点击卡片立即展示播放页并并行化选集与详情拉取，实测起播耗时大幅缩短（Android 同步受益，#1148）；修复 iOS / Android 重启后已安装插件（如央视直播）从首页与聚合直播入口消失的问题（#1149）；修复跨端同步红果进度播放仍走本地旧进度（#1156）；内置 **小红书插件** 升级至 `v0.2.8`（修复微信/App 二合一扫码登录并新增 Cookie 导入，#1153）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
           "size": 19513768,
           "minOSVersion": "17.0"
-        },
-        {
-          "buildVersion": "1",
-          "date": "2026-12-19T17:53:46Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> 选包速查：Android 手机 / 平板 / TV 不确定位数请直接下载 mydouyin-tv-0.4.6-universal.apk（Android 6.0+）；确认架构可选更小的 arm64-v8a（64 位）或 armeabi-v7a（32 位）；Android 5.1 老电视选 api22；iOS 侧载选 mydouyin-ios-0.4.6-unsigned.ipa。\n> 找 macOS / Windows / Linux 桌面端？点此前往桌面端最新版 · 官网全平台加速下载\n\n- Android 0.4.5 紧急修复与红果 / 抖音播放体验大升级 紧急修复 Android 0.4.5「检查更新 / 内核桥接状态 / 重置内核连接」漏带本机内核 token 导致报错异常的问题（#1103 #1123）。红果短剧 自动连播、选集切换与按键切集恢复原地无缝切换（仅手动上下拖动触发跟手滑页动画，不再闪封面，#1121）；「设置 → 界面显隐与防烧屏」新增播放页隐藏系统状态栏、按钮/时间/进度条透明度调节与进度条配色自定义（#1120）；新增红果控制栏 2.5 秒无操作自动隐藏开关（#1118）；抬高短视频/红果进度条与时间同行避开系统底部手势区、隐藏控制栏时收窄为细进度条（#1124）；短视频流、喜马拉雅音频页及长视频播放页新增触屏「锁屏防误触」（含返回键拦截，#1119）；平板红果刷剧新增 第 N/M 季 / 评分 / 追剧胶囊，详情页并行提速并降低已看短剧推荐权重（#1122）。抖音 在「暂停手势」下独立拆出「双击点赞」开关，关闭后恢复「双击暂停…",
-          "minOSVersion": "17.0",
-          "size": 19490253,
-          "version": "0.4.6"
         }
       ]
     },
@@ -6742,17 +6790,25 @@
       "bundleIdentifier": "app.vesper",
       "category": "entertainment",
       "developerName": "DjangoCustard225",
-      "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
+      "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.7/Vesper.ipa",
       "iconURL": "https://raw.githubusercontent.com/DjangoCustard225/Vesper/main/docs/app-icon.png",
       "localizedDescription": "Vesper 是用 Swift 开发的 iPhone 与 iPad 媒体播放器，支持通过 Stremio 扩展或自备 Usenet 服务播放和离线下载，并可用 Trakt 或 SIMKL 同步观看记录。应用本身不提供片源。\n\n上游项目：https://github.com/DjangoCustard225/Vesper\nIPA 直连项目的 GitHub Release，需自行签名安装。",
       "minOSVersion": "27.0",
       "name": "Vesper",
-      "size": 17891615,
+      "size": 18092871,
       "subtitle": "支持扩展的 iPhone 与 iPad 媒体播放器",
       "tintColor": "#7C8494",
-      "version": "0.6",
-      "versionDate": "2026-12-18T10:36:14Z",
+      "version": "0.7",
+      "versionDate": "2026-12-23T15:46:44Z",
       "versions": [
+        {
+          "version": "0.7",
+          "date": "2026-12-23T15:46:44Z",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.7/Vesper.ipa",
+          "localizedDescription": "**New**\n- No TMDB key needed. One is now built in, and you can still use your own.\n- Search has its own page, with trending titles and genres to browse.\n- Set your preferred audio and subtitle languages.\n- Resuming a video uses the same source as last time.\n- Picture in picture and volume controls in the player. Tap the middle of the screen to pause.\n\n**Improved**\n- Settings, setup and downloads are simpler and easier to use.\n- Returning to the app, downloads, and Trakt and SIMKL sync are more reliable.\n\n**Changed**\n- fanart.tv has been removed. Posters now come from TMDB.\n- The AirPlay button has been removed from the player. Use Control Center instead.",
+          "size": 18092871,
+          "minOSVersion": "27.0"
+        },
         {
           "buildVersion": "60",
           "date": "2026-12-18T10:36:14Z",
