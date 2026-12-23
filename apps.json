@@ -285,16 +285,24 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
       "name": "Erosion-CN",
-      "size": 7104594,
+      "size": 7186804,
       "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
       "tintColor": "#CF7D46",
-      "version": "1.0.11",
-      "versionDate": "2026-12-16T03:08:01Z",
+      "version": "1.0.12",
+      "versionDate": "2026-12-23T05:14:41Z",
       "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "localizedDescription": "## Erosion-CN v1.0.12 (Build 37)\n\n> [!IMPORTANT]\n> **系统兼容与签名提示 / Compatibility & Signing Notes**\n> - 支持系统范围扩展至 `iOS / iPadOS 26.0 - 27.4 beta`（`27.0 - 27.2.1` 与 `27.3 beta 1` 保持 `worse_query` 通道，`27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 自动切换至 `Splork (hotd0g)` 兼容通道）。\n> - 侧载签名仅需保留至少一个有效 `App Group` 权限（SideStore / AltStore / Feather 默认支持；在 `27.3+` 的 `LiveContainer` 内运行需额外配置一个空备用 `App Group`）。\n> - 国行 `CH/A` 设备在 `27.3+` 仍受本地 `eligibilityd` 策略限制，看重海外 Apple 智能体验仍建议停留在 `27.2.1`。\n> - Supported on `iOS / iPadOS 26.0 - 27.4 beta`. Keep at least one valid `App Group` entitlement when signing (`LiveContainer` on `27.3+` requires one extra empty fallback `App Group`).\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增 `iOS / iPadOS 27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 沙盒兼容通道，支持 `MobileGestalt` 读写及 `/var/mobile` 应用数据、共享组（`AppGroup`）与媒体目录管理。\n- 新增 `iOS 27.3` 的 `CSStore2` 应用与插件记录解析布局，保持第三方应用容器与中英文名称快速映射。\n- 新增同名文件夹导入「合并（覆盖同名文件，保留其余）」选项，支持 SQLite 伴随文件（`-wal` / `-shm` / `-journal`）联动校验与异常自动回滚。\n- 新增文本查看器系统原生页内关键词查找，支持在只读或编辑状态下跳转上/下一处匹配。\n- 新增内置图片查看器，支持 `WebP`、`GIF`、`APNG`、`PNG`、`JPEG`、`HEIC` 等动静态图片预览、无扩展名图片缓存文件识别、对比度背景切换及双指/双击缩放。\n- 调整目录递归搜索与最大 100 文件分析的定位操作，点击定位自动进入文件所在目录并滚动居中高亮目标项。\n- 修了 `/var` 与 `/private/var` 沙盒路径规范化及句柄引用计数释放边界，并为 `27.3+` 下不可达的非 `MobileGestalt` `/var/containers` 目录补充即时提示。\n- 新增设置页对 `lostfnm (hotd0g)` 与 `huami1314 (Splork)` 的开源致谢。\n\n#### English\n- Added the `Splork (hotd0g)` sandbox compatibility route for `iOS / iPadOS 27.3 beta 2+`, `27.3`, `27.4 beta`, and `26.7.3+`, supporting `MobileGestalt` read/write and `/var/mobile` app data, `AppGroup`, and media directory tools.\n- Added `iOS 27.3` `CSStore2` bundle and plugin record layout support for fast container and localized app name resolution.\n- Added a *Merge (Replace Matching Files)* option when importing colliding folders, preserving untouched local files with SQLite `-wal` / `-shm` / `-journal` companion safety and automatic rollback on failure.\n- Added native iOS in-file Find navigator support to the text viewer across read-only and editing modes.\n- Added a built-in image viewer supporting static and animated `WebP`, `GIF`, `APNG`, `PNG`, `JPEG`, `HEIC`, and extensionless cached image files with contrast background toggle and pinch/double-tap zoom.\n- Adjusted recursive folder search and Top 100 largest files locate actions to open the parent directory and auto-scroll to highlight the target item.\n- Fixed `/var` vs `/private/var` path canonicalization and sandbox handle reference-counting boundaries, with clear notices for unreachable `/var/containers` paths on `27.3+`.\n- Added credits for `lostfnm (hotd0g)` and `huami1314 (Splork)` in Settings.\n\n完整记录 / Changelog: [CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md) · 使用指南 / Guide: [USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)\n\n### 下载与校验 / Install & Checksum\n\n- SideStore / AltStore / Feather 自动更新源 / Source URL: `https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json`\n- 安装包 / IPA Asset: `Erosion_v1.0.12_Bilingual.ipa` (`7186804` bytes)\n- SHA-256: `3c847b12482136fb53f97ef56bc3c6c5a20baca252b68f50ae99e7bf280c90c6`",
+          "size": 7186804,
+          "buildVersion": "32"
+        },
         {
           "version": "1.0.11",
           "date": "2026-12-16T03:08:01Z",
@@ -326,14 +334,6 @@
           "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
           "size": 7081576,
           "version": "1.0.8"
-        },
-        {
-          "buildVersion": "32",
-          "date": "2026-11-25T03:13:04Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Requires App Group entitlement when signing.",
-          "size": 6948364,
-          "version": "1.0.7"
         }
       ]
     },
@@ -5104,7 +5104,7 @@
       "bundleIdentifier": "app.altriayu.jellume",
       "category": "entertainment",
       "developerName": "Altria",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2%2B158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.3%2B159-gc0a2a6ddf55e/Jellume-1.30.3-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "minOSVersion": "15.0",
@@ -5115,12 +5115,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ],
-      "size": 21904553,
+      "size": 21913004,
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "tintColor": "#D0E0F0",
-      "version": "1.30.2",
-      "versionDate": "2026-12-21T12:05:26Z",
+      "version": "1.30.3",
+      "versionDate": "2026-12-23T04:46:36Z",
       "versions": [
+        {
+          "version": "1.30.3",
+          "date": "2026-12-23T04:46:36Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.3%2B159-gc0a2a6ddf55e/Jellume-1.30.3-ios-unsigned.ipa",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.3+159-gc0a2a6ddf55e",
+          "size": 21913004,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.30.2",
           "date": "2026-12-21T12:05:26Z",
@@ -5848,17 +5856,25 @@
       "bundleIdentifier": "com.pilipala.marcoMovie",
       "category": "entertainment",
       "developerName": "Pilipala9919",
-      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.19/MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa",
+      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.20/MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa",
       "iconURL": "https://github.com/Pilipala9919.png?size=460",
       "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取\n\n上游项目：https://github.com/Pilipala9919/MarcoMovie\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "MarcoMovie",
-      "size": 66087456,
+      "size": 66187006,
       "subtitle": "影音娱乐 · 上游 Pilipala9919",
       "tintColor": "#D043B2",
-      "version": "0.8.19",
-      "versionDate": "2026-12-22T16:22:14Z",
+      "version": "0.8.20",
+      "versionDate": "2026-12-23T05:21:14Z",
       "versions": [
+        {
+          "version": "0.8.20",
+          "date": "2026-12-23T05:21:14Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.20/MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa",
+          "localizedDescription": "> 官网首发下载（夸克 / 百度网盘）：https://marco.pilipala9919.com/movie/ —— GitHub 只放源码与校验，国内下载认准官网，完全免费。\n\n<!-- publish-after: 2026-12-23T05:10:00Z -->\n\n# Marco Movie iOS / iPadOS 0.8.20（构建号 127）\n\n发布日期：2026-12-20。\n\n## 主要新增与优化\n\n- **首页与资源库横版 16:9 卡片原生横版剧照 / 剧集背景图拉取优化**：\n  - 针对首页「继续观看」历史卡片、「光影风向标」横版卡片、iPad Bento 精选卡片以及「我的」页最近观看横版缩略卡，建立独立的横版 16:9 艺术图解析与独立缓存链路，优先拉取真实横版背景图（TMDB / 豆瓣横版剧照 / 站源横版图与手动刮削背景图），不再直接将竖版海报裁切显示。\n  - 修复协议相对地址（`//...`）被误判为本地路径的问题，并补齐并发加载代际防串图保护、缓存失效回调排空及隐私空间严格隔离。\n- **修复播放器开启右上角常驻进度与时间显示时的偶发卡顿**：\n  - 将播放器右上角常驻时钟与进度浮层（`alwaysClockSurface`）从动态 Auto Layout 栈式重排改为纯手工 frame 布局，并缓存等宽字体、总时长属性串与分钟级文本，消除每秒 1Hz 播放心跳触发整页 `viewDidLayoutSubviews()` 重排导致的偶发掉帧。\n  - 同步优化 HUD 显隐过渡时的时钟几何快照与右上角 ClearLogo 避让联动，避免淡入拉伸或重叠。\n- **修复「网盘配置」页点击打开「统一配置中心」卡死问题**：\n  - 将统一配置中心 11 张网盘卡片的折叠详情区（含 `UITextView` 与二维码面板）改为按需懒加载，默认打开页零同步创建 TextKit 2 输入控件，彻底消除 push 瞬间主线程卡顿与 Auto Layout 约束冲突。\n  - 将站源配置中心沙盒文件扫描、JSON 凭证注入审计全部下沉至后台并发线程，并新增批量上下文复用、深层 JSON 递归深度与文件体积上限保护以及快速双击防护；同时保留手动校验失败时已粘贴/输入的未保存草稿。\n\n## 下载\n\n- iOS 15.0 及以上（含 iPhone Duo / iPad）选择 `MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa`。\n- iOS 14 选择 `MarcoMovie-0.8.20-ios14-unsigned.ipa`。\n\n## 验证范围\n\n- CI 构建提交：[`38451004`](https://github.com/Pilipala9919/MarcoMovie/commit/38451004f9fe1911a0deb227a4eb87b4c9e28109)\n- CI 全量验证记录：[Run #50581541538](https://github.com/Pilipala9919/MarcoMovie/actions/runs/50581541538)（4/4 全部通过：离线护栏与 50 项 iOS Python 回归测试、iPhone/iPad 横竖屏模拟器实测与全套 `MarcoIOSCore` Swift 单测、Xcode 27 主包与 Duo 姿态旋转测试、Xcode 16 iOS 14.0+ 兼容包构建验包）\n\n## 安装包 SHA-256\n\n| 文件 | 大小 / 说明 | SHA-256 |\n|---|---|---|\n| `MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa` | 66187006（iOS 15.0+ 主包，推荐） | `35dc44af2285f1064ea4013bbf05ae806a35d54c26fb0e467f29af42de448da5` |\n| `MarcoMovie-0.8.20-ios-unsigned.ipa` | 66187006（iOS 15.0+ 主包，同字节兼容文件名） | `35dc44af2285f1064ea4013bbf05ae806a35d54c26fb0e467f29af42de448da5` |\n| `MarcoMovie-0.8.20-ios14-unsigned.ipa` | 68722285（iOS 14.0+ 兼容包） | `9dff922f6e1b78539c9082bb0fa5d63d57b723846ab07ae782e89ba3ca63b426` |\n| `MarcoMovie-ios-v0.8.20-source.zip` | 66755402 | `2f78464f2a75342b43ff06fe98e7b996b8a0c6d1b6cd2b71231b9afc02e53f7d` |\n\n> 发布目标主线提交：[`0fd4326e`](https://github.com/Pilipala9919/MarcoMovie/commit/0fd4326e2db8d6d7f85800f820e9734d3b50c870)",
+          "size": 66187006,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.8.19",
           "date": "2026-12-22T16:22:14Z",
@@ -6554,17 +6570,25 @@
       "bundleIdentifier": "tv.twitch",
       "category": "entertainment",
       "developerName": "gunnerkidBT / TwitchAdBlock contributors",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38.ipa",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39.ipa",
       "iconURL": "https://github.com/gunnerkidBT.png",
       "localizedDescription": "TwitchAdBlock 维护者发布的无额外插件修改版；使用第三方改包登录有账号及隐私风险。\n\n上游项目：https://github.com/gunnerkidBT/TwitchAdBlock",
       "minOSVersion": "16.4",
       "name": "TwitchAdBlock",
-      "size": 200810598,
+      "size": 200826179,
       "subtitle": "社区改版 Twitch 客户端",
       "tintColor": "#BB674C",
-      "version": "32.5-0.1.38",
-      "versionDate": "2026-12-20T15:05:55Z",
+      "version": "32.5-0.1.39",
+      "versionDate": "2026-12-23T05:07:47Z",
       "versions": [
+        {
+          "version": "32.5-0.1.39",
+          "date": "2026-12-23T05:07:47Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39.ipa",
+          "localizedDescription": "## What's New\n\n**Highlight Replies and Mentions** (Chat settings, off by default). Messages that reply to you or @mention you get a green highlight, so you can spot them in a busy chat.\n\n**New deleted message style: Red and Crossed Out.** Deleted Message Style has a third choice that shows the red highlight and a line through the text, so deleted messages stand out from other highlights.\n\n**Hide Followers-Only and Unique Chat Bar** (Declutter: Chat, off by default). Removes the bar above the chat box that says chat is in followers-only or unique chat mode, giving that space back to chat. If a message can't be sent, chat still tells you why.\n\n**See what a reply answers in landscape and iPad chat.** There, Twitch marks a reply with only the name it answers. Tap that name to see the message.\n\n**The sponsor logo stays hidden after returning to the app.** Unlocking the phone during background play could bring back a sponsor's logo above chat.\n\n**Smoother streams with 7TV Paints on.** When new paints arrived, chat redrew every line several times in a few seconds, which could make the stream stutter. Now it redraws at most once every 3 seconds.\n\n**Skip Proxy for Channels works on every channel.** Some channels load their stream from a newer Twitch address, and the list had no effect on them.\n\n## Downloads\n\n| File | Description |\n|------|-------------|\n| `tv.twitch-32.5-TwitchAdBlock-0.1.39.ipa` | Sideload IPA (AltStore / SideStore / Feather), includes the Safari extension |\n| `tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa` | Sideload IPA without app extensions (TrollStore, or if you're out of app IDs) |\n| `com.level3tjg.twitchadblock_0.1.39_iphoneos-arm.deb` | Rootful deb (unc0ver / checkra1n) |\n| `com.level3tjg.twitchadblock_0.1.39_iphoneos-arm64.deb` | Rootless deb (Dopamine / palera1n) |",
+          "size": 200826179,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "32.5-0.1.38",
           "date": "2026-12-20T15:05:55Z",
