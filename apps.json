@@ -285,16 +285,24 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
       "name": "Erosion-CN",
-      "size": 7478267,
+      "size": 7485332,
       "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
       "tintColor": "#CF7D46",
-      "version": "1.0.15",
-      "versionDate": "2026-12-24T00:21:18Z",
+      "version": "1.0.17",
+      "versionDate": "2026-12-24T04:32:20Z",
       "versions": [
+        {
+          "version": "1.0.17",
+          "date": "2026-12-24T04:32:20Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+          "localizedDescription": "## Erosion-CN v1.0.17 (Build 42)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `Hotd0gShim` 内层路径白名单仅放行 `Media` 与 `Containers`，导致普通自签环境下 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）报 `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` 无法写入的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)，感谢 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 补充运行日志截图）。\n- 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（[#127](https://github.com/Kianuni/Erosion-CN/issues/127)，感谢 [@iippwo](https://github.com/iippwo) 反馈）。\n\n#### English\n- Fixed an inner path whitelist in `Hotd0gShim` that only allowed `Media` and `Containers`, resolving the `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` write failure in *Glass & Metal HUD* (`/var/mobile/Library/Preferences`) and *Home-Screen Icon Layout Snapshots* (`/var/mobile/Library/SpringBoard`) under standard sideload signatures ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), thanks to [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) for the log screenshots).\n- Fixed unnecessary full-device container rescans when removing or adding custom splash-ad paths in *Splash Ad Blocker*, replacing them with in-memory removal and single-path incremental updates ([#127](https://github.com/Kianuni/Erosion-CN/issues/127), thanks to [@iippwo](https://github.com/iippwo)).\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.17_Bilingual.ipa`\n- **Version**: `1.0.17` (`Build 42`)\n- **Size**: `7485332 bytes`\n- **SHA-256**: `4b5063fdab747a86911c9d936fb785b93568ef25e3459b1af9ebd7b8295a3d6b`",
+          "size": 7485332,
+          "buildVersion": "32"
+        },
         {
           "version": "1.0.15",
           "date": "2026-12-24T00:21:18Z",
@@ -325,14 +333,6 @@
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
           "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed Verbose Section Footers & Internal Key Subtitles / 移除长段原理脚注与内部键名副标题**：Cleaned up multi-line technical essays and internal symbol/flag names across Home, Tweaks, Settings, MobileGestalt, Lock-Screen Config, Splash Ad Blocker, Cache Cleaner, and Diagnostics views; detailed notes remain accessible on demand via each item's `(i)` info popup.\n   - **Removed `[Beta]` Prefix Clutter & Redundant Healthy-State Rows / 去除常驻测试标签与无异常占位行**：Stripped repetitive `[测试特性]` / `[测试]` prefixes across feature lists, and collapsed healthy dynamic-offset rows and permanently guarded high-risk experimental toggles from the main list by default (auto-surfacing on conflicts or when *Show Hidden Tweaks* is enabled; full offset calibration report moved to *Gestalt Settings → View Dynamic Cache Offsets*), while preserving 100% of hardware guardrails and bilingual EN/ZH support.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.11_Bilingual.ipa` (`7,104,594` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c`",
           "size": 7104594,
-          "buildVersion": "32"
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期间的主线程磁盘读取**：Removed synchronous full-file Plist/UTF-8 reads from `FileRow.onAppear`, replacing them with on-demand `128 B` / `4 KB` header prefix checks only when opening or long-pressing an item.\n   - **Progressive Infinite-Scroll Mounting & `O(1)` Multi-Select / 大目录按需分批挂载与 `O(1)` 多选**：Precomputed canonical item `id` and formatted byte strings, added seamless progressive `400`-item page mounting for massive directories (while keeping search and **Select All** scoped to the full directory), and reduced multi-select toggling and selection counts to `O(1)`.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.10_Bilingual.ipa` (`7,106,333` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c`",
-          "size": 7106333,
           "buildVersion": "32"
         }
       ]
@@ -2097,17 +2097,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-466/GhostRemote-1.7.4-466.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7459039,
+      "size": 7550068,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.4-465",
-      "versionDate": "2026-12-22T01:39:55Z",
+      "version": "1.7.4-466",
+      "versionDate": "2026-12-24T04:15:41Z",
       "versions": [
+        {
+          "version": "1.7.4-466",
+          "date": "2026-12-24T04:15:41Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-466/GhostRemote-1.7.4-466.ipa",
+          "localizedDescription": "iGhostVT 1.7.4-466 brings remote tabs back when the app reopens, moves them between windows, and repairs switching between a Mac's windows, dropping files, and the sidebar on a phone; it connects to devices on any 1.7 release.\n\n- On Mac, coming back to a window takes its front tab's session back from the phone that had it, and only that tab's; a window behind no longer takes the keyboard.\n- An app update no longer hands a phone's sessions to the Mac: they wait for the phone to reconnect. This holds from the next update on, as the version being replaced does the handing over.\n- A remote tab keeps its session when its connection moves or drops at a bad moment, takes a session over even if the first attempt is interrupted, and ends the shell of a tab closed over a slow connection.\n- Remote tabs could be missing after the app was quit or force-quit, or on the Mac after its last window was closed. They now come back in one window, in the same order. One in use on another device stays there unless it was the tab in front.\n- After a restart, the app could say no device was paired until it was reopened. Paired devices now stay listed, and Settings shows whether each one is connecting or cannot be reached.\n- Move to New Window, and dragging a tab to the edge of the screen, did nothing for a remote tab. Both now work, and a tab dropped on another window moves there, into the place it is dropped; on iPad and iPhone Duo it can also be carried over from the top bar.\n- Text dragged from a web page or a note is pasted as text, and a link as its address, instead of the path of a `.webarchive`, `.rtfd` or text file. GIF and WebP images keep their format.\n- A folder dropped on a remote tab is uploaded as a zip archive; it used to be left out.\n- On iPhone, a sidebar row has no close button: swipe left to close the tab, or right to lock it against input and unlock it again. The list also scrolls clear of the keyboard.\n- The ⋯ menu no longer offers New Tab where a + is already on screen, and the tab menu keeps one order: the terminal's contents, the tab, then Close Tab. Clear Screen is now in it too.\n- Find… and a file from Dropped Files, chosen on a card in the tab overview, opened or pasted behind it. The overview now closes first, and the keyboard comes back after Find if it was up before.\n- Finding the selected text leaves out the spaces around it, so an indented line also finds the same text elsewhere.\n- Locking a tab that is not in front no longer brings up the keyboard.\n- The key bar no longer covers the last rows and the prompt of a new window on iPad, or the find bar on iPhone after a tap on the terminal.\n- With the keyboard hidden again, the bottom bar on iPhone and in a narrow iPad window returns to its place instead of staying too high.\n- The sidebar keeps showing a tab's directory while its connection is down, and a title's `✳` is drawn as text rather than as an emoji.\n- Canceling a ZMODEM download no longer fills the terminal with the rest of the file, and the prompt after a transfer is no longer lost.\n- Rotating the device or resizing a window no longer risks a crash or a freeze when the terminal is full of links or of combined characters, such as some emoji. A full-screen program no longer opens on the background color of the one before it, and a triple-click with a pointer selects the whole line, indent included. These come with `libghostty-spm` `2.2.2026122401` (Ghostty `5123a918`).\n- The MCP server reports the output and exit code of a command that exits its shell, updating one Mac across a release line is no longer reported as failed, and the relay keeps its connections when it runs out of file descriptors.\n- In right-to-left languages, the sidebar's resize handle and swipes in the tab bars follow the finger.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.4-466-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itsel",
+          "size": 7550068,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.4-465",
           "date": "2026-12-22T01:39:55Z",
@@ -2139,14 +2147,6 @@
           "minOSVersion": "15.0",
           "size": 7341183,
           "version": "1.7.0-462"
-        },
-        {
-          "date": "2026-12-11T05:53:10Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
-          "localizedDescription": "iGhostVT 1.6.44-461 is a maintenance release that trims internal code and documentation, hardens monotonic timing and replay-bound invariants, and expands automated repository checks; it connects to devices on any 1.6 release.\n\n- Monotonic elapsed-time checks across the daemon, supervisors, and ZMODEM progress throttling now use saturating subtraction instead of wrapping arithmetic, preventing negative-delta underflow.\n- Consolidated duplicated UI, daemon, CLI, and relay code paths while preserving all existing behavior and adding automated invariant and regression checks across builds and tests.\n- Fixed stale relay rate-limit documentation and aligned remote version compatibility wording in the READMEs.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.44-461-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.44-461.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "minOSVersion": "15.0",
-          "size": 7341174,
-          "version": "1.6.44-461"
         }
       ]
     },
@@ -2922,17 +2922,25 @@
       "bundleIdentifier": "com.twindesk.ios",
       "category": "utilities",
       "developerName": "Inuka Asith",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
       "minOSVersion": "16.0",
       "name": "TwinDesk",
-      "size": 5707204,
+      "size": 5707205,
       "subtitle": "Use your iPhone and your computers as one desk",
       "tintColor": "#5E5CE6",
-      "version": "3.4.0",
-      "versionDate": "2026-12-23T14:10:53Z",
+      "version": "3.4.1",
+      "versionDate": "2026-12-24T02:10:38Z",
       "versions": [
+        {
+          "version": "3.4.1",
+          "date": "2026-12-24T02:10:38Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
+          "localizedDescription": "## TwinDesk 3.4.1: Make it yours. Plugins, Automations, themes and a fully customizable TwinDesk\r\n\r\nEverything in TwinDesk is now yours to change. A **plugin store** adds whole features: **AI agents** that use your phone as far as you allow, a **command palette** for everything, eight new **crossing animations**, **phone games on your keyboard**, **automations** and more. **Themes** change the look. **Home, the sidebar and the pages** are yours to arrange, on the computer and on the phone. And **Share by QR code** sends files to any device on your network, even one without TwinDesk.\r\n\r\n> [!IMPORTANT]\r\n> **3.4.1 is a hotpatch and replaces 3.4.0.** On Linux, 3.4.0 stopped while starting and no window came. \r\nIf you have 3.4.0 on Linux and it can't update itself, download 3.4.1 below and install it over it. Your settings and paired devices stay. I'm really sorry for the inconvenience\r\n\r\n<details>\r\n<summary>What the hotpatch fixes</summary>\r\n\r\n- **Linux: TwinDesk opens again** (#645, #649, #646 by [@icariantk](https://github.com/icariantk)). 3.4.0 stopped while starting, on\r\n  every distribution and in both modes, and no window came. An installed 3.4.0 can't update itself: download 3.4.1 and\r\n  install it over it. Thanks to [@mehmedyusufo](https://github.com/mehmedyusufo), who found the cause,\r\n  [@WAABoy](https://github.com/WAABoy), [@rad14-dev](https://github.com/rad14-dev) and [@nanikore-araiwa](https://github.com/nanikore-araiwa).\r\n- **TwinDesk TV: a left-click in Accessibility mode** (#641, #642 by [@vaibhav011286](https://github.com/vaibhav011286)): when the TV\r\n  refuses the tap, the item under the pointer is pressed instead.\r\n- **Android: the names under Home's shortcuts are no longer cut off on phones** (#640 by [@bercedev](https://github.com/bercedev)).\r\n- **Clipboard and Notifications open on their list again**, not on the settings left open there before (#484, #643 by\r\n  [@bercedev](https://github.com/bercedev)). Search still finds those settings.\r\n- **Mac: Now Playing no longer crashes** on a stream without a length (#627 by [@bercedev](https://github.com/bercedev)).\r\n- **The other device's volume is kept** when its sound is connected before anything plays (#637), **ReZume finds the page in\r\n  older Chrome and Edge profiles** (#635), and **a plugin that stopped listening no longer keeps checking** (#634), all by\r\n  [@rudycelekli](https://github.com/rudycelekli).\r\n\r\n</details>\r\n\r\n![TwinDesk 3.4](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v34-hero.jpg)\r\n\r\n## ⬇️ Get TwinDesk 3.4.1\r\n\r\nPick your device. Every computer and phone you pair should run 3.4.1; an older one still connects, and a new feature turns on once both sides have it.\r\n\r\n#### Standard\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-Setup-3.4.1.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-Setup-3.4.1-arm64.exe) | Windows 10 or 11 (ARM: Windows 11 on ARM) |\r\n| 🍎 **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-arm64.dmg) · [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-x64_Intel.dmg) | macOS 13 Ventura or newer |\r\n| 🤖 **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-full.apk) · [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1.apk) | Android 10 or newer (wireless debugging: 11). Full adds notification access, SMS and Accessibility |\r\n| 📺 **Android TV** | [TwinDesk TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-TV-3.4.1.apk) | Android TV 7.0 or newer |\r\n| 📱 **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa) | iOS and iPadOS 16 or newer, sideloaded |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/I",
+          "size": 5707205,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.4.0",
           "date": "2026-12-23T14:10:53Z",
@@ -2964,14 +2972,6 @@
           "minOSVersion": "16.0",
           "size": 4315769,
           "version": "3.3.3"
-        },
-        {
-          "date": "2026-12-03T01:37:06Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
-          "localizedDescription": "## TwinDesk 3.3.1: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\n### 🩹 What 3.3.1 fixes\r\n\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found through Windows' own brightness control.\r\n- **The Cursor portals card shows on the Mouse page** (#398, #399 by @pengusto), in Multi-device on the Mac and on every Windows and Linux Mouse page. The Jump to a device card is translated (#400 by @pengusto).\r\n- **Shortcuts from Logi Options+, Stream Deck and similar tools keep their modifiers** when they go to another computer from a Mac (#396, #397 by @hughesyadaddy).\r\n- **Windows: the pointer keeps up with fast moves** on the fast input lane (#392, #393 by @hughesyadaddy).\r\n\r\nEverything else is 3.3.0, below.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.3](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-hero.jpg)\r\n\r\n3.3 rebuilds **Multi-device** around what each device can do. Every screen goes where you drag it, a shortcut jumps the pointer to any monitor, a manager computer looks after the others, and your phone unlocks them. The **File Shelf** holds files on their way somewhere, the **Deck** becomes a desk dashboard, and **controllers**, **photos** and the **phone's internet** can now be shared too.\r\n\r\n### ⬇️ Download\r\n\r\n#### TwinDesk Standard Edition\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Setup-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Setup-3.3.1-arm64.exe) |\r\n| **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.dmg) \\| [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x64_Intel.dmg) \\| Homebrew: `brew install --cask inukaasith/twindesk/twindesk` |\r\n| **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-full.apk) (notification access, SMS, Accessibility) \\| [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1.apk) \\| [Android TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-TV-3.3.1.apk) |\r\n| **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa) (sideload) |\r\n| **Linux** | .deb: [amd64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-amd64.deb) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.deb) \\| AppImage: [x86_64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x86_64.AppImage) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.AppImage), or our [APT repository](https://inukaasith.github.io/twindesk-apt) |\r\n| **Any browser** | Turn on **TwinDesk Web** on a computer, then open `twindesk.local` |\r\n\r\n#### TwinDesk Pro\r\n\r\nEverything in Standard, and the mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and, with System-wide, the login screen, through a system service. It adds biometric unlock from your phone and can be a mesh manager. It installs over Standard, so a computer has one or the other. Free.\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-Setup-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-Setup-3.3.1-arm64.exe) |\r\n| **Linu",
-          "minOSVersion": "16.0",
-          "size": 4283611,
-          "version": "3.3.1"
         }
       ]
     },
@@ -3331,17 +3331,25 @@
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "category": "entertainment",
       "developerName": "Suwayomi",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "localizedDescription": "Tsumiru is a native client for reading manga & manhwa from a Suwayomi-Server instance, built for long webtoon binges. Offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
       "minOSVersion": "14.0",
       "name": "Tsumiru",
-      "size": 17464944,
+      "size": 17609340,
       "subtitle": "Native manga & manhwa reader for Suwayomi-Server",
       "tintColor": "#7c7bff",
-      "version": "1.7.0",
-      "versionDate": "2026-12-09T05:08:14Z",
+      "version": "1.8.0",
+      "versionDate": "2026-12-24T05:16:28Z",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-24T05:16:28Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added **Host server** on desktop under **Connection** and in first-run setup to download and run a local Suwayomi server automatically, with **Data folder**, **Server port**, **Allow local network access** and **Server channel** controls (@aaronbamblett)\n- Added **Storage location** under **Downloads** on Android so on-device downloads can be stored on a removable **SD card** (@aaronbamblett)\n- Added new-chapter notifications on iOS (@aaronbamblett)\n- Added a **No new chapters** badge under **Display** showing how many months have passed since a series' last chapter (@aaronbamblett)\n- Added a right-click context menu on series cards in the library on desktop (@aaronbamblett)\n- Added separate **Side padding** and **Side padding with gaps** settings for **Long strip** and **Long strip with gaps** (@aaronbamblett)\n- Added **Check for updates on launch** under **About** to turn off automatic startup update checks while keeping manual **Check for updates** working (@aaronbamblett)\n- Added native self-updates on macOS so **Check for updates** downloads and installs new releases in one click (@aaronbamblett)\n\n### ⚙️ Changes\n\n- Signed and notarized the macOS app with Apple so it opens without the unidentified developer warning (@aaronbamblett)\n- Required choosing Open Anyway once when upgrading on macOS from an earlier unsigned build and **Always Allow** once per saved login to keep existing data (@aaronbamblett)\n- Changed new installs to start with **Comfortable grid** in the library (@aaronbamblett)\n- Removed the Split tall images setting because tall pages in long strip are now always split automatically (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Kept long-strip scrolling smooth on very tall pages on Android without blocking the UI (@aaronbamblett)\n- Reduced memory use on very tall long-strip pages across iOS, macOS, Linux and Windows (@aaronbamblett)\n- Reduced thumbnail memory use across History, Updates, Downloads, Search and Migration and decoded desktop long-strip pages once instead of twice (@aaronbamblett)\n- Opened **Choose a match** when migrating a single series so you can compare candidates and chapters before picking one (@aaronbamblett)\n- Kept both covers level and always showed the latest chapter on bulk migration review cards (@aaronbamblett)\n- Reduced network connections opened by **Search my network** and reused the faster sweep for the **Find** button in Settings (@yohanim)\n- Closed the live server connection in the background when nothing needs it to save battery (@yohanim)\n- Changed the library category filter to a dropdown with per-category counts on desktop and tablet (@aaronbamblett)\n- Added buttons to empty **Extensions** and **Extension stores** pages to add a store or install from a file (@aaronbamblett)\n- Hid cover badges whole when they do not fit instead of clipping them (@aaronbamblett)\n- Added **Sign out**, **Change password** and **Permissions** to Settings search (@aaronbamblett)\n- Fell back to showing the normal page instead of a broken image if splitting a tall page fails (@aaronbamblett)\n\n### 🧩 Fixes\n\n- Fixed a blank library when using the **Staggered** grid style on desktop (@aaronbamblett)\n- Fixed tracker sign-in failing to return to the app on macOS, Windows and Linux (@aaronbamblett)\n- Fixed long-pressing a chapter in the wide chapter list not selecting it (@aaronbamblett)\n- Fixed AVIF covers and tall AVIF pages failing to display on Android (@aaronbamblett)\n- Fixed the library category filter staying active when no category is selected (@aaronbamblett)\n- Fixed the **Filter** panel scrollbar covering controls on desktop (@aaronbamblett)\n- Fixed five dialogs stretching across wide windows (@aaronbamblett)\n- Fixed background downloads failing instead of pausing when storage is full or an SD card is removed or read-only (@aaronbamblett)\n- Fixed **Updates** losing scroll position or skipping rows in fi",
+          "size": 17609340,
+          "minOSVersion": "14.0"
+        },
         {
           "date": "2026-12-09T05:08:14Z",
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
@@ -3430,17 +3438,25 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "category": "games",
       "developerName": "Will Faust",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "localizedDescription": "Madeira runs unmodified x86-64 Windows PC games inside a single jailed iOS app: FEX-Emu translates the game's x86 code to ARM64 as it runs, Wine 11.4 built for ARM64EC provides Windows itself, and DXMT plus Madeira's own Direct3D 12 runtime draw Direct3D 9, 10, 11 and 12 through Metal. Games come with a library, Steam sign-in and installs, controller and touch controls, and keyboard, mouse and trackpad input. Requires an iPhone on iOS 26 or later with JIT enabled through StikDebug.",
       "minOSVersion": "17.0",
       "name": "Madeira",
-      "size": 186400561,
+      "size": 397516646,
       "subtitle": "Windows PC games on your iPhone",
       "tintColor": "#7B68EE",
-      "version": "0.2.0",
-      "versionDate": "2026-11-04T03:29:04Z",
+      "version": "0.3.0",
+      "versionDate": "2026-12-24T05:23:51Z",
       "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-24T05:23:51Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
+          "localizedDescription": "**New since 0.2.0**\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\n**Before you install**\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n- If you already have nightly 234, 235 or 236, stay on it: they are newer. They come out here as 0.3.1, 0.3.2 and 0.3.3.\n- New versions come out here from now on.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
+          "size": 397516646,
+          "minOSVersion": "17.0"
+        },
         {
           "date": "2026-11-04T03:29:04Z",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
@@ -5136,7 +5152,7 @@
       "bundleIdentifier": "app.altriayu.jellume",
       "category": "entertainment",
       "developerName": "Altria",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.3%2B159-gc0a2a6ddf55e/Jellume-1.30.3-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "minOSVersion": "15.0",
@@ -5147,12 +5163,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ],
-      "size": 21913004,
+      "size": 21917311,
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "tintColor": "#D0E0F0",
-      "version": "1.30.3",
-      "versionDate": "2026-12-23T04:46:36Z",
+      "version": "1.30.4",
+      "versionDate": "2026-12-24T03:58:59Z",
       "versions": [
+        {
+          "version": "1.30.4",
+          "date": "2026-12-24T03:58:59Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.4+160-g63705b967398",
+          "size": 21917311,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.30.3",
           "date": "2026-12-23T04:46:36Z",
@@ -5184,14 +5208,6 @@
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.0+151-g214e5e9854d6",
           "size": 23230950,
           "minOSVersion": "15.0"
-        },
-        {
-          "date": "2026-12-18T12:48:55Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.27.2%2B149-g438b45ba95e6/Jellume-1.27.2-ios-unsigned.ipa",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.27.2+149-g438b45ba95e6",
-          "minOSVersion": "15.0",
-          "size": 22938118,
-          "version": "1.27.2"
         }
       ]
     },
@@ -5329,11 +5345,11 @@
       ]
     },
     {
-      "buildVersion": "41",
+      "buildVersion": "42",
       "bundleIdentifier": "com.epiboly.legado",
       "category": "utilities",
       "developerName": "Aminark",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
       "minOSVersion": "15.0",
@@ -5343,12 +5359,21 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
       ],
-      "size": 32155485,
+      "size": 32342148,
       "subtitle": "搜书快一点，读书舒服一点",
       "tintColor": "#315C50",
-      "version": "0.1.26",
-      "versionDate": "2026-12-18T03:51:55Z",
+      "version": "0.1.27",
+      "versionDate": "2026-12-24T04:54:57Z",
       "versions": [
+        {
+          "version": "0.1.27",
+          "date": "2026-12-24T04:54:57Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+          "localizedDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复「文件」中部分 `.legadobackup` 备份变灰无法选择的问题。选错文件时提示重新选择，合并前仍需校验和预览。\n- 自动备份可选 WebDAV 或 iCloud Drive 文件夹。支持在备份和恢复时分别选择是否带上阅读排版、页眉页脚、配色和自定义背景；修复 iCloud 未下载占位文件被遗漏或覆盖单本进度、自动文件夹无法更换，以及日间外观恢复到夜间设备残留夜间状态的问题。\n- 修复回翻跨章时闪出章首、快速连续跨章翻页偶发错位及预览正文重新断行的问题。连续翻页最高加速到两倍，停顿或换方向后恢复常速。\n- 书架「更多」新增「显示未读章节数」，适用于宫格、列表和紧凑列表，并修复部分书籍章节数未回填及跨源同名书加入无提示的问题。\n- 修复听书暂停后切换段落导致休眠定时冻结、插图小说误判漫画模式、目录变更后划线丢失、有声书未跳过独立字幕章节，以及书源 Cookie 持久化、规则回退与模板解析、本地书容器路径恢复、RSS / TXT 目录规则、深链导入和 iOS 15 输入框/菜单兼容等问题。\n\n换机时可在备份和恢复页面分别勾选阅读外观。含外观的备份需要使用 0.1.27 或更高版本恢复。要通过 iCloud Drive 同步，请在各设备选择同一个 iCloud Drive 私人文件夹。选择「我的 iPhone」或「我的 iPad」只会保存在本机。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成核心与模拟器回归，尚未验证真机安装和 iCloud 多设备同步。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "size": 32342148,
+          "buildVersion": "42",
+          "minOSVersion": "15.0"
+        },
         {
           "buildVersion": "41",
           "date": "2026-12-18T03:51:55Z",
@@ -6048,17 +6073,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 17674596,
+      "size": 17778910,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.13",
-      "versionDate": "2026-12-23T09:22:50Z",
+      "version": "0.4.14",
+      "versionDate": "2026-12-24T04:39:41Z",
       "versions": [
+        {
+          "version": "0.4.14",
+          "date": "2026-12-24T04:39:41Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.14-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.14-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **安卓外观与 X（推特）增强** 手机底部导航栏新增「液态玻璃」悬浮流动胶囊风格（Android 12+ 实时模糊、13+ 边缘折射，可在外观设置开关，#1400）。安卓 X（推特）横屏上下滑不再跳回竖屏，设置新增横屏左/中/右屏上下滑功能自定义、单平台密码锁，以及点击头像查看作者全部视频瀑布流（#1402）。iOS 推特顶部新增「刷视频」Tab，过滤纯文字/图文只刷视频（#1452）。\n- **安卓与 iOS 抖音、登录与缩放对齐** 修复安卓与 iOS 重启后旧 `cookies.json` 覆盖 WebView 已续期会话导致的 `status 8` / `401 need_login`（#1455 #1440）。安卓与 iOS「铺满裁剪」改为仅对竖屏视频生效，横屏视频保持完整显示（iOS 播放页菜单同步补齐画面缩放，#1461）。安卓手机抖音作者主页修复关注时丢弃分页并补齐作品总数、失败重试与截断重加载（#1459）；手机横屏播竖屏视频时弹幕从顶安全区铺满全宽并避开控制栏/字幕（#1458）。iOS 图集滑到首尾可继续切换视频（#1439），小红书笔记与评论新增字号调节（#1450）。\n- **安卓 TV 与老设备解码、x86_64 与 YouTube** 通用 APK 编入原生 `x86_64` 内核，兼容 x86 平板与模拟器（#1424）。老电视与兼容设备新增硬解中途异常自动切软解（#1451）、无 HEVC 解码器不再有声黑屏并修复直播无限转圈（#1431 #1088）；老 MStar 电视红果改走 SurfaceView 解决 HEVC 花屏（#1422）；海思电视红果自动换集不再连续降画质（#1278）。Android TV YouTube 匿名校验被拦时自动回退 `/player` 与已同步的 TV 登录取流（#1377 #1453）；Android 与 iOS 同步支持「播放时携带 YouTube 登录态」（#1349）。\n- **番茄、电台、插件与细节修复** 番茄小说 Android 书架订阅自动检查连载更新并显示红色「有更新」角标（#1319）；TV 番茄打开书籍返回保留搜索筛选条件（#1429）。TV 网络电台播放页补齐「本地收藏」（#1403）。修复安卓点插件作者打开成按名字搜索（#1435）；Android 手机点相关视频立刻切封面并防重复点击取消，切换画质/音质同步清理预取缓存，YouTube 切号清空旧状态（#758）。跨端内核同步获得剧集已看标绿（#1432）、选集下载（#1430）、小红书「关注」（#1387）、懂片帝 `danmu_api` 弹幕（#1454）与 TVBox 文件夹/错误提示优化（#1411）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.14-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 17778910,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.13",
           "date": "2026-12-23T09:22:50Z",
@@ -6089,14 +6122,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.8-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.8-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机 / 平板手势、B 站与红果播放升级** **抖音** 横屏短视频流拆出独立手势分区（左 25% 亮度、中间 50% 上下滑切视频、右 25% 音量），解决横屏难以滑切的问题（#1240）；评论区左右滑改为整张面板跟手滑出，消除先闪空白页再收起的落差（#1212）。**B 站与长视频** 新增「双击快进/后退」开关（默认开启，关闭后画面两侧按「暂停手势」即时响应，#1231）；全屏底栏为带章节视频新增「章节」按钮，在画质/选集面板内高亮当前章节并一键跳转，无需退出全屏（#1232）。**红果短剧** 修复「铺满裁切」切集首帧先按原比例闪烁再裁切（#1204），并统一完结剧「已看完」状态（#1216 #1237）。\n- **Android TV 听书定时停止、PK 直播间与 MStar 硬解修复** **番茄小说** TV 阅读菜单与手机阅读 HUD 新增「定时停止」（关闭 / 读完本章 / 15–120 分钟），读完本章停读不翻页（覆盖云端听书与手机本地朗读），退出阅读器自动清除单次定时（#1217）。**抖音推荐流** 混排直播间改走推荐队列播放（TV 与手机同步），修复直播 PK / 连麦时按遥控器下键困在两个直播间来回循环的问题（#1239）。合入 **MStar 电视芯片 HEVC** 切集与恢复播放节奏修复（PR #1205），并修复取消播放请求时的内核会话泄漏。\n- **跨端新插件与共享内核加固（Android / iOS）** 同步内置 **MyZhihu（知乎）**、**MyTwitter（X）** 与 **MyIns（Instagram）** 插件，补齐 Android / iOS 端 Instagram 与 X 应用内网页登录；共享 Go 内核同步获得 **虎牙直播断流无缝续接**（#1092）、**抖音长视频 `moov` 预取与头部缓存加速**（#1201）及 **MyTV 失败片库站源回退**（#1234）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
           "size": 19708526,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.7",
-          "date": "2026-12-20T12:33:54Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.7-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.7-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 搜索中文输入法、空降助手、老电视图标与夸克源断流修复** **TV 版搜索** 升级为支持系统输入法（IME）的真实输入框，可直接使用电视输入法、语音或蓝牙键盘输入中文（方向键聚焦不自动弹软键盘遮挡页面，按确认键、飞鼠点击或键盘直输进入编辑态，返回键先收起输入法，兼容原有 T9 / 全键盘 / 手机推送及 API 22 老电视，#1203）。**B 站空降助手（SponsorBlock）** 正式登陆 Android TV 与手机端（#1140）。修复 **Android TV 夸克等网盘源** 快进快退报 `ERROR_CODE_IO_NETWORK_CONNECTION_FAILED（ProtocolException: unexpected end of stream）`：Go 代理断流自动按断点续发 Range（最多 3 次），TV 播放器对已起播中途断流自动按当前进度重解析续播（每 2 分钟最多 3 次防循环，#1198）。全面排查 Android 6.0 老电视字形表，将右上角搜索图标 `⌕` 及全量 40+ 个老电视缺失符号替换为应用内矢量图标（`Glyph`）或纯文字，根治小米电视等机型豆腐块问题（#1200）。修复 RK3128 等盒子硬解误拦竖屏 1080P 降级 360P（#1150）；新增 TV 抖音清屏隐藏底部进度条开关（#1157）；修复影视片库切换分类侧栏抢焦点（#1162）与展开筛选遥控器焦点跳走（#1166）。\n- **Android 手机 / 平板体验增强与 B 站 / 红果 / WebDAV 修复** 修复手机短视频流「自动连播下一集」不自动切下一条的回归（#1144）；手机 **B 站** 恢复简介自由复制（#1133）、图文动态新增查看评论区（#1134）、双击发现与右上角刷新保留原内容并回到顶部（#1135 #1136）。离线下载页支持一键删除整部剧集文件（#1145）；红果短剧新增关闭切集「第 N 集」提示开关（#1155）；WebDAV 备份同步正式带上影视订阅源（#1143）；同步上线「无痕模式」（#1151）、「进入时刷新」（#1154）及影视隐藏「网盘」页设置（#1152）。\n- **iOS / iPadOS 起播提速与跨端内核修复** **iOS / iPadOS 红果短剧** 点击卡片立即展示播放页并并行化选集与详情拉取，实测起播耗时大幅缩短（Android 同步受益，#1148）；修复 iOS / Android 重启后已安装插件（如央视直播）从首页与聚合直播入口消失的问题（#1149）；修复跨端同步红果进度播放仍走本地旧进度（#1156）；内置 **小红书插件** 升级至 `v0.2.8`（修复微信/App 二合一扫码登录并新增 Cookie 导入，#1153）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-          "size": 19513768,
           "minOSVersion": "17.0"
         }
       ]
