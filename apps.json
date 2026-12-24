@@ -285,16 +285,24 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
       "name": "Erosion-CN",
-      "size": 7485332,
+      "size": 7494917,
       "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
       "tintColor": "#CF7D46",
-      "version": "1.0.17",
-      "versionDate": "2026-12-24T04:32:20Z",
+      "version": "1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
       "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`",
+          "size": 7494917,
+          "buildVersion": "32"
+        },
         {
           "version": "1.0.17",
           "date": "2026-12-24T04:32:20Z",
@@ -325,14 +333,6 @@
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
           "localizedDescription": "## Erosion-CN v1.0.12 (Build 37)\n\n> [!IMPORTANT]\n> **系统兼容与签名提示 / Compatibility & Signing Notes**\n> - 支持系统范围扩展至 `iOS / iPadOS 26.0 - 27.4 beta`（`27.0 - 27.2.1` 与 `27.3 beta 1` 保持 `worse_query` 通道，`27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 自动切换至 `Splork (hotd0g)` 兼容通道）。\n> - 侧载签名仅需保留至少一个有效 `App Group` 权限（SideStore / AltStore / Feather 默认支持；在 `27.3+` 的 `LiveContainer` 内运行需额外配置一个空备用 `App Group`）。\n> - 国行 `CH/A` 设备在 `27.3+` 仍受本地 `eligibilityd` 策略限制，看重海外 Apple 智能体验仍建议停留在 `27.2.1`。\n> - Supported on `iOS / iPadOS 26.0 - 27.4 beta`. Keep at least one valid `App Group` entitlement when signing (`LiveContainer` on `27.3+` requires one extra empty fallback `App Group`).\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增 `iOS / iPadOS 27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 沙盒兼容通道，支持 `MobileGestalt` 读写及 `/var/mobile` 应用数据、共享组（`AppGroup`）与媒体目录管理。\n- 新增 `iOS 27.3` 的 `CSStore2` 应用与插件记录解析布局，保持第三方应用容器与中英文名称快速映射。\n- 新增同名文件夹导入「合并（覆盖同名文件，保留其余）」选项，支持 SQLite 伴随文件（`-wal` / `-shm` / `-journal`）联动校验与异常自动回滚。\n- 新增文本查看器系统原生页内关键词查找，支持在只读或编辑状态下跳转上/下一处匹配。\n- 新增内置图片查看器，支持 `WebP`、`GIF`、`APNG`、`PNG`、`JPEG`、`HEIC` 等动静态图片预览、无扩展名图片缓存文件识别、对比度背景切换及双指/双击缩放。\n- 调整目录递归搜索与最大 100 文件分析的定位操作，点击定位自动进入文件所在目录并滚动居中高亮目标项。\n- 修了 `/var` 与 `/private/var` 沙盒路径规范化及句柄引用计数释放边界，并为 `27.3+` 下不可达的非 `MobileGestalt` `/var/containers` 目录补充即时提示。\n- 新增设置页对 `lostfnm (hotd0g)` 与 `huami1314 (Splork)` 的开源致谢。\n\n#### English\n- Added the `Splork (hotd0g)` sandbox compatibility route for `iOS / iPadOS 27.3 beta 2+`, `27.3`, `27.4 beta`, and `26.7.3+`, supporting `MobileGestalt` read/write and `/var/mobile` app data, `AppGroup`, and media directory tools.\n- Added `iOS 27.3` `CSStore2` bundle and plugin record layout support for fast container and localized app name resolution.\n- Added a *Merge (Replace Matching Files)* option when importing colliding folders, preserving untouched local files with SQLite `-wal` / `-shm` / `-journal` companion safety and automatic rollback on failure.\n- Added native iOS in-file Find navigator support to the text viewer across read-only and editing modes.\n- Added a built-in image viewer supporting static and animated `WebP`, `GIF`, `APNG`, `PNG`, `JPEG`, `HEIC`, and extensionless cached image files with contrast background toggle and pinch/double-tap zoom.\n- Adjusted recursive folder search and Top 100 largest files locate actions to open the parent directory and auto-scroll to highlight the target item.\n- Fixed `/var` vs `/private/var` path canonicalization and sandbox handle reference-counting boundaries, with clear notices for unreachable `/var/containers` paths on `27.3+`.\n- Added credits for `lostfnm (hotd0g)` and `huami1314 (Splork)` in Settings.\n\n完整记录 / Changelog: [CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md) · 使用指南 / Guide: [USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)\n\n### 下载与校验 / Install & Checksum\n\n- SideStore / AltStore / Feather 自动更新源 / Source URL: `https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json`\n- 安装包 / IPA Asset: `Erosion_v1.0.12_Bilingual.ipa` (`7186804` bytes)\n- SHA-256: `3c847b12482136fb53f97ef56bc3c6c5a20baca252b68f50ae99e7bf280c90c6`",
           "size": 7186804,
-          "buildVersion": "32"
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-16T03:08:01Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed Verbose Section Footers & Internal Key Subtitles / 移除长段原理脚注与内部键名副标题**：Cleaned up multi-line technical essays and internal symbol/flag names across Home, Tweaks, Settings, MobileGestalt, Lock-Screen Config, Splash Ad Blocker, Cache Cleaner, and Diagnostics views; detailed notes remain accessible on demand via each item's `(i)` info popup.\n   - **Removed `[Beta]` Prefix Clutter & Redundant Healthy-State Rows / 去除常驻测试标签与无异常占位行**：Stripped repetitive `[测试特性]` / `[测试]` prefixes across feature lists, and collapsed healthy dynamic-offset rows and permanently guarded high-risk experimental toggles from the main list by default (auto-surfacing on conflicts or when *Show Hidden Tweaks* is enabled; full offset calibration report moved to *Gestalt Settings → View Dynamic Cache Offsets*), while preserving 100% of hardware guardrails and bilingual EN/ZH support.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.11_Bilingual.ipa` (`7,104,594` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c`",
-          "size": 7104594,
           "buildVersion": "32"
         }
       ]
@@ -754,17 +754,25 @@
       "bundleIdentifier": "me.rrmm.douduo",
       "category": "social",
       "developerName": "81199000",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "localizedDescription": "DouDuo: open-source third-party Douyin client (unofficial), native SwiftUI.",
       "minOSVersion": "26.0",
       "name": "DouDuo",
-      "size": 24562638,
+      "size": 25280361,
       "subtitle": "Third-party Douyin client",
       "tintColor": "#FE2C55",
-      "version": "3.1.2",
-      "versionDate": "2026-12-22T10:39:03Z",
+      "version": "3.2.0",
+      "versionDate": "2026-12-24T15:18:04Z",
       "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-24T15:18:04Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "localizedDescription": "# DouDuo 3.2.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n## 优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n## 修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n## 使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "size": 25280361,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.1.2",
           "date": "2026-12-22T10:39:03Z",
@@ -795,14 +803,6 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
           "localizedDescription": "# DouDuo 3.0.6\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n## 优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
           "size": 24494370,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-18T07:54:37Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-          "localizedDescription": "# DouDuo 3.0.5\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 优化\n- 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n- 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n## 修复\n- 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n- 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "size": 22991448,
           "minOSVersion": "26.0"
         }
       ]
@@ -868,17 +868,25 @@
       "bundleIdentifier": "com.coolapk.desktop",
       "category": "social",
       "developerName": "coolapk-desktop",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "localizedDescription": "CoolapkDesktop: unofficial Coolapk client (Tauri 2, Vue 3, Rust).",
       "minOSVersion": "14.0",
       "name": "CoolapkDesktop",
-      "size": 9382083,
+      "size": 9390782,
       "subtitle": "Unofficial Coolapk client",
       "tintColor": "#24C8DB",
-      "version": "1.51.2",
-      "versionDate": "2026-12-12T03:08:55Z",
+      "version": "1.51.3",
+      "versionDate": "2026-12-24T06:16:57Z",
       "versions": [
+        {
+          "version": "1.51.3",
+          "date": "2026-12-24T06:16:57Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
+          "localizedDescription": "## v1.51.3\r\n\r\n比较范围：`v1.51.2 → v1.51.3`\r\n\r\n### 优化\r\n- **独立 Web 来源拦截提示**：拦截非 HTTPS 或非本机地址（`localhost` / `127.0.0.1`）来源的请求时返回更明确的错误提示，并对拦截告警日志增加脱敏与限频处理。\r\n\r\n### 修复\r\n- **图文动态与回答的分享链接卡片**：修复图文动态和问答回答中分享链接卡片不显示的问题，支持按原文顺序渲染内嵌图片与分享链接卡片，在详情页及展开全文后均可完整展示多条分享链接。\r\n- **收藏夹搜索结果误跳问题页**：修复普通动态因残留 `fid` 或 `0` 等占位 ID 被误判为提问、导致点击后误跳转到不存在的问题页的问题，并避免带包名的动态被误归类为应用。\r\n- **通知摘要污染浏览历史**：修复通知页自动加载动态摘要时触发历史记录写入，导致未打开的旧帖重新进入浏览历史的问题。\r\n- **macOS 通知弹框**：预先绑定应用 Bundle ID，消除 macOS 首次发送系统通知时弹出 “Where is use_default?” 应用选择框的问题（#97）。",
+          "size": 9390782,
+          "minOSVersion": "14.0"
+        },
         {
           "date": "2026-12-12T03:08:55Z",
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
@@ -910,14 +918,6 @@
           "minOSVersion": "14.0",
           "size": 9337118,
           "version": "1.50.0"
-        },
-        {
-          "date": "2026-11-30T04:33:25Z",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
-          "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
-          "minOSVersion": "14.0",
-          "size": 8953801,
-          "version": "1.49.0"
         }
       ]
     },
@@ -1696,17 +1696,25 @@
       "bundleIdentifier": "com.zarz.mornye",
       "category": "entertainment",
       "developerName": "zarzet",
-      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "localizedDescription": "Mornye is a Flutter and Rust music app with a full-screen player, hi-res and bit-perfect output, synced word-by-word lyrics, and installable extensions for metadata and audio downloads. Downloads and your own music folders share one local library, and SMB, WebDAV, HTTP or Subsonic servers can stream straight to the phone.",
       "minOSVersion": "16.0",
       "name": "Mornye",
-      "size": 39977719,
+      "size": 41835656,
       "subtitle": "Hi-res music player with downloads",
       "tintColor": "#1E4E4F",
-      "version": "5.5.5",
-      "versionDate": "2026-12-18T19:04:29Z",
+      "version": "5.6.0",
+      "versionDate": "2026-12-24T11:31:44Z",
       "versions": [
+        {
+          "version": "5.6.0",
+          "date": "2026-12-24T11:31:44Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **A new look for the Material style**: The Material style has been redrawn for phones, tablets and computers so that pages are less crowded. Songs, settings and actions sit in grouped boxes, the navigation bar and the mini player float over the page, the top bars let the page show through, and the colors still follow your theme. The Mornye style and Android TV keep their look.\n- **Settings you can read at a glance**: In the Material style, long Settings pages are split into shorter parts with named groups, and many options show a small drawing or a live preview of what they change.\n- **Find a song inside a playlist or folder**: An opened playlist, Loved, Wishlist or Library folder can now be searched by title, artist or album. On a phone, choose *Find in this list* in the page's *More* menu, or tap the search button in a folder; on a computer, type in the short field in the toolbar. A song you play from the results carries on through the whole list, not only the matches.\n- **Copy your music to a portable player**: *Transfer to device*, on a playlist, a Library folder or a selection of songs, copies your downloaded songs to a folder on a music player or an SD card, on Android and on a computer. Songs are sorted into folders by artist and album, files already there are skipped, and your originals stay where they are. You can choose the audio format, save the playlist as an M3U8 file, and pick *Rockbox* for shorter paths and a cover image in each album folder.\n- **App icon in your color**: On Android and iOS, *Settings > Appearance* has an *App icon* choice with the Mornye mark in several colors. *Match the app color* picks the icon closest to the app's color. The icon changes once you leave the app.\n- **Choose the buttons shown while selecting songs**: In the Material style, *Settings > Appearance > Buttons when selecting* lets you drag the actions you use most into the bar that appears when you select songs. The others stay under *More*.\n- **More for the mouse and keyboard in the Material style**: On a computer, the Library and the Store have a short search field in the toolbar, Ctrl or Cmd with the wheel sizes the Library's cover grid, songs in Up Next have a right-click menu, the arrow keys move the selection in the song table, and Tab moves between the page, the player bar and the sidebar.\n- **More room for artwork and lyrics** in a resizable borderless window. Now Playing hides the title bar by default. Move the pointer to the top edge to bring back the window controls without shifting the lyrics. In *Settings > Appearance*, you can also hide the bar everywhere or keep it visible.\n- **Move the music between your devices**: Under *Devices*, your phone lists the other phones connected to the same computer, or to a phone you share, and shows which one plays. Choose one and the music moves there; if it cannot, the music keeps playing and Mornye says why. Each phone decides with *Let other phones move the music*. It starts on with a computer and off with a shared phone. Every phone needs this version.\n- **The player widget's earlier look on Android**: In the widget's settings, *Layout* now offers *Classic* beside *Detailed*. Classic draws the widget the way it looked before 5.5.5, with the cover, title and controls and without the progress line, times or the extras of the largest size. Style and Transparency still apply. Widgets you already placed keep their look until you choose Classic. The preview in the settings now shows the widget at the size it has on your home screen, since the two layouts differ most in small and large sizes, and a line under Layout says what the chosen one does.\n- **Choose what each paired device may do**: In Mornye Link on your computer, click a paired phone or Subsonic app to see what it may do there: control the player, browse the Library, play songs, copy songs, sync playlists and history, sync settings, and change or delete files. Turn any of them off and it applies at ",
+          "size": 41835656,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "5.5.5",
           "date": "2026-12-18T19:04:29Z",
@@ -1983,17 +1991,25 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "category": "utilities",
       "developerName": "kolbicz",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
       "minOSVersion": "26.0",
       "name": "WQ Files",
-      "size": 4370774,
+      "size": 4390961,
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "tintColor": "#1E8FC7",
-      "version": "0.9.91",
-      "versionDate": "2026-12-23T14:59:39Z",
+      "version": "0.9.92",
+      "versionDate": "2026-12-24T13:22:11Z",
       "versions": [
+        {
+          "version": "0.9.92",
+          "date": "2026-12-24T13:22:11Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\n## New\n\n- **Zoom for pictures (#140):** pinch or double-tap to zoom in, and drag to move around.\n- **Save to Files… (#143):** hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap **Select** and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\n## Improved\n\n- **Pictures in full screen (#140):** pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- **Videos in full screen (#140):** videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- **WQ Files in the Files app (#143):** it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder.\n- **Share Names and Share Paths** in a selection are now in the menu of the Share button, next to Save to Files….\n\n## Fixed\n\n- **Flickering Apps list:** the rows stay still while a scan runs, and only the progress line changes. Before, the text could get lighter and darker each time new icons arrived, mostly with **App Store Icons** on. Icons in the Cache Cleaner and in folders now appear without the flicker too.\n- **Cancel when moving (#141):** a very long filename no longer pushes Cancel and Move Here off the screen.\n- **Missing bottom bar (#128):** if the bar disappears on a start screen, it should come back after about a second. The cause isn't known yet. If you see it happen, please send the Log; the line starts with `bottom bar:`.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nBionicblood asked for picture zoom and full screen ([#140](https://github.com/kolbicz/WQFiles/issues/140)), and reported the covered Cancel button ([#141](https://github.com/kolbicz/WQFiles/issues/141)) and the missing bottom bar ([#128](https://github.com/kolbicz/WQFiles/issues/128)). i0ntempest asked for better integration with the Files app ([#143](https://github.com/kolbicz/WQFiles/issues/143)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "size": 4390961,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.91",
           "date": "2026-12-23T14:59:39Z",
@@ -2024,14 +2040,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n  \n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), bot",
           "size": 4056626,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.74",
-          "date": "2026-12-17T12:20:40Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a folder's search field and choose **This Folder** or **Subfolders**. With Subfolders, type a name and tap Search to search everything below. The choice is remembered.\n- **Search results like a folder (#112):** in **Search Inside Folders** and **Largest Files**:\n  - Each result shows its size, kind and date, with the folder it's in below.\n  - ••• › **List** or **Icons**, and **Thumbnails**, the same setting as in folders.\n  - ••• › **Sort By**, in the same order as folders. Largest Files stays largest first.\n- **Copy several items (#112):** in Select, **Copy** sits next to Move, in folders and in search results. Open the destination and tap **Copy Here**. Anything moved or changed after you selected it is skipped and named, and the rest is copied. A name that's taken gets \"Name 2\".\n- **Path suggestions in Go to Path (#108):** as you type, matching folders and files appear under the field. Tap a folder to continue into it, like Tab in a shell, or a file to complete the path. Hidden entries appear once you type a dot. Where iOS won't list a folder, such as /private or /private/var, the folders on the way to the places WQ Files knows are suggested instead.\n- **Share Names / Share Paths:** in Select, share the selected names (in a folder) or full paths (in search results) as text, through AirDrop, Messages or Copy.\n\n## Changed\n\n- **Sizes count the space on disk (#110):** folder sizes, Apps, the Cache Cleaner and Largest Files count what a file takes on disk, as iOS Settings does. A sparse file, such as a disk image, no longer counts at its full length: its row shows \"(… on disk)\", and **Get Info** has an **On Disk** line.\n- **Sort By:** the direction is a choice of its own, such as **A–Z / Z–A**, **Newest / Oldest first** or **Largest / Smallest first**, instead of tapping the selected sort again.\n- **iPhone Duo (#111):** WQ Files fills the whole open screen, without the black bars or the strip on the right. iOS 27 sizes an app by the SDK its binary names; the build now names SDK 27.1. Nothing changes on other devices or on iOS 15 to 18.\n\n## Fixed\n\n- **Media controls opened WQ Files:** after a video or song played in WQ Files, tapping the media controls in the Dynamic Island, on the Lock Screen or in Control Center could open WQ Files, even after it was quit. The player now gives the audio back to other apps when it closes.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Docs\n\n- README: users report hotd0g working on iOS 27.3 and 27.4 beta 1 (#105).\n- README, Build and signing: how the build names SDK 27.1 while built with Xcode 26.\n\n## Credit\n\nhhh2210 found why the iPhone Duo's open screen was letterboxed, worked out the SDK version that fixes it, and tested the fix on a real Duo ([#111](https://github.com/kolbicz/WQFiles/pull/111)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
-          "size": 4032978,
           "minOSVersion": "26.0"
         }
       ]
@@ -2097,17 +2105,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-466/GhostRemote-1.7.4-466.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7550068,
+      "size": 7554963,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.4-466",
-      "versionDate": "2026-12-24T04:15:41Z",
+      "version": "1.7.4-467",
+      "versionDate": "2026-12-24T10:43:09Z",
       "versions": [
+        {
+          "version": "1.7.4-467",
+          "date": "2026-12-24T10:43:09Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
+          "localizedDescription": "iGhostVT 1.7.4-467 keeps the bottom bar in reach on an iPhone with a hardware keyboard, and repairs the lock beside a tab's title and the way Find opens; it connects to devices on any 1.7 release.\n\n- With a hardware keyboard on an iPhone running iOS 27, the key bar covered the bottom bar, with the title, the ⋯ menu and the tab overview button behind it. The bottom bar now stands above the key bar.\n- Lock Tab in the ⋯ menu could lock the tab without showing the lock beside its title. The lock now appears at once.\n- With a hardware keyboard on an iPhone, opening Find pushed the terminal up slightly before it settled lower. It now goes straight to its place.\n- On iPad, a keyboard dismissed while it was still coming up was treated as if it were still on screen, and the terminal kept the wrong height. It now gets its height back.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.4-467-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.4-467.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7554963,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.4-466",
           "date": "2026-12-24T04:15:41Z",
@@ -2139,14 +2155,6 @@
           "localizedDescription": "iGhostVT 1.7.2-463 speeds up remote connections, network switching, and relay throughput, updates Ghostty, and fixes remote session and settings-observer bugs; it connects to devices on any 1.7 release.\n\n- Remote connections open and restore faster over relays and away networks: hosts can park ready connections at the relay so apps connect without waiting for a callback, apps and the CLI remember per network when a host's direct address does not answer and dial the relay immediately, apps keep a spare connection ready to active hosts and send the hello a round trip sooner with TLS False Start (retrying cleanly when TLS has no secret at ready), and multiple tabs restored through the relay connect concurrently without Nagle delay on the host's loopback hop.\n- Switching networks and streaming bulk output over remote links is smoother: active tabs move promptly to a new connection after a network change and return from relay to direct when the host is reachable again, fast paths widen the output window while slow or noisy links stay responsive, and the Linux relay uses kernel zero-copy splicing for bulk bursts while holding no buffers for quiet terminals (built with Go 1.27).\n- Closing or detaching remote tabs no longer leaves stray sessions behind: the host flushes a device's final bytes when a relay leg ends so trailing detach and close messages are not lost, closes mirror tabs whose session ended before attaching, and notifies the host when a tab detaches while paused mid-move.\n- Updates `libghostty-spm` to `2.2.2026121401` (Ghostty `e92100b9`): preserves soft wraps and prompt marks across row shifts, widens emoji with skin-tone modifiers, excludes trailing punctuation from path links, stops `clear` and Cmd+K from pushing the screen into scrollback, fixes color glyph premultiplication, and releases Core Foundation objects cleanly.\n- Fixes a crash when observing settings changes from a background thread by keeping the defaults observer's read off the main actor.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.2-463-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.2-463.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
           "size": 7453930,
           "minOSVersion": "15.0"
-        },
-        {
-          "date": "2026-12-11T09:06:08Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
-          "localizedDescription": "iGhostVT 1.7.0-462 starts the 1.7 release line with the maintenance work of 1.6.44-461: a slimmer codebase, hardened timing invariants, and more automated checks; it connects to devices on 1.7 releases.\n\n- Monotonic elapsed-time checks across the daemon, supervisors, and ZMODEM progress throttling use saturating subtraction instead of wrapping arithmetic, so a negative delta can no longer underflow.\n- Duplicated UI, daemon, CLI, and relay code paths are consolidated with all existing behavior preserved, and automated invariant and regression checks now run across builds and tests.\n- Devices on different release lines cannot connect to each other, so a device on a 1.6 release cannot connect to one on 1.7. Update the Mac app and the iPhone app together: iGhostVT on your Macs and jailbroken devices, and Ghost Remote on your iPhones and iPads.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.0-462-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.0-462.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "minOSVersion": "15.0",
-          "size": 7341183,
-          "version": "1.7.0-462"
         }
       ]
     },
@@ -3438,17 +3446,25 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "category": "games",
       "developerName": "Will Faust",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "localizedDescription": "Madeira runs unmodified x86-64 Windows PC games inside a single jailed iOS app: FEX-Emu translates the game's x86 code to ARM64 as it runs, Wine 11.4 built for ARM64EC provides Windows itself, and DXMT plus Madeira's own Direct3D 12 runtime draw Direct3D 9, 10, 11 and 12 through Metal. Games come with a library, Steam sign-in and installs, controller and touch controls, and keyboard, mouse and trackpad input. Requires an iPhone on iOS 26 or later with JIT enabled through StikDebug.",
       "minOSVersion": "17.0",
       "name": "Madeira",
-      "size": 397516646,
+      "size": 413401883,
       "subtitle": "Windows PC games on your iPhone",
       "tintColor": "#7B68EE",
-      "version": "0.3.0",
-      "versionDate": "2026-12-24T05:23:51Z",
+      "version": "0.3.3",
+      "versionDate": "2026-12-24T11:05:15Z",
       "versions": [
+        {
+          "version": "0.3.3",
+          "date": "2026-12-24T11:05:15Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "localizedDescription": "**New since 0.3.2**\n- MIDI music plays through a built-in synthesizer instead of silence\n- Screen effects (Crisp, Vivid, Cinema, Old TV, Black and white) and, on iOS 26, Smooth motion\n- Amazon Games store: sign in, install and play what you own there\n- Compatibility page in Settings: how each game ran when tested, and on which build\n- Aspect ratio mods, button macros, a radial menu for touch, a screenshot button and a magnifier\n- Xbox cloud saves repaired\n- Wine Linux can start Helldivers 2 and Back 4 Blood from Steam\n- Many repairs for DirectX 9, 11 and 12, controllers, video and OpenGL\n\n**For now:** GOG cloud saves are switched off from the server until the next version.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.236 from camhoc/Madeira, under its new name. If you already have that nightly, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.3-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
+          "size": 413401883,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-24T05:23:51Z",
@@ -5037,7 +5053,7 @@
       "bundleIdentifier": "com.sngx.getipa",
       "category": "utilities",
       "developerName": "公众号少年歌行pro",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
       "minOSVersion": "16.0",
@@ -5046,12 +5062,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
       ],
-      "size": 3251108,
+      "size": 3355627,
       "subtitle": "轻量版 iOS IPA 商店客户端",
       "tintColor": "#7030E0",
-      "version": "1.5.7",
-      "versionDate": "2026-12-20T16:22:45Z",
+      "version": "1.5.9",
+      "versionDate": "2026-12-24T14:54:28Z",
       "versions": [
+        {
+          "version": "1.5.9",
+          "date": "2026-12-24T14:54:28Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "size": 3355627,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.5.7",
           "date": "2026-12-20T16:22:45Z",
@@ -5083,14 +5107,6 @@
           "localizedDescription": "Getipa v1.4.1 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "size": 2354421,
           "minOSVersion": "16.0"
-        },
-        {
-          "date": "2026-12-18T05:42:07Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.5/Getipa-unsigned.ipa",
-          "localizedDescription": "Getipa v1.3.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0",
-          "size": 2216940,
-          "version": "1.3.5"
         }
       ]
     },
@@ -5292,11 +5308,11 @@
       ]
     },
     {
-      "buildVersion": "2205",
+      "buildVersion": "2209",
       "bundleIdentifier": "com.lollipopkit.toolbox",
       "category": "utilities",
       "developerName": "lollipopkit",
-      "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2205/ServerBox_v1.0.2205_NoSign.ipa",
+      "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_NoSign.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
       "minOSVersion": "15.0",
@@ -5309,12 +5325,21 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
       ],
-      "size": 75413738,
+      "size": 75423945,
       "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
       "tintColor": "#E06060",
-      "version": "1.0.2205",
-      "versionDate": "2026-12-23T16:14:14Z",
+      "version": "1.0.2209",
+      "versionDate": "2026-12-24T06:39:16Z",
       "versions": [
+        {
+          "version": "1.0.2209",
+          "date": "2026-12-24T06:39:16Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_NoSign.ipa",
+          "localizedDescription": "Hotfix for v1.0.2205:\n\n- **macOS crash:** the app no longer quits when it connects to a server and a plugin runs.\n- **Local Linux systems:** a system with read-only directories, such as Rocky Linux, can be deleted, and updating one no longer leaves the old system in the list.\n\nEverything below is from v1.0.2205.\n\n### Added\n\n- **Plugins:** cron, users, services, firewall, storage, sensors, GPU, battery, shares, iperf, processes and benchmark are now signed plugins that ship with the app and can be turned off or updated on their own. Browse the catalog under Settings → Plugins, add other catalog sources, and turn on automatic updates for official plugins.\n- **Upgrade the Monitor from the server page:** a server whose Monitor is out of date says so on its detail page, and the upgrade runs from there with its log.\n- **More file actions over the Monitor:** extract archives, edit in a terminal editor, upload and download on servers reached through the Monitor, and use the sudo key in their terminals.\n- **Run several snippets on several servers:** choose the order and whether to stop on an error, follow progress by server and step, retry what failed, or continue in a terminal.\n- **Wake terminals for synced input:** turning on input sync in a workspace shows which terminals are not connected and can wake them one by one or together.\n- **Terminal shortcuts and sorting:** optional Ctrl+C to copy a selection and Ctrl+A to select all; the terminal page can sort by server order or by when a server was added.\n- **Connection timeout setting:** 1 to 120 seconds, 15 by default, for every kind of connection.\n- **Back to Simple mode:** a server set up in Advanced mode can return to Simple mode, choosing the route to keep.\n- **Winter icon and snow:** a snowy app icon on iOS and Android, and optional snow on the home page that piles up on the bottom bar. Both are offered from December to February; the snow is off by default.\n\n### Changed\n\n- **ProxyCommand needs your approval on each device:** after updating, a server reached only through a ProxyCommand stays disconnected until you connect to it once by hand and approve the command. Commands that arrive through sync or a backup are asked about as well.\n- **Benchmarks start over:** benchmark results saved by earlier versions are not carried into the benchmark plugin.\n- **Post-quantum encryption for backups and sync:** new keys use ML-KEM-768 with X25519. An existing sync key is upgraded when you choose to; update your other devices first, since earlier versions cannot read what the upgraded key protects.\n- **Ready for Monitor 0.6.0:** the coming Monitor 0.6.0 only accepts this version of the app or later. Update the app on every device before upgrading the Monitor.\n- **API tokens and MCP policy ask for the password:** changing a Monitor API token or the global MCP policy now requires the account password.\n- **About page and status layout:** the About page is redesigned with its own update check, and the Crisp status layout is removed.\n\n### Fixed\n\n- **Security hardening:** stricter checks on file names and paths in transfers, archives, backups and shared folders, on plugin network access, and on snippets and agent credentials; updated Rust dependencies with known advisories.\n- **Sync and restore keep the server order:** restoring on another device also reconnects per-server settings, history and snippets to the right servers.\n- **Files written with sudo:** saving through sudo keeps the file's owner and permissions, and downloads keep their ordinary names.\n- **Servers with another way in keep refreshing:** a route that cannot be used in the background no longer stops the others from being tried.\n- **Status cards stuck at the wrong height:** cards no longer stay cut off or oversized after switching tabs.\n- **iOS terminal font:** a picked font file is kept after restarting the app.\n- **Theme store preview:** the preview no longer shows an extra row of colors.\n- **Untranslated labels:** the remaining Eng",
+          "size": 75423945,
+          "buildVersion": "2209",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.2205",
           "date": "2026-12-23T16:14:14Z",
@@ -5665,17 +5690,25 @@
       "bundleIdentifier": "com.cupo.x",
       "category": "entertainment",
       "developerName": "kbykb",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "CupO-X",
-      "size": 16990294,
+      "size": 17035032,
       "subtitle": "影音娱乐 · 上游 kbykb",
       "tintColor": "#4E8DF5",
-      "version": "1.0.32",
-      "versionDate": "2026-12-23T13:26:30Z",
+      "version": "1.0.34",
+      "versionDate": "2026-12-24T11:05:18Z",
       "versions": [
+        {
+          "version": "1.0.34",
+          "date": "2026-12-24T11:05:18Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+          "localizedDescription": "## 更新亮点\n\n- **彻底修复直播页面退出死循环**：固定 `CupoShell` 导航页面状态，防止手机横竖屏切换跨越 `840dp` 断点时重建 `LivePage` 进而再次触发自动进入直播。\n- **彻底修复播放页无法返回与自锁**：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 `goBack` 键路由。\n- **优化横竖屏方向管理**：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
+          "size": 17035032,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.32",
           "date": "2026-12-23T13:26:30Z",
@@ -5852,17 +5885,25 @@
       "bundleIdentifier": "org.ipawatch.app",
       "category": "utilities",
       "developerName": "Amer Alotaibi",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "localizedDescription": "订阅 GitHub Releases，跟踪所选 iOS 应用的 IPA 发布。\n\n上游项目：https://github.com/ahalotaibi/IPA-Watch",
       "minOSVersion": "16.0",
       "name": "IPA Watch",
-      "size": 10948741,
+      "size": 116050825,
       "subtitle": "IPA 发布跟踪",
       "tintColor": "#367C83",
-      "version": "1.3.7",
-      "versionDate": "2026-12-20T08:15:20Z",
+      "version": "1.3.8",
+      "versionDate": "2026-12-24T08:59:41Z",
       "versions": [
+        {
+          "version": "1.3.8",
+          "date": "2026-12-24T08:59:41Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa",
+          "localizedDescription": "## What's New\n\n- **Simpler Signing & Installation (Beta):** a clearer signing screen, saved profiles, an optional paired installation method, and support for IPA archives up to 3 GB after extraction. Standard WidgetKit and Share extensions are supported with matching profiles; other extension types are not yet supported.\n- **Smarter app tracking:** faster, more resilient Check All, searchable installed-app scans, improved source matching, and clearer update notifications.\n- **Expanded app discovery:** more curated suggestions, including official app icons and screenshots.\n- **New full-screen themes:** Fogata, Ronin and I_C_U, included directly in the app.\n- **Improved AI search settings and localization** across nine languages.\n\nDownload the unsigned IPA and sign with your own compatible signing identity. Signing & Installation remains in beta.",
+          "size": 116050825,
+          "minOSVersion": "16.0"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-20T08:15:20Z",
@@ -6073,17 +6114,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 17778910,
+      "size": 18209190,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.14",
-      "versionDate": "2026-12-24T04:39:41Z",
+      "version": "0.4.15",
+      "versionDate": "2026-12-24T14:20:15Z",
       "versions": [
+        {
+          "version": "0.4.15",
+          "date": "2026-12-24T14:20:15Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.15-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.15-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音：视频相关词搜索、关键词屏蔽、发布日期与登录稳定** 手机、平板与 iOS 从抖音视频点搜索支持关联当前视频热词与话题一键搜（#1491）；全端统一抖音关键词屏蔽（#1479）；视频展示发布日期与 IP 属地（#1467）；观看历史按真实时间混排视频与直播；写入操作等待签名脚本就绪避免未签名请求令登录失效（#1455），区分风控空响应与翻到底修复作者主页作品不全（#1459），Android/TV 清理重复「抖音账号」占位条目（#1474）。\n- **Android 手机与 TV 播放、弹幕、小红书与直播** Android 手机小红书视频笔记直进抖音式上下滑播放器、图文笔记内联展开评论（#1484）；Android 直播间固定单击切换控制栏、双击暂停（#1489）；B 站图文动态底部固定评论栏与 iOS 评论目标修复（#1134），B 站合集自动定位当前集（#1476）。Android TV 在系统拒绝音频焦点时仍可正常起播（#1490），抖音直播弹幕侧栏始终自动滚动显示最新弹幕（#1398），MyTV/TVBox 多源影片展示「片源」切换与播内跨源换线（#1411）；手机与 TV 聚合直播新增虎牙、斗鱼、Twitch 热门频道及 TV 端 Twitch 关注/搜索（#1494）。\n- **跨端本地书籍导入阅读与听书、懂片帝与加密封面** Android 手机/平板/TV 与 iOS 番茄书架均支持导入本地 **TXT / EPUB** 书籍并使用系统语音听书（含自动续章、语速与定时，#1478）。跨端共享内核同步支持插件 `poster_transform` AES-CBC 加密封面解密（#1487），懂片帝修复海外代理不可达时回退系统代理并支持首页完整翻页。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.15-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 18209190,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.14",
           "date": "2026-12-24T04:39:41Z",
@@ -6114,14 +6163,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.11-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.11-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS / iPadOS 最低系统版本下探支持 15.0+（含 TrollStore 与 iPadOS 16）及全端冷启动提速** 将 iOS 端与 Go 核心静态库的最低部署目标从 iOS 17.0 全面下探至 **iOS / iPadOS 15.0+**，补齐 `UnfairLock`、动态深浅色特征监听与弹窗高度等系统兼容垫片并消除全部高版本硬符号依赖，解决 iOS 15.6 TrollStore 与 iPadOS 16.1 / 16.5 设备无法安装或打开即 `dyld` 秒退的问题（#1312 #1230 #1099）。消除沉浸模式冷启动闪白屏，并行化核心模式枚举、鉴权读取与本地快照首屏直出，大幅缩短启动与切模式等待；统一红果短剧在刷剧流与推荐网格下的左上角顶栏胶囊名称为「红果」；彻底移除移动端 10 张默认风景占位图，顶部切换面板与 iPad 侧栏将扩展插件独立拆分为与桌面端一致的「插件」四列图标网格。\n- **移动端知乎与 X（Twitter）官方像素级重制、全平台竖屏视频上滑收起舞台与 YouTube 加速** **知乎（MyZhihu `v0.1.3`）**：修正 `feed` 布局误入小说书架与翻页阅读器的问题，按知乎官方移动端重构白底单列问答流与回答详情页（补齐父问题回答总数、可展开问题描述与附图），并同步启用五层问答硬广与带货卖课软广屏蔽。**X（MyTwitter）与深色评论**：按官方移动端复刻推文时间线、四宫格媒体、引用推文与帖子详情回复流，合并转帖/喜欢统计行精简多余横线；修复深色模式下评论区黑底黑字不可读与顶栏重叠。**全平台竖屏长视频与 YouTube**：iOS 与 Android 手机端长视频播放器（B 站、YouTube、竖屏直播等）全面支持在竖屏/高比例画面下向上滑动「简介 / 评论」面板将视频舞台平滑收起至 `16:9` 以展开评论区阅读；修复 YouTube TVHTML5 首页与订阅流缺失频道真实头像的问题并扩大代理连接池提速封面加载。\n- **内置 Emby 四端闭环、微读书/番茄移动端插图修复与跨端高频遗留收口** **Emby（MyEmby `v0.1.0`）**：iOS、Android 手机与 Android TV 同步上线声明式插件设置面板、多音轨/外挂字幕切换与 Emby 自建媒体库直连播放（#1002）。**阅读器与 Android / TV 修复**：修复手机端微信读书（`v0.2.7`）长章节教程书翻页后半程插图被误判为行内小图丢弃的问题，修复番茄小说带图书籍因 `image/heic` 未向安卓 6–10 转码 JPEG 及图文混排剥图导致的无图问题（#1104）；Android TV 番茄阅读推荐页从正文返回不再自动刷走原列表，新增手动刷新按钮及发现/搜索页题材与评分筛选（#1308）；修复 Android 手机端 B 站图文动态点击打不开详情与评论（#1134）及左下角弹幕/横屏胶囊与右下角进度条未跟随叠加层透明度变暗的问题（#1032）。**iOS 细节收口**：补齐红果短剧单击显隐播控与底栏快捷操作（#1304）、聚合直播关注页真实开播/轮播/未开播状态与分组清理（#1111），以及红果多季追剧卡片折叠、观看状态与选集切季（#1110）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
           "size": 17107106,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.8",
-          "date": "2026-12-21T05:43:33Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.8-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.8-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机 / 平板手势、B 站与红果播放升级** **抖音** 横屏短视频流拆出独立手势分区（左 25% 亮度、中间 50% 上下滑切视频、右 25% 音量），解决横屏难以滑切的问题（#1240）；评论区左右滑改为整张面板跟手滑出，消除先闪空白页再收起的落差（#1212）。**B 站与长视频** 新增「双击快进/后退」开关（默认开启，关闭后画面两侧按「暂停手势」即时响应，#1231）；全屏底栏为带章节视频新增「章节」按钮，在画质/选集面板内高亮当前章节并一键跳转，无需退出全屏（#1232）。**红果短剧** 修复「铺满裁切」切集首帧先按原比例闪烁再裁切（#1204），并统一完结剧「已看完」状态（#1216 #1237）。\n- **Android TV 听书定时停止、PK 直播间与 MStar 硬解修复** **番茄小说** TV 阅读菜单与手机阅读 HUD 新增「定时停止」（关闭 / 读完本章 / 15–120 分钟），读完本章停读不翻页（覆盖云端听书与手机本地朗读），退出阅读器自动清除单次定时（#1217）。**抖音推荐流** 混排直播间改走推荐队列播放（TV 与手机同步），修复直播 PK / 连麦时按遥控器下键困在两个直播间来回循环的问题（#1239）。合入 **MStar 电视芯片 HEVC** 切集与恢复播放节奏修复（PR #1205），并修复取消播放请求时的内核会话泄漏。\n- **跨端新插件与共享内核加固（Android / iOS）** 同步内置 **MyZhihu（知乎）**、**MyTwitter（X）** 与 **MyIns（Instagram）** 插件，补齐 Android / iOS 端 Instagram 与 X 应用内网页登录；共享 Go 内核同步获得 **虎牙直播断流无缝续接**（#1092）、**抖音长视频 `moov` 预取与头部缓存加速**（#1201）及 **MyTV 失败片库站源回退**（#1234）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-          "size": 19708526,
           "minOSVersion": "17.0"
         }
       ]
