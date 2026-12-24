@@ -285,16 +285,24 @@
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "category": "utilities",
       "developerName": "Kianuni",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "localizedDescription": "Erosion-CN v1.0.7 (Build 32). Bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
       "name": "Erosion-CN",
-      "size": 7195573,
+      "size": 7478267,
       "subtitle": "iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox",
       "tintColor": "#CF7D46",
-      "version": "1.0.13",
-      "versionDate": "2026-12-23T14:54:03Z",
+      "version": "1.0.15",
+      "versionDate": "2026-12-24T00:21:18Z",
       "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-24T00:21:18Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「液态玻璃与帧率浮窗」（位于外观与桌面定制）：支持免电脑开启全局原生 Metal 实时帧率与 GPU 显存监控浮窗（`MetalForceHudEnabled`），支持细粒度调节液态玻璃高光随动、外缘折射、玻璃 HDR 高亮、底部玻璃 Dock、锁屏时钟/按钮玻璃材质，以及关闭解锁飞入动画、桌面时钟秒针、状态栏返回角标与低电量打断弹窗（保留二进制 Plist 格式、首次 `SHA-256` 备份与原位刷盘校验）。\n- 调整容器标识符读取逻辑，支持解析 `iOS 27.2+` 的 `com.apple.containermanager.identity` 扩展属性，加速共享组与扩展容器扫描。\n\n#### English\n- Added Liquid Glass & Metal HUD Preferences Editor: enables Apple's native live Metal FPS & GPU memory overlay (`MetalForceHudEnabled`) on device, alongside curated toggles for Liquid Glass specular motion, outer refraction, HDR highlights, glass Dock, Lock-Screen glass clock/buttons, unlock fly-in animation, Clock icon second hand, status-bar back breadcrumbs, and low-battery popup suppression (backed by binary plist preservation, `SHA-256` initial backup, and in-place atomic writes).\n- Added fast-path parsing for `com.apple.containermanager.identity` extended attributes on `iOS 27.2+` containers.\n\n### 构建校验 / Checksum\n- File: `Erosion_v1.0.15_Bilingual.ipa` (`7478267` bytes)\n- SHA-256: `f8588beef329f611ee94106ad4dc0e128336be0b98c549429e0a38882c5f8630`",
+          "size": 7478267,
+          "buildVersion": "32"
+        },
         {
           "version": "1.0.13",
           "date": "2026-12-23T14:54:03Z",
@@ -326,14 +334,6 @@
           "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期间的主线程磁盘读取**：Removed synchronous full-file Plist/UTF-8 reads from `FileRow.onAppear`, replacing them with on-demand `128 B` / `4 KB` header prefix checks only when opening or long-pressing an item.\n   - **Progressive Infinite-Scroll Mounting & `O(1)` Multi-Select / 大目录按需分批挂载与 `O(1)` 多选**：Precomputed canonical item `id` and formatted byte strings, added seamless progressive `400`-item page mounting for massive directories (while keeping search and **Select All** scoped to the full directory), and reduced multi-select toggling and selection counts to `O(1)`.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.10_Bilingual.ipa` (`7,106,333` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c`",
           "size": 7106333,
           "buildVersion": "32"
-        },
-        {
-          "buildVersion": "32",
-          "date": "2026-12-12T13:21:44Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
-          "size": 7088180,
-          "version": "1.0.9"
         }
       ]
     },
@@ -411,16 +411,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2-beta4/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 14656473,
+      "size": 14655502,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.2-beta4",
-      "versionDate": "2026-12-22T20:30:55Z",
+      "version": "1.4.2",
+      "versionDate": "2026-12-24T01:11:12Z",
       "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-24T01:11:12Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2/Quill.ipa",
+          "localizedDescription": "## Update 1.4.2\n\n**New:**\n* Import from a Seller: open your certificate order page inside Quill, download your files, and Quill adds the certificate. KravaSign and DxSign are listed, and you can type any other seller's address\n* The Library warns when a certificate is revoked, expired or about to expire, and re-signs the affected apps in one tap\n* An arrow beside Get on a source app page lists older versions, and Version History has a Get button on each one\n* Apple ID certificates show how many of your 10 weekly App IDs are used, and Get Info shows when the next one frees up\n* The first time an install fails, a short checklist covers VPN, certificate and Developer Mode. It only shows once\n* Shake your iPhone after deleting apps in the Library to bring them back\n* Share Quill in Settings sends a link to the website\n\n**Changed:**\n* Icons now match Apple's usual outline style, and Share IPA, Export, Copy and Open use Apple's standard symbols\n* Signing warns when Remove Provisioning is on, which usually makes iOS refuse the app with an integrity error\n* Import Both Files at Once is gone from New Certificate. Import the certificate and provisioning files one at a time\n\n**Fixes:**\n* The What's New screen stays left-aligned when its text is short",
+          "size": 14655502,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.2-beta4",
           "date": "2026-12-22T20:30:55Z",
@@ -451,14 +459,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta9/Quill.ipa",
           "localizedDescription": "## Update 1.4.1 Beta 9\n\n**Changed:**\n* Quill now notices when it's running on a different device (a new phone or a restored backup) and forgets the old device's UDID instead of trusting it, so signing warnings reflect this device\n* Apple ID signing registers this device's current UDID\n* Install errors that mention \"integrity\" now explain the likely cause and fix\n* New Certificate has an \"Import Both Files at Once\" button, so you can pick the certificate and provisioning file in one file picker\n* Signing, importing and downloading now show progress in a header at the top of the screen, like Feather's download header, instead of a bottom popup (Quill's own update keeps the popup)",
           "size": 14610111,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.1-beta8",
-          "date": "2026-12-16T00:01:11Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.1-beta8/Quill.ipa",
-          "localizedDescription": "## Update 1.4.1 Beta 8\n\n**Changed:**\n* Empty Library, Sources and Certificates screens now show on iOS 16 too, instead of a blank page\n* Library rows have one swipe action on each side: Install (or Sign) on the left, and Delete, Info and Update on the right. Re-sign, Export and Share IPA are in the long-press menu, and swiping right no longer deletes in one go\n* When signing fails because of the certificate, the failure sheet suggests choosing another certificate",
-          "size": 14595338,
           "buildVersion": "201"
         }
       ]
@@ -2204,17 +2204,25 @@
       "bundleIdentifier": "com.mori.downloader",
       "category": "utilities",
       "developerName": "coflyn",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
       "localizedDescription": "Save videos, photos and audio from TikTok, Instagram, YouTube, Twitter/X, Spotify, Apple Music, Pinterest, Facebook, Threads, Bandcamp, Pixiv, Bilibili, Douyin, RedNote, Reddit and TeraBox, with built-in tools for stream sniffing, audio extraction, image conversion and PDF compression. Everything runs on-device — no accounts, ads or tracking.",
       "minOSVersion": "14.0",
       "name": "Mori",
-      "size": 2293453,
+      "size": 2337623,
       "subtitle": "Client-side media downloader for 16 platforms",
       "tintColor": "#27282A",
-      "version": "4.9.0",
-      "versionDate": "2026-12-16T23:25:27Z",
+      "version": "4.10.0",
+      "versionDate": "2026-12-24T01:37:13Z",
       "versions": [
+        {
+          "version": "4.10.0",
+          "date": "2026-12-24T01:37:13Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+          "localizedDescription": "# What's New in Mori 4.10.0\n\n### New Features & Enhancements\n\n* **Faster Large Downloads**: Files over 10 MB download over 3 connections at once on Android and iOS. After a dropped connection, only the missing bytes are requested again.\n* **Pause and Resume**: Pause a download, close the app, and continue later with one tap. The rest of a batch or playlist is kept too. The pause button appears when the server supports it.\n* **Quick Save**: The share overlay shows the title and thumbnail, lets you rename the file, and shows the progress of each download.\n* **History Cleanup**: \"Remove entries without files\" in edit mode clears entries that failed or whose files are gone. Favorites are kept.\n* **Proxy Links**: fxtwitter, vxtwitter, fixupx, fixvx, kkinstagram, uuinstagram and eeinstagram links open the media directly, with no server to choose.\n\n### UI & Design\n\n* **New Gallery**: The All tab shows photos and videos in two columns at their own proportions. The other tabs are lists with name, date and size. Files from History show up too, including older ones, so Android may ask for media access.\n* **New Download List**: Each row fills as the file downloads. Failed downloads stay until you close them.\n* **Page Swipes**: Swiping left or right changes pages only with the Classic Navigation Bar.\n* **Accessibility**: Controls work with a keyboard and screen readers, main buttons are larger, and you can pinch to zoom.\n\n### Bug Fixes & Scraper Repairs\n\n* **RedNote**: Share links work again.\n* **YouTube Server 2**: Working again through ytmp3.click. Formats are listed right away, and only the one you pick is converted.\n* **TikTok, Spotify, Douyin**: Fixed TikTok Server 1, Spotify Server 1, and Douyin video links.\n* **Skip Duplicate URL**: No longer skips the other tracks of a playlist, album or carousel.\n* **Cancel**: Stops a download at once.\n* **Quick Save**: Follows the app's theme, and opening the app no longer breaks a download that is still running.\n* **Save Folders**: On Android, custom folders always end up under `Download/Mori` when All Files access is off.\n\n### Performance & Reliability\n\n* **Gallery**: No longer redraws every card while you scroll.\n* **Crash Recovery**: Mori reloads its page when Android stops the WebView, where the whole app used to close.\n* **Force IPv4**: The setting now works on Android.\n\n### Privacy\n\n* Fonts ship with the app, so opening Mori no longer contacts Google Fonts.\n\n### Removed\n\n* **Bypass SSL**: The setting never had any effect, and a working version would have let others on the network read your downloads.\n\n### Known Issues\n\n* **TeraBox**: Downloads can fail because the service Mori uses now asks for a CAPTCHA.\n\n**CLI**: Mori CLI 1.5.0 is on npm. See the [CLI changelog](https://github.com/coflyn/Mori/blob/main/cli/CHANGELOG.md).\n\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.9.0...v4.10.0",
+          "size": 2337623,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "4.9.0",
           "date": "2026-12-16T23:25:27Z",
@@ -6288,17 +6296,25 @@
       "bundleIdentifier": "com.jevon.pocket8",
       "category": "games",
       "developerName": "Jevon Lipsey",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
       "iconURL": "https://github.com/jevonlipsey.png",
       "localizedDescription": "在 iOS 上浏览和运行 PICO-8 虚拟主机卡带。\n\n上游项目：https://github.com/jevonlipsey/pico-ios",
       "minOSVersion": "15.0",
       "name": "Pocket8",
-      "size": 19479747,
+      "size": 4912862,
       "subtitle": "PICO-8 卡带播放器",
       "tintColor": "#8458BB",
-      "version": "1.6.2",
-      "versionDate": "2026-01-22T23:33:34Z",
+      "version": "2.0.0",
+      "versionDate": "2026-12-24T00:19:39Z",
       "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-24T00:19:39Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+          "localizedDescription": "The biggest update yet. Almost everything around the PICO-8 engine has been rebuilt, mostly from your bug reports.\n\n**Start playing**\n- Nine free games to start with, one tap each. They come from the BBS, shared by their authors under CC BY-NC-SA 4.0\n- Hold the app icon to continue one of your last games\n\n**Play**\n- Multicart games work: import all the carts or just the zip\n- Carts that got stuck or said \"Download failed\" now start\n- Fast forward, CRT screen effects, GIF and screenshot sharing\n- Jump to the next or a random game from the pause menu\n- Mouse, keyboard, copy and paste for carts that use them\n\n**Your controls**\n- Move and resize every touch button, X and O separately\n- Use the menus with a controller\n- Up to 8 players on one device\n\n**Your library**\n- Add carts from Files, Photos, a zip, paste, or drag and drop\n- Folders, better search, real titles and authors\n- Copy a link to any game for shortcuts and launchers\n\n**Your saves**\n- Safer save states, and your old saves still work\n- Back up everything to one file\n\n**Brand new**\n- Play together with iPhones and iPads nearby\n- Keep games and saves in sync through iCloud Drive\n\nThese two are fresh, so please [open an issue](https://github.com/jevonlipsey/pico-ios/issues) if anything acts up.\n\nPlus a sharper picture in landscape, a cleaner look, a much smaller download and lots of fixes. Thanks for all the reports and ideas!\n\n**Installing**\n- **App Store:** the [2.0 update](https://apps.apple.com/us/app/pocket8/id6758171942) shows up there once Apple has approved it.\n- **Sideloading:** open `pocket8.ipa` below with AltStore, SideStore or Sideloadly. It is not signed, those tools do that for you. Needs iOS 15 or later.\n- **Android:** this release is iOS only.",
+          "size": 4912862,
+          "minOSVersion": "15.0"
+        },
         {
           "buildVersion": "11",
           "date": "2026-01-22T23:33:34Z",
@@ -6438,12 +6454,20 @@
       "localizedDescription": "Provenance 的 Alpha 构建，采用独立 Bundle ID 的无扩展 iOS 包；预览版可能出现回归。\n\n上游项目：https://github.com/Provenance-Emu/Provenance",
       "minOSVersion": "17.0",
       "name": "Provenance Alpha",
-      "size": 827215558,
+      "size": 809673103,
       "subtitle": "多系统模拟器预览版",
       "tintColor": "#8458BB",
-      "version": "2026-12-23",
-      "versionDate": "2026-12-23T00:42:31Z",
+      "version": "2026-12-24",
+      "versionDate": "2026-12-24T00:36:30Z",
       "versions": [
+        {
+          "version": "2026-12-24",
+          "date": "2026-12-24T00:36:30Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "localizedDescription": "## Alpha Build `22f6155`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`22f6155`](https://github.com/Provenance-Emu/Provenance/commit/22f61554df6773524a46df42f8fb6417c02913e7) |\n| **Built** | 2026-12-24 00:35 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51469204064) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n22f61554d build(deps): align getsentry/sentry-cocoa to 9.38.0 (#4132)\n```\n\n### Merged PRs\n- #4132: build(deps): align getsentry/sentry-cocoa to 9.38.0\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 107 |\n| **Support frameworks** | 99 (114.3 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 780.6 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 261.9 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 218.3 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf",
+          "size": 809673103,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2026-12-23",
           "date": "2026-12-23T00:42:31Z",
@@ -6517,17 +6541,25 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "category": "utilities",
       "developerName": "minh-ton",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
       "iconURL": "https://github.com/minh-ton.png",
       "localizedDescription": "基于 Gecko 的 iOS 浏览器，部分站点或系统集成功能可能受限。\n\n上游项目：https://github.com/minh-ton/reynard-browser",
       "minOSVersion": "13.0",
       "name": "Reynard Browser",
-      "size": 111340787,
+      "size": 111415080,
       "subtitle": "Gecko 浏览器",
       "tintColor": "#367C83",
-      "version": "0.26.0",
-      "versionDate": "2026-12-23T00:21:01Z",
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T20:09:29Z",
       "versions": [
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\r\n\r\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the [0.26.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\r\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "size": 111415080,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.26.0",
           "date": "2026-12-23T00:21:01Z",
