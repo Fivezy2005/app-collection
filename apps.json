@@ -6946,6 +6946,31 @@
           "version": "2.0.5"
         }
       ]
+    },
+    {
+      "bundleIdentifier": "org.welt.Leedgram",
+      "category": "social",
+      "developerName": "Leadgram Team",
+      "downloadURL": "https://github.com/mrdrvt99/Telegram/releases/download/leadgram-13.5.155/Leadgram_13.5.155.ipa",
+      "iconURL": "https://admin.leadproject.lol/leadgram-icon.png",
+      "localizedDescription": "Leadgram — прокачанный Telegram: удалённые сообщения, ghost-режим, liquid glass, визуальные подарки и многое другое.",
+      "minOSVersion": "15.0",
+      "name": "Leadgram",
+      "size": 95865097,
+      "subtitle": "Telegram с суперспособностями",
+      "tintColor": "#0A84FF",
+      "version": "13.5.155",
+      "versionDate": "2026-12-12T19:05:01Z",
+      "versions": [
+        {
+          "date": "2026-12-12T19:05:01Z",
+          "downloadURL": "https://github.com/mrdrvt99/Telegram/releases/download/leadgram-13.5.155/Leadgram_13.5.155.ipa",
+          "localizedDescription": "> Altstore source\r\n> ```\r\n> https://raw.githubusercontent.com/mrdrvt99/Telegram/main/leadgram.json\r\n> ```\r\n> ```\r\n> https://raw.githubusercontent.com/mrdrvt99/Telegram/main/apps.json\r\n> ```",
+          "minOSVersion": "15.0",
+          "size": 95865097,
+          "version": "13.5.155"
+        }
+      ]
     }
   ],
   "description": "My personal AltStore / SideStore / Feather source. Auto-synced twice a day from upstream GitHub Releases.",

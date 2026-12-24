@@ -1239,6 +1239,15 @@ TRACKED = [
         "version_from": "tag",  # tag is app-v2.0.6-118; version is in the asset name; 2.0.7 lives in the app-pre-release prerelease
         "version_pattern": r"guoapp-([0-9.]+)\+",
     },
+    {
+        "bundleIdentifier": "org.welt.Leedgram",
+        "repo": "mrdrvt99/Telegram",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Leadgram_",
+        "version_from": "tag",
+        "version_pattern": r"Leadgram_([0-9.]+)\.ipa",
+        "latest_matching_release": True,
+    },
 ]
 
 
