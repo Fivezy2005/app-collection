@@ -4595,19 +4595,26 @@
       "bundleIdentifier": "com.linkpass888.airbeep",
       "category": "utilities",
       "developerName": "LinkPass888",
-      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
       "localizedDescription": "An iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time. Requires iOS 18.1+.",
       "name": "AirBeep",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
       ],
-      "size": 260357,
+      "size": 255858,
       "subtitle": "Silence iOS call-recording disclosure tones",
       "tintColor": "#1080F0",
-      "version": "3.0.5",
-      "versionDate": "2026-12-12T16:10:52Z",
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T01:37:36Z",
       "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-15T01:37:36Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "localizedDescription": "## [3.0.8] - 2026-12-15\n\n### English / Fixed\n- **Silencing no longer fails when a tone file is missing.** On some iOS 27\n  devices StopDisclosure.caf is absent or replaced by a folder; AirBeep now\n  skips unreadable optional files instead of failing and rolling back.\n\n### English / Changed\n- **iCloud Drive hint restored.** AirBeep still needs iCloud Drive. When the\n  tone files cannot be reached, the home screen again tells you to turn on\n  iCloud Drive for the Files app, and the note below the switches is back.\n- **Signature warning shows once.** The alert about a certificate\n  application-identifier that does not match the bundle id now appears on\n  first launch after install only, not every time the app opens.\n- Lock confirmation title unified to \"Lock cache\"; Chinese copy spacing fixed.\n\n---\n\n### 中文 / 修复\n- **提示音文件缺失时静音不再失败。** 部分 iOS 27 设备上 StopDisclosure.caf\n  缺失或被换成目录，AirBeep 现在会跳过读不到的可选文件，不再静音失败回滚。\n\n### 中文 / 变更\n- **恢复 iCloud 云盘提示。** AirBeep 仍需要开启 iCloud 云盘。无法访问提示音\n  文件时，首页会重新提示开启「文件」App 的 iCloud 云盘，开关下方的提醒也已恢复。\n- **签名提醒只弹一次。** 证书 application-identifier 与 bundle id 不一致的弹窗，\n  改为安装后首次打开时提示，不再每次打开都弹。\n- 锁定弹窗标题统一为「锁定缓存」，证书提示中文加空格。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）；需开启 iCloud 云盘 / iCloud Drive required。",
+          "size": 255858
+        },
         {
           "date": "2026-12-12T16:10:52Z",
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
@@ -4621,7 +4628,7 @@
       "bundleIdentifier": "com.imxieyi.andarium",
       "category": "utilities",
       "developerName": "imxieyi",
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
       "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
       "name": "Andarium",
@@ -4630,12 +4637,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/2.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/3.webp"
       ],
-      "size": 1269242800,
+      "size": 1274099672,
       "subtitle": "Android on iPhone and iPad",
       "tintColor": "#2EA6A4",
-      "version": "1.2",
-      "versionDate": "2026-12-01T15:01:20Z",
+      "version": "1.3",
+      "versionDate": "2026-12-15T00:13:32Z",
       "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-15T00:13:32Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed.\r\n- **Text to speech**: Android can now speak with this device's voices. Choose \"iOS voices\" in Android's text-to-speech settings (it is not chosen automatically); languages this device has no voice for fall back to Android's built-in engine (eSpeak NG).\r\n- **Apple Pencil**: on iPad, Apple Pencil works in Android as a stylus, with touch, hover, pressure, tilt, squeeze as the barrel button and double tap as the eraser.\r\n- **Spanish (Spain)**: Andarium is now also in Spanish.\r\n- **Screen readers**: Andarium follows the screen reader Android used last, not only TalkBack, and Settings switches it on and off.\r\n- **Text messages**: \"Send text message…\" accepts sender names that use the GSM 7-bit alphabet, up to 11 characters (some symbols, such as €, count as two).\r\n- **JIT** (builds with JIT only): Stats shows whether Android runs on JIT. If you turned JIT on and it is not ready, Andarium asks before it starts without JIT.\r\n- Fixes and improvements:\r\n  - Fixed apps and files added just before iOS closed Andarium sometimes being lost; Android now saves changes within about two seconds, and installs and imports wait for the save to finish\r\n  - Sound no longer restarts after a short stall\r\n  - With JIT: if StikDebug disconnects while JIT is being prepared, Andarium no longer gets stuck, and you can turn JIT on again from Home without relaunching\r\n  - A start that fails for lack of the Increased Memory Limit capability now says so, and \"How to fix\" is its main button\r\n  - Setting up a virtual machine no longer overwrites a folder that already holds virtual machine data; Andarium offers Repair or Erase Virtual Machine instead\r\n\r\nThanks to @jodansi90 for the Spanish translation and to @sahib453 for the first work on switching between Android profiles.\r\n\r\n### Sideloading\r\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261213-k61867r2-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261214-los24-r39 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261214-los24-r39-aot`.",
+          "size": 1274099672
+        },
         {
           "date": "2026-12-01T15:01:20Z",
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
@@ -4649,7 +4663,7 @@
       "bundleIdentifier": "com.pxx917144686.App",
       "category": "utilities",
       "developerName": "pxx917144686",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
       "name": "APP",
@@ -4659,12 +4673,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ],
-      "size": 68742842,
+      "size": 70117452,
       "subtitle": "iOS 应用下载与签名工具",
       "tintColor": "#50B080",
-      "version": "3.1.3",
-      "versionDate": "2026-12-11T09:14:34Z",
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
       "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
+          "size": 70117452
+        },
         {
           "date": "2026-12-11T09:14:34Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
@@ -4678,7 +4699,7 @@
       "bundleIdentifier": "dev.bilisail.bilisail",
       "category": "entertainment",
       "developerName": "CKopoer",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
       "name": "BiliSail",
@@ -4686,12 +4707,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
       ],
-      "size": 48794934,
+      "size": 49021933,
       "subtitle": "专注观看体验的跨平台 Bilibili 第三方客户端",
       "tintColor": "#F06080",
-      "version": "1.3.3",
-      "versionDate": "2026-12-12T08:35:47Z",
+      "version": "1.3.4",
+      "versionDate": "2026-12-22T14:19:33Z",
       "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-22T14:19:33Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+1 · 一键三连、推荐反馈与播放手势 ⛵**\n\n本次汇总自 1.3.4+0 以来的更新。普通视频和精选新增一键三连与「不感兴趣」，播放器支持自定义双击动作。精选预加载、桌面标签切换和消息未读提醒也有改进。\n\n**✨ 视频互动与推荐**\n\n- **一键三连** 在普通视频和精选中，长按点赞按钮或点赞快捷键（默认 `Q`），等进度环走完即可提交点赞、投币和收藏。提前松开可以取消，也可在「更多 → 一键三连」中确认操作。若只完成其中几项，会提示尚未完成的项目。\n- **不感兴趣** 在普通视频、精选和上下滑播放中，可从「更多 → 不感兴趣」选择反馈原因。精选和上下滑会在反馈成功后移除当前视频，优先播放下一条。普通视频详情会继续播放，可在同一菜单中撤销本次反馈。\n- **楼中楼排序** 从评论区打开回复详情时默认按「最热」显示，可在详情内切换到「最新」。主评论区保留自己的排序。\n\n**🎬 播放与手势**\n\n- **双击画面可自定义** 在「设置 → 播放界面与手势 → 画面控件」或「播放器设置 → 播放」中，可选择「播放／暂停」或「切换全屏」。Windows、macOS 和 Linux 默认切换全屏，Android 和 iOS 默认播放／暂停。鼠标、触屏和触控笔共用该设置。双击设为播放／暂停时，单击画面负责显示或隐藏控件。\n- **精选预加载换线** 相邻视频因网络错误打不开首选线路时，有可用备线便尝试一次。备线预加载成功且播放设置仍匹配时，滑到该视频可直接接续已经准备好的画面。\n- **精选菜单与移动端全屏** 打开精选互动栏的「更多」菜单时，已显示的播放控件会保持可见。移动端全屏倍速提示会避开刘海和系统状态栏，显示控件时排在顶部控件下方。\n\n**💬 消息与桌面标签**\n\n- **助手会话与未读提醒** 私信列表现在显示创作助手、社区中心等助手会话，并支持查看消息。仅使用 Web 登录凭据时，私信列表和助手菜单也会按消息类型显示未读红点或数字。\n- **桌面标签切换** 开启鼠标双击关闭标签后，第一次点击就能切到该页，双击仍可关闭标签。\n\n完整更新范围：[v1.3.4+0 → v1.3.4+1](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B0...623a830c6431ffec4f0975f117ee402a044cc69a)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：623a830c6431ffec4f0975f117ee402a044cc69a\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/51073535488) 中所列的来源构建产物。\n- BiliSail-1.3.4+1-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+1-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "size": 49021933
+        },
         {
           "date": "2026-12-12T08:35:47Z",
           "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
@@ -4705,7 +4733,7 @@
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "category": "utilities",
       "developerName": "xmz28",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
       "localizedDescription": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。",
       "name": "CarWithin",
@@ -4713,12 +4741,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
       ],
-      "size": 6571136,
+      "size": 7233955,
       "subtitle": "在 iPhone 上运行并操作 CarPlay",
       "tintColor": "#03E4BD",
-      "version": "1.1.2",
-      "versionDate": "2026-12-10T14:13:43Z",
+      "version": "1.2.2",
+      "versionDate": "2026-12-21T02:36:20Z",
       "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-21T02:36:20Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+          "localizedDescription": "## iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n\n- 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n- 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n- 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n- 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n- CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n### 安装与验证\n\n- iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。\n- 已在 iPhone 验证浏览器投屏、声音、触控、锁屏恢复、自动推荐及 Wi-Fi 恢复。切换 Wi-Fi 后首次启动仍有失败轮次，可按日志提示重试。CarLink 已验证扫描、取得网络参数和安卓模拟接收的触控回传，部分连接仍存在黑屏，暂作为实验功能。\n- 1.2.1（29）保留为预发布记录。本次正式版本使用新的版本号和构建号。\n\n## English\n\n- Improves Wi-Fi startup and recovery, including bounded control-connection retry and cancellation handling.\n- Automatically suggests compatible dashboard presets once per app launch and requires confirmation to switch.\n- Adds preset QR import from Photos, negotiated canvas selection and display recovery improvements.\n- Improves selected Kove and Wuyang-Honda dashboards, and adds experimental NWZ150 support and optional PXC touch return.\n- Adds experimental factory-head-unit CarLink setup, BLE network negotiation and automatic Wi-Fi preset selection. Vehicle video and reconnection remain unverified. Initial startup after switching Wi-Fi can still fail in some cases.",
+          "size": 7233955
+        },
         {
           "date": "2026-12-10T14:13:43Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
@@ -4732,7 +4767,7 @@
       "bundleIdentifier": "com.iky.dsmgr",
       "category": "utilities",
       "developerName": "kuroyukihime0",
-      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
+      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
       "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
       "name": "DSMgr",
@@ -4744,12 +4779,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
       ],
-      "size": 18289779,
+      "size": 16610864,
       "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
       "tintColor": "#1264D1",
-      "version": "1.7.3",
-      "versionDate": "2026-12-09T02:31:58Z",
+      "version": "1.8.8",
+      "versionDate": "2026-12-24T11:21:11Z",
       "versions": [
+        {
+          "version": "1.8.8",
+          "date": "2026-12-24T11:21:11Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
+          "localizedDescription": "### 修复 Docker 镜像一键更新与 Compose 项目报错 2104\n- **根治 `SYNO.Docker.Project` 数字开头 UUID 报 `code 2104` 错误**：\n  - 修复 `ContainerManagerApi` 中 `SYNO.Docker.Project` 所有带 `id` 参数的请求（`get`、`update` 及 `start/stop/restart/build/clean/delete` 全部流式与非流式变体），统一按 DSM Web UI 规范做 JSON 字符串引号编码（`\"<uuid>\"`）并在请求与响应解析处一致处理首尾空白与空 ID 校验，解决存在数字开头 UUID（如 `17ec52bc-...`）的 Compose 项目时点击镜像「一键更新」报错 `加载容器失败：服务端返回错误（code 2104）` 的问题；\n  - 加固 `listProjects()` 解析逻辑，兼容嵌套 `projects` 对象映射并自动过滤非项目元数据节点。\n- **镜像更新计划拉取限流与安全护栏对齐**：\n  - 为 `DockerScreen` 与 AI 工具 `update_docker_image` 批量拉取 Compose YAML 增加并发上限（`Semaphore(6)`）与 fail-fast 及时取消，失败提示清晰展示具体项目名并同步清理旧状态 Banner；\n  - 将客户端 `buildUpdatePlan()` 的托管 `dsmgr-host-shell` Compose 项目保护与 AI 侧对齐（排除托管项目并在共用镜像时禁用 DSM 原生 `upgrade_start` 防误重建）；\n  - 补齐数字开头 UUID、首尾空白、非 stream 回退路径及 `listProjects` 元数据过滤等回归单元测试。",
+          "size": 16610864
+        },
         {
           "date": "2026-12-09T02:31:58Z",
           "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
@@ -4763,7 +4805,7 @@
       "bundleIdentifier": "io.github.emupc.EmuPC",
       "category": "games",
       "developerName": "EmuPC",
-      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
+      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
       "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
       "name": "EmuPC",
@@ -4771,12 +4813,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
       ],
-      "size": 181372560,
+      "size": 184254322,
       "subtitle": "Play the Windows games you own",
       "tintColor": "#AF52DE",
-      "version": "2.0.9",
-      "versionDate": "2026-12-08T04:19:51Z",
+      "version": "2.1.3",
+      "versionDate": "2026-12-21T22:14:05Z",
       "versions": [
+        {
+          "version": "2.1.3",
+          "date": "2026-12-21T22:14:05Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa",
+          "localizedDescription": "## EmuPC 2.1.3\n\nSteam chat comes to EmuPC, plus fixes for games that wouldn't start after switching phones and for controllers in Persona 3 Reload.\n\n### New: Steam chat\n- **Message your Steam friends from EmuPC.** Tap the new friends button at the top of the Library, or a friend in Steam Friends. You get your past messages, typing dots, unread counts, Steam avatars and the name of the game each friend is playing.\n- **Notifications**: a banner inside EmuPC, or an iOS notification, when a message arrives while EmuPC is running. iOS pauses EmuPC a little while after you leave it, so messages sent after that wait until you come back.\n- **Chat while playing** is off by default. Turn it on in Steam Friends to keep getting messages during a game. It is a second Steam sign-in beside the game's own, so turn it off if a game's Steam features act up.\n\n### Fixes\n- **\"The session could not start\" on every game** after moving to a new phone or restoring a backup: EmuPC now repairs the permissions of the folder that stopped it (#59).\n- **Persona 3 Reload**: the game now finds your controller. Its recommended settings keep Steam's overlay out of the game, because with it only Steam read the controller (#55).\n- **`env.MADEIRA_PAD_MODE = xbox360` works again.** The Xbox 360 controller it adds was missing from 2.1.1 and 2.1.2. Rayman Legends and Far Cry 4 use it (#36).\n\n### Help with crashes\n- When a game crashes because it asked for a huge block of memory space, the log summary now tells you to turn on **Large memory reservations** (#60).\n- The summary no longer warns about a small JIT pool when the pool is bigger than it asked for.\n\nInstall over your current EmuPC; your games and settings stay. Please report what you find on the [Issues page](https://github.com/yabdelsa2862-lab/EmuPC/issues).\n\nSHA-256: `a8ad579b32be5e5dd0bb70bfad4ba1034aa15c7c601e72cdd30e7bc7a7900abd`",
+          "size": 184254322
+        },
         {
           "date": "2026-12-08T04:19:51Z",
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
@@ -4790,7 +4839,7 @@
       "bundleIdentifier": "com.hghubx.app",
       "category": "entertainment",
       "developerName": "zxsos",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
       "name": "HGhubX",
@@ -4799,12 +4848,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
       ],
-      "size": 8061957,
+      "size": 8208212,
       "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
       "tintColor": "#60CDFF",
-      "version": "3.8.2",
-      "versionDate": "2026-12-11T17:11:25Z",
+      "version": "3.9.3",
+      "versionDate": "2026-12-23T01:06:10Z",
       "versions": [
+        {
+          "version": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "localizedDescription": "# HGhubX v3.9.3\n\n标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。\n\n## 新增与优化\n1. **在选集面板换季（#730）**：打开「选集」，横向滑动季列表即可切换。各季分别记录观看进度。末集播完后，如果能确定紧接着的下一季，会出现「播放下一季」按钮，由你决定是否继续。\n2. **手动关联续作（#730）**：优先按视频源提供的系列编号识别。同名剧或没有明确季号的作品，可点选集面板的链条图标，在「管理关联」里搜索同一来源的作品，确认或解除关联。关联只保存在本机。\n3. **分集标题（#728）**：切集时，播放页和系统媒体控件跟随当前分集更新标题。视频源没有提供有效集名时保留作品名。\n4. **专题筛选与作者排序（#725、#726）**：专题详情可按连载、完结筛选；视频源提供排序选项时，在列表上方切换。作者主页不再同时显示两套排序菜单。\n\n## 修复\n1. **iOS 深色模式（#729）**：修复切换视频源时当前源名称与选中背景混在一起，以及深色背景上状态栏时间和图标看不清的问题。\n\n## 安装与兼容提示\n- Windows 可选安装包或便携包，Linux 可选 deb 或 rpm，macOS 请按 Apple 芯片或 Intel 芯片选择 dmg。\n- Android 请按设备架构选择签名 APK（`versionCode=3009003`），同签名覆盖升级可保留本机数据。iOS 的 IPA、HarmonyOS 的 HAP 需自行签名安装。\n- Android TV 请使用独立的 `tv-v3.9.3` 安装包。选季范围取决于当前视频源提供的系列信息及搜索结果。\n\n## 致谢\n- 感谢 @makisekurisu-jp 改进作者主页排序和专题详情筛选。",
+          "size": 8208212
+        },
         {
           "date": "2026-12-11T17:11:25Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
@@ -4873,7 +4929,7 @@
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "category": "entertainment",
       "developerName": "Duke486",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
       "name": "PixAP",
@@ -4886,12 +4942,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
       ],
-      "size": 15834359,
+      "size": 29896885,
       "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
       "tintColor": "#42A5F5",
-      "version": "2.3.9",
-      "versionDate": "2026-12-12T14:38:40Z",
+      "version": "3.0.1",
+      "versionDate": "2026-12-24T15:45:38Z",
       "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-24T15:45:38Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
+          "localizedDescription": "## 简体中文\n\n- 节日氛围：新增有趣的节日装饰，您可在节庆时打开。\n- 小说翻译：升级批量段落翻译，新增双语长段自动切分选项。\n- 评论屏蔽：支持按发言者和关键词屏蔽评论。\n- macOS：重构三模式小说阅读器，新增无边全屏看图。\n- 修复多处页面转场、榜单排序与界面细节问题。\n\n## English\n\n- Holiday Atmosphere: Added fun seasonal decorations you can enable during holidays.\n- Novel Translation: Upgraded batch paragraph translation with an auto-split option for long bilingual paragraphs.\n- Comment Blocking: Added blocking by author and keyword.\n- macOS: Rebuilt the three-mode novel reader and added borderless fullscreen viewing.\n- Fixed navigation transitions, ranking reorder, and UI issues.",
+          "size": 29896885
+        },
         {
           "date": "2026-12-12T14:38:40Z",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
@@ -4917,9 +4980,16 @@
       "size": 85561973,
       "subtitle": "A client modification for Discord on mobile.",
       "tintColor": "#AA454D",
-      "version": "355.0_1.13.2",
-      "versionDate": "2026-11-26T19:39:30Z",
+      "version": "2026-12-09",
+      "versionDate": "2026-12-09T04:24:28Z",
       "versions": [
+        {
+          "version": "2026-12-09",
+          "date": "2026-12-09T04:24:28Z",
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
+          "size": 85561973
+        },
         {
           "date": "2026-11-26T19:39:30Z",
           "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
@@ -4933,7 +5003,7 @@
       "bundleIdentifier": "com.huami.wclab",
       "category": "utilities",
       "developerName": "huami1314",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
       "localizedDescription": "在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。使用前请先退出微信并备份数据；修改实验缓存可能导致微信功能异常。",
       "name": "WCLab",
@@ -4941,12 +5011,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/2.webp"
       ],
-      "size": 1138249,
+      "size": 1152643,
       "subtitle": "在 iPhone 上开关微信灰度实验",
       "tintColor": "#00C060",
-      "version": "2.0.3",
-      "versionDate": "2026-12-12T08:55:43Z",
+      "version": "2.0.5",
+      "versionDate": "2026-12-16T08:43:18Z",
       "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:18Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
+          "size": 1152643
+        },
         {
           "date": "2026-12-12T08:55:43Z",
           "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
@@ -4960,7 +5037,7 @@
       "bundleIdentifier": "com.mcxen.ZFeed",
       "category": "entertainment",
       "developerName": "mcxen",
-      "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+      "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
       "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
       "name": "ZFeed",
@@ -4969,12 +5046,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
       ],
-      "size": 16381006,
+      "size": 16383437,
       "subtitle": "轻量、纯净的多源 RSS 阅读器",
       "tintColor": "#F97316",
-      "version": "0.0.4",
-      "versionDate": "2026-12-02T13:37:32Z",
+      "version": "0.0.5",
+      "versionDate": "2026-12-16T04:31:00Z",
       "versions": [
+        {
+          "version": "0.0.5",
+          "date": "2026-12-16T04:31:00Z",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
+          "size": 16383437
+        },
         {
           "date": "2026-12-02T13:37:32Z",
           "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",

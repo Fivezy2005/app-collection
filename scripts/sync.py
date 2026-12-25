@@ -1248,6 +1248,118 @@ TRACKED = [
         "version_pattern": r"Leadgram_([0-9.]+)\.ipa",
         "latest_matching_release": True,
     },
+    {
+        "bundleIdentifier": "com.linkpass888.airbeep",
+        "repo": "LinkPass888/AirBeep",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "airbeep-v",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.imxieyi.andarium",
+        "repo": "imxieyi/Kernarium",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Andarium-",
+        "version_from": "tag",  # tag andarium-1.3; version is in the asset name
+        "version_pattern": r"Andarium-([0-9.]+)",
+    },
+    {
+        "bundleIdentifier": "com.pxx917144686.App",
+        "repo": "pxx917144686/APP",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "APP_",
+        "version_from": "tag",  # tag has no v prefix: 3.3.1
+    },
+    {
+        "bundleIdentifier": "dev.bilisail.bilisail",
+        "repo": "CKopoer/BiliSail",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "BiliSail-",
+        "version_from": "tag",  # tag v1.3.4+1; version drops the +N build suffix, as the entry already does
+        "version_pattern": r"BiliSail-([0-9.]+)",
+    },
+    {
+        "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+        "repo": "xmz28/CarWithin",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "CarWithin-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.iky.dsmgr",
+        "repo": "kuroyukihime0/DSMgr",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "DSMgr-",
+        "version_from": "tag",  # latest release v1.8.9 has no .ipa yet; take the newest release that has one
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "io.github.emupc.EmuPC",
+        "repo": "yabdelsa2862-lab/EmuPC",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "EmuPC-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.hghubx.app",
+        "repo": "zxsos/HGhubX",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "HGhubX_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.chrismack.locus",
+        "repo": "ChrisMack32/Locus",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Locus-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.duke486.pixez.ipad",
+        "repo": "Duke486/PixAP",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "PixAP-",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.silverphase.editor",
+        "repo": "akinal5765-byte/Silverphase",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Silverphase-",
+        "version_from": "tag",  # iOS .ipa line stops at v1.1.1; newer releases are macOS-only or prereleases with no .ipa
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
+        "repo": "ishtiaq156/stats",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Stats-v",
+        "version_from": "tag",  # tag v0.3.27, asset carries the real version 0.3.18; /releases/latest points at v0.3.24 with no .ipa
+        "version_pattern": r"Stats-v([0-9.]+)-iOS",
+        "latest_matching_release": True,
+    },
+    {
+        "bundleIdentifier": "com.hammerandchisel.discord",
+        "repo": "marioparaschiv/unbound",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "Unbound.ipa",
+        "version_from": "asset_updated",  # rolling loader-latest release; asset upload date is the version, like SideStore nightly
+        "release_tag": "loader-latest",
+    },
+    {
+        "bundleIdentifier": "com.huami.wclab",
+        "repo": "huami1314/WCLab",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "WCLab_",
+        "version_from": "tag",
+    },
+    {
+        "bundleIdentifier": "com.mcxen.ZFeed",
+        "repo": "mcxen/ZFeed",
+        "asset_contains": ".ipa",
+        "asset_must_contain": "zfeed-v",
+        "version_from": "tag",
+    },
 ]
 
 
