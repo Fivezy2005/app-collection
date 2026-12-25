@@ -1635,12 +1635,20 @@
       "localizedDescription": "Swipt automates this iPhone or iPad with JavaScript swiplets. It bundles a TypeScript SDK built on CoreDevice and the accessibility services, plus an MCP-compatible API for driving and debugging swiplets from your computer.",
       "minOSVersion": "16.4",
       "name": "Swipt",
-      "size": 65666672,
+      "size": 65582438,
       "subtitle": "The universal iOS automation platform",
       "tintColor": "#455A64",
-      "version": "2026-12-13",
-      "versionDate": "2026-12-13T01:25:43Z",
+      "version": "2026-12-25",
+      "versionDate": "2026-12-25T06:52:18Z",
       "versions": [
+        {
+          "version": "2026-12-25",
+          "date": "2026-12-25T06:52:18Z",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "localizedDescription": "* Fix iOS and macOS builds canceled for lack of GitHub runners\n* Fix iOS builds depending on runners with Xcode 27 preinstalled\n* Fix nightly being published after canceled builds\n* Fix app names not following the device language on iOS\n* Remove the pairing code from in-app pairing and fix Settings merging Swipt with other paired hosts\n* Add pairing with iPhone and iPad over the local network to the CLI\n* Add direct lockdown connections using the LDProbe technique\n* Fix taps on elements that replaced the target on iOS\n* Fix stale screen geometry after rotation and folding on iOS\n* Fix notification and resource usage watches stopping after reconnection on iOS\n* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Strea",
+          "size": 65582438,
+          "minOSVersion": "16.4"
+        },
         {
           "date": "2026-12-13T01:25:43Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
@@ -1672,14 +1680,6 @@
           "minOSVersion": "16.4",
           "size": 65665860,
           "version": "2026-12-07"
-        },
-        {
-          "date": "2026-12-06T02:33:51Z",
-          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "localizedDescription": "* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add st",
-          "minOSVersion": "16.4",
-          "size": 65563444,
-          "version": "2026-12-06"
         }
       ]
     },
@@ -5494,11 +5494,11 @@
       ]
     },
     {
-      "buildVersion": "42",
+      "buildVersion": "43",
       "bundleIdentifier": "com.epiboly.legado",
       "category": "utilities",
       "developerName": "Aminark",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.28/legado-ios-v0.1.28-build43-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
       "minOSVersion": "15.0",
@@ -5508,12 +5508,21 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
       ],
-      "size": 32342148,
+      "size": 33189162,
       "subtitle": "搜书快一点，读书舒服一点",
       "tintColor": "#315C50",
-      "version": "0.1.27",
-      "versionDate": "2026-12-24T04:54:57Z",
+      "version": "0.1.28",
+      "versionDate": "2026-12-25T06:28:01Z",
       "versions": [
+        {
+          "version": "0.1.28",
+          "date": "2026-12-25T06:28:01Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.28/legado-ios-v0.1.28-build43-unsigned.ipa",
+          "localizedDescription": "小浣熊阅读 0.1.28（构建 43），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 新增 AI 一键净化与正文改写：在「我的 → 其他设置 → AI 助手设置」可配置 OpenAI、DeepSeek、SiliconFlow、OpenRouter、Ollama 或自定义兼容接口（API Key 存于系统钥匙串）。阅读页支持对当前章或选段自动生成替换正则（经本地实时试跑与高删减比例校验后再保存），以及按段流式润色、纠错或去乱码改写；改写结果支持逐段勾选应用并保留原文备份，随时可一键恢复原文。\n- 新增本地 CBZ / ZIP 漫画包导入：基于按需流式读取压缩包内图片，无需整包解压，自动过滤系统隐藏文件并按自然序整理多级子目录章节，支持解析 `ComicInfo.xml` 元数据、自动提取封面缩略图、离线 LRU 缓存与本机书库备份。批量选择多个漫画包时支持逐本导入或合并为单本多卷漫画，同时支持从其他应用分享导入。\n- 新增内置 MCP 服务与扩展局域网 Web API：在「我的 → 其他设置 → MCP 与局域网服务」一键启动本地 HTTP 服务，提供标准 MCP Streamable HTTP 端点（`POST /mcp`，开放书架、目录、正文、笔记、统计、全文搜索、书源管理与调试等工具和资源）、Legado 兼容 Web API 与扩展 REST API，以及零外部依赖的浏览器端传书/调试工作台。默认仅开启只读权限，写操作需显式授权并受 Bearer Token 保护，内置实时审计日志。\n\n使用 AI 净化与改写需自行配置接口与密钥，相关正文片段仅在主动触发时发送至所配置的接口。开启局域网 MCP 与 Web 服务时系统会请求本地网络权限，仅在局域网内按需启用；如需允许写操作请在设置页手动授权并妥善保管访问令牌。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 906 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "size": 33189162,
+          "buildVersion": "43",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.27",
           "date": "2026-12-24T04:54:57Z",
