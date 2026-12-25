@@ -411,16 +411,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta2/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta4/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15477447,
+      "size": 15478737,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.3-beta2",
-      "versionDate": "2026-12-25T01:25:43Z",
+      "version": "1.4.3-beta4",
+      "versionDate": "2026-12-25T05:28:21Z",
       "versions": [
+        {
+          "version": "1.4.3-beta4",
+          "date": "2026-12-25T05:28:21Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta4/Quill.ipa",
+          "localizedDescription": "## Update 1.4.3 Beta 4\n\n**Changed:**\n* Display Names and Identifiers look like the other Settings pages\n* Switching between Library and My iPhone fades the old screen out before the new one fades in",
+          "size": 15478737,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.3-beta2",
           "date": "2026-12-25T01:25:43Z",
@@ -451,14 +459,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2-beta3/Quill.ipa",
           "localizedDescription": "## Update 1.4.2 Beta 3\n\n**Changed:**\n* Icons now match Apple's usual outline style, and Share IPA, Export, Copy and Open use Apple's standard symbols",
           "size": 14654600,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.2-beta1",
-          "date": "2026-12-22T01:01:49Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2-beta1/Quill.ipa",
-          "localizedDescription": "## Update 1.4.2 Beta 1\n\n**New:**\n* The Library warns when a certificate is revoked, expired or about to expire, and re-signs the affected apps in one tap\n* An arrow beside Get on a source app page lists older versions, and Version History has a Get button on each one\n* The first time an install fails, a short checklist covers VPN, certificate and Developer Mode. It only shows once\n* Shake your iPhone after deleting apps in the Library to bring them back\n\n**Changed:**\n* Signing now warns when Remove Provisioning is on, which leaves out the provisioning profile and usually makes iOS refuse the app with an integrity error",
-          "size": 14616356,
           "buildVersion": "201"
         }
       ]
@@ -1131,17 +1131,25 @@
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "category": "utilities",
       "developerName": "ResistanceTo",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "localizedDescription": "MiniWatts: iPhone battery and charging monitor — real charger watts, cell input, heat loss, and every temperature sensor.",
       "minOSVersion": "17.0",
       "name": "MiniWatts",
-      "size": 3381818,
+      "size": 3533319,
       "subtitle": "Battery, charging and thermal instrument",
       "tintColor": "#30E0F0",
-      "version": "1.7.1",
-      "versionDate": "2026-12-06T05:02:49Z",
+      "version": "1.8.0",
+      "versionDate": "2026-12-25T03:29:55Z",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **电池档案。** 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（`Analytics-…`），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。\n- **识别 AVS 可调电压。** 适配器页能认出 SPR AVS 档位，显示为范围（如 9–20 V × 3.00 A）并标明是推断；正在使用时，还会显示当前实际协商的电压和电流。iOS 没有给出电压的档位（多半是 PPS）现在也会列出来，不再隐藏。感谢 @JieHou3 提供 iPhone 18 Pro 的数据和实现。(#35, #36, #38)\n- **适配 iPhone Duo。** 内屏分成两栏，热力图画的是折叠屏的轮廓，灵动岛里的数值不再被截断。感谢 @rogercheng3 实现并在真机上测试。(#39)\n\n## 改进\n\n- 适配器页新增\"协议\"一行；\"协商档位\"改为显示实际协商的电压和电流，而不是菜单上限。\n- 设置 → 电池能量 可以采用根据最新日志满充容量估算的数值，不会自动修改。\n\n## 注意\n\n- 电池档案目前只用一台 iPhone Air（iOS 27）的真实日志验证过。其他机型如果导入失败，或者数值、日期看起来不对，请反馈。\n- 档案按日志覆盖的那一天记录，通常比文件名里的日期早一天。系统分享菜单每次只会传来一份日志，多份请用页面里的“导入日志”。\n- AVS 的界面在合并时做过调整，调整后只在模拟器里看过。如果你有支持 AVS 的手机和充电器，欢迎确认显示是否正确。\n- iPhone Duo 有两块电池。有用户实测，传感器只覆盖其中一块，所以显示的充电功率会明显低于实际值，这一版还没有处理。\n\n---\n\n## New\n\n- **Battery archive.** History → Battery archive imports the analytics logs iOS writes itself (`Analytics-…`) and shows cycle count, full charge capacity, maximum capacity, cell resistance and the daily level range, with trends and CSV export. Only dates, times and battery readings are stored, on the device; the log itself is not kept. The logs only exist once Share iPhone Analytics is on and at least a day has passed — the page has the steps — and some devices may have none. A log can be opened straight from the share sheet, or several picked at once on the page. Shortcuts gains an Import Battery Logs action.\n- **AVS profiles are recognised.** The Adapter page tells an SPR AVS profile from a fixed one, shows it as a range (such as 9–20 V × 3.00 A) marked as inferred, and, while it is in use, shows the voltage and current actually agreed on. Profiles iOS lists without a voltage, most likely PPS, are now listed too instead of hidden. Thanks to @JieHou3 for the iPhone 18 Pro data and the implementation. (#35, #36, #38)\n- **iPhone Duo support.** Two columns on the inner screen, a foldable outline in the heat map, and a Dynamic Island reading that is no longer cut off. Thanks to @rogercheng3, who built it and tested it on a Duo. (#39)\n\n## Improvements\n\n- The Adapter page names the protocol, and \"Negotiated max\" shows the voltage and current actually agreed on rather than the top of the menu entry.\n- Settings → Battery energy can take an estimate from the full charge capacity in the latest log. It is never applied by itself.\n\n## Notes\n\n- The battery archive has been checked against real logs from one iPhone Air on iOS 27 only. If an import fails on another model, or a value or date looks wrong, please report it.\n- Days are dated by what the log covers, usually the day before the one in its filename. The share sheet passes on one log at a time; for several, use Import logs on the page.\n- The AVS display was reworked while merging, and since then has only been seen in the simulator. If you have a phone and charger that support AVS, please tell me whether it looks right.\n- The iPhone Duo has two batteries. A user's measurements show the sensors covering only one of them, so the charging power shown is well below the real figure. This release does not address that yet.\n\n## New Contributors\n\n- @rogercheng3 made their first contribution in https://github.com/ResistanceTo/MiniWatts/pull/39\n- @JieHou3 made their first contribution in https://github.com/ResistanceTo/MiniWatts/pull/38\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.1...v1.8.0",
+          "size": 3533319,
+          "minOSVersion": "17.0"
+        },
         {
           "date": "2026-12-06T05:02:49Z",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
@@ -2113,17 +2121,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-470/GhostRemote-1.7.5-470.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7554963,
+      "size": 7080436,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.4-467",
-      "versionDate": "2026-12-24T10:43:09Z",
+      "version": "1.7.5-470",
+      "versionDate": "2026-12-25T05:24:09Z",
       "versions": [
+        {
+          "version": "1.7.5-470",
+          "date": "2026-12-25T05:24:09Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-470/GhostRemote-1.7.5-470.ipa",
+          "localizedDescription": "iGhostVT 1.7.5-470 puts iPhone Duo's status bar and tabs back on top and asks its questions in the system's own alerts; it connects to devices on any 1.7 release.\n\n- Unfolded, iPhone Duo stood the status bar on end at the right, and the buttons below it ended up under the battery and the signal, where they could not be pressed. The status bar is at the top now, the tabs and buttons share its row as in Safari, and the terminal has the full width and about three more lines.\n- Closing a tab, a program asking for the clipboard, forgetting a device and updating were asked on a card the app drew itself. They are system alerts now: Return presses the default button, Escape cancels, and a button that ends a session is red.\n- The question about closing a tab stayed up after the tab had ended on its own. It now leaves with the tab, and a clipboard request that was still waiting is denied.\n- After an update on a Mac the window came up empty, though its terminals were still running, and it did so at every launch until they had ended. They come back into the window now. On an earlier build, File ▸ New Window (⇧⌘N) brings them back until the next launch.\n- A paired device that had just been found could take half a minute to list its terminals. It is asked at once now.\n- Before iOS 27, dismissing the keyboard resized the terminal twice. It now changes size once.\n- Ghost Remote now carries only what it needs to connect to other devices. Its messages about updating a Mac, about a device or a relay on another version, and about a relay file no longer name iGhostVT, in every language; a shared log is called `GhostRemote-….log`. It pairs with the same devices as before.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-470-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-470.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7080436,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.4-467",
           "date": "2026-12-24T10:43:09Z",
@@ -2154,14 +2170,6 @@
           "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
           "localizedDescription": "iGhostVT 1.7.3-464 keeps running terminals alive across updates on Mac and jailbroken iOS/iPadOS; it connects to devices on any 1.7 release.\n\n- Updating iGhostVT no longer ends open terminals: the helpers hand off live shells, scrollback, and terminal state across an in-place binary reload, and the app reattaches each tab when it comes back. The first update that preserves sessions is the next update from 1.7.3 onward.\n- On Mac, the relaunched app asks the running helper to reload into the verified, notarized update instead of re-registering the LaunchAgent, waiting for the helper to settle before opening tabs so no stray launch tab appears and background update launches do not steal remotely held sessions.\n- On jailbroken iOS and iPadOS, package upgrades keep running shells alive — including upgrades run from inside an iGhostVT terminal — and fall back to a full daemon restart whenever no sessions are open, the launchd plist changes, or the helper cannot reload cleanly.\n- Update confirmations, CLI messages, and remote batch update dialogs reflect when a host keeps its terminals running across an update instead of warning that every session will end.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.3-464-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.3-464.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
           "size": 7457780,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.2-463",
-          "date": "2026-12-16T01:55:18Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.2-463/GhostRemote-1.7.2-463.ipa",
-          "localizedDescription": "iGhostVT 1.7.2-463 speeds up remote connections, network switching, and relay throughput, updates Ghostty, and fixes remote session and settings-observer bugs; it connects to devices on any 1.7 release.\n\n- Remote connections open and restore faster over relays and away networks: hosts can park ready connections at the relay so apps connect without waiting for a callback, apps and the CLI remember per network when a host's direct address does not answer and dial the relay immediately, apps keep a spare connection ready to active hosts and send the hello a round trip sooner with TLS False Start (retrying cleanly when TLS has no secret at ready), and multiple tabs restored through the relay connect concurrently without Nagle delay on the host's loopback hop.\n- Switching networks and streaming bulk output over remote links is smoother: active tabs move promptly to a new connection after a network change and return from relay to direct when the host is reachable again, fast paths widen the output window while slow or noisy links stay responsive, and the Linux relay uses kernel zero-copy splicing for bulk bursts while holding no buffers for quiet terminals (built with Go 1.27).\n- Closing or detaching remote tabs no longer leaves stray sessions behind: the host flushes a device's final bytes when a relay leg ends so trailing detach and close messages are not lost, closes mirror tabs whose session ended before attaching, and notifies the host when a tab detaches while paused mid-move.\n- Updates `libghostty-spm` to `2.2.2026121401` (Ghostty `e92100b9`): preserves soft wraps and prompt marks across row shifts, widens emoji with skin-tone modifiers, excludes trailing punctuation from path links, stops `clear` and Cmd+K from pushing the screen into scrollback, fixes color glyph premultiplication, and releases Core Foundation objects cleanly.\n- Fixes a crash when observing settings changes from a background thread by keeping the defaults observer's read off the main actor.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.2-463-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.2-463.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "size": 7453930,
           "minOSVersion": "15.0"
         }
       ]
@@ -2500,17 +2508,25 @@
       "bundleIdentifier": "com.thm.orcaios",
       "category": "developer",
       "developerName": "huami1314",
-      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
       "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
       "minOSVersion": "26.0",
       "name": "Orca",
-      "size": 15354937,
+      "size": 20685408,
       "subtitle": "iPhone client for Orca, the agent development environment",
       "tintColor": "#151619",
-      "version": "0.1.10",
-      "versionDate": "2026-12-08T17:12:32Z",
+      "version": "0.2.0",
+      "versionDate": "2026-12-25T04:51:23Z",
       "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-25T04:51:23Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
+          "localizedDescription": "The app now does what Orca's own mobile client does, and it has layouts for iPhone Duo.\n\n### Added\n\n- iPhone Duo, unfolded: a page opens beside its list. Drag the line between them to any width, or put the list away to read on the whole screen. Both sides lay out again as the line moves.\n- iPhone Duo: drag a tab out of the strip to open two sessions side by side.\n- iPhone Duo, half open like a laptop: the lower half is kept for typing, the composer sits on the keyboard and the bars hide while you type.\n- A screen orientation lock of the app's own, in the session menu.\n- Chat: switch to another agent with the next message, move a conversation between a terminal and a chat, and hand a past session to another agent or resume it.\n- Chat: pick permissions, plan and goal modes, skills and Orca's commands from the composer. Requests, the queue and errors dock above it; queued messages fold into a pill and drag into order.\n- Chat: a menu on each message, rewinding files, and a sent message that stays at the top while its reply comes in. A very long message shows only its start.\n- Chat: answers draw pages, pictures, diagrams, callouts, folded sections and tables with pictures in their cells. Steps read as sentences and open in sheets, and a turn lists what it changed.\n- Chat: usage limits, sign-in, retries, turn outcomes and CI results in the transcript, and cards for bots, automations and connectors that can be answered in place.\n- Chat: Translate for selected text, on a full-screen page. Quote is back.\n- Chat: uploads show how far they have come, tall screenshots are cut into readable pieces, and photos are picked in one tap.\n- Chat: write to agents in terminals, change a terminal agent's model and effort, answer workers and paired servers from the coordinator, and mention bots from the @ list.\n- Dictation on the phone or through the computer, with a meter, retry and hold to talk. It carries on in a pill when its chat or terminal is left.\n- Bots: lists with their chats and what needs you, group chats with members' turns live, items to answer, move, snooze and comment on, and a bot's soul, memory, skills and tools.\n- Bots: connect Slack, Linear, GitHub, Google, Composio and webhooks, start from templates, share a bot by link, and chat with agents teammates shared.\n- Automations: search the list, filter runs and edit one in a sheet.\n- Computers: update Orca and agent CLIs from the phone, with the release notes first or overnight. Relay preferences per computer, a Hosts settings page, and the servers behind a computer with their workspaces, chats, bots, agents and tasks.\n- Workspaces: add a project from the phone, choose the repositories of a multi-repo workspace, act on a workspace from its row, and order the list by each family's latest activity or flat.\n- MCP servers: add, share, sign in to and move a computer's servers.\n- Source control: resolve conflicts file by file, read branch and commit diffs, force push after a rebase, search branches, and hand a failed commit to an agent.\n- Review: leave notes on diff lines and send them to an agent, mark files viewed, see pull request threads in the diff, with lines coloured by syntax.\n- Pull requests: create one from the phone, GitLab merge requests, check errors and logs in place, comment threads on their own page, and merging a stacked pull request with those below it.\n- Tasks: three tabs for what's yours and every source, comment, close, merge and start a workspace from an item's page, with every project field shown.\n- Terminal: a key toolbar with shortcuts and history, quick commands, typing prediction, two terminals side by side or stacked, links that open on a tap, and JetBrains Mono, Fira Code and Geist Mono.\n- Files: edit, create, upload and search a workspace's files. Unsaved notes are kept, and leaving asks about them.\n- Home: an activity inbox, published artifacts, Feed led by what needs you, bots as a strip of faces, and three tabs of your choosing in the bar with the rest under",
+          "size": 20685408,
+          "minOSVersion": "26.0"
+        },
         {
           "date": "2026-12-08T17:12:32Z",
           "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
@@ -6003,17 +6019,25 @@
       "bundleIdentifier": "com.pilipala.marcoMovie",
       "category": "entertainment",
       "developerName": "Pilipala9919",
-      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.20/MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa",
+      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.2/MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa",
       "iconURL": "https://github.com/Pilipala9919.png?size=460",
       "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取\n\n上游项目：https://github.com/Pilipala9919/MarcoMovie\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "MarcoMovie",
-      "size": 66187006,
+      "size": 67591933,
       "subtitle": "影音娱乐 · 上游 Pilipala9919",
       "tintColor": "#D043B2",
-      "version": "0.8.20",
-      "versionDate": "2026-12-23T05:21:14Z",
+      "version": "0.9.2",
+      "versionDate": "2026-12-25T03:24:45Z",
       "versions": [
+        {
+          "version": "0.9.2",
+          "date": "2026-12-25T03:24:45Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.2/MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa",
+          "localizedDescription": "> 官网首发下载（夸克 / 百度网盘）：https://marco.pilipala9919.com/movie/ —— GitHub 只放源码与校验，国内下载认准官网，完全免费。\n\n# Marco Movie iOS / iPadOS 0.9.2（构建号 130）\n\n发布日期：2026-12-25。\n\n## 主要修复与优化\n\n- **60FPS 原速（`1.0x`）与高倍速（`>1.0x`）画面平滑度彻底重构**：\n  - 移除 `MMMpvNativeBridge.mm` 中阻塞 libmpv 时钟线程的 `glClientWaitSync` CPU 等待，改为跨上下文共享 `IOSurface` 下的轻量 `glFlush()` 提交，并严格收敛 `mpv_render_context_update` 为单帧唯一调用（修复二次调用吞掉 `MPV_RENDER_UPDATE_FRAME` 导致的偶发漏帧），消除 60FPS `1.0x` 正常播放掉帧。\n  - 在 `>= 48fps` 资源下即解锁 120Hz ProMotion 高刷区间（`80–120Hz`），并将 `CAMetalLayer` 上屏队列与主线程 `CADisplayLink` 解耦；高帧率倍速播放时结合 `MPV_RENDER_PARAM_NEXT_FRAME_INFO` 精确目标 PTS Bresenham 节拍判跳、动态 `framedrop=decoder+vo` + `vd-lavc-framedrop=nonref`、硬件双线性缩放及临时旁路重型着色器，解决「倍速下声音不卡但画面仍卡顿」问题。\n- **`libmpv` 起播提速与缓冲提示防抖自愈**：\n  - 默认采用关键帧优先定位（`hr-seek=default` + `hr-seek-framedrop=yes`）与按容器自适应的快速 `probesize` / `analyzeduration` 探测参数，移除废弃的 `cache-secs=28` 属性覆盖，并仅在命中杜比视界提示词的非回环流上后台执行 Range 探测，消除起播长时间缓冲与首屏竞争。\n  - 为播放中瞬时 `paused-for-cache` 增加 `0.55s` 缓冲遮罩防抖，并在暂停、定位与 `time-pos` 推进时自动清理残留缓冲态，彻底解决频繁弹出「libmpv 正在缓冲...」提示的问题。\n- **`danmu_api` 聚合网关连接超时修复（DoH + 直连 SNI 竞速）**：\n  - `DanmuService` 全量请求统一接入 `0.30s` 并发 DoH 解析 + `NWConnection` 直连 IP TLS SNI 竞速（内置 Cloudflare Anycast 优选边缘候选 IP 交错回退、安全重定向校验与 `Content-Encoding` 归一化），解决运营商 DNS 污染导致的聚合网关配置测试与弹幕拉取连接超时。\n- **自建服务器海量弹幕 120Hz 防掉帧渲染升级**：\n  - 新增后台线程 `DanmuService.prepareCommentsForPlayback` 预处理管线（空白清洗、`DanmuBlockFilter` 关键词/正则过滤、时序重排与 `250ms` 时间桶多平台重复弹幕限流），切集与开关切换全程接入单调代际取消保护。\n  - 重写 `DanmakuMetalLayerView`：采用无高斯阴影模糊的线程安全 CoreText `CTLineDraw` 双通道外描边光栅化、`CTFont` 缓存、256 项 LRU 位图缓存与 36 条后台前瞻预渲染，配合先判轨道余量再查字形、单 `CATransaction` 批量步进及倍速感知单调 PLL 时钟平滑，根治自建弹幕源一顿一顿的掉帧感。\n- **订阅源、直播源与媒体库卡片新增显式「编辑」按钮及原位「覆盖保存」**：\n  - 为订阅源卡片、独立直播源卡片、订阅内置直播源卡片、源配置中心详情、直播页独立源管理列表及媒体库服务器条目全面增设显式「编辑」按钮与右上角快捷编辑菜单。\n  - 新增 iOS 14.0+ 兼容的 `SourceCardOverwriteEditorViewController`，支持远程 URL 与内联配置/频道列表文本双模式编辑、剪贴板快捷填入、JSON 格式化及内置直播源一键恢复默认；点击「覆盖保存」即可原位更新对应卡片（保留原有标星、启停状态与卡片排序，并自动记录旧订阅地址 WebDAV 墓碑防止云同步重复复活）。\n\n## 包信息与下载\n\n- iOS 15.0 及以上（含 iPhone Duo / iPad）选择 `MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa`。\n- iOS 14 选择 `MarcoMovie-0.9.2-ios14-unsigned.ipa`。\n\n## 验证范围\n\n<!-- publish-after: 2026-12-28T03:25:00Z -->\n\n- CI 构建提交：[`8512c0b3`](https://github.com/Pilipala9919/MarcoMovie/commit/8512c0b310c81b649303860a336a756ca23d36ab)\n- CI 全量验证记录：[Run #51711284074](https://github.com/Pilipala9919/MarcoMovie/actions/runs/51711284074)（4/4 全部通过：离线护栏与 66 项 iOS Python 回归测试、423 项 `MarcoIOSCore` Swift 单测 + iPhone / iPad 横竖屏三形态模拟器全量实测、Xcode 27 主包构建与 Duo 姿态旋转测试、Xcode 16 iOS 14.0+ 兼容包构建验包）\n\n## 文件校验（SHA-256）\n\n| 文件 | 大小 / 说明 | SHA-256 |\n|---|---|---|\n| `MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa` | 67591933（iOS 15.0+ 主包，推荐） | `0f775c56525a4b7bf2552b83cf0a4f31e75822f8e39435421ad4534ead315219` |\n| `MarcoMovie-0.9.2-ios-unsigned.ipa` | 67591933（iOS 15.0+ 主包，同字节兼容文件名） | `0f775c56525a4b7bf2552b83cf0a4f31e75822f8e39435421ad4534ead315219` |\n| `MarcoMovie-0.9.2-ios14-unsigned.ipa` | 70147855（iOS 14.0+ 兼容包） | `00cb666a577e14eb000f230ade025c55ab5188a6389e320cc9cc0a791f5691a2` |\n| `MarcoMovie-ios-v0.9.2-source.zip` | 67876809 | `a3c65a8665e10a59fd49ee2a5fa908bce08c0bcf4ae1025008e3943230569ea0` |\n\n> 发布目标主线提交：[`3c8146f9`](https://github.com/Pilipala9919/MarcoMovie/commit/3c8146f9b2724979ab1c3fe6f18f84011a22f4a4)",
+          "size": 67591933,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.8.20",
           "date": "2026-12-23T05:21:14Z",
@@ -6146,17 +6170,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 18209190,
+      "size": 18361483,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.15",
-      "versionDate": "2026-12-24T14:20:15Z",
+      "version": "0.4.16",
+      "versionDate": "2026-12-25T05:17:52Z",
       "versions": [
+        {
+          "version": "0.4.16",
+          "date": "2026-12-25T05:17:52Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.16-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.16-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **聚合直播多屏换台、iOS 直播多窗与顶栏自定义排序** Android 手机/平板多屏同看（`1+2` / `2×2`）选台改为替换当前红框出声窗格并支持同台互换；**iOS 放开任意房间数开启直播多窗口**并补齐频道列表切换当前出声窗格；内核直播并发上限提至 5（#1508）。Android 手机端新增「设置 → 平台与账号 → 顶栏标签排序与显隐」，支持全平台自定义顶栏顺序与单开关隐藏（保底保留 1 项，#1494）。\n- **MyTV 多源批量导入、B 站历史、懂片帝与小红书** Android 手机/平板 MyTV 支持多行粘贴多仓配置及导入本地 `.json` / `.txt`（含 GBK）文件批量添加订阅源（#1514）。片库同步展示 B 站账号官方观看历史并修复下拉刷新不回弹（#1515）；懂片帝切换画质与线路即时生效并提示状态（#1516）；iOS 小红书首页支持缩放与列数联动（#1450），并修复 9 个 iOS 15 缺失的系统图标（#1533）。\n- **抖音推荐去重、自动隐藏控制栏、红果状态与 TV 升级** 手机与 Android TV 抖音推荐跨重启持续去重已看视频（#1521），手动选定清晰度优先最高码率档（#1313），私信免打扰会话不再计入未读红点（#1525）；修复 Android 手机登录后抖音竖屏控制栏 2.5 秒不自动隐藏（#1522）。手机端统一不同播放页弹幕大小并同步红果隐藏进度条（#1500）；红果同步显示「已看完 · 重温第 N 集」与「已看完 · 新季已预约」（#1518 #1519）。Android TV 更新失败展示具体 APK、状态码与系统原因，并避免在 32 位进程安装 64 位包（#1200）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.16-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 18361483,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.15",
           "date": "2026-12-24T14:20:15Z",
@@ -6187,14 +6219,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.12-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.12-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **安卓更新更稳：连不上 GitHub 也能下** 安卓手机和 TV 检查更新、下载会在 GitHub 与多个国内镜像之间自动切换，太慢或断开就换线路并从断点接着下。设置里可以选「更新线路」，手机失败时能打开下载页，电视会显示下载页二维码（#1200 #1317）；修复小米手机下载后无法安装更新（#1320）。**0.4.11 及更早的版本**请到官网下载页选国内线路覆盖安装一次，登录和设置都会保留。\n- **安卓离线下载重做** 一部剧一张卡，点开看每一集，可以按状态筛选、按时间、占用空间或剧名排序（#1383）。支持多选后一起取消、重试、删除或导出（#1382）。影视和红果的详情页、播放器选集里都能多选下载，已下载的会自动跳过（#1380）；修复备用线路集数不够时下成别的一集。\n- **安卓与 TV：收藏、收听和备份** 不用登录的「本地收藏」来到手机和 TV，影视、直播、短剧、各平台视频和电台都能收藏（#1195）。网络电台新增收听历史和收藏（#1321），B 站可以只听声音（#1357），X 推荐改成双列瀑布流、点开上下滑动（#1344），「继续观看」支持多选删除（#1344）。设置可以导出、导入，和电脑通用；登录会话单独加密导出；WebDAV 支持只同步设置（#758）。抖音可以在 App 内分享给好友。TV 直播新增可开关的弹幕侧栏（#1339），播放时上下键的作用可以自己选（#1316）。知乎信息流和问答详情重新设计（#1318）。\n- **iOS：抖音合集、私信与发现页** 评论面板新增「合集」标签，直接选集并连续播放（#1389）。抖音页可以看私信、回复文字、打开图片和分享的视频，有未读提示（#1386）。从视频进作者主页会定位到正在看的视频（#1390）。分享面板可以直接选抖音好友（#1340），搜索页和发现页腾出了更多空间（#1341 #1342），评论的回复加载更稳定，遇到验证也能在 App 内完成（#1325 #1328）。\n- **推荐、无痕与共同修复** 抖音新增「App 推荐」频道，用的是抖音 App 自己的推荐流，网页版推荐总是重复时可以换着刷（#1373）。无痕模式会隐藏影视和各平台页面里的观看记录，看小说也不再留下进度（#1151）。修复 B 站收藏混入观看历史（#1366）、私信里的视频无法播放（#1324）、番茄小说章节不更新（#1319）、播放进度偶尔倒退，以及多账号同步遗漏（#758）。MyEmby `v0.1.2` 的集数、类型和线路名称更清楚（#1351 #1352 #1353）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.12-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
           "size": 17582469,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.11",
-          "date": "2026-12-21T18:13:14Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.11-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.11-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS / iPadOS 最低系统版本下探支持 15.0+（含 TrollStore 与 iPadOS 16）及全端冷启动提速** 将 iOS 端与 Go 核心静态库的最低部署目标从 iOS 17.0 全面下探至 **iOS / iPadOS 15.0+**，补齐 `UnfairLock`、动态深浅色特征监听与弹窗高度等系统兼容垫片并消除全部高版本硬符号依赖，解决 iOS 15.6 TrollStore 与 iPadOS 16.1 / 16.5 设备无法安装或打开即 `dyld` 秒退的问题（#1312 #1230 #1099）。消除沉浸模式冷启动闪白屏，并行化核心模式枚举、鉴权读取与本地快照首屏直出，大幅缩短启动与切模式等待；统一红果短剧在刷剧流与推荐网格下的左上角顶栏胶囊名称为「红果」；彻底移除移动端 10 张默认风景占位图，顶部切换面板与 iPad 侧栏将扩展插件独立拆分为与桌面端一致的「插件」四列图标网格。\n- **移动端知乎与 X（Twitter）官方像素级重制、全平台竖屏视频上滑收起舞台与 YouTube 加速** **知乎（MyZhihu `v0.1.3`）**：修正 `feed` 布局误入小说书架与翻页阅读器的问题，按知乎官方移动端重构白底单列问答流与回答详情页（补齐父问题回答总数、可展开问题描述与附图），并同步启用五层问答硬广与带货卖课软广屏蔽。**X（MyTwitter）与深色评论**：按官方移动端复刻推文时间线、四宫格媒体、引用推文与帖子详情回复流，合并转帖/喜欢统计行精简多余横线；修复深色模式下评论区黑底黑字不可读与顶栏重叠。**全平台竖屏长视频与 YouTube**：iOS 与 Android 手机端长视频播放器（B 站、YouTube、竖屏直播等）全面支持在竖屏/高比例画面下向上滑动「简介 / 评论」面板将视频舞台平滑收起至 `16:9` 以展开评论区阅读；修复 YouTube TVHTML5 首页与订阅流缺失频道真实头像的问题并扩大代理连接池提速封面加载。\n- **内置 Emby 四端闭环、微读书/番茄移动端插图修复与跨端高频遗留收口** **Emby（MyEmby `v0.1.0`）**：iOS、Android 手机与 Android TV 同步上线声明式插件设置面板、多音轨/外挂字幕切换与 Emby 自建媒体库直连播放（#1002）。**阅读器与 Android / TV 修复**：修复手机端微信读书（`v0.2.7`）长章节教程书翻页后半程插图被误判为行内小图丢弃的问题，修复番茄小说带图书籍因 `image/heic` 未向安卓 6–10 转码 JPEG 及图文混排剥图导致的无图问题（#1104）；Android TV 番茄阅读推荐页从正文返回不再自动刷走原列表，新增手动刷新按钮及发现/搜索页题材与评分筛选（#1308）；修复 Android 手机端 B 站图文动态点击打不开详情与评论（#1134）及左下角弹幕/横屏胶囊与右下角进度条未跟随叠加层透明度变暗的问题（#1032）。**iOS 细节收口**：补齐红果短剧单击显隐播控与底栏快捷操作（#1304）、聚合直播关注页真实开播/轮播/未开播状态与分组清理（#1111），以及红果多季追剧卡片折叠、观看状态与选集切季（#1110）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-          "size": 17107106,
           "minOSVersion": "17.0"
         }
       ]
