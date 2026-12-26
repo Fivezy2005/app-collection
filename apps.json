@@ -411,16 +411,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta5/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta6/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15511285,
+      "size": 15526137,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.3-beta5",
-      "versionDate": "2026-12-25T21:32:38Z",
+      "version": "1.4.3-beta6",
+      "versionDate": "2026-12-26T02:58:39Z",
       "versions": [
+        {
+          "version": "1.4.3-beta6",
+          "date": "2026-12-26T02:58:39Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta6/Quill.ipa",
+          "localizedDescription": "## Update 1.4.3 Beta 6\n\n**Changes:**\n* Quill opens on Library instead of Sources\n* The Library / My iPhone switch has Liquid Glass behind it on iOS 26, with a blur at the top once you scroll\n* The star popup's button just says Star\n* The loading indicator on Add from GitHub is centered\n\n**Fixes:**\n* Library and My iPhone no longer shake while you scroll (not yet tested on a device)\n* A fix to try for the oversized Edit button that could flash when you come back to a tab\n* Dropdowns such as Older Versions and a certificate's devices no longer push the page down and spring back (not yet tested on a device)",
+          "size": 15526137,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.3-beta5",
           "date": "2026-12-25T21:32:38Z",
@@ -451,14 +459,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2/Quill.ipa",
           "localizedDescription": "## Update 1.4.2\n\n**New:**\n* Import from a Seller: open your certificate order page inside Quill, download your files, and Quill adds the certificate. KravaSign and DxSign are listed, and you can type any other seller's address\n* The Library warns when a certificate is revoked, expired or about to expire, and re-signs the affected apps in one tap\n* An arrow beside Get on a source app page lists older versions, and Version History has a Get button on each one\n* Apple ID certificates show how many of your 10 weekly App IDs are used, and Get Info shows when the next one frees up\n* The first time an install fails, a short checklist covers VPN, certificate and Developer Mode. It only shows once\n* Shake your iPhone after deleting apps in the Library to bring them back\n* Share Quill in Settings sends a link to the website\n\n**Changed:**\n* Icons now match Apple's usual outline style, and Share IPA, Export, Copy and Open use Apple's standard symbols\n* Signing warns when Remove Provisioning is on, which usually makes iOS refuse the app with an integrity error\n* Import Both Files at Once is gone from New Certificate. Import the certificate and provisioning files one at a time\n\n**Fixes:**\n* The What's New screen stays left-aligned when its text is short",
           "size": 14655502,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.2-beta4",
-          "date": "2026-12-22T20:30:55Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2-beta4/Quill.ipa",
-          "localizedDescription": "## Update 1.4.2 Beta 4\n\n**Fixed:**\n* The What's New screen stays left-aligned when its text is short",
-          "size": 14656473,
           "buildVersion": "201"
         }
       ]
@@ -1597,17 +1597,25 @@
       "bundleIdentifier": "io.nekohasekai.screensharing",
       "category": "utilities",
       "developerName": "nekohasekai",
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "localizedDescription": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
       "minOSVersion": "15.0",
       "name": "Open Screen Sharing",
-      "size": 12223656,
+      "size": 12191235,
       "subtitle": "Remote desktop client optimized for Mac screen sharing",
       "tintColor": "#1060F0",
-      "version": "1.1.0",
-      "versionDate": "2026-12-13T16:22:29Z",
+      "version": "1.1.1",
+      "versionDate": "2026-12-26T03:46:00Z",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-26T03:46:00Z",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+          "localizedDescription": "* Make laptop mode optional\n* Fixes and improvements",
+          "size": 12191235,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-13T16:22:29Z",
@@ -3428,17 +3436,25 @@
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "category": "games",
       "developerName": "kuscholar",
-      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "localizedDescription": "Run Valve’s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. Experimental; requires iOS 26+, JIT, and user-provided Steam files.",
       "minOSVersion": "26.0",
       "name": "iDeck",
-      "size": 173835258,
+      "size": 173287432,
       "subtitle": "Steam Big Picture on iPhone and iPad",
       "tintColor": "#50D0F0",
-      "version": "0.1.3-alpha.6",
-      "versionDate": "2026-11-06T05:45:57Z",
+      "version": "0.1.3-alpha.7",
+      "versionDate": "2026-12-26T05:26:54Z",
       "versions": [
+        {
+          "version": "0.1.3-alpha.7",
+          "date": "2026-12-26T05:26:54Z",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
+          "localizedDescription": "[Build 791 IPA](https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa) · [Installation](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.7/docs/INSTALL_IPA.md) · [Device validation](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.7/docs/release/ALPHA7_VALIDATION.md) · [中文](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.7/docs/release/RELEASE_NOTES_ALPHA7.md#中文)\n\nCrab Game reached its 3D menu and returned to Steam automatically five\ntimes in one session. Steam showed Play and completed cloud sync after\neach exit. A separate launch failed before login. The test used a separate app identity. The public IPA retains the\nAlpha 6 identifiers and requires your own development signature.\n\n## English\n\n- Built-in JIT now looks up the local pairing service while iDeck is open.\n  If discovery fails, the error identifies the pairing or network step.\n- Steam Big Picture has more room for browser tables when opening Library.\n  The translation cache has less address space available, down from 7 GiB\n  to 5.5 GiB. Large games may reach this limit sooner.\n- The Steam64 runtime tracks game threads and reuses selected reservations\n  after a verified clean exit. Crab Game also uses\n  part of its existing stack reservation for thread support stacks to\n  reduce launch failures when free memory is fragmented.\n- The JIT pool tracks more freed blocks. This reduces failed graphics\n  starts when repeated launches fill the tracking table. With image\n  overflow enabled, iDeck also leaves more space for DLLs when allocating\n  large code buffers. Smaller buffers can increase recompilation.\n- Crab Game defaults to one Unity job worker to reduce startup contention.\n  Explicit worker settings take precedence. This may affect performance.\n- Clearing a thread-local slot in a game no longer clears the same slot\n  in Steam or another Windows process.\n- The ARM64EC D3D11 upload path retries a failed staging allocation once.\n  An incomplete copy no longer reaches the Metal command queue.\n- When normal placement runs out of room, Crab Game can use one unclaimed\n  512 MiB reservation for three large DLLs. This leaves one fewer table\n  available to the browser until the app exits.\n- On return to Big Picture, iDeck removes obsolete game layers, requests a\n  redraw and refreshes hover in the focused window. A stationary pointer\n  may move vertically for 180 ms after about 11.5 seconds, by up to 128\n  pixels. No clicks or keystrokes are sent.\n\n### Updating\n\nUse the same signing identity and bundle identifier to update in place.\nKeep the JIT extension and increased memory option. Do not uninstall to\ntroubleshoot an update. Open iDeck, allow Local Network access, then enable\nJIT before launching Steam. Each fresh app process needs JIT again.\nAfter exiting a game, wait for Play and Steam Cloud to show up to date.\nIf a save conflict appears, stop and check both copies.\n\nSteam can stall before login if iOS only provides the smaller JIT pool.\nWith no game running, reopen iDeck and enable JIT again. You can also\nencounter launch failures after leaving Steam idle for a long time.\nIf this happens, confirm the game has closed and check cloud sync before\nrestarting iDeck and enabling JIT again.\n\n### Test scope\n\nOne iPhone 15 Pro Max, iOS 27.0, iLoader 2.4.5 over USB with increased\nmemory enabled. The comparison covers built-in JIT on this setup.\nAlpha 6 attached in 0 of 3 attempts and Build 739 attached in 3 of 3\non the same comparison installation. On the separate game installation,\nBuild 791 attached in 3 of 3 fresh processes. Two launched Steam. One\nfailed before login and the next completed the full five-cycle test.\nThe third process tested JIT alone. No frame rate comparison was made.\nMultiplayer, other games, other signing configurations and save restoration\nremain unverified.\n\n## 中文\n\nBuild 791 在同一会话中连续五次进入 Crab Game 3D 主菜单、正常退出并自动返回 Steam，每次都恢复了 Play 和云同步。另一次启动在登录前失败。测试使用独立应用标识。公开 IPA 沿用 Alpha 6 的应用标识，安装前需使用自己的开发账号重新签",
+          "size": 173287432,
+          "minOSVersion": "26.0"
+        },
         {
           "date": "2026-11-06T05:45:57Z",
           "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
@@ -6305,17 +6321,25 @@
       "bundleIdentifier": "com.guohuiyuan.musicdl",
       "category": "entertainment",
       "developerName": "guohuiyuan",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
       "localizedDescription": "提供多来源音乐搜索与下载，请仅获取获授权的内容。\n\n上游项目：https://github.com/guohuiyuan/go-music-dl",
       "minOSVersion": "13.0",
       "name": "MusicDL",
-      "size": 15698189,
+      "size": 15699121,
       "subtitle": "音乐搜索与下载",
       "tintColor": "#B45384",
-      "version": "1.1.12",
-      "versionDate": "2026-12-23T11:53:17Z",
+      "version": "1.1.13",
+      "versionDate": "2026-12-26T05:01:18Z",
       "versions": [
+        {
+          "version": "1.1.13",
+          "date": "2026-12-26T05:01:18Z",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "## Changelog\n* 369ea801b59fc86f5b6e7e0cdd569498b113b6a4 chore: update application version to 1.1.13\n* 690d6ca3691daa4b68c511cf30f5f439a7b92267 feat(desktop): show synced lyrics when the Windows player is minimized or in the tray\n* d1de2107d586ead54756789dc2c50f0b82fb63e9 fix(core): ignore removed tasks in Retry/Cancel and trim WebDAV sync warning separator (#323)\n* ad4383adb4e30f51dc921e72cd565c8914e64691 fix(core): skip removed downloads and WebDAV retries when claiming tasks\n* de9e8573113fad70eca07addee1e65604e09f51b fix(lyrics): export Enhanced LRC and read word timing in playback and video\n* 1a34de70565e329035383fe42afbcfc1eb411523 fix(search): bound provider waits and preserve partial results in web and CLI searches\n* 9c5227fa5a087599c1537749cbfbcddb96ced023 fix(web): avoid probing audio providers on saves with unchanged cookies (#322)\n* 7eb3d3c0a206e8321ddb628c707d30156a34dd9b fix(web): load settings before quality probes and refresh after partial cookie saves\n* 3d48d39948a26391840a5fab31032ffca0474902 fix(web): refresh playlist counts and clarify platform, download and login controls\n* 0ceb17c3833d027664973e4742a96853aba2b8c4 fix(web): show source-dependent artist separators when the setting is empty (#321)",
+          "size": 15699121,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.1.12",
           "date": "2026-12-23T11:53:17Z",
