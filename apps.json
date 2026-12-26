@@ -90,16 +90,23 @@
       "bundleIdentifier": "com.linkpass.kazumi",
       "category": "entertainment",
       "developerName": "LinkPass",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
       "iconURL": "https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
       "localizedDescription": "Kazumi Swift: native SwiftUI anime streaming client with danmaku, based on custom rules.",
       "name": "Kazumi Swift",
-      "size": 21056800,
+      "size": 21073700,
       "subtitle": "Anime streaming, native SwiftUI",
       "tintColor": "#3FBFA8",
-      "version": "3.2.1",
-      "versionDate": "2026-12-21T16:04:47Z",
+      "version": "3.2.2",
+      "versionDate": "2026-12-26T10:47:22Z",
       "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-12-26T10:47:22Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+          "localizedDescription": "### 新增\n\n- 硬件解码选「非直通」时，播放页顶栏新增手动画中画按钮（快进按钮右侧），点一下就能进入小窗；「直通」模式下暂不支持\n- 全屏播放顶部状态栏：左侧显示时间、中间显示单集标题、右侧显示电池电量（支持充电、低电量与省电模式颜色）；开启定时关闭后，倒计时显示在定时关闭按钮正上方\n\n### 优化\n\n- 定时关闭现在在退出播放页后继续保持，直到计时结束或退出应用\n- 全屏播放页两侧按钮与进度条对齐更整齐\n- Bangumi 同步更稳定，网络不好时刚改的收藏状态不会再自动改回去\n- 播放稳定性优化\n- 应用内日志记录更清晰，排查问题更方便\n\n### 修复\n\n- 修复部分页面在切换动画还没结束时，侧滑返回没有反应的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
+          "size": 21073700
+        },
         {
           "version": "3.2.1",
           "date": "2026-12-21T16:04:47Z",
@@ -127,13 +134,6 @@
           "localizedDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
           "size": 21430046,
           "version": "3.1.9"
-        },
-        {
-          "date": "2026-12-07T16:28:35Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
-          "localizedDescription": "### 优化\n\n- 番剧条目加速设为「镜像」时，详情、关联、角色、制作人员、剧集与日历等公开接口也改走镜像，不再只有热门与季度榜单走镜像；带登录状态的请求和镜像端要求应用签名的搜索、评论接口保持直连（[#52](https://github.com/LinkPass888/Kazumi-Swift/issues/52)）\n- 详情页保存封面时跟随「图片加速」设置，与列表、详情页的封面加载走同一条网络设置\n- 播放器进度条新增已缓冲区间，显示在轨道底色和已播放部分之间\n- 全屏顶栏在标题上方显示当前时间；标题过长时先截断，集数始终保留\n\n### 修复\n\n- 修复点击时容易误触拖动：点按不再被拖动抢走，拖动松手也不再补一次点击；加 24pt 方向锁定，斜向拖动不触发调节，起手那段距离不计入进度、亮度与音量，不足 1 秒的调整不提交\n- 修复拖动进度时进度条与时间标签不同步，以及进度条两端和 AniSkip 标记露角的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-          "size": 21469654,
-          "version": "3.1.8"
         }
       ]
     },
@@ -141,16 +141,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "bggRGjQaUbCoE",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
       "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus: third-party Bilibili client (upstream, not the BTR fork).",
       "name": "PiliPlus",
-      "size": 25053075,
+      "size": 25152372,
       "subtitle": "Third-party Bilibili client",
       "tintColor": "#FB7299",
-      "version": "2.2.1",
-      "versionDate": "2026-11-14T08:11:53Z",
+      "version": "2.2.2-pre",
+      "versionDate": "2026-12-26T10:43:06Z",
       "versions": [
+        {
+          "version": "2.2.2-pre",
+          "date": "2026-12-26T10:43:06Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695",
+          "size": 25152372
+        },
         {
           "date": "2026-11-14T08:11:53Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
@@ -164,16 +171,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "lemonteaau",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5926/PiliPlus-custom-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre-fork.5960/PiliPlus-custom-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
       "name": "PiliPlus 海外加速版",
-      "size": 25304150,
+      "size": 25241898,
       "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
       "tintColor": "#FB7299",
-      "version": "2.2.1-fork.5926",
-      "versionDate": "2026-12-23T13:40:53Z",
+      "version": "2.2.2-pre-fork.5960",
+      "versionDate": "2026-12-26T16:02:10Z",
       "versions": [
+        {
+          "version": "2.2.2-pre-fork.5960",
+          "date": "2026-12-26T16:02:10Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre-fork.5960/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "## 本版修改\n\n本版没有自己的修改，只同步了上游代码。\n\n## 上游 2.2.2-pre 更新内容\n\n支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 [#3766](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3766)（a2722） \n支持复制直播弹幕/SC 文本 [#3729](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3729)（SummerRay160）\n其他\n\n修复 bug\n修复 [#3611](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3611) [#3675](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3675)\n修复视频 CDN 链接\n修复 [#3608](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3608)（milk2715093695）\n修复 HTTP/2 [#3712](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3712)（wulian-blink）\nLinux 去掉最小窗口限制 [#3579](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3579)（AoiAihana）\n修复 macOS 窗口问题 [#3672](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3672)（milk2715093695）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux；构建失败、未包含：macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/531510cc81f678e9b9344e2b81d0346d12b6a8fa) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/eb20747f26271b1798cf8d2cbbebb1ca4eb87b1c)",
+          "size": 25241898
+        },
         {
           "version": "2.2.1-fork.5926",
           "date": "2026-12-23T13:40:53Z",
@@ -201,13 +215,6 @@
           "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 空降助手的默认服务器换成社区接手的 `https://bsb.prts.cc`（原来的 bsbsb.top 已经关停）。没改过服务器地址的用户升级后自动用上新服务器；手动填过旧地址的也会自动改过来。这台服务器由 BilibiliSponsorBlock 社区维护，与本 fork 无关；新视频的标注还不多，要靠大家提交。\n- 空降助手的服务器地址末尾多写了 `/` 也能正常连接。\n- 空降助手用的是社区服务器时，主域名连不上会自动换到备用域名 `bsb.mugendaimewtype.com`（同一台服务器），不用手动改地址；自己填了其他服务器的不受影响。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux\n\n（GitHub 的 macOS 构建机这次一直排不上队，iOS IPA 和 macOS DMG 是在本地按同样的步骤编译的，同样未签名。）\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/217fb54f51f6764176319bbdedab2a7522d75401) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/6ec5bcf7c7a6e9f1e7f2f91d55133e5a85f7581b)",
           "size": 25109932,
           "version": "2.2.1-fork.5875"
-        },
-        {
-          "date": "2026-11-29T15:45:22Z",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5872/PiliPlus-custom-ios-unsigned.ipa",
-          "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 修复 iOS 上暂停一段时间（比如锁屏后）再继续播放时，画面卡住，甚至自动切到下一个视频的问题。原因是 iOS 挂起应用时会收回线程撕裂者本地代理的端口，现在恢复播放前会先检查并重新接上。\n- 播放意外中断时，不再当成“播放完成”去自动连播，而是在中断的位置重新加载，届时会提示“播放中断，正在重新加载”。\n- 更新提示新增“跳过此版本”按钮：跳过后，在上游发布更新的版本之前不再自动弹出更新提示；手动检查更新时照常显示。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/217fb54f51f6764176319bbdedab2a7522d75401) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/6d0b66e227a489048e66d2bbd663301cc0f78e05)",
-          "size": 25139164,
-          "version": "2.2.1-fork.5872"
         }
       ]
     },
@@ -411,16 +418,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta6/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15526137,
+      "size": 15515626,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.3-beta6",
-      "versionDate": "2026-12-26T02:58:39Z",
+      "version": "1.4.3",
+      "versionDate": "2026-12-26T15:21:47Z",
       "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2026-12-26T15:21:47Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3/Quill.ipa",
+          "localizedDescription": "## Update 1.4.3\n\n**New:**\n* Tweak Store (Sources tab, or Settings, Signing): add Cydia, Sileo or GitHub tweak sources, keep your tweaks saved, and inject one into an app in a tap. When an app updates, its tweaks are added again\n* Discover: one page for the apps in all your sources, with New, Recently Updated, categories and a search that forgives a typo. Open it from Sources, or add it as its own tab in Settings, Navigator\n* My iPhone (switch at the top of the Library): see the sideloaded apps actually installed and when each one really expires, delete them, and remove provisioning profiles nothing uses\n* WireGuard support for idevice installs, JIT and My iPhone, now that LocalDevVPN is off the App Store (Settings → Installation Method → WireGuard)\n* Built-in JIT (Settings → Built-in JIT): turn on JIT for emulators and other apps signed with an Apple ID or development certificate, without StikDebug\n* Auto-Refresh (Settings → Installation) re-signs and reinstalls apps before they expire, and a Refresh Expiring Apps action does the same from Shortcuts\n* App Data (Settings → Advanced): back up and restore the saves and files of your installed apps, and move them to a new phone\n* Install on Another Device: hold a signed app in the Library to show a QR code that installs it over the same Wi-Fi\n* Open in LiveContainer: long-press an app in the Library to run it in LiveContainer without installing it\n* Weekly Summary (Settings → Notifications, off by default): what's expiring, which apps have updates and how your certificates are doing\n* App Updates control for Control Center, the Lock Screen and the Action button (iOS 18)\n* Delete Original After Installing (Settings → Installation, off by default) removes the imported IPA once the signed app is installed\n\n**Changed:**\n* Quill opens on Library instead of Sources\n* Display Names and Identifiers look like the other Settings pages\n* A \"Liking it?\" popup asks for a star on GitHub at a random moment, at most once a day for one week\n* Faster launch, and large sources and big IPAs are quicker to open and import\n\n**Fixes:**\n* Control Center, Lock Screen and Action button controls now open Quill at the right place (iOS 18)\n* Apple ID sign-in that keeps failing with \"busy\" (HTTP 503) now tries another sign-in helper server\n* Apple ID sign-in only offers to revoke your certificates when Apple refuses a new one, not after a connection problem\n* Signing with an Apple ID now says when Apple's profile doesn't include your device, instead of failing at install\n* \"Open in\" and \"Share to Quill\" import apps again on iOS 27, and files ending in .IPA import too\n* Deleting a certificate, or one arriving from iCloud, no longer changes which certificate is selected\n* A source you remove and add back stays added when iCloud source sync is on\n* Restoring a backup from another device no longer brings over that device's UDID, pairing file or install records\n* Two downloads with the same file name no longer overwrite each other\n* Auto-Refresh asks about updating Quill after the other apps are done, so the Refresh button isn't ignored\n* Reset Certificates and Reset Sources no longer get undone by the next iCloud sync (that sync is turned off)\n* Resetting certificates now signs out of Apple ID too\n* Fixed crashes when viewing entitlements of a damaged app, exporting sources, or signing a malformed binary\n* Security hardening for links, the install pages and backup files\n* On iOS 27, large titles in Settings no longer vanish when you swipe back or show twice\n* Dropdowns such as Older Versions and a certificate's devices no longer push the page down and spring back",
+          "size": 15515626,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.3-beta6",
           "date": "2026-12-26T02:58:39Z",
@@ -451,14 +466,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta2/Quill.ipa",
           "localizedDescription": "## Update 1.4.3 Beta 2\n\n**Changed:**\n* The Library / My iPhone switch has side margins, glides between the two, and the screen animates with it\n\n**Fixes:**\n* On iOS 27, page titles stay visible while you swipe back (pages inside Settings and Certificates; not yet tested on a device)",
           "size": 15477447,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.2",
-          "date": "2026-12-24T01:11:12Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.2/Quill.ipa",
-          "localizedDescription": "## Update 1.4.2\n\n**New:**\n* Import from a Seller: open your certificate order page inside Quill, download your files, and Quill adds the certificate. KravaSign and DxSign are listed, and you can type any other seller's address\n* The Library warns when a certificate is revoked, expired or about to expire, and re-signs the affected apps in one tap\n* An arrow beside Get on a source app page lists older versions, and Version History has a Get button on each one\n* Apple ID certificates show how many of your 10 weekly App IDs are used, and Get Info shows when the next one frees up\n* The first time an install fails, a short checklist covers VPN, certificate and Developer Mode. It only shows once\n* Shake your iPhone after deleting apps in the Library to bring them back\n* Share Quill in Settings sends a link to the website\n\n**Changed:**\n* Icons now match Apple's usual outline style, and Share IPA, Export, Copy and Open use Apple's standard symbols\n* Signing warns when Remove Provisioning is on, which usually makes iOS refuse the app with an integrity error\n* Import Both Files at Once is gone from New Certificate. Import the certificate and provisioning files one at a time\n\n**Fixes:**\n* The What's New screen stays left-aligned when its text is short",
-          "size": 14655502,
           "buildVersion": "201"
         }
       ]
@@ -633,17 +640,25 @@
       "bundleIdentifier": "ani.baka",
       "category": "entertainment",
       "developerName": "AniBakaBaka",
-      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "localizedDescription": "AniBaka: cross-platform anime aggregator, media player and danmaku client with multi-source playback, offline cache and local media library.",
       "minOSVersion": "13.0",
       "name": "AniBaka",
-      "size": 23663604,
+      "size": 22595812,
       "subtitle": "Cross-platform anime aggregator and danmaku player",
       "tintColor": "#0077B6",
-      "version": "5.3.0+261211",
-      "versionDate": "2026-12-12T12:32:00Z",
+      "version": "5.3.1+261226",
+      "versionDate": "2026-12-26T12:26:21Z",
       "versions": [
+        {
+          "version": "5.3.1+261226",
+          "date": "2026-12-26T12:26:21Z",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+          "localizedDescription": "- 新增最高 200% 软件音量增益，音量条高亮区分增益区间；移动端、桌面端和 TV 端播放器设置同步提供实时音量调节，按下系统音量减键时自动退出增益。\r\n- 修复 iOS 首次使用 DLNA 投屏或扫码登录 TV 端时因本地网络权限弹窗导致连接失败的问题。\r\n- 统一手机、桌面与 TV 端番剧详情页。新增「制作人员」列表、详情页内选集（支持剧照网格/列表切换、正倒序排序与单集进度）、随封面/剧照变化的动态氛围主题色，以及桌面宽屏三栏布局。\r\n- 详情页播放按钮同步显示当前集观看进度与时间；桌面宽屏和 TV 端的追番弹窗改为居中对话框；角色、制作人员、评价和相关动画加载失败时均可直接重试。\r\n- 优化宽屏和横屏下的首页轮播尺寸，避免遮挡下方内容。修复排行榜卡片在部分中文字体下标题溢出的问题。\r\n- 移动端应用设置新增「显示里世界按钮」开关，默认关闭。\r\n- 首页改为全屏剧照背景与顶部信息展台，移动焦点时实时切换当前番剧的背景与简介。\r\n- 详情页补齐首屏以下的分集横排、角色、制作人员、评价与相关推荐分区，支持在弹窗中查看完整资料，并适配系统「减少动画」设置。\r\n- 重做详情页与播放页共用的换源面板。移动端改为按结果数量自适应收起的底部抽屉，桌面与 TV 端采用宽屏分栏布局；展示当前集标题、来源筛选、搜索别名与合并线路，并延续详情页动态主题色。\r\n- 优化多源并发请求调度\r\n- 优化冷启动与界面性能\r\n- 优化移动端详情页转场，改为轻量裁剪展开过渡，移除全屏截图缩放以减少掉帧。\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.3.0+261211...5.3.1+261226",
+          "size": 22595812,
+          "minOSVersion": "13.0"
+        },
         {
           "date": "2026-12-12T12:32:00Z",
           "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
@@ -1810,17 +1825,25 @@
       "bundleIdentifier": "org.moviepilot.app",
       "category": "entertainment",
       "developerName": "jxxghp",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
       "minOSVersion": "17.0",
       "name": "MoviePilot",
-      "size": 33805525,
+      "size": 33865304,
       "subtitle": "MoviePilot 的 iOS 原生客户端",
       "tintColor": "#8844F6",
-      "version": "2.1.6",
-      "versionDate": "2026-12-25T09:51:54Z",
+      "version": "2.2.0",
+      "versionDate": "2026-12-26T08:22:48Z",
       "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-26T08:22:48Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-unsigned.ipa",
+          "localizedDescription": "MoviePilot **2.2.0** 正式发布 **Apple TV（tvOS）、Android TV 与鸿蒙智慧屏（HarmonyOS NEXT TV）三大电视端独立全原生客户端**，同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 手机/平板客户端。\n\n### 本版本核心亮点\n\n- **三大电视端全原生客户端齐发（Apple TV / Android TV / 鸿蒙智慧屏）**：\n  - **统一客厅影院设计语言**：全系采用暗夜光学液态玻璃胶囊顶栏、官方同源 BrandMark 标识、100% 全出血实时羽化海报动态背景与无边框 6 列海报墙；聚焦客厅观影体验，完整提供影院首页（继续观看 / 最近入库 / 我的收藏 / 正在追剧）、媒体库海报墙、剧集 / 单季 / 单集三层详情与「你可能喜欢」关联推荐、精简订阅（零内嵌按钮卡片，遥控点击弹出居中玻璃操作浮层，支持添加/取消订阅）与 30 天追剧日历、1:1 专辑封面音乐中心与全屏 LRC 同步歌词、全局搜索，以及成员与极简电视设置，剔除所有复杂后端管理项。\n  - **Apple TV（tvOS）**：独立 `MoviePilotTV` Target，内置 AetherEngine 7.83.1 4K 播放（直连路由探测、章节打点、弹幕叠加、Info Shelf 与片尾连播）、Bonjour 局域网发现与 `MoviePilotTVTopShelf` 桌面推荐扩展。\n  - **Android TV**：独立 Leanback 模块（`com.moviepilot.app.tv`，可与手机版并行安装），内置 D-Pad 焦点弹簧缩放、NSD 局域网自动发现与 MPV 4K 硬件解码/弹幕播放；同时彻底精简移除 Android 手机端内原有的 TV 专用适配代码，让手机与大屏职责清晰分离。\n  - **HarmonyOS NEXT 智慧屏**：独立 `tv_entry` 模块（`deviceTypes: [\"tv\"]`），内置原生 `QRCode` 局域网免密配对、方向键焦点导航与基于 `@kit.MediaKit` `AVPlayer` + `XComponent` 的 4K 硬件解码与全屏歌词播控。\n- **三端手机 App 统一扫一扫免密授权三大电视端**：iOS / iPadOS、Android 与 HarmonyOS NEXT 均在「更多 → 账号安全 → 连接电视端」（或设置中心入口）提供统一原生扫码配对入口，兼容 Apple TV、Android TV 与鸿蒙智慧屏。仅接受同一局域网配对端点，并在确认卡片核对电视地址、6 位屏幕配对码与当前账号后才发起无重定向一次性令牌授权；同时保留系统相机网页配对兜底与家庭多成员切换。\n- **支持跨渠道 AI 助手会话延续**：移动端支持直接继续在其他渠道发起的 AI 智能助手会话，修复 Android 切回会话等待停止确认时误报新消息的问题。\n- **Apple 生态目录统一重构**：将原 `ios/` 顶层目录整合为 `apple/`，统一承接 iOS、iPadOS、WidgetKit、Apple TV 与 Top Shelf 共享原生工程与核心库。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.0` | `MoviePilot-2.2.0-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.0` | `MoviePilot-2.2.0-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.0` | `MoviePilot-2.2.0-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.0` | `MoviePilot-2.2.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.0` | `MoviePilot-2.2.0-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），内置 AVPlayer 4K 硬解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `53`（Android 版本代码 `2020053`，HarmonyOS 版本代码 `2020053`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[f69820d6c3a319842a1f0087230540427df65010](https://github.com/jxxghp/MoviePilot-App/commit/f69820d6c3a319842a1f0087230540427df65010)。",
+          "size": 33865304,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1.6",
           "date": "2026-12-25T09:51:54Z",
@@ -1852,14 +1875,6 @@
           "minOSVersion": "17.0",
           "size": 53865640,
           "version": "2.1.3"
-        },
-        {
-          "date": "2026-12-06T09:23:56Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录后卡死闪退**：修复 iPad 宽屏下发现页嵌套 `LazyVStack` 与未约束高度占位触发的主线程无限布局循环，并同步修复登录切壳时的悬浮助手状态发布时机与表单滚动边界。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n- **三端设置与服务器更新页重构**：将「服务器更新」统一归入「服务与账号」分组，服务器更新页收敛为单张聚合卡片与统一检测按钮，主程序与站点资源均有更新时支持同时下载并在一次重启中合并安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.2` | `MoviePilot-2.1.2-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.1.2` | `MoviePilot-2.1.2-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.2` | `MoviePilot-2.1.2-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.2` | `MoviePilot-2.1.2-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `48`（Android 版本代码 `2010248`，HarmonyOS 版本代码 `2010248`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[5e2415b3c69e41c7fa2dd649add91869314e39e2](https://github.com/jxxghp/MoviePilot-App/commit/5e2415b3c69e41c7fa2dd649add91869314e39e2)。",
-          "minOSVersion": "17.0",
-          "size": 53716696,
-          "version": "2.1.2"
         }
       ]
     },
@@ -2524,17 +2539,25 @@
       "bundleIdentifier": "com.thm.orcaios",
       "category": "developer",
       "developerName": "huami1314",
-      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
+      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
       "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
       "minOSVersion": "26.0",
       "name": "Orca",
-      "size": 20685408,
+      "size": 20966216,
       "subtitle": "iPhone client for Orca, the agent development environment",
       "tintColor": "#151619",
-      "version": "0.2.0",
-      "versionDate": "2026-12-25T04:51:23Z",
+      "version": "0.2.1",
+      "versionDate": "2026-12-26T16:23:01Z",
       "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-26T16:23:01Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+          "localizedDescription": "### Added\n\n- A Usage widget for the Home Screen, small and medium: an agent's limits, how full they are and when they reset, with a button that has the computer read them again. It needs an app group from whoever signs the app.\n- A space in the empty field takes the suggested prompt, as a swipe does, and the suggestion says so.\n\n### Changed\n\n- Writing is always in the card, with the model beside the +. The one-line form used while the phone stood half open is gone.\n- Beside a list on an unfolded iPhone Duo, the composer rests level with the list's bar.\n\n### Fixed\n\n- The relay session was let go about half a minute after leaving the app, so coming back meant connecting again. It is kept, as before 0.2.0.\n- A chat whose model choices couldn't be read as it opened offered only the agent in its menu until a turn ended. They are read again.\n- A long chat could scroll up by itself a moment after it opened.\n- A message of only a file showed twice after it was sent.\n- A queued message showed no buttons and no sign of waiting until the computer had listed it. It shows as on its way.\n- The model chip could overlap the words in the composer on iPhone Duo.\n\n\n---\n\n## What's Changed\n* fix(composer): stop the model chip overlapping the text on iPhone Duo by @Ssiswent in https://github.com/huami1314/orca-ios/pull/9\n* fix(chat): stop a file-only message showing twice after it is sent by @Ssiswent in https://github.com/huami1314/orca-ios/pull/10\n* fix(chat): stop a long chat scrolling up by itself after it opens by @Ssiswent in https://github.com/huami1314/orca-ios/pull/12\n* feat(home): add a Home Screen usage widget with a refresh button by @Ssiswent in https://github.com/huami1314/orca-ios/pull/15\n\n## New Contributors\n* @Ssiswent made their first contribution in https://github.com/huami1314/orca-ios/pull/9\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.2.0...v0.2.1",
+          "size": 20966216,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-25T04:51:23Z",
@@ -2566,14 +2589,6 @@
           "minOSVersion": "26.0",
           "size": 15094322,
           "version": "0.1.7"
-        },
-        {
-          "date": "2026-11-24T18:05:00Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.4/Orca-iOS-v0.1.4-unsigned.ipa",
-          "localizedDescription": "## What's Changed\n* feat(pip): refine the two-line agent status overlay by @fobole-openthedoor in https://github.com/huami1314/orca-ios/pull/4\n\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.3...v0.1.4",
-          "minOSVersion": "26.0",
-          "size": 14994104,
-          "version": "0.1.4"
         }
       ]
     },
@@ -3436,17 +3451,25 @@
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "category": "games",
       "developerName": "kuscholar",
-      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "localizedDescription": "Run Valve’s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. Experimental; requires iOS 26+, JIT, and user-provided Steam files.",
       "minOSVersion": "26.0",
       "name": "iDeck",
-      "size": 173287432,
+      "size": 173289418,
       "subtitle": "Steam Big Picture on iPhone and iPad",
       "tintColor": "#50D0F0",
-      "version": "0.1.3-alpha.7",
-      "versionDate": "2026-12-26T05:26:54Z",
+      "version": "0.1.3-alpha.8",
+      "versionDate": "2026-12-26T17:25:18Z",
       "versions": [
+        {
+          "version": "0.1.3-alpha.8",
+          "date": "2026-12-26T17:25:18Z",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
+          "localizedDescription": "**Experimental prerelease · Build 793** · [Device results](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/release/ALPHA8_VALIDATION.md) · [Upgrade steps](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/JIT.md#updating-ideck-with-iloader)\n\n**Security notice.** [Antivirus alerts reported for earlier builds](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350) remain unresolved. This package retains the same i386 runtime files as Alpha 7. No independent security clearance or new scan is claimed. The Steam setup uses an older client and CEF with limited isolation and updates. Do not bypass security warnings. If in doubt, defer installation and sign-in.\n\n- Improved JIT memory placement when part of the game image range is occupied. The affected layout was replayed on the host.\n- Reclaim more thread buffers and guarded stacks after a verified clean exit to reduce failures on repeated launches.\n- A separate test installation on one iPhone 15 Pro Max running iOS 27 reached the Crab Game 3D menu and returned to Steam automatically five times in one session. The public IPA was checked separately at package level. Extended idle, multiplayer, other games and save restoration remain unverified.\n\n**Updating from Alpha 7.** Back up saves and check Steam Cloud first. Verify the Build 793 IPA against SHA256SUMS before signing. Update in place with the same signing account and bundle ID. Keep Memory+ and the JIT extension. Keep an existing working Steam64 setup and enable JIT again after reopening. Cancel cross-device conflicts and check both copies before continuing.\n\n## 中文\n\n**安全提示**　[历史版本的杀毒软件告警](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350)仍在调查。此包沿用 Alpha 7 的 i386 运行库，尚无新的扫描结果或独立安全结论。旧版 Steam 客户端和 CEF 的隔离与更新能力有限。请勿绕过安全警告，有疑虑时暂缓安装和登录。\n\n- 改进部分地址窗口被占用时的 JIT 内存分配，相关布局已通过主机回放。\n- 确认游戏正常退出并完成线程清理后，回收更多缓冲区和带保护页的栈，降低连续启动失败的概率。\n- 在一台 iOS 27 的 iPhone 15 Pro Max 上，独立测试安装连续五次进入 Crab Game 3D 主菜单，退出后均自动返回 Steam。公开 IPA 做了单独的包级校验。长时间待机、联机、其他游戏和存档恢复尚未验证。\n\n**从 Alpha 7 升级**　先备份存档并确认 Steam 云同步完成，签名前用 SHA256SUMS 核对 793 安装包。沿用原签名账号和 Bundle ID 覆盖安装，保留 Memory+ 和 JIT 扩展。无需卸载或重装正常工作的 Steam64。重开应用后重新启用 JIT。遇到跨设备冲突先取消并核对两端进度。",
+          "size": 173289418,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.3-alpha.7",
           "date": "2026-12-26T05:26:54Z",
@@ -3502,17 +3525,25 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "category": "games",
       "developerName": "Will Faust",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "localizedDescription": "Madeira runs unmodified x86-64 Windows PC games inside a single jailed iOS app: FEX-Emu translates the game's x86 code to ARM64 as it runs, Wine 11.4 built for ARM64EC provides Windows itself, and DXMT plus Madeira's own Direct3D 12 runtime draw Direct3D 9, 10, 11 and 12 through Metal. Games come with a library, Steam sign-in and installs, controller and touch controls, and keyboard, mouse and trackpad input. Requires an iPhone on iOS 26 or later with JIT enabled through StikDebug.",
       "minOSVersion": "17.0",
       "name": "Madeira",
-      "size": 426678915,
+      "size": 435385145,
       "subtitle": "Windows PC games on your iPhone",
       "tintColor": "#7B68EE",
-      "version": "0.3.6",
-      "versionDate": "2026-12-24T23:35:44Z",
+      "version": "0.3.13",
+      "versionDate": "2026-12-26T06:40:43Z",
       "versions": [
+        {
+          "version": "0.3.13",
+          "date": "2026-12-26T06:40:43Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
+          "localizedDescription": "**New since 0.3.6** (0.3.7 to 0.3.12 were test builds: everything in them is here)\n\n**The app**\n- A new look for the Library and the game page, with wide art and the game's own pictures. Settings > Appearance > New Library look turns it off\n- A controller now works on the starting screen and in the in-game menu\n- Mods: picking a file once is enough\n- JIT setup explains the free WireGuard app when LocalDevVPN is not installed, because LocalDevVPN left the App Store. It needs SideStore 0.7.0 or newer and Wi-Fi. If you already have LocalDevVPN, keep it: nothing changes for you\n- Touch: with Pointer mode on Relative, the game's own cursor is drawn while you move it with a finger, and a tap clicks there\n- A game keeps running when the launcher that started it closes by itself\n- When Steam refuses to start a game, Madeira says why in words instead of a number\n- \"Fix this game automatically\" can use settings that already worked for the same game on the same model of iPhone or iPad\n- The Christmas and New Year look is gone. The small firework spinner stays\n- The \"Does it run?\" list has results up to December 25\n\n**Speed and memory**\n- DirectX 9, 10 and 11 games have less to do for every drawn object. This can use up to 48 MB more memory. To turn it off for a game, put `env.MADEIRA_DXMT_DYN_FAST = 0` in its settings\n- Calls from 64-bit games into Windows' own files are found faster\n- Counter-Strike 2, Deadlock and Heavy Rain's demo keep drawing while new shaders are made, so they should stutter less\n- iPhones and iPads with 4 GB of memory take less memory for translated code after a game closed early\n\n**Games**\n- New or updated settings and fixes for Resident Evil Requiem, Roblox Studio, Overwatch, Black Ops III, BeamNG.drive, Elden Ring, Sekiro, Slay the Spire 2, Fallout 76, Crusader Kings III, inZOI, MechWarrior 5: Clans, LIMBO, Splinter Cell: Chaos Theory, Need for Speed: Underground 2, Schedule I, Supermarket Together, FNaF Remake Maps, Asphalt Legends and more. Many come from game logs and are not confirmed on a device yet. If you changed a game's settings, use Reset to Recommended at the bottom of them\n- Godot 4 games start on OpenGL instead of closing at start\n- Windows Media movies play in more games, and videos in 64-bit games have the right blue\n- 32-bit games that crashed while asking for the graphics card, such as BioShock Infinite and Celeste, get an answer\n\n**From pull requests**\n- Windows Media movies, a Windows language for each game (Japanese, Simplified and Traditional Chinese) and settings for Aokana, by wenze-allen\n- Screen shapes that follow an iPhone Duo's fold, by Lee Simpson\n- Two compatibility settings for number handling and video, by yufeiran\n\n**Before you install**\n- It installs over the version you have and uses the same app ID. The build number is 313.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.13-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
+          "size": 435385145,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.6",
           "date": "2026-12-24T23:35:44Z",
@@ -3544,14 +3575,6 @@
           "localizedDescription": "**New since 0.2.0**\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\n**Before you install**\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n- If you already have nightly 234, 235 or 236, stay on it: they are newer. They come out here as 0.3.1, 0.3.2 and 0.3.3.\n- New versions come out here from now on.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
           "size": 397516646,
           "minOSVersion": "17.0"
-        },
-        {
-          "date": "2026-11-04T03:29:04Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
-          "localizedDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads with the game, with a switch per DLC\n  - beta branches, with beta codes\n  - a Workshop page per game\n  - achievements\n  - choosing the game's language\n  - downloading from a PC on the same network\n  - faster repairs\n  - a switch that turns Steam Cloud off\n- **A redesigned library.** Game details pages, a starting screen, and Settings split into pages. You can also turn on a zoomable grid in Settings › Appearance › New library grid.\n- **Recommended settings** for many games, with Reset to Recommended. Share Setup sends a game's setup to someone else.\n- **Get Help from Claude** on a game's page shares a fixes guide together with your log and config.\n- **Translations:** German, Spanish, Korean, Brazilian Portuguese and Russian.\n- **External drives**, save backups and Home Screen shortcuts.\n- **Games and downloads keep running** when you leave Madeira.\n- **Wine Mono and Wine Gecko** download for you, without Wine's download windows.\n- **Graphics:**\n  - MetalFX upscaling per game\n  - experimental frame generation\n  - a per-game picker for the graphics card the game sees\n  - FPS limits, including 40 FPS on 120 Hz screens\n  - an optional thermal frame cap\n- **The performance overlay** has a Column layout that you can drag anywhere on the screen.\n- **Controllers and touch controls:**\n  - rumble, adaptive triggers and the lightbar on real controllers\n  - an optional DualSense / DirectInput mode\n  - gyro aim and turbo\n  - touch control gesture zones\n  - a size slider per touch control, and the editor's panels close when you tap outside them\n  - a **Button style** for touch controls: Glass (Liquid Glass) or Solid (plain opaque buttons), in the in-game menu and in Settings › Appearance\n- **On iPad:** Command-V pastes into games, and the mouse wheel scrolls.\n- **On iPhone:** a Bluetooth or USB mouse works with AssistiveTouch on; mouse-look no longer stops at the screen edges.\n- **JIT:** Madeira offers StikDebug when the built-in helper is not available.\n\n### Fixed\n- **Native D3D12:** many fixes, including DXIL tessellation, shader caching and faster pipeline builds.\n- **Memory and JIT:** many fixes, so large 64-bit and 32-bit games crash less often.\n- **Per-game AVX / AVX2**, for games that quit with c000001d.\n- **Steam CEG games** can start through Madeira Dock.\n- **Launchers that offered to install a game that was already installed:** Madeira Dock now writes the Registry values from a game's install scripts before the start, as Steam's desktop client does.\n- **Rockstar Games Launcher / Social Club 2.4.0.296** (the update of 3 November) loads its pages again.\n- **The touch controls' Opacity slider** now fades the buttons on iOS 26; it only faded their labels before.\n- **Game pills:** the 32-bit / 64-bit and DirectX pills under each game are gone, because they were often wrong. The size pill stays.\n\n### Known issues\n- Some Steam games with CEG copy protection still stop with \"Madeira Dock stopped\" on first start.\n- The GOG and EA app sections are new. Please send a log if something goes wrong.\n\n### Install\n- Requires **iOS 26 or later**. In-app pairing and the Madeira JIT shortcut need iOS 27.\n- If your sideloader asks whether to keep app extensions, keep th",
-          "minOSVersion": "17.0",
-          "size": 186400561,
-          "version": "0.2.0"
         }
       ]
     },
@@ -3944,12 +3967,20 @@
       "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
       "minOSVersion": "15.0",
       "name": "Shirox",
-      "size": 27327422,
+      "size": 28056959,
       "subtitle": "Personal anime and manga library manager for iOS",
       "tintColor": "#1C1C1E",
-      "version": "2026-11-21",
-      "versionDate": "2026-11-21T12:18:14Z",
+      "version": "2026-12-26",
+      "versionDate": "2026-12-26T16:58:18Z",
       "versions": [
+        {
+          "version": "2026-12-26",
+          "date": "2026-12-26T16:58:18Z",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "localizedDescription": "A new design for iPhone, built on full-size artwork: Home, show and manga pages, Library, Schedule, Downloads, Search, Profile, Notifications, Modules, Jellyfin and Settings. Search and the See All lists use small cards, three to a row. It is on by default; Settings › General › Full-Screen Design brings the old one back. iPad, Mac and Apple TV keep their look.\n\nPlayer on iPhone: larger controls under the video, in the colors of the show's cover. New Player Design in the player settings switches back to the old player.\n\nReader on iPhone: slim bars that leave the page uncovered, a chapter list, and a page line that previews pages while you drag it and jumps when you let go. New Reader Design in Settings › Reader switches back to the old reader.\n\nSchedule: Upcoming opens as a five-week calendar, with a button for the day list, and later days are no longer missing.\n\nIcon packs now come from the Shirox website, linked in Settings › General › Icon Packs. Installed packs move over by themselves, and a pack can keep its own colors.\n\nSafer: the server that plays downloaded episodes answers only this device. Switching profiles no longer loses settings if it is cut short, restoring a backup without a connection keeps your modules, and a module stuck in a loop is stopped after 10 seconds instead of freezing the app.\n\nFixes: Home no longer stays empty until you refresh it, with Simkl too. Reversing the episode order keeps your place on the page. Watching the last episode of a completed show again leaves it completed.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "size": 28056959,
+          "minOSVersion": "15.0"
+        },
         {
           "date": "2026-11-21T12:18:14Z",
           "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
@@ -4702,7 +4733,7 @@
       "bundleIdentifier": "com.pxx917144686.App",
       "category": "utilities",
       "developerName": "pxx917144686",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
       "name": "APP",
@@ -4712,12 +4743,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ],
-      "size": 70257601,
+      "size": 70370411,
       "subtitle": "iOS 应用下载与签名工具",
       "tintColor": "#50B080",
-      "version": "3.3.2",
-      "versionDate": "2026-12-25T17:39:02Z",
+      "version": "3.3.4",
+      "versionDate": "2026-12-26T09:57:05Z",
       "versions": [
+        {
+          "version": "3.3.4",
+          "date": "2026-12-26T09:57:05Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+          "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
+          "size": 70370411
+        },
         {
           "version": "3.3.2",
           "date": "2026-12-25T17:39:02Z",
@@ -4899,7 +4937,7 @@
       "bundleIdentifier": "com.hghubx.app",
       "category": "entertainment",
       "developerName": "zxsos",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
       "name": "HGhubX",
@@ -4908,12 +4946,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
       ],
-      "size": 8208212,
+      "size": 8290643,
       "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
       "tintColor": "#60CDFF",
-      "version": "3.9.3",
-      "versionDate": "2026-12-23T01:06:10Z",
+      "version": "3.10.0",
+      "versionDate": "2026-12-26T16:25:26Z",
       "versions": [
+        {
+          "version": "3.10.0",
+          "date": "2026-12-26T16:25:26Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "localizedDescription": "# HGhubX v3.10.0\n\n本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.0`）。\n\n## 新增与优化\n1. **全新影院曜石视觉与液态玻璃界面（#739、#740、#741、#743、#746）**：重塑经典风格配色、海报卡片比例、详情背景与自适应选集；Android 默认采用经典视觉，移动端底栏支持晶透液态玻璃质感与向下滚动自动折叠收纳，桌面端同步优化侧栏与播放控件层次。\n2. **分类页跨频道焦点轮播与去重整理（#743、#757）**：分类页顶部新增立体卡片轮播，按多频道轮询混排焦点推荐；自动去除快捷入口与频道列表中的重复分类项。\n3. **「我的」页继续观看横栏与设置聚类重组（#741、#745）**：在「我的」页新增横向滑动「继续观看」卡片栏；将「设置」页入口移入个人页并按功能分组展示，常见操作一步直达。\n4. **视频源站点图标缓存与快切默认分组（#747、#749）**：自动缓存并展示视频源站点图标，辨识更直观；打开「切换视频源」时默认定位到当前使用源所在分组并自动居中，无需每次从「全部」重新翻找。\n5. **跨平台定时关闭（#744）**：在「设置 → 播放」与播放页「更多」菜单新增定时关闭，支持「播完当前集」、15～90 分钟预设、1～480 分钟自定义与运行中延长 15 分钟，到点自动暂停播放。\n6. **最高 5× 倍速与固定倍速记忆（#737）**：倍速上限扩展至 5×，支持跨集、跨片记住固定播放倍速。\n7. **直播 HTTP-FLV 流式播放支持（#758）**：支持声明直播 FLV 能力的视频源直接流式播放，覆盖常见视频与音频编码，无整包缓冲超时问题。\n8. **跟随系统粗体文字（#738）**：支持在界面中响应系统粗体文字偏好。\n9. **启动、切页与后台缓存性能优化（#751、#753、#754、#755）**：精简启动阶段重复读写并提前预加载核心状态，合并底栏滚动折叠与分类书架重绘，限制非活跃视频源包内存占用并并行读取站点图标。\n\n## 修复\n1. **移动端横向滑动与底栏边界手势（#748、#752、#756）**：修复「继续观看」横栏与多源聚合搜索结果横滑时误触切换标签页或底层列表的问题；修复移动端底栏左右拖出屏幕边界的问题，恢复设置页玻璃质感与页面切换动效。\n2. **不支持 HEVC 设备的播放选流回退（#750）**：选择高画质流前先探测当前设备解码能力，避免不支持 HEVC 的设备直接选入黑屏流。\n3. **播放 Cookie 作用域隔离（#742）**：将视频源返回的媒体 Cookie 严格限定在对应媒体会话内，避免跨会话串用。\n4. **纯文本分集标题与图文详情调用（#734、#736）**：兼容非纯数字的分集标题展示并更新对应标签文案；修复部分图文源打开详情时未调用图文接口的问题。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（支持覆盖升级保留数据）与便携包 `HGhubX_3.10.0_x64_portable.zip`；Linux 按发行版选择 `HGhubX_3.10.0_amd64.deb` 或 `HGhubX_3.10.0_x86_64.rpm`。\n- macOS 按芯片架构选择 `HGhubX_3.10.0_arm64.dmg`（Apple 芯片）或 `HGhubX_3.10.0_x86_64.dmg`（Intel 芯片）。\n- Android 按处理器架构选择签名 APK（`versionCode=3010000`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 IPA 与 HarmonyOS 的 HAP 需自行签名安装。\n- Android TV 请使用独立的 `tv-v3.10.0` 安装包，不与标准版混装。\n\n## 致谢\n- 感谢代码贡献者 @makisekurisu-jp 贡献纯文本分集标题兼容与图文详情接口修复（#734、#736）。\n\n## 验证\n- 主干代码已通过 [CI #51966197061](https://github.com/zxsos/HGhubX/actions/runs/51966197061)、[TV CI #51966197052](https://github.com/zxsos/HGhubX/actions/runs/51966197052) 与 [Publish i18n Packs #51966197042](https://github.com/zxsos/HGhubX/actions/runs/51966197042)。\n- 发布前已完成本地版本字段同步、i18n 词典、文档链接、壳净度、体积预算与 Apple 工作流核验；各平台正式安装包体积控制与签名构建由 `v3.10.0` Release workflow 执行。",
+          "size": 8290643
+        },
         {
           "version": "3.9.3",
           "date": "2026-12-23T01:06:10Z",
@@ -5305,7 +5350,7 @@
       "bundleIdentifier": "com.weiranzhang.Hackers",
       "category": "entertainment",
       "developerName": "Weiran Zhang",
-      "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
+      "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0%2B181/Hackers.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
       "minOSVersion": "26.0",
@@ -5314,12 +5359,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
       ],
-      "size": 11420255,
+      "size": 12372931,
       "subtitle": "A native Hacker News reader for iPhone and iPad",
       "tintColor": "#1C1C1E",
-      "version": "5.6.4+175",
-      "versionDate": "2026-12-02T12:19:12Z",
+      "version": "5.7.0+181",
+      "versionDate": "2026-12-26T10:48:13Z",
       "versions": [
+        {
+          "version": "5.7.0+181",
+          "date": "2026-12-26T10:48:13Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0%2B181/Hackers.ipa",
+          "localizedDescription": "- **Public profiles:** tap a name in a discussion or choose View Profile on a story to see posts and comments.\n- **Replies:** sign in and open My Profile to read replies. A badge shows how many you haven’t read.\n- **Home Screen widgets:** add Stories for your favourite feed or Bookmarks for stories you’ve saved.\n- **Pool and author search:** choose Pool in the feed menu, or filter search results by username.\n- **Tap to Open:** choose Article in Settings to open stories directly. Tap the count for comments.\n- **Browser gestures:** in Embedded Browser, swipe from the left edge to go back or the right to go forward.\n- **Reading discussions:** threads stay collapsed when you return. See story ages and follow links in text posts.\n- **Adaptive Dark Mode:** Safari’s Adaptive Dark Mode works in the In-App Browser on iPhone, with iOS 27.3 or later.",
+          "size": 12372931,
+          "minOSVersion": "26.0"
+        },
         {
           "date": "2026-12-02T12:19:12Z",
           "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
@@ -5454,7 +5507,7 @@
       "bundleIdentifier": "com.dtl21.Recon-Bolt",
       "category": "utilities",
       "developerName": "TMaume",
-      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7/Recon_Bolt-v2.7-Widgets.ipa",
+      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7.1/Recon_Bolt-v2.7.1-Widgets.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
       "minOSVersion": "16.0",
@@ -5466,12 +5519,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
       ],
-      "size": 25302477,
+      "size": 26433572,
       "subtitle": "Open-source Valorant companion for iOS",
       "tintColor": "#1D8BFF",
-      "version": "2.7",
-      "versionDate": "2026-12-23T01:01:07Z",
+      "version": "2.7.1",
+      "versionDate": "2026-12-26T15:01:03Z",
       "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-26T15:01:03Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7.1/Recon_Bolt-v2.7.1-Widgets.ipa",
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.7.1-Widgets.ipa`** *(uses 2 App IDs · 25.2 MiB)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.7.1-NoWidgets.ipa`** *(uses 1 App ID · 21.2 MiB)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor performance, UI Overhaul, and reliability update introducing **faster cold starts** with tailored screen skeletons, opt-in **Auto Scout** for Live Matches, multi-account **Name History**, **App Icon Studio V2**, a **Top-3 Radiant podium** with auto-paged Leaderboard, and **zero-lag Stats scrolling**.\n\n### Highlights\n\n* **Faster Cold Start, Loading Times & API Optimizations:**\n  * Scoped cold-start hydration to the active tab, added an idle preload cache, switched asset persistence to binary plist, and added tailored screen skeletons with smooth crossfade transitions.\n  * Bisected `SUBJECT_FETCH_ERROR` batches with unfetchable caching, moved Name History search off the main thread, and split Loadout/Inventory caches.\n* **Auto Scout & Multi-Account Name History:**\n  * Added opt-in **Auto Scout** for Live Matches (toggleable in **Settings**) with per-match session caching.\n  * Expanded **Name History** to track friends and party members across all connected accounts.\n* **Zero-Lag Stats & Leaderboard Podium:**\n  * Eliminated scroll lag across **Leaderboard**, **K/D Ratio**, **Win Rate**, **Playtime**, **Hit Distribution**, **Ranked Analysis**, **Economy**, and **Heatmaps** using flattened grouped rows.\n  * Added a **Top-3 Radiant podium** to **Leaderboard** and fixed infinite scroll so the next 100 players load automatically without stutter.\n* **UI Overhaul & Media Polish:**\n  * Added pan support to zoomed image lightboxes, moved the video player to a non-colliding full-screen cover, and added larger **Skin Details** previews with tap-to-zoom.\n  * Synchronized **Match Economy** diverging bars and round selector into a single horizontal timeline.\n  * Hoisted incoming **Friend Requests** above the roster with quick status filters (**In Game / Online / Requests**).\n  * Grouped **Notification Settings** into two compact cards and surfaced **Queue** & **Party Code** controls directly at the top of the **Party** card.\n  * Unified **Career Summary**, **Ranked Analysis**, **Stats** charts, and **Shared Matches** with the design system, plus a compact **Map Ranks** picker sheet.\n* **App Icon Studio V2 & New Secret Icons:**\n  * Redesigned the app icon picker into **App Icon Studio V2** with lazy loading and instant search.\n  * Added new hidden **secret app icons**. *(No spoilers here — happy hunting!)*\n* **Fixes, Localization & Stability:**\n  * Fixed the accent color change bug so theme accents apply live without reloading the root view.\n  * Required confirmation before clearing folders in **Storage Management** and fixed the total match storage calculation.\n  * Guarded Riot Cloud crosshair writes while VALORANT is running, fixed **Wrapped** tab-switch crashes, and completed **French (`fr`)**, **Spanish (`es`)**, and **Latin American Spanish (`es-419`)** translations for all new changes.\n  * Added the **`v2.7.1` Release Share Card** and updated the official website & changelog.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <",
+          "size": 26433572,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.7",
           "date": "2026-12-23T01:01:07Z",
@@ -5899,17 +5960,25 @@
       "bundleIdentifier": "com.cupo.x",
       "category": "entertainment",
       "developerName": "kbykb",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "CupO-X",
-      "size": 17035032,
+      "size": 17035161,
       "subtitle": "影音娱乐 · 上游 kbykb",
       "tintColor": "#4E8DF5",
-      "version": "1.0.34",
-      "versionDate": "2026-12-24T11:05:18Z",
+      "version": "1.0.35",
+      "versionDate": "2026-12-26T16:57:53Z",
       "versions": [
+        {
+          "version": "1.0.35",
+          "date": "2026-12-26T16:57:53Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
+          "localizedDescription": "## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
+          "size": 17035161,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.34",
           "date": "2026-12-24T11:05:18Z",
@@ -5941,15 +6010,6 @@
           "localizedDescription": "## 更新亮点\n\n- **Android TV 深度防闪退专项加固**：Android 端显式切回稳定 Skia 渲染并启用 `largeHeap`，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\n- **低内存电视防 OOM 强杀**：WebView JS 池覆写 `onRenderProcessGone` 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 `libmpv`、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；\n- **播放器防撞车修复**：安全化退场释放顺序拦截在途异步回调、详情页点播加重入锁防遥控器双击叠出双解码器，修复 TV 误判手机方向切换问题；\n- **新增本地崩溃诊断黑匣子与手机扫码导出**：纯本地零云端上报，自动记录脱敏后的异常/系统强杀（LMK/Native/ANR）原因与近期操作摘要，电视端在「设置 → 崩溃诊断日志」可扫码一键复制到手机提交反馈。",
           "size": 16881294,
           "minOSVersion": "15.0"
-        },
-        {
-          "buildVersion": "30",
-          "date": "2026-12-17T17:57:48Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.29/CupO-X-v1.0.29-ios-unsigned.ipa",
-          "localizedDescription": "更新亮点\n\n- TVBox 多仓订阅与五端一键切仓：新增单层（urls）与双层（storeHouse）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；\n- 零配置无感局域网历史续播同步：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\n- 全端性能与流畅度优化：修复代理首块失败悬挂与普通视频重复杜比探测，长剧集标签渲染大幅提速，优化播放页高频进度局部刷新、首页 6 Tab 按需挂载、聚合搜索并发控流及海报解码内存占用。",
-          "minOSVersion": "15.0",
-          "size": 16857642,
-          "version": "1.0.29"
         }
       ]
     },
@@ -6102,17 +6162,25 @@
       "bundleIdentifier": "org.ipawatch.app",
       "category": "utilities",
       "developerName": "Amer Alotaibi",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa",
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "localizedDescription": "订阅 GitHub Releases，跟踪所选 iOS 应用的 IPA 发布。\n\n上游项目：https://github.com/ahalotaibi/IPA-Watch",
       "minOSVersion": "16.0",
       "name": "IPA Watch",
-      "size": 116050825,
+      "size": 116155425,
       "subtitle": "IPA 发布跟踪",
       "tintColor": "#367C83",
-      "version": "1.3.8",
-      "versionDate": "2026-12-24T08:59:41Z",
+      "version": "1.4",
+      "versionDate": "2026-12-26T12:35:30Z",
       "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-26T12:35:30Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa",
+          "localizedDescription": "## What’s New\r\n\r\n- Improved signing and installation compatibility for apps with supported extensions, including keyboards and widgets, while retaining Apple signing and profile checks.\r\n- More reliable local installation on Wi-Fi and cellular networks, with clearer diagnostics and recovery guidance.\r\n- Four dedicated folders in Files: Input, Output, Signed and Unsigned. Save and share signed IPAs even if installation fails.\r\n- Track Apple TV releases separately, download verified tvOS IPAs directly in IPA Watch, and share them with a compatible Apple TV installer such as FlareStore.\r\n- Improved Check All, background downloads, Dynamic Island progress, navigation, and large source catalogs.\r\n- Improved archive compatibility, themed progress cards, and source folder management.\r\n\r\n**Installation:** Download the unsigned IPA and sign it with your own compatible certificate and provisioning profile. iOS still verifies the signature. Optional paired installation remains experimental.\r\n\r\n[Website](https://ahalotaibi.github.io/IPA-Watch/landing.html) · [3amer Repo](https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/main/source.json)\r\n\r\nCreated by 3amer al3otaibi.",
+          "size": 116155425,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.8",
           "date": "2026-12-24T08:59:41Z",
@@ -6188,17 +6256,25 @@
       "bundleIdentifier": "com.pilipala.marcoMovie",
       "category": "entertainment",
       "developerName": "Pilipala9919",
-      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.3/MarcoMovie-0.9.3-ios-iphone-ipad-unsigned.ipa",
+      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.0/MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa",
       "iconURL": "https://github.com/Pilipala9919.png?size=460",
       "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取\n\n上游项目：https://github.com/Pilipala9919/MarcoMovie\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "MarcoMovie",
-      "size": 68079101,
+      "size": 67465720,
       "subtitle": "影音娱乐 · 上游 Pilipala9919",
       "tintColor": "#D043B2",
-      "version": "0.9.3",
-      "versionDate": "2026-12-25T17:22:55Z",
+      "version": "0.9.0",
+      "versionDate": "2026-12-26T15:20:57Z",
       "versions": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-26T15:20:57Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.0/MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa",
+          "localizedDescription": "> 官网首发下载（夸克 / 百度网盘）：https://marco.pilipala9919.com/movie/ —— GitHub 只放源码与校验，国内下载认准官网，完全免费。\n\n# Marco Movie iOS / iPadOS 0.9.0（构建号 128）\n\n发布日期：2026-12-23。\n\n## 主要新增与优化\n\n- **三合一物理卡包与全网盘授权**：将订阅源、直播源与 11 家网盘整合为悬浮堆叠卡包，支持双指连续捏合缩放间距、当前订阅源自动置顶标星、直播源独立启停开关及点击上浮弹窗与阻尼回落；11 家网盘统一支持弹窗扫码登录与唤起官方 App 授权，修复迅雷网盘网页登录滑动问题，网盘目录支持按文件类型分组排序，并新增网盘 Cookie 随 WebDAV 加密同步。\n- **独立盘搜中心与片源播放加固**：新增独立「盘搜」页面归集站源内网盘搜索线路，源导入、源管理与配置中心支持自定义分组与修改备注；升级 CatPaw 运行时（ES2023 兼容、60 秒冷启动预算、多分类站点聚合、HLS 分片修复与百度网盘 4K 原画续传），支持当剧独立记忆倍速及切后台回前台静默自动续播。\n- **无字高清海报、多源评分与演员资料库**：升级无字高清海报拉取管线，结合 TMDB 无字图库、豆瓣多候选池与本地 OCR 剧名过滤消除海报文字与艺术字重叠，修复首页海报简介闪隐；新增烂番茄、IMDb、Metacritic、Trakt 等多源评分矢量徽章与 API 线路配置，以及高清写真轮换、中文拼音/角色名对齐与三列作品墙的演员资料库。\n- **AI 多账号卡包、`danmu_api` 弹幕与界面焕新**：AI 模型与账号配置升级为可自定义优先级排序的多账号卡包卡片，修复 AI 搜字幕、AI 搜弹幕与字幕精译实机链路；弹幕系统支持接入自定义 `danmu_api` 网关并优化双遍描边渲染；焕新液态玻璃品牌气泡菜单、丝滑全屏搜索动效、小卡片资源库、图文设置中心与更新页，并将小窗播放页「下载」移至「正序」右侧。\n\n## 包信息与下载\n\n- iOS 15.0 及以上（含 iPhone Duo / iPad）选择 `MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa`。\n- iOS 14 选择 `MarcoMovie-0.9.0-ios14-unsigned.ipa`。\n\n## 验证范围\n\n<!-- publish-after: 2026-12-26T15:15:00Z -->\n\n- CI 构建提交：[`f66ec75c`](https://github.com/Pilipala9919/MarcoMovie/commit/f66ec75caee13908c8e66aa6074594ad006ee65a)\n- CI 全量验证记录：[Run #51357925322](https://github.com/Pilipala9919/MarcoMovie/actions/runs/51357925322)（4/4 全部通过：离线护栏与 65 项 iOS Python 回归测试、iPhone/iPad 横竖屏模拟器实测与全套 `MarcoIOSCore` Swift 单测、Xcode 27 主包与 Duo 姿态旋转测试、Xcode 16 iOS 14.0+ 兼容包构建验包）\n\n## 文件校验（SHA-256）\n\n| 文件 | 大小 / 说明 | SHA-256 |\n|---|---|---|\n| `MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa` | 67465720（iOS 15.0+ 主包，推荐） | `b3d2871d7d319435db02ebe744cf82d8842a04372ec4f421d54e6769fcf9a775` |\n| `MarcoMovie-0.9.0-ios-unsigned.ipa` | 67465720（iOS 15.0+ 主包，同字节兼容文件名） | `b3d2871d7d319435db02ebe744cf82d8842a04372ec4f421d54e6769fcf9a775` |\n| `MarcoMovie-0.9.0-ios14-unsigned.ipa` | 70007549（iOS 14.0+ 兼容包） | `262b269c09d1c2f23c6d2d77fd65f829ae9d2f38dec5dcc6cad7cad891f04475` |\n| `MarcoMovie-ios-v0.9.0-source.zip` | 67814700 | `13a377b401975df477ffcea0391521f0403ab6cf31e541d2af6aae89747af672` |\n\n> 发布目标主线提交：[`5fcdf2c7`](https://github.com/Pilipala9919/MarcoMovie/commit/5fcdf2c7cf7b4a1ebe34682014768d3d3af9235d)",
+          "size": 67465720,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.3",
           "date": "2026-12-25T17:22:55Z",
@@ -6230,15 +6306,6 @@
           "localizedDescription": "> 官网首发下载（夸克 / 百度网盘）：https://marco.pilipala9919.com/movie/ —— GitHub 只放源码与校验，国内下载认准官网，完全免费。\n\n<!-- publish-after: 2026-12-22T16:10:00Z -->\n\n# Marco Movie iOS / iPadOS 0.8.19（构建号 126）\n\n发布日期：2026-12-19。\n\n> **重要升级说明**：本次版本切换至全新在线更新通道（`ios-ota.json` + 官网代理直连），老版本（`≤ 0.8.17`）需前往官网通过夸克或百度网盘手动覆盖安装（保留全部配置与收藏）；升级后自下个版本起恢复应用内与官网网盘同步直连更新，GitHub Release 延迟 72 小时同步公开。\n\n## 主要新增与优化\n\n- **片源自带弹幕原生读取与自动合并**：\n  - 完整支持站源播放响应与剧集元数据中自带的 `danmaku` / 弹幕接口地址自动识别、B 站 XML 与 JSON 多格式解析，并与弹弹play / 自定义弹幕源无缝合并展示，无需手动重复配置。\n- **修复「首页板块排序」对齐与按钮重叠问题**：\n  - 修复「首页板块排序」中「我的资源库」开关/按钮与右侧排序拖动手柄（`拉手`）重叠以及其余行控件错位的问题，统一各行垂直与水平对齐。\n- **包含 0.8.18 全部体验升级（未曾公开发布的阶段整合）**：\n  - 灵动丸 3D 连续贝塞尔跟手滑卡、收窄展开间距与增大整体扇形展开弧度。\n  - Liquid Glass 悬浮快捷搜索框（支持上拉手丝滑展开为完整搜索页）+ 固定源分组 & 单次单选/多选站源搜索。\n  - 播放器在线搜索字幕（ASSRT 射手网 / OpenSubtitles / 自定义字幕 API）与设置页 Keychain 安全配置入口。\n  - iPhone Duo 展开态竖屏顶栏对齐优化、饭太硬 / 放牛娃等主流站源播放兼容加固，以及本地文件选择上传修复。\n\n## 下载\n\n- iOS 15.0 及以上（含 iPhone Duo / iPad）选择 `MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa`。\n- iOS 14 选择 `MarcoMovie-0.8.19-ios14-unsigned.ipa`。\n\n## 验证范围\n\n- CI 构建提交：[`1f5a0b5d`](https://github.com/Pilipala9919/MarcoMovie/commit/1f5a0b5d7700c818b5bc5743e295dbde3a536824)\n- CI 全量验证记录：[Run #50505721722](https://github.com/Pilipala9919/MarcoMovie/actions/runs/50505721722)（4/4 全部通过：离线护栏与 48 项 iOS Python 回归测试、iPhone/iPad 横竖屏模拟器实测与全套 `MarcoIOSCore` Swift 单测、Xcode 27 主包与 Duo 姿态旋转测试、Xcode 16 iOS 14.0+ 兼容包构建验包）\n\n## 安装包 SHA-256\n\n| 文件 | 大小 / 说明 | SHA-256 |\n|---|---|---|\n| `MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa` | 66087456（iOS 15.0+ 主包，推荐） | `3c96505b91d83205a80d946b2ee0d622926d51ff382e95f4f056e9524a896f09` |\n| `MarcoMovie-0.8.19-ios-unsigned.ipa` | 66087456（iOS 15.0+ 主包，同字节兼容文件名） | `3c96505b91d83205a80d946b2ee0d622926d51ff382e95f4f056e9524a896f09` |\n| `MarcoMovie-0.8.19-ios14-unsigned.ipa` | 68629287（iOS 14.0+ 兼容包） | `16ecc07990b18a8e329ca198afe63a19c2e66d140fc3e724b8e61a3122b4813e` |\n| `MarcoMovie-ios-v0.8.19-source.zip` | 66718497 | `18ca7b19cd699aa7a425735b03a70e1c75ec135a59772205ac95833050b56f46` |\n\n> 发布目标主线提交：[`5c89cab4`](https://github.com/Pilipala9919/MarcoMovie/commit/5c89cab46f2c3f535d3c642f3275fc5e77f825fb)",
           "size": 66087456,
           "minOSVersion": "15.0"
-        },
-        {
-          "buildVersion": "124",
-          "date": "2026-12-18T16:05:21Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.17/MarcoMovie-0.8.17-ios-iphone-ipad-unsigned.ipa",
-          "localizedDescription": "> 官网首发下载（夸克 / 百度网盘）：https://marco.pilipala9919.com/movie/ —— GitHub 只放源码与校验，国内下载认准官网，完全免费。\nMarco Movie iOS / iPadOS 0.8.17（构建号 124）\n\n发布日期：2026-12-18。\n主要优化与修复\n\n- 修复饭太硬等站源夸克网盘播放提示「当前线路不可用」：\n  - 夸克会话校验、分享解析、文件转存与下载直链全面支持桌面端 v3 User-Agent，遇到 HTTP 412 风控时自动剥离过期 puus 并保留 pus 向 /1/clouddrive/member 与 /1/clouddrive/config 静默续签后重试，并将实际生效的 User-Agent 一致透传至最终播放请求头。\n  - 在返回真实夸克下载直链前新增零流量 Range 响应头探活（遵循源隔离请求头策略与重定向跟随）；若直链 CDN 仍返回 412 / 403，先尝试刷新 puus 重取直链，仍被拦截时自动无缝降级为夸克转码直出流（同分辨率优先 fMP4，其次 HLS），同时网盘分段代理遇 412 自动降级单连接直读。\n- 加固夸克临时转存、404/21001 重试与非致命兜底：\n  - 临时转存轮询上限提升至 15 次，兼容 finish == true 与状态完成但 save_as_top_fids 为空的场景（自动查询临时目录兜底找回 fid）；非致命转存失败不再直接中断，改为继续回退分享级 /1/clouddrive/file/v2/play 转码流。\n  - /1/clouddr…",
-          "minOSVersion": "15.0",
-          "size": 65580008,
-          "version": "0.8.17"
         }
       ]
     },
@@ -6363,17 +6430,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.19/mydouyin-ios-0.4.19-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 18365630,
+      "size": 18575129,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.18",
-      "versionDate": "2026-12-25T16:29:46Z",
+      "version": "0.4.19",
+      "versionDate": "2026-12-26T11:56:04Z",
       "versions": [
+        {
+          "version": "0.4.19",
+          "date": "2026-12-26T11:56:04Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.19/mydouyin-ios-0.4.19-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.19-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.19-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **双端 DLNA 投屏、本地插件安装与插件声明式播放（Android & iOS）** Android 与 iOS 播放页新增局域网 DLNA 投屏到电视（长视频、懂片帝、直播点顶栏电视图标，短视频从「更多」或分享面板进入，支持局域网代理转发，#1587）。手机端支持从桌面客厅伴侣一键同步本地插件，或在「设置 → 插件市场」直接选本地 `.zip`（iOS 同时支持 `.mdp`）安装与卸载（#1215）；同步支持插件 `apiVersion: 2` 的竖向连播、画面适配、隐藏标题与「相关推荐」（#1449）。\n- **抖音、TikTok、红果与知乎升级（Android & iOS）** 抖音「仅竖屏」优先拉取竖屏占比更高的 App 推荐流，双端起播持续预取减少卡「正在加载更多」，iOS 同步补齐「推荐画幅（不限 / 仅竖屏 / 仅横屏）」设置（#1583）。修复手机端抖音验证码拖动滑块时页面漂移与搜索弹窗误关（#1507），以及登录期间后台并发读取覆盖新登录的问题（#1590）。修复手机端 TikTok 评论一直误提示需 PC 客厅伴侣验证的问题，支持本机独立加载评论、回复与本机验证重试（#1616）；TikTok 与 YouTube 评论支持一键「翻译 / 查看原文」（#1605）。红果短剧新增「分类」全片库多维筛选与翻页频道（#1582），「追剧」显示连载/完结与预约上新提醒（#1589 #1595）；知乎回答页支持向下连续滚动阅读同问题下一回答（#1585）。\n- **Android 手机 / 平板与 TV 修复** Android 手机修复深色页状态栏图标颜色与媒体通知图标（#1607）、竖屏抖音频道标签独立成行（#1606）、从作者主页返回回到原视频（#1593）。Android & iOS 懂片帝等插件支持详情页与播放页写入「本地收藏」（#1586）；MyTV 直播支持直接弹窗切换直播源（#1601）；「继续观看」优先秒出本地历史再合并远端源（#1599）。Android TV 修复 T3 引擎因插件弹窗崩溃（#1611），长视频播放页新增「画面比例」（#1609）与 MKV 内封字幕选择（#1610）。\n- **iOS 专属补齐** 平台切换栏改为单行横向滚动（#1575）；聚合直播新增列表视图、iPad 紧凑卡片、画上弹幕与关注切房（#1579 #1580）；新增默认清晰度并在播放中延续已选清晰度（#1577）；红果追剧支持手动「检查更新」（#1578）；小红书、知乎、Reddit、虎牙、斗鱼与人人视频支持在各自页面独立登录（#1509）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.19-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 18575129,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.18",
           "date": "2026-12-25T16:29:46Z",
@@ -6404,14 +6479,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.14-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.14-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **安卓外观与 X（推特）增强** 手机底部导航栏新增「液态玻璃」悬浮流动胶囊风格（Android 12+ 实时模糊、13+ 边缘折射，可在外观设置开关，#1400）。安卓 X（推特）横屏上下滑不再跳回竖屏，设置新增横屏左/中/右屏上下滑功能自定义、单平台密码锁，以及点击头像查看作者全部视频瀑布流（#1402）。iOS 推特顶部新增「刷视频」Tab，过滤纯文字/图文只刷视频（#1452）。\n- **安卓与 iOS 抖音、登录与缩放对齐** 修复安卓与 iOS 重启后旧 `cookies.json` 覆盖 WebView 已续期会话导致的 `status 8` / `401 need_login`（#1455 #1440）。安卓与 iOS「铺满裁剪」改为仅对竖屏视频生效，横屏视频保持完整显示（iOS 播放页菜单同步补齐画面缩放，#1461）。安卓手机抖音作者主页修复关注时丢弃分页并补齐作品总数、失败重试与截断重加载（#1459）；手机横屏播竖屏视频时弹幕从顶安全区铺满全宽并避开控制栏/字幕（#1458）。iOS 图集滑到首尾可继续切换视频（#1439），小红书笔记与评论新增字号调节（#1450）。\n- **安卓 TV 与老设备解码、x86_64 与 YouTube** 通用 APK 编入原生 `x86_64` 内核，兼容 x86 平板与模拟器（#1424）。老电视与兼容设备新增硬解中途异常自动切软解（#1451）、无 HEVC 解码器不再有声黑屏并修复直播无限转圈（#1431 #1088）；老 MStar 电视红果改走 SurfaceView 解决 HEVC 花屏（#1422）；海思电视红果自动换集不再连续降画质（#1278）。Android TV YouTube 匿名校验被拦时自动回退 `/player` 与已同步的 TV 登录取流（#1377 #1453）；Android 与 iOS 同步支持「播放时携带 YouTube 登录态」（#1349）。\n- **番茄、电台、插件与细节修复** 番茄小说 Android 书架订阅自动检查连载更新并显示红色「有更新」角标（#1319）；TV 番茄打开书籍返回保留搜索筛选条件（#1429）。TV 网络电台播放页补齐「本地收藏」（#1403）。修复安卓点插件作者打开成按名字搜索（#1435）；Android 手机点相关视频立刻切封面并防重复点击取消，切换画质/音质同步清理预取缓存，YouTube 切号清空旧状态（#758）。跨端内核同步获得剧集已看标绿（#1432）、选集下载（#1430）、小红书「关注」（#1387）、懂片帝 `danmu_api` 弹幕（#1454）与 TVBox 文件夹/错误提示优化（#1411）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.14-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
           "size": 17778910,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.13",
-          "date": "2026-12-23T09:22:50Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.13-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.13-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音：图集、屏蔽作者和跳过广告（安卓 / iOS）** 推荐、关注、作者主页、搜索和收藏里都能看图集，手动翻到哪张就停在哪张（#1388）。新增「屏蔽作者」，屏蔽后两个推荐流里不再出现他的作品，在设置里可以取消；设置里可以打开「跳过广告带货」，默认关闭，电视也有（#1373）。\n- **安卓抖音** 从视频进作者主页会停在正在看的视频，上下都能接着看（#1399）。横屏播放时按钮几秒后自动隐藏，轻点画面就回来（#1410）。\n- **iOS 抖音** 私信成了普通标签，从推荐页左滑就能到，从屏幕右侧起手左滑仍是进作者主页。切换频道再回来会停在原来的位置，视频接着放（#1418）。\n- **影视：网盘扫码和搜索** 播放需要登录网盘的线路时，二维码直接显示在安卓电视或手机上，扫码后自动继续播放，需要同时更新伴侣。修复部分源搜索后打不开影片，搜索结果会标出来自哪个源（#1411）。配合新版伴侣，Docker 上的加密影视源可以正常加载（#1413）。\n- **番茄小说** 滚动阅读到章末，再往上滑一下松手就进下一章（#1408）。「最近在读」里可以移除一本书，书架和进度都保留（#1409）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.13-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "size": 17674596,
           "minOSVersion": "17.0"
         }
       ]
@@ -6619,17 +6686,25 @@
       "bundleIdentifier": "com.jevon.pocket8",
       "category": "games",
       "developerName": "Jevon Lipsey",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa",
       "iconURL": "https://github.com/jevonlipsey.png",
       "localizedDescription": "在 iOS 上浏览和运行 PICO-8 虚拟主机卡带。\n\n上游项目：https://github.com/jevonlipsey/pico-ios",
       "minOSVersion": "15.0",
       "name": "Pocket8",
-      "size": 4912862,
+      "size": 5035627,
       "subtitle": "PICO-8 卡带播放器",
       "tintColor": "#8458BB",
-      "version": "2.0.0",
-      "versionDate": "2026-12-24T00:19:39Z",
+      "version": "2.0.1",
+      "versionDate": "2026-12-26T07:56:49Z",
       "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-26T07:56:49Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa",
+          "localizedDescription": "PICO-8 games from itch.io and other sites, every setting reachable while playing, and fixes for your 2.0 reports.\n\n**New**\n- Play games from itch.io and other web pages: paste, share or open the link. Most PICO-8 web exports work\n- All game settings are in the pause menu and open over the paused game\n- Button opacity and game volume\n- Mouse games: a tap clicks the button the game uses, two fingers press the other one\n- Siri and Shortcuts can open a game link or continue a game\n- Open a game's page from the pause menu\n- When you open the app after copying a link, it offers to play it\n\n**Fixed**\n- Importing a cart could replace a different one with the same file name (#56)\n- A muted game could still start with sound\n- Pages shared from Safari now also open while Pocket8 is running\n\n**LiveContainer**\n- Browse the BBS now opens LiveContainer's own viewer, where the Play buttons can start Pocket8 (#55). iOS does not allow this from Safari. [Other ways to open games there](https://github.com/jevonlipsey/pico-ios/blob/main/docs/frontends.md#inside-livecontainer)\n\n**Installing**\n- **App Store:** the [update](https://apps.apple.com/us/app/pocket8/id6758171942) shows up there once Apple has approved it.\n- **Sideloading:** open `pocket8.ipa` below with AltStore, SideStore or Sideloadly. It is not signed, those tools do that for you. Needs iOS 15 or later.\n- **Android:** this release is iOS only.",
+          "size": 5035627,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.0",
           "date": "2026-12-24T00:19:39Z",
@@ -7081,17 +7156,25 @@
       "bundleIdentifier": "com.github.wgh136.venera.prime",
       "category": "books",
       "developerName": "venera-app",
-      "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
+      "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.6/venera-prime-ios-2.8.6%2B286.ipa",
       "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.5/assets/app_icon.png",
       "localizedDescription": "原版 Venera 的次世代重写版，Flutter + Rust 构建。支持本地漫画与网络图源阅读、用 JavaScript 编写自定义漫画源、收藏管理、下载、评论与标签查看；中文标签翻译来自 EhTagTranslation 项目。\n\n注意：本源里收录了 4 个 Venera 系阅读器（VeneraX、Venera Prime、VeneraNext、Venera-SSR）。它们是各自独立的应用，Bundle ID 各不相同，可以同时安装；但功能高度重叠，一般按需选一个。\n\n开源协议：GPL-3.0　·　项目主页：https://github.com/venera-app/venera-prime",
       "minOSVersion": "14.0",
       "name": "Venera Prime",
-      "size": 16769594,
+      "size": 16869870,
       "subtitle": "次世代多图源漫画阅读器",
       "tintColor": "#0784FC",
-      "version": "2.8.5",
-      "versionDate": "2026-12-13T05:14:44Z",
+      "version": "2.8.6",
+      "versionDate": "2026-12-26T15:13:10Z",
       "versions": [
+        {
+          "version": "2.8.6",
+          "date": "2026-12-26T15:13:10Z",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.6/venera-prime-ios-2.8.6%2B286.ipa",
+          "localizedDescription": "# Venera Prime 2.8.6\n\n## 本次更新\n\n- **页面销毁后状态更新与章节拖选修复 #81**（@suppermanzero；实现贡献：@JieZhiF）：在漫画详情页及 `LoadingState` 页面销毁后再收到异步回调时拦截 `setState`，避免触发 `Null check operator used on a null value` 闪退；同时修复章节下载页长按拖选到列表边缘时自动滚动的回归问题。\n- **按源独立下载调度、懒预取与单条重试 #80**（@suppermanzero；实现贡献：@JieZhiF）：下载队列改为跨源并发、同源串行，单个慢源或出错任务不再阻塞其他源的下载队列；支持章节图集懒预取、失败任务单项重试及在已有本地漫画上追加下载新章节，并在下载页持久化队列与错误状态。\n- **WebDAV 安全同步与防重复上传 #80**（@suppermanzero；实现贡献：@JieZhiF）：自动同步检测到远端备份版本更新时拦截直接覆盖，提示先下载或手动强制上传，取消或失败时回滚状态；同时修复高频重复触发 WebDAV 上传的问题——新增自动上传 5 秒冷却与尾部防抖（手动上传立即执行）、在备份恢复期间拦截所有自动上传入口、移除漫画源纯 UI 态与无更新检查的误触发、消除历史封面回退刷新后的二次重复拉取，并将批量历史刷新、追更标记已读、批量更新漫画/源、清理无效收藏、收藏面板勾选及源可用性检测统一纳入批处理合并。\n- **手动备份完整恢复、弹窗安全区与删除偏好记忆 #80**（@suppermanzero；实现贡献：@JieZhiF）：手动导入备份时可恢复非同步设置项（保留本地应用锁设置独立，并做类型校验与过期搜索记录清理）；为 Toast 与弹窗补齐系统安全区留白；记住本地漫画删除对话框中的选项偏好。\n- **双文件异步日志轮转与存储迁移优化 #80**（@suppermanzero；实现贡献：@JieZhiF）：将普通日志与错误日志拆分为双文件异步轮转；优化本地存储迁移流程，支持恢复默认路径、及时释放 SAF isolate 并将本地目录扫描与 I/O 移出主线程。\n- **Android SAF 下载模式与调试面板统计**（实现贡献：@JieZhiF）：在网络与存储设置中拆分网络并发（1–6）与 SAF 存储选项，新增 SAF 批量拷贝模式与可调 SAF 线程数（默认 CPU 半核并显示核心数），在调试面板 Result 下方同步展示并发参数与核心信息。\n- **默认收藏夹、追更展示与最新章节 `NEW!` 徽标**：\n  - 自动准备内置「默认收藏」与「追更」收藏夹（保留既有用户配置、WebDAV 同步兼容迁移旧 `quickFavorite`；手动关闭或删除追更夹后重启不再自动重建）。\n  - 详情页收藏按钮取消长按，默认点击打开收藏面板并预选默认收藏夹；在「设置 → 本地收藏」可配置点击行为（打开面板预选默认 / 直接收藏 / 打开全部收藏夹）、默认收藏夹、追更收藏夹与最新章节 `NEW!` 徽标模式（仅追更 / 全部漫画 / 关闭），并将「删除所有无效的本地收藏」移至设置页最底部，同时修复窄屏下设置项标题溢出问题。\n  - 详情页状态栏对追更漫画高亮显示「追更中」；追更更新信息在日期与源后追加章节名（`日期 | 源 | 章节名`），未读状态持续保留至进入阅读器或手动标记已读；最新未读章节卡片右上角显示红色圆形 `NEW!` 徽标。\n\n## 请更新后验证并反馈\n\n请关联 issue 的提出者安装 2.8.6，按原来的复现步骤复查：\n\n- 若问题已解决，请在原 issue 中确认，并及时关闭尚未关闭的 issue。\n- 若问题仍存在，请在原 issue 提供版本号、系统与设备、漫画源、复现步骤，以及必要的日志或录屏；已关闭的问题也可继续留言或重新打开。\n- 日志、截图和录屏请遮盖账号、密码、令牌及 WebDAV 私有地址等敏感信息。\n- 关联 issue 不代表所有设备、漫画源及服务端都已验证，也不会自动关闭这些 issue。\n\n## 历史待确认问题\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #56 | @Cid0110 | 在历史记录或本地收藏中多选漫画后批量加入下载队列，检查去重与下载表现。 |\n| #75 | @Placidh | 在阅读设置中开启「本漫画跳过首尾页」并设置起止页数，检查普通模式与瀑布流是否跳过指定页且短章节仍完整显示。 |\n| #49 | @sakana155 | 阅读时如再次遇到纯黑图片，使用单图查看界面的刷新按钮，反馈是否能恢复显示。 |\n\n以上历史问题对应的相关改动已包含在此前版本中，本次再次关联以收集升级后的复查结果。\n\n## 验证范围\n\n- 使用 Flutter 3.41.4（Linux WSL 环境）执行全库静态分析（`flutter analyze --no-pub`）：无错误或警告，仅保留 1 处既有代码风格提示（`lib/pages/settings/about.dart:59` `sort_child_properties_last`）。\n- 全量自动化测试（`flutter test --no-pub`）：423 项通过、16 项跳过；另有 4 项依赖 Linux 桌面端原生动态库（`libzip_flutter.so`、`librhttp.so`、`liblodepng_flutter.so`）的测试（`epub_export_test`、`image_downloader_test`、`image_processing_safety_test`、`reader_image_reload_test`）因当前环境未构建 Linux 桌面产物未能通过；补齐本发布说明后已重跑 `test/release_workflow_test.dart`（全部通过）及 `RELEASE_TAG=v2.8.6 python3 tool/check_version.py`、`tool/check_release_identity.py` 校验通过。\n- Android 真机（Xiaomi 23043RP34C / Android 14 / `arm64-v8a`）已完成独立测试包（`com.github.wgh136.venera.prime.mt`）的 `arm64-v8a` Release 构建与安装验证。\n- 本次未在真机上验证正式包覆盖升级、iOS / macOS / Windows / Linux 桌面端实机表现，以及全部第三方漫画源与外部 WebDAV 服务的长期同步场景。\n\nAI 模型：Google Neon (High)（Antigravity）｜参与范围：收藏与追更功能实现、WebDAV 重复上传修复、测试、版本更新与发布说明",
+          "size": 16869870,
+          "minOSVersion": "14.0"
+        },
         {
           "buildVersion": "285",
           "date": "2026-12-13T05:14:44Z",
