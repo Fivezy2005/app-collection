@@ -418,16 +418,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta1/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15515626,
+      "size": 16450005,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.3",
-      "versionDate": "2026-12-26T15:21:47Z",
+      "version": "1.4.4-beta1",
+      "versionDate": "2026-12-26T17:44:23Z",
       "versions": [
+        {
+          "version": "1.4.4-beta1",
+          "date": "2026-12-26T17:44:23Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta1/Quill.ipa",
+          "localizedDescription": "## Update 1.4.4 Beta 1\n\n**New:**\n* Source Updates (Settings → Notifications, off by default) notifies you when any added source lists a new app or version\n* Tapping Identifier while signing opens a sheet where you can use the certificate's identifier or the app's original one in a tap\n\n**Changed:**\n* The Import Pairing File button on My iPhone is now a filled button in your accent color\n* The QR code on Install on Another Device now fades under the top bar\n\nThis beta hasn't been tested on a device.",
+          "size": 16450005,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.3",
           "date": "2026-12-26T15:21:47Z",
@@ -458,14 +466,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta4/Quill.ipa",
           "localizedDescription": "## Update 1.4.3 Beta 4\n\n**Changed:**\n* Display Names and Identifiers look like the other Settings pages\n* Switching between Library and My iPhone fades the old screen out before the new one fades in",
           "size": 15478737,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.3-beta2",
-          "date": "2026-12-25T01:25:43Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta2/Quill.ipa",
-          "localizedDescription": "## Update 1.4.3 Beta 2\n\n**Changed:**\n* The Library / My iPhone switch has side margins, glides between the two, and the screen animates with it\n\n**Fixes:**\n* On iOS 27, page titles stay visible while you swipe back (pages inside Settings and Certificates; not yet tested on a device)",
-          "size": 15477447,
           "buildVersion": "201"
         }
       ]
