@@ -418,16 +418,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta1/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta2/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 16450005,
+      "size": 15542232,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.4-beta1",
-      "versionDate": "2026-12-26T17:44:23Z",
+      "version": "1.4.4-beta2",
+      "versionDate": "2026-12-26T20:16:31Z",
       "versions": [
+        {
+          "version": "1.4.4-beta2",
+          "date": "2026-12-26T20:16:31Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta2/Quill.ipa",
+          "localizedDescription": "## Update 1.4.4 Beta 2\n\n**Changed:**\n* Name and Version on the signing screen open in the same sheet as Identifier, with a one-tap Original row\n* The pairing file setup on My iPhone is one simple screen: what you need, one main button, and the VPN button under it\n* From Your Seller opens as a half-height sheet with a cleaner seller list, a loading bar on the seller's page and a back button to the list\n\nThis beta hasn't been tested on a device.",
+          "size": 15542232,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.4-beta1",
           "date": "2026-12-26T17:44:23Z",
@@ -458,14 +466,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta5/Quill.ipa",
           "localizedDescription": "## Update 1.4.3 Beta 5\n\n**New:**\n* WireGuard support for idevice installs, JIT and My iPhone, now that LocalDevVPN is off the App Store (not yet tested on a device)\n* A popup asks for a star on GitHub, at most once a day for one week\n\n**Fixes:**\n* The Library / My iPhone switch stays under the search field as you scroll, instead of stopping behind it (not yet tested on a device)\n* Switching tabs no longer shows a hard line at the bottom of the screen",
           "size": 15511285,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.3-beta4",
-          "date": "2026-12-25T05:28:21Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta4/Quill.ipa",
-          "localizedDescription": "## Update 1.4.3 Beta 4\n\n**Changed:**\n* Display Names and Identifiers look like the other Settings pages\n* Switching between Library and My iPhone fades the old screen out before the new one fades in",
-          "size": 15478737,
           "buildVersion": "201"
         }
       ]
@@ -6686,17 +6686,25 @@
       "bundleIdentifier": "com.jevon.pocket8",
       "category": "games",
       "developerName": "Jevon Lipsey",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa",
       "iconURL": "https://github.com/jevonlipsey.png",
       "localizedDescription": "在 iOS 上浏览和运行 PICO-8 虚拟主机卡带。\n\n上游项目：https://github.com/jevonlipsey/pico-ios",
       "minOSVersion": "15.0",
       "name": "Pocket8",
-      "size": 5035627,
+      "size": 5043400,
       "subtitle": "PICO-8 卡带播放器",
       "tintColor": "#8458BB",
-      "version": "2.0.1",
-      "versionDate": "2026-12-26T07:56:49Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-26T21:03:00Z",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-26T21:03:00Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa",
+          "localizedDescription": "Rewind, a trackpad for mouse games, and settings per game.\n\n**New**\n- Rewind: hold << on the screen, L2 or Backspace, up to 30 seconds. The pause menu has a slider to pick the moment. Can be turned off\n- << and >> buttons under the game, or at the top corners sideways. They can be moved and resized, and touch controls can now be made smaller than before\n- Fast forward is smooth: hold >>, R2 or Tab\n- Trackpad for games that read the mouse: a cursor that moves like on a laptop, left and right click buttons, tap, two finger tap and tap and hold to drag. With a controller, the right stick moves the cursor and R1 and L1 click\n- 8 button styles\n- Move, resize or stretch the picture, under Settings, Picture and sound\n- Moved buttons and the picture are kept separately for portrait and landscape, and for small and large screens\n- Settings for one game only\n- Undo a load\n- Play time page\n- Home Screen widget with the last games. Needs the App Store version: sideloaded apps cannot share the games with it\n- Paste a list of links to add many games at once\n- Check games from the BBS for new versions\n- The header of the library stays on screen, with a button back to the top. Landscape on a phone shows five games in a row\n- New animations in the whole app. They follow Reduce Motion\n\n**Fixed**\n- Turning the device could make the game too large, and save moved buttons for the wrong orientation\n\n**Installing**\n- **App Store:** the [update](https://apps.apple.com/us/app/pocket8/id6758171942) shows up there once Apple has approved it. It also has everything from [2.0.1](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.1).\n- **Sideloading:** open `pocket8.ipa` below with AltStore, SideStore or Sideloadly. It is not signed, those tools do that for you. Needs iOS 15 or later.\n- **Android:** this release is iOS only.",
+          "size": 5043400,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.1",
           "date": "2026-12-26T07:56:49Z",
