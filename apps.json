@@ -230,17 +230,26 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "category": "entertainment",
       "developerName": "itzzace",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "YTKACE 1.1.9 on YouTube 21.47.6. Open-source YouTube enhancer with downloads, SponsorBlock, background playback. Requires iOS 17+.",
       "minOSVersion": "17.0",
       "name": "YTKACE",
-      "size": 146940564,
+      "size": 147025223,
       "subtitle": "YouTube with downloads, SponsorBlock and background play",
       "tintColor": "#FF0000",
-      "version": "1.3.1",
-      "versionDate": "2026-12-22T18:51:28Z",
+      "version": "1.3.2",
+      "versionDate": "2026-12-27T21:40:24Z",
       "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-27T21:40:24Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "localizedDescription": "What's new:\n• Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n• Audio Quality for downloads: Ask, Best, Medium or Low\n• Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n• Top Bar Buttons glass: Off, Grouped or Individual\n• Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n• Private Lookups for SponsorBlock\n• Remove Membership Card under videos\n• Hide Download in Fullscreen for Shorts\n• Choose what goes in the action bar's ⋯ menu and rename its buttons\n• Playlist downloads retry pages and videos that fail\n\nFixed:\n• Videos stopping with an error on TV Streams\n• Loop turning itself off when a new video opens\n• Lock screen player and Dynamic Island not opening the app when sideloaded\n• Shorts auto-scroll skipping Shorts\n• YouTube's top player buttons not working next to YTKACE's\n• Glass tab bar showing too big and too high\n• Tab bar staying dark after leaving a Short\n• DeArrow titles showing in the wrong place\n• Gray rows in Watch Later with OLED\n• Community posts with vertical videos removed by Remove Shorts\n• Default speed not always applied\n• Captions turning on when a video opens with Always Off\n• Doubled PiP captions and the Audio Track list on iPad\n• Captions, dubs and SponsorBlock in YTKACE's own PiP player\n• Save opening the wrong menu, and the action bar order on iPad\n• Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n• Right-to-left fixes in the player, menus and button editor\n• iPhone Duo: Subscriptions dropping to one column after rotating\n• Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.3.2_YouTube_21.51.1.ipa` for iOS 17 and newer\n• `YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "size": 147025223,
+          "buildVersion": "21.51.1",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.3.1",
           "date": "2026-12-22T18:51:28Z",
@@ -276,15 +285,6 @@
           "minOSVersion": "17.0",
           "size": 145153499,
           "version": "1.2.1"
-        },
-        {
-          "buildVersion": "21.47.6",
-          "date": "2026-12-02T17:35:52Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
-          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Fullscreen bar editor: reorder buttons and move them into or out of ⋯, with Quality and Speed showing their current values\n• Report, Remix and Thanks can be hidden from the fullscreen ⋯ menu\n• Added Fix AirPlay on Roku\n• Added Disable Ambient Mode\n• Added Stop Feed Previews\n• Added Show End Time\n• Added Hide Tab Dots\n• Added Hide Voice Search\n• Added Disable Lock Screen Scrubbing\n• Added Keep Posts on Channels\n• Added Hold Search to Open Link (hold the search button to open a copied YouTube link)\n• Added a Whole Video Limit for Swipe Range\n• Added Auto Fullscreen Only When Open for the iPhone Duo\n• Reworked the iPhone Duo Laptop Layout\n• Backups can now be settings only\n• Messages and Search can now be hidden in the Shorts top bar too\n\nFixed:\n• Home feed jumping back to the top with Normal Home Layout\n• Tab bar stuck on Home after swiping out of a Short\n• Remove Suggested Videos hiding the whole watch page\n• Remove Comments leaving an empty gap\n• Settings gear missing in some languages\n• Liquid Glass tab bar turning white and shrinking on Shorts opened outside the Shorts tab\n• Dislikes missing next to likes on newer videos\n• Short descriptions showing another video's dislike count\n• Lock screen skip buttons showing while playing downloads\n\nYouTube 21.47.6 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.0_YouTube_21.47.6.ipa` for iOS 17 and newer\n• `YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "minOSVersion": "17.0",
-          "size": 143520669,
-          "version": "1.2.0"
         }
       ]
     },
@@ -425,16 +425,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta1/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta2/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15604510,
+      "size": 15587013,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.5-beta1",
-      "versionDate": "2026-12-27T15:46:57Z",
+      "version": "1.4.5-beta2",
+      "versionDate": "2026-12-27T19:13:43Z",
       "versions": [
+        {
+          "version": "1.4.5-beta2",
+          "date": "2026-12-27T19:13:43Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta2/Quill.ipa",
+          "localizedDescription": "## Update 1.4.5 Beta 2\n\n**Removed:**\n* Weekly Summary, the Sunday notification (Settings → Notifications)\n\n**Changed:**\n* On iOS 27 and later, the My iPhone setup no longer shows an Import Pairing File link under Pair This iPhone. Importing a file is still in Settings → Installation Method\n\nThis beta hasn't been tested on a device.",
+          "size": 15587013,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.5-beta1",
           "date": "2026-12-27T15:46:57Z",
@@ -465,14 +473,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta1/Quill.ipa",
           "localizedDescription": "## Update 1.4.4 Beta 1\n\n**New:**\n* Source Updates (Settings → Notifications, off by default) notifies you when any added source lists a new app or version\n* Tapping Identifier while signing opens a sheet where you can use the certificate's identifier or the app's original one in a tap\n\n**Changed:**\n* The Import Pairing File button on My iPhone is now a filled button in your accent color\n* The QR code on Install on Another Device now fades under the top bar\n\nThis beta hasn't been tested on a device.",
           "size": 16450005,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.3",
-          "date": "2026-12-26T15:21:47Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3/Quill.ipa",
-          "localizedDescription": "## Update 1.4.3\n\n**New:**\n* Tweak Store (Sources tab, or Settings, Signing): add Cydia, Sileo or GitHub tweak sources, keep your tweaks saved, and inject one into an app in a tap. When an app updates, its tweaks are added again\n* Discover: one page for the apps in all your sources, with New, Recently Updated, categories and a search that forgives a typo. Open it from Sources, or add it as its own tab in Settings, Navigator\n* My iPhone (switch at the top of the Library): see the sideloaded apps actually installed and when each one really expires, delete them, and remove provisioning profiles nothing uses\n* WireGuard support for idevice installs, JIT and My iPhone, now that LocalDevVPN is off the App Store (Settings → Installation Method → WireGuard)\n* Built-in JIT (Settings → Built-in JIT): turn on JIT for emulators and other apps signed with an Apple ID or development certificate, without StikDebug\n* Auto-Refresh (Settings → Installation) re-signs and reinstalls apps before they expire, and a Refresh Expiring Apps action does the same from Shortcuts\n* App Data (Settings → Advanced): back up and restore the saves and files of your installed apps, and move them to a new phone\n* Install on Another Device: hold a signed app in the Library to show a QR code that installs it over the same Wi-Fi\n* Open in LiveContainer: long-press an app in the Library to run it in LiveContainer without installing it\n* Weekly Summary (Settings → Notifications, off by default): what's expiring, which apps have updates and how your certificates are doing\n* App Updates control for Control Center, the Lock Screen and the Action button (iOS 18)\n* Delete Original After Installing (Settings → Installation, off by default) removes the imported IPA once the signed app is installed\n\n**Changed:**\n* Quill opens on Library instead of Sources\n* Display Names and Identifiers look like the other Settings pages\n* A \"Liking it?\" popup asks for a star on GitHub at a random moment, at most once a day for one week\n* Faster launch, and large sources and big IPAs are quicker to open and import\n\n**Fixes:**\n* Control Center, Lock Screen and Action button controls now open Quill at the right place (iOS 18)\n* Apple ID sign-in that keeps failing with \"busy\" (HTTP 503) now tries another sign-in helper server\n* Apple ID sign-in only offers to revoke your certificates when Apple refuses a new one, not after a connection problem\n* Signing with an Apple ID now says when Apple's profile doesn't include your device, instead of failing at install\n* \"Open in\" and \"Share to Quill\" import apps again on iOS 27, and files ending in .IPA import too\n* Deleting a certificate, or one arriving from iCloud, no longer changes which certificate is selected\n* A source you remove and add back stays added when iCloud source sync is on\n* Restoring a backup from another device no longer brings over that device's UDID, pairing file or install records\n* Two downloads with the same file name no longer overwrite each other\n* Auto-Refresh asks about updating Quill after the other apps are done, so the Refresh button isn't ignored\n* Reset Certificates and Reset Sources no longer get undone by the next iCloud sync (that sync is turned off)\n* Resetting certificates now signs out of Apple ID too\n* Fixed crashes when viewing entitlements of a damaged app, exporting sources, or signing a malformed binary\n* Security hardening for links, the install pages and backup files\n* On iOS 27, large titles in Settings no longer vanish when you swipe back or show twice\n* Dropdowns such as Older Versions and a certificate's devices no longer push the page down and spring back",
-          "size": 15515626,
           "buildVersion": "201"
         }
       ]
@@ -1922,17 +1922,25 @@
       "bundleIdentifier": "com.rayc.cilicili",
       "category": "entertainment",
       "developerName": "Rone89",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 B 站浏览、动态、视频播放和弹幕体验。",
       "minOSVersion": "26.1",
       "name": "cilicili",
-      "size": 26951462,
+      "size": 27333358,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端",
       "tintColor": "#F06090",
-      "version": "2.3",
-      "versionDate": "2026-12-27T04:52:11Z",
+      "version": "2.3.1",
+      "versionDate": "2026-12-27T19:19:03Z",
       "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-12-27T19:19:03Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+          "localizedDescription": "## v2.3.1 更新说明（Build 1324）\n\n本版本在 `v2.3`（Build `1305`）基础上累计合入 Build `1306`–`1324`（共 `35` 次提交），带来 **播放页联合投稿 UP 主展示与独立关注**、**站内转发到动态与删除自己动态**、**全局视频播放模式与返回应用自动续播**、**原生下拉刷新灵敏度**、**视频播放页视觉与间距精修**，以及 **PR #106 点播加载优化** 与 **PR #108 横屏画面对齐修复**。\n\n---\n\n### 一、播放页联合投稿 UP 主与多端自适应布局（Build `1318`–`1319`, `1323`）\n- **普通视频页 & 竖屏播放页统一支持联合投稿**：解析 `staff` 成员列表并批量拉取全员关注状态，支持按 `mid` 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n- **视觉与交互**：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（`UP主 / 参演 / 后期 / 摄影` 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。\n- **iPhone Duo / iPad 适配（Build `1323`）**：修复 Duo 外屏右侧竖栏安全区导致的联合投稿行裁切问题，使其真正贯穿屏幕；Duo 内屏横屏 / iPad 横屏播放联合投稿视频时，联合投稿 UP 主行与点赞/投币/收藏/转发/更多按钮分两行展示（单 UP 视频维持单行宽屏布局）。\n\n### 二、站内转发到动态与删除自己动态（Build `1309`–`1313`）\n- **全站转发入口**：视频详情页操作栏升级为 5 枚圆形按钮（点赞 · 投币 · 收藏 · 转发 · 更多），动态列表与动态详情页（左上角顶部工具栏）全面支持站内转发动态与视频，支持 233 字配文、二次转发引用、表情选择与「同时评论」。\n- **浮动玻璃转发弹窗**：高度与交互样式对齐评论弹窗，顶部与操作按钮保持中性玻璃样式，视频详情页自动避让播放区不遮挡画面。\n- **删除自己的动态**：在动态详情页右上角 `···` 更多菜单内新增「删除动态」（仅本人动态可见，含二次确认），删除后实时同步移除动态流与个人空间列表并刷新缓存。\n\n### 三、全局视频播放模式与返回应用自动续播（Build `1314`–`1316`）\n- **全局视频播放模式**：「首页视频播放模式」升级为全局「视频播放模式」（经典 / 自动 / 竖屏），统一生效于首页、动态、搜索、UP 主空间、历史、收藏、稍后再看、相关推荐与深链入口。\n- **返回应用自动继续播放**：在 `我的 → 播放设置` 新增开关（默认关闭，纳入设置备份与搜索）；在未开启后台播放且未开启应用外画中画的情况下，播放中离开应用后返回前台可原地平滑继续播放。\n- **竖屏恢复画面对齐**：修复开启返回应用续播后，竖屏模式播放横屏视频切回前台时的画面垂直位移与双影叠化问题。\n\n### 四、原生下拉刷新灵敏度与播放页 UI 精修（Build `1306`–`1308`, `1317`, `1320`–`1321`）\n- **原生下拉刷新灵敏度**：在设置中新增「下拉刷新灵敏度」（系统默认 / 灵敏 `80pt` / 极敏 `64pt`），保留 100% 系统原生刷新控件样式，并在 `scrollViewWillEndDragging` 交由 UIKit 原生弹簧接管，消除非默认档位下拉及松手跳动。\n- **视频播放页 UI 与无障碍精修**：校准樱花粉亮/深色文本与按钮对比度至 WCAG AA；暂停折叠迷你条热区升至 `44×44 pt`；播放器底部进度条静息收细 `4pt`、拖动弹簧膨胀 `10pt` 并强化底缘暗晕；平衡详情页元数据 / 创作者 / 操作行 / 合集卡片四段视觉节奏。\n\n### 五、点播加载恢复与横屏画面对齐（PR #106 & PR #108，Build `1322`）\n- **点播索引恢复与拖动预热（PR #106）**：修复 SIDX 前置 box 偏移计算，为异常 SIDX 增加有界补读与校验，音视频轨道独立复用拖动预热。\n- **横屏画面对齐（PR #108）**：横屏旋转及系统全屏转场结束后按导航容器最终边界对齐视频图层，并在横屏稳定后响应迟到尺寸变化。\n\n---\n\n### 六、验证与产物校验信息\n- **自动化测试（`iPhone Duo`，iOS 27.1）**：合入与修复期间已先后通过联合投稿与操作栏回归（12/12）、PR #106/#108 播放与全屏旋转回归（37/37）、原生下拉刷新灵敏度回归（5/5）及全局播放模式与竖屏恢复回归（70/70）。\n- **对应提交**：`c30b6f96`（`main` 分支，标签 `v2.3.1`）\n- **应用版本**：`2.3.1`（Build `1324`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`26.07 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`eb728af48dd163c93280f192c9cba7cca1a49d3766bd757c653a6f39e81a78b5`\n- **源码归档包**（`cilicili-v2.3.1-source.zip`，`20.36 MiB`）\n  - SHA-256：`7d097d0bb2822af27d58173b952119c04cd4a1a916f13176e338ac9cfbbf02fe`",
+          "size": 27333358,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.3",
           "date": "2026-12-27T04:52:11Z",
@@ -1963,14 +1971,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
           "localizedDescription": "## v2.2.2 更新说明（Build 1023）\n\n本版本在 `v2.2.1`（Build `1008`）基础上重点带来 **全新纯本地「每日必看」个性化推荐频道**、**全应用液态玻璃通用按钮单色统一** 以及 **iPad「视频流」入口与横竖屏/分屏完整修复**，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n---\n\n### 一、全新纯本地「每日必看」首页频道\n\n- **端侧多源精选与透明推荐**：\n  - 在首页顶部频道切换菜单新增 **「每日必看」**，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n  - 支持 **推荐风格**（精准贴合 / 均衡精选 / 破圈探索）、**时长筛选**（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 **每区推荐条数** 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n- **高效刷看与回看能力**：\n  - 「今日必看」支持一键 **连刷**（直接进入原生竖屏沉浸连刷播放器，未看优先）与登录态 **批量加入稍后再看**；支持当日候选池 **零网络多词快搜**（标题 / UP 主 / 分区 / 标签）。\n  - 支持 **下拉刷新直接换一批** 以及 **在首页时再点/连点底部「首页」回顶并自动刷新换一批**；已看视频自动标注「已看」角标并支持一键「隐去并补齐」；保留最近 **7 天往期日报** 本地归档随时回看。\n- **本机标签画像、每周周报与定时提醒**：\n  - 提供交互式 **「我的标签画像」**（支持自定义最多 8 个「想看主题词」、最多 4 个「置顶分区」、查看/恢复已屏蔽标签与不感兴趣偏好）与 **「每周观看周报」**（自然周一至周日统计、12 周归档、本周实时预览、纯文字摘要与 3x Retina 自适应深浅色海报图片分享，支持本地 JSON 导出与导入）。\n  - 全应用任意入口观看视频均自动节流回流完播率（严格尊重无痕模式）；支持纯本机 **每日定时提醒通知**，点击通知直达「每日必看」（可在画像页或「我的 → 首页、动态与搜索 → 每日必看」中配置）。\n- **Apple HIG 视觉与交互精修**：\n  - 采用日报刊头卡片结构、自适应有/无边框首页布局（实时跟随单列 / 双列 / 有边框切换）、WCAG AA 达标柔和强调色、全员 ≥44pt 触控热区，以及与推荐/直播页统一的右上角头像按钮 + 播放设置同款单色 `gear` 每日必看设置菜单。\n\n---\n\n### 二、全应用液态玻璃通用按钮单色统一\n\n- 统一清理全应用液态玻璃工具栏、弹窗按钮（推荐依据/标签画像/周报）、收藏与稍后再看排序及底部多选栏、首页与消息中心浮层玻璃提示胶囊、私信玻璃附件/发送图标、评论输入条转发图标以及全屏清透玻璃锁屏图标的主题色染色，回归干净通透的中性单色。\n- 视频详情、视频流与专栏底栏的 **「已点赞 / 已投币 / 已收藏」** 选中态继续保留主题色高亮，兼顾操作反馈辨识度。\n\n---\n\n### 三、修复 iPad 无法进入「视频流」\n\n- 修复 iPad 用户点击首页顶部菜单「视频流」无反应的问题，放行 iPad 全方向与任意窗口尺寸（竖屏、横屏、分屏、台前调度）进入「视频流」，同时保持首页点击普通视频卡片仍进入经典双栏详情页。\n- 同步修复 iPad 旋转与窗口缩放时的「视频流」保活、详情页返回「视频流」入口，以及 iPad（及 iPhone Duo 展开内屏）横屏刷视频流时「播完自动切到下一条」不触发的问题。\n\n---\n\n### 四、产物校验信息\n\n- **对应提交**：`20417a6f`（`main` 分支，标签 `v2.2.2`）\n- **应用版本**：`2.2.2`（Build `1023`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`23.58 MiB` / `24,729,521` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.2-source.zip`（`18.01 MiB` / `18,885,351` bytes；基于标签 `v2.2.2` / `20417a6f` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\nbd57fff242e6ccbfbdfeaf17c4c42a68b0be59c174cf4068da3db01e7808c825  bili-release-unsigned.ipa\n9d77c1091430c20d019cde02483015e43b7000baf2bd970ff048b9363b284f43  cilicili-v2.2.2-source.zip\n```",
           "size": 24729521,
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.2.1",
-          "date": "2026-12-15T14:12:58Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
-          "localizedDescription": "## v2.2.1 更新说明（Build 1008）\n\n本版本在 `v2.2`（Build `986`）基础上重点围绕 **直播详情页全面重构与起播全链路提速**、**全局视频封面比例自定义（同步占位组件）**、**底部 TabBar 空心/实心高对比质感升级** 以及 **检查更新防 GitHub API 限流** 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n---\n\n### 一、直播详情页全面重构与起播全链路提速\n\n- **直播起播全链路提速**：\n  - 消除包含 fMP4 在内的直播首帧前强行 `seek` 与 `automaticallyWaitsToMinimizeStalling` 停顿等待，首帧出画后再恢复稳态缓冲。\n  - 新增同规格多 CDN 节点 `.m3u8` 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 `2.4s` / TS `2.0s`）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n  - 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n- **直播间视觉、交互与发弹幕闭环**：\n  - 按 Apple HIG 精修直播详情页：统一顶部安全区反馈胶囊、确认未开播时呈现柔和模糊封面离线舞台、精简去重底部工具栏与聊天流沉浸延展至液态玻璃底栏下方；支持 iPhone Duo 展开屏 / iPad 横屏左右双栏（左 66% 画面与主播卡 / 右 34% 实时弹幕）以及横屏单层内嵌设置抽屉。\n  - 正常开播时移除「直播中」状态徽标，仅在未开播时保留提示；移除独立「+ 关注」按钮，主播头像对齐视频详情页的角标样式与菜单交互。\n  - 底部工具栏新增「发弹幕」按钮，完整打通直播发弹幕接口、字号/位置/颜色样式选择、2 秒发送冷却、风控屏蔽词提示与离线本地回显。\n- **直播弹幕与竖屏窗口手势优化**：\n  - 直播弹幕列表改为「上面是新的、下面是旧的」，下翻查看旧弹幕时顶部弹出带未读条数的回新胶囊；修复直播画面弹幕被黑边裁切的问题，完整覆盖整个视频播放器区域。\n  - 新增「竖屏直播默认 16:9 窗口」开关（默认开启，位于「我的 → 详情与评论」，自动排除 iPhone Duo 内屏横屏与 iPad 横屏分栏）；缩放手势限制为仅拖动视频区域以外触发，避免误触播放器内手势，并彻底消除拖动弹幕区缩放窗口时的相对滚动。\n- **直播与视频默认画质分网络设置优化**：\n  - 在「我的 → 播放设置」中新增「直播默认画质」，支持分别配置 Wi-Fi（默认蓝光）与蜂窝网络（默认超清）画质。\n  - 将「视频默认画质」与「直播默认画质」统一精简为标题后内联单色 Wi-Fi / 蜂窝网络 SF 图标（`wifi` / `cellularbars`），释放横向空间并保留完整旁白朗读标签。\n\n---\n\n### 二、全局「视频封面比例」自定义（全应用与占位组件同步联动）\n\n- 在「我的 → 首页与搜索 → 首页」中新增「视频封面比例」选项，支持自由切换 **`16:9`（默认） / `16:10` / `4:3`**，并纳入设置搜索与备份恢复。\n- 调整比例后，首页四套布局、搜索视频结果、动态页（经典列表 / 瀑布流 / 等高网格）、UP 主空间与收藏夹预览、视频详情页相关推荐、历史/收藏/稍后再看列表，以及全应用对应的加载骨架屏与占位组件全部同步缩放，消除加载前后高度跳变。\n\n---\n\n### 三、底部 TabBar 空心/实心高对比质感升级\n\n- 根底栏图标全面改为「未选中空心 / 选中 `.fill` 实心」成对样式，取消底栏选中主题色染色、改用深色纯白/浅色纯黑的中性单色风格（页面内部按钮与控件仍完整保留应用主题色），彻底解决 iOS 27 自动填实空心符号的问题，滑动液态玻璃放大镜时可平滑实时切换空心↔实心。\n- 图标光学规格升级至 `22 pt .semibold` 粗线并紧贴底边基线对齐，未选中态改为高对比度炭黑（浅色）/ 亮白（深色），在半透液态玻璃底栏上更清晰扎实。\n\n---\n\n### 四、应用内「检查更新」防 GitHub API 限流\n\n- 当 `api.github.com` 因共享代理或 NAT 出口触发 `403 / 429` 频率限制时，自动无缝降级解析 GitHub 网页端 Releases、Assets 与 Atom Feed 获取最新版本号、中文更新说明及 `.ipa` 下载链接，显著提升检查更新可用性。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`a4b2df87`（`main` 分支，标签 `v2.2.1`）\n- **应用版本**：`2.2.1`（Build `1008`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`22.51 MiB` / `23,607,783` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.1-source.zip`（`17.89 MiB` / `18,759,528` bytes；基于标签 `v2.2.1` / `a4b2df87` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n7f551c00f3f7fa5ac17bf11d489d9b94780ec35b4c922f37b9990ca7818d1122  bili-release-unsigned.ipa\n47a06beca19370ab1e42faab9dcda4fa993a6d891ad07d7a68462339b565c51a  cilicili-v2.2.1-source.zip\n```",
-          "size": 23607783,
           "minOSVersion": "26.1"
         }
       ]
@@ -3523,17 +3523,25 @@
       "bundleIdentifier": "com.husk.app",
       "category": "utilities",
       "developerName": "Leviidev",
-      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
       "localizedDescription": "Run Android apps on iOS: drop in an APK, tap it, and the Android app opens full-screen on a QEMU guest with hardware-accelerated display and audio. Needs JIT plus a debugger attached at runtime, so it requires a sideloading setup that can provide get-task-allow rather than a plain re-sign.",
       "minOSVersion": "16.4",
       "name": "Husk",
-      "size": 316417852,
+      "size": 316418382,
       "subtitle": "Android app launcher for iOS",
       "tintColor": "#5949E5",
-      "version": "3.5",
-      "versionDate": "2026-12-27T05:00:57Z",
+      "version": "3.5.1",
+      "versionDate": "2026-12-27T22:20:24Z",
       "versions": [
+        {
+          "version": "3.5.1",
+          "date": "2026-12-27T22:20:24Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "localizedDescription": "## What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\n### File importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\n## Thanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\n## Links\n- Website: https://itslevii.dev",
+          "size": 316418382,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "3.5",
           "date": "2026-12-27T05:00:57Z",
