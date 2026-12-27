@@ -418,16 +418,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta2/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15542232,
+      "size": 15550007,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.4-beta2",
-      "versionDate": "2026-12-26T20:16:31Z",
+      "version": "1.4.4",
+      "versionDate": "2026-12-27T00:37:01Z",
       "versions": [
+        {
+          "version": "1.4.4",
+          "date": "2026-12-27T00:37:01Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4/Quill.ipa",
+          "localizedDescription": "## Update 1.4.4\n\n**New:**\n* Source Updates (Settings → Notifications, off by default) notifies you when any added source lists a new app or version\n* Tapping Identifier while signing opens a sheet where you can use the certificate's identifier or the app's original one in a tap\n\n**Changed:**\n* Name and Version on the signing screen open in the same sheet as Identifier, with a one-tap Original row\n* The pairing file setup on My iPhone is one simple screen: what you need, one main button, and the VPN button under it\n* From Your Seller opens as a half-height sheet with a cleaner seller list, a loading bar on the seller's page and a back button to the list\n* The Get button keeps its size while it turns into a spinner, a progress ring and a checkmark\n* GitHub files spin inside their own Get button, so the list no longer jumps during a download\n* Release lists and source app lists fade in, and the progress bar at the top slides the tabs down smoothly\n* The QR code on Install on Another Device now fades under the top bar",
+          "size": 15550007,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.4-beta2",
           "date": "2026-12-26T20:16:31Z",
@@ -458,14 +466,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta6/Quill.ipa",
           "localizedDescription": "## Update 1.4.3 Beta 6\n\n**Changes:**\n* Quill opens on Library instead of Sources\n* The Library / My iPhone switch has Liquid Glass behind it on iOS 26, with a blur at the top once you scroll\n* The star popup's button just says Star\n* The loading indicator on Add from GitHub is centered\n\n**Fixes:**\n* Library and My iPhone no longer shake while you scroll (not yet tested on a device)\n* A fix to try for the oversized Edit button that could flash when you come back to a tab\n* Dropdowns such as Older Versions and a certificate's devices no longer push the page down and spring back (not yet tested on a device)",
           "size": 15526137,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.3-beta5",
-          "date": "2026-12-25T21:32:38Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.3-beta5/Quill.ipa",
-          "localizedDescription": "## Update 1.4.3 Beta 5\n\n**New:**\n* WireGuard support for idevice installs, JIT and My iPhone, now that LocalDevVPN is off the App Store (not yet tested on a device)\n* A popup asks for a star on GitHub, at most once a day for one week\n\n**Fixes:**\n* The Library / My iPhone switch stays under the search field as you scroll, instead of stopping behind it (not yet tested on a device)\n* Switching tabs no longer shows a hard line at the bottom of the screen",
-          "size": 15511285,
           "buildVersion": "201"
         }
       ]
@@ -3130,17 +3130,25 @@
       "bundleIdentifier": "com.aigch.OpenParsec",
       "category": "utilities",
       "developerName": "hugeBlack",
-      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
+      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "localizedDescription": "An open-source Parsec client for iOS/iPadOS with mouse, keyboard, and touch-screen support.",
       "minOSVersion": "14.0",
       "name": "OpenParsec",
-      "size": 4445097,
+      "size": 2015703,
       "subtitle": "Open Parsec client for iOS/iPadOS",
       "tintColor": "#BB01F0",
-      "version": "2.0.0",
-      "versionDate": "2026-11-13T07:02:53Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-26T23:17:12Z",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-26T23:17:12Z",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+          "localizedDescription": "knock knock\r\nwho's there?\r\n1k stars\r\n1k stars who?\r\n1k stars who's counting, **WE'RE ALMOST THERE**!!!\r\n\r\n## Welcome to OpenParsec v2.1.0!\r\n\r\nThis is everything that's been on the nightly since 2.0.0 in november.\r\n\r\nWe now have background audio, clipboard sync, controller sticks on Windows hosts, partial iPhone Duo support, and a lot of cursor, keyboard and connection fixes.\r\n\r\n---\r\n\r\nBefore you update:\r\n- iOS 15 or later is now required as our build environment runs on Xcode 27.3 to support iPhone Duo. if you're on iOS 14, stay on [2.0.0](https://github.com/NearFrame/OpenParsec/releases/tag/2.0.0)\r\n- controllers send their input a new way. if yours stops working, try settings > controller > Legacy Gamepad Input and tell us in #136\r\n- known issue same as 2.0.0, if the app freezes on Reconnecting, force quit and open it again\r\n\r\nstreaming\r\n- background audio setting, off by default, only the video pauses (#173)\r\n- picture setting: fit, fill or stretch (#174)\r\n- frame rate setting goes to the host too, 60 unless you change it (#158)\r\n- falls back to OpenGL when Metal can't draw the stream (#175)\r\n- Metal renderer rework (#155, #157)\r\n- picture refits when the window is resized while zoomed in, thanks @alessandrococciolo (#153)\r\n\r\ninput\r\n- controller sticks work on Windows hosts, thanks @k4lii (#171)\r\n- sync clipboard text with the host, off by default, thanks @alantangok (#135)\r\n- taps no longer get lost on Windows hosts (#154)\r\n- cursor catches up when a mouse on the host moves it, thanks @thtltntdmrhttn (#142)\r\n- cursor snaps to the screen edge for hot corners and window snapping, and clicks at the very edge go through (#174, #179)\r\n- tap to drag setting, and cursor momentum can be turned off, thanks @koboshchan (#152)\r\n- hardware keyboard settings: Windows Korean, and caps lock as esc / fn, thanks @zeberity123 (#102, #162)\r\n- keyboard closes when the stream drops or reconnects (#178)\r\n- ctrl, alt and shift on the key bar let go when the keyboard closes (#164)\r\n\r\napp\r\n- fills the open screen on iPhone Duo, host list scrolls from anywhere, thanks @nVitius (#184)\r\n- connecting no longer waits forever, and a failed connect says what to check on your network, thanks @bradmb (#124)\r\n- share the connection log from settings > developer (#165)\r\n- host list stays up after a stream instead of loading again from empty (#165)\r\n\r\nThanks to everyone who tested nightlies and sent logs, Merry Christmas!\r\n\r\n---\r\n\r\n# Generated by GitHub\r\n\r\n## What's Changed\r\n* Sync clipboard text with the host by @alantangok in https://github.com/NearFrame/OpenParsec/pull/135\r\n* Follow the host cursor on cursor events by @thtltntdmrhttn in https://github.com/NearFrame/OpenParsec/pull/142\r\n* Improve Local Network diagnostics, bounded retries, and log privacy by @bradmb in https://github.com/NearFrame/OpenParsec/pull/124\r\n* Cursor momentum and tap to drag config by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/152\r\n* stream viewport resize by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/153\r\n* fix #148 clicks drop from windows by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/154\r\n* metal present only new frames by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/155\r\n* metal render stats by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/156\r\n* Metal render thread by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/157\r\n* Host fps by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/158\r\n* esc key text by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/159\r\n* opq stream menu by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/160\r\n* Alert tint by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/161\r\n* log and settings prep by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/163\r\n* kb and mouse fix by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/164\r\n* Connect log share by @SandiyosDev in https://github.com",
+          "size": 2015703,
+          "minOSVersion": "14.0"
+        },
         {
           "date": "2026-11-13T07:02:53Z",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
@@ -3525,17 +3533,25 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "category": "games",
       "developerName": "Will Faust",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "localizedDescription": "Madeira runs unmodified x86-64 Windows PC games inside a single jailed iOS app: FEX-Emu translates the game's x86 code to ARM64 as it runs, Wine 11.4 built for ARM64EC provides Windows itself, and DXMT plus Madeira's own Direct3D 12 runtime draw Direct3D 9, 10, 11 and 12 through Metal. Games come with a library, Steam sign-in and installs, controller and touch controls, and keyboard, mouse and trackpad input. Requires an iPhone on iOS 26 or later with JIT enabled through StikDebug.",
       "minOSVersion": "17.0",
       "name": "Madeira",
-      "size": 435385145,
+      "size": 437829083,
       "subtitle": "Windows PC games on your iPhone",
       "tintColor": "#7B68EE",
-      "version": "0.3.13",
-      "versionDate": "2026-12-26T06:40:43Z",
+      "version": "0.3.19",
+      "versionDate": "2026-12-26T22:30:52Z",
       "versions": [
+        {
+          "version": "0.3.19",
+          "date": "2026-12-26T22:30:52Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "localizedDescription": "**New since 0.3.13** (0.3.14 to 0.3.18 were test builds: everything in them is here)\n\n<!-- news: Lossless Scaling frame generation, importing your own games, and Vulkan games that show FPS and can be paused. -->\n\n**The app**\n- Lossless Scaling frame generation, 2x, 3x or 4x, for DirectX 10, 11 and 12 games. You need your own copy of Lossless Scaling on the Steam account you use in Madeira. Set it up in Settings > Display and Graphics, then choose it on a game's page under Display\n- Madeira has its own VPN for JIT (needs a paid certificate and a signer that allows it), so you may not need LocalDevVPN. Settings > JIT has a test button. LocalDevVPN works as before\n- Add a Game can import a game from a folder or a zip. You can pause it and go on later\n- A new app icon in frosted glass\n- The overlay shows FPS, GPU and GPU MS in Vulkan games, and Pause works in them\n- The new Library is in German, Spanish, Korean, Brazilian Portuguese, Russian and Simplified Chinese, scrolls smoother and follows your controller\n- The Delete window names the folder that will be deleted\n- Game ratings now follow all runs of a game instead of the last one. 115 ratings were corrected\n- On iPhones with 12 GB of memory and iOS 27, a notice says when this copy of Madeira gets less memory than it could\n- Shake your device on the Credits page\n\n**Downloads**\n- Steam and EA downloads should unpack faster\n- A Steam download goes on when Steam refuses a small shared part, as with BioShock and Mafia\n- A Steam game sold in certain languages only installs in one that your copy includes\n\n**Speed and memory**\n- DirectX 12 games have less to do for every drawn object\n- Compressed textures unpack faster on iPhones before the 15 Pro\n- Large shaders in DirectX 10 and 11 games are read faster\n- Small buffers take less memory in Just Cause 3, Stray, Hearts of Iron IV, Scarlet Nexus, Palworld, Sifu, Tekken 7, Kingdom Hearts III and Tell Me Why\n- State of Decay 2 can use its swap file for more of its memory, so it shouldn't run out as fast\n- New settings for Dead Island Definitive Edition on devices with less memory\n\n**Games**\n- Star Wars Battlefront II (2005) should load maps faster\n- Fixes for starting and loading Black Ops III\n- Overwatch gets a normal PC screen, and its settings also apply when you start it from the Battle.net installer. It still doesn't get into the game\n- Xbox games such as State of Decay 2 should remember your sign-in\n- Leaving a Vulkan game and coming back shouldn't crash it\n- Buttons in the EA app's installer take clicks\n\n**Before you install**\n- It installs over the version you have and uses the same app ID. The build number is 319.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**What might not work yet**\n- Madeira's own VPN has worked on one iPhone. It has not been tried with a free Apple account, or through SideStore or AltStore. If your signer removes the VPN permission, it stays off and the LocalDevVPN steps are used. It adds one more App ID, which counts toward the 10 a free account can have. If the install fails for that reason, stay on 0.3.13 for now.\n- Lossless Scaling, importing a game, and the pause, GPU numbers and return for Vulkan games passed their tests on a computer. They have not been confirmed on an iPhone or iPad yet.\n- The same goes for the fixes for Steam and EA downloads, Black Ops III, State of Decay 2, Star Wars Battlefront II, Dead Island and the EA installer. If one of them doesn't help, send a report with Get Help in the app.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.19-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible ",
+          "size": 437829083,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.13",
           "date": "2026-12-26T06:40:43Z",
@@ -3566,14 +3582,6 @@
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
           "localizedDescription": "**New since 0.3.2**\n- MIDI music plays through a built-in synthesizer instead of silence\n- Screen effects (Crisp, Vivid, Cinema, Old TV, Black and white) and, on iOS 26, Smooth motion\n- Amazon Games store: sign in, install and play what you own there\n- Compatibility page in Settings: how each game ran when tested, and on which build\n- Aspect ratio mods, button macros, a radial menu for touch, a screenshot button and a magnifier\n- Xbox cloud saves repaired\n- Wine Linux can start Helldivers 2 and Back 4 Blood from Steam\n- Many repairs for DirectX 9, 11 and 12, controllers, video and OpenGL\n\n**For now:** GOG cloud saves are switched off from the server until the next version.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.236 from camhoc/Madeira, under its new name. If you already have that nightly, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.3-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
           "size": 413401883,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-12-24T05:23:51Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
-          "localizedDescription": "**New since 0.2.0**\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\n**Before you install**\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n- If you already have nightly 234, 235 or 236, stay on it: they are newer. They come out here as 0.3.1, 0.3.2 and 0.3.3.\n- New versions come out here from now on.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
-          "size": 397516646,
           "minOSVersion": "17.0"
         }
       ]
@@ -3967,12 +3975,20 @@
       "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
       "minOSVersion": "15.0",
       "name": "Shirox",
-      "size": 28056959,
+      "size": 28285144,
       "subtitle": "Personal anime and manga library manager for iOS",
       "tintColor": "#1C1C1E",
-      "version": "2026-12-26",
-      "versionDate": "2026-12-26T16:58:18Z",
+      "version": "2026-12-27",
+      "versionDate": "2026-12-27T00:11:08Z",
       "versions": [
+        {
+          "version": "2026-12-27",
+          "date": "2026-12-27T00:11:08Z",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "localizedDescription": "Show pages: AniList, Simkl, Jellyfin and module pages now offer the same things in the same places. Simkl and Jellyfin gain picking episodes, Select All and downloading a season, and Jellyfin shows and films open a full page.\n\nContinue Watching and Continue Reading are lists now: the last one you used comes first, shows you are caught up with are at the end, and every row has a menu button. They keep a hundred titles instead of twenty, except on Apple TV.\n\nLonger lists: a profile's favorites, the replies to an activity and a Jellyfin library now load to the end as you scroll.\n\nJellyfin: videos play on Jellyfin 12. Closing an episode while it is still loading no longer loses your place, the next episode plays from your downloads when it is there, and you are told when a video can't be played.\n\nStorage: leftover temporary files are cleared by themselves, and the picture cache stays small when your device is nearly full.\n\nFixes: downloading several episodes at once uses the module you picked. On a Simkl page, marking two episodes or seasons quickly no longer loses the first one.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "size": 28285144,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2026-12-26",
           "date": "2026-12-26T16:58:18Z",
@@ -7224,17 +7240,25 @@
       "bundleIdentifier": "io.github.kyosee.venera",
       "category": "books",
       "developerName": "Kyosee",
-      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6%2B272.ipa",
+      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
       "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "原版 Venera 的个人维护增强分支，支持通过插件接入多种漫画图源，提供本地收藏、阅读进度同步等能力。\n\n注意：本源里收录了 4 个 Venera 系阅读器（VeneraX、Venera Prime、VeneraNext、Venera-SSR）。它们是各自独立的应用，Bundle ID 各不相同，可以同时安装；但功能高度重叠，一般按需选一个。\n\n开源协议：GPL-3.0　·　项目主页：https://github.com/Kyosee/VeneraX",
       "minOSVersion": "15.1",
       "name": "VeneraX",
-      "size": 41394628,
+      "size": 41448398,
       "subtitle": "多图源漫画阅读器",
       "tintColor": "#4A8FE7",
-      "version": "3.0.6",
-      "versionDate": "2026-12-18T07:11:32Z",
+      "version": "3.0.7",
+      "versionDate": "2026-12-27T01:38:12Z",
       "versions": [
+        {
+          "version": "3.0.7",
+          "date": "2026-12-27T01:38:12Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7.apk) | [ARM64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-arm64-v8a.apk) · [ARMv7](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-armeabi-v7a.apk) · [x86_64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-x86_64.apk) |\n| Windows | [安装版 / Installer](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-windows-installer.exe) | [便携版 / Portable ZIP](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-windows.zip) |\n| macOS | [DMG](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7%2B273.dmg) | — |\n| iOS | [未签名 IPA / Unsigned](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa) | — |\n| Linux | [AppImage x86_64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-x86_64.AppImage) · [AppImage ARM64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-aarch64.AppImage) | [Debian x86_64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-amd64.deb) · [Debian ARM64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-arm64.deb) · [Arch x86_64](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7-273-x86_64.pkg.tar.zst) |\n| HarmonyOS | [ARM64 真机 / Unsigned HAP](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7%2B273-harmonyos-unsigned.hap) | — |\n\niOS IPA 和 HarmonyOS HAP 均未签名，安装前需自行签名。 / iOS IPA and HarmonyOS HAP packages require signing before installation.\n\n---\n> **Language / 语言**: [English](https://github.com/Kyosee/VeneraX/blob/v3.0.7/release-notes/v3.0.7.en.md) · [简体中文](https://github.com/Kyosee/VeneraX/blob/v3.0.7/release-notes/v3.0.7.zh-CN.md)\n\n## What's Changed\n\n### Added\n- Under Edit Home, independently turn off thumbnails for History, Read Later, Translation Library, Local, and Collections. Thumbnails are on by default; hiding them keeps the card entry and other content. (#431)\n- Choose Set as cover from the reader's image menu to use the selected comic page's original image as the cover. (#423)\n- Added local crash history, redacted report previews, export, and cleanup under Settings → About & help → Diagnostics & debugging → Crashes & unexpected exits.\n\n### Changed\n- Increased the vertical continuous reader's maximum zoom to 5× and improved double-tap zoom positioning. (#430)\n- Widget previews on HarmonyOS, iOS, and macOS can now show actual reading content when adding a widget. A sample is still shown when app lock is enabled or no records are available. (#428)\n\n### Fixed\n- Fixed some Android AVIF images freezing the app when opening or reading a comic. (#432)\n- Fixed stretched covers in Android, iOS, and HarmonyOS widgets when fewer comics are shown. (#427)\n- Fixed missing haptic feedback when long-pressing a bottom navigation button to show its label on HarmonyOS. (#433)\n- Fixed discrepancies between follow-update counts and visible updates, and added a way to see hidden comics and their matching filter rules. (#422)\n- Fixed extra blank space in the idle pre-translation button on comic details. (#426)\n\n**Full Changelog**: https://github.com/Kyosee/VeneraX/compare/v3.0.6...v3.0.7\n\n### Incremental updates / 增量更新\nThe Android and Windows apps download a smaller update automatically when one matches the installed version. For new installs or manual updates, use a full package above. `.",
+          "size": 41448398,
+          "minOSVersion": "15.1"
+        },
         {
           "buildVersion": "272",
           "date": "2026-12-18T07:11:32Z",
