@@ -178,16 +178,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "lemonteaau",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre-fork.5960/PiliPlus-custom-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre2-fork.5972/PiliPlus-custom-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
       "name": "PiliPlus 海外加速版",
-      "size": 25241898,
+      "size": 25244707,
       "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
       "tintColor": "#FB7299",
-      "version": "2.2.2-pre-fork.5960",
-      "versionDate": "2026-12-26T16:02:10Z",
+      "version": "2.2.2-pre2-fork.5972",
+      "versionDate": "2026-12-28T00:40:48Z",
       "versions": [
+        {
+          "version": "2.2.2-pre2-fork.5972",
+          "date": "2026-12-28T00:40:48Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre2-fork.5972/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "## 本版修改\n\n本版没有自己的修改，只同步了上游代码。\n\n## 上游 2.2.2-pre2 更新内容\n\n修复 [#3796](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3796) [#3824](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3824)\n修复 [#3801](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3801)（prolet1966）\n修复 [#3792](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3792)（ShionjiArt）\n修复 [#3773](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3773)（xiaquwan1001）\n\n直播支持长按点赞点亮灯牌 [#3776](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3776) co-by Rim-World\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux；构建失败、未包含：macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/20f6f0228e3987da925af98dfc6320b84dbaf02f) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/50c038e3800fa334ef42004b7930b63e4b74121c)",
+          "size": 25244707
+        },
         {
           "version": "2.2.2-pre-fork.5960",
           "date": "2026-12-26T16:02:10Z",
@@ -215,13 +222,6 @@
           "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
           "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 已缓存视频的“片段”列表里出现本 App 还不认识的空降分类（比如社区服务器新加的 AIGC 标签）时不再显示出错，直接显示分类名。\n- 空降助手查询片段改为只发送视频号哈希的前 4 位，再在本地挑出当前视频和分 P 的片段，服务器不再知道你具体在看哪个视频。\n- 空降助手的官方服务器（两个域名）都连不上时，会自动从社区镜像读取片段。镜像名单来自社区维护的服务器目录，使用前会先确认对方确实是官方服务器的镜像。提交片段、投票、跳过统计和用户信息仍然只发给官方服务器。设置 → 空降助手里可以关掉这个功能，用自定义服务器时也不会启用。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux；构建失败、未包含：macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/d1fdfa18618360f85386334789d20c58a169647a) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/558ff554317fb503baabed348b77e09a348f327d)",
           "size": 25208327
-        },
-        {
-          "date": "2026-12-07T16:26:39Z",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
-          "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 空降助手的默认服务器换成社区接手的 `https://bsb.prts.cc`（原来的 bsbsb.top 已经关停）。没改过服务器地址的用户升级后自动用上新服务器；手动填过旧地址的也会自动改过来。这台服务器由 BilibiliSponsorBlock 社区维护，与本 fork 无关；新视频的标注还不多，要靠大家提交。\n- 空降助手的服务器地址末尾多写了 `/` 也能正常连接。\n- 空降助手用的是社区服务器时，主域名连不上会自动换到备用域名 `bsb.mugendaimewtype.com`（同一台服务器），不用手动改地址；自己填了其他服务器的不受影响。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux\n\n（GitHub 的 macOS 构建机这次一直排不上队，iOS IPA 和 macOS DMG 是在本地按同样的步骤编译的，同样未签名。）\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/217fb54f51f6764176319bbdedab2a7522d75401) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/6ec5bcf7c7a6e9f1e7f2f91d55133e5a85f7581b)",
-          "size": 25109932,
-          "version": "2.2.1-fork.5875"
         }
       ]
     },
@@ -425,16 +425,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta2/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta5/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 15587013,
+      "size": 15654339,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.5-beta2",
-      "versionDate": "2026-12-27T19:13:43Z",
+      "version": "1.4.5-beta5",
+      "versionDate": "2026-12-28T00:48:39Z",
       "versions": [
+        {
+          "version": "1.4.5-beta5",
+          "date": "2026-12-28T00:48:39Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta5/Quill.ipa",
+          "localizedDescription": "## Update 1.4.5 Beta 5\n\n**Changed:**\n* My iPhone says right away when the VPN is off, and loads by itself once it connects\n* My iPhone is tidier: shorter text, one main button, app rows show just the version\n\n**Fixed:**\n* My iPhone's buttons no longer stay greyed out while it reconnects after you close the pairing screen\n* Open Settings on the pairing screen opened the Apps list. It now opens the first page of Settings, with Privacy & Security one tap away\n\nThis beta hasn't been tested on a device.",
+          "size": 15654339,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.5-beta2",
           "date": "2026-12-27T19:13:43Z",
@@ -465,14 +473,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta2/Quill.ipa",
           "localizedDescription": "## Update 1.4.4 Beta 2\n\n**Changed:**\n* Name and Version on the signing screen open in the same sheet as Identifier, with a one-tap Original row\n* The pairing file setup on My iPhone is one simple screen: what you need, one main button, and the VPN button under it\n* From Your Seller opens as a half-height sheet with a cleaner seller list, a loading bar on the seller's page and a back button to the list\n\nThis beta hasn't been tested on a device.",
           "size": 15542232,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.4-beta1",
-          "date": "2026-12-26T17:44:23Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.4-beta1/Quill.ipa",
-          "localizedDescription": "## Update 1.4.4 Beta 1\n\n**New:**\n* Source Updates (Settings → Notifications, off by default) notifies you when any added source lists a new app or version\n* Tapping Identifier while signing opens a sheet where you can use the certificate's identifier or the app's original one in a tap\n\n**Changed:**\n* The Import Pairing File button on My iPhone is now a filled button in your accent color\n* The QR code on Install on Another Device now fades under the top bar\n\nThis beta hasn't been tested on a device.",
-          "size": 16450005,
           "buildVersion": "201"
         }
       ]
