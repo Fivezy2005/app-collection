@@ -518,16 +518,24 @@
       "bundleIdentifier": "org.animeko.animeko",
       "category": "entertainment",
       "developerName": "open-ani",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "localizedDescription": "Animeko: one-stop danmaku anime platform with Bangumi sync, BT sources and offline cache.",
       "minOSVersion": "14.0",
       "name": "Animeko",
       "subtitle": "One-stop danmaku anime platform",
       "tintColor": "#0050A0",
-      "version": "6.4.1",
-      "versionDate": "2026-11-18T14:44:06Z",
+      "version": "6.5.0",
+      "versionDate": "2026-12-29T13:30:57Z",
       "versions": [
+        {
+          "version": "6.5.0",
+          "date": "2026-12-29T13:30:57Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
+          "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- 优化图片查看器的操作与关闭体验 (#3679 by @GeneralK1ng)\n- 手动查找资源时自动填入所选数据源的搜索关键词，并改善特殊符号、短词及剧场版等名称的关键词提取\n- 下载选源默认使用自动匹配，并在本次会话中保留选源模式和列表位置\n- 下载进度与速度实时更新，恢复历史缓存时增加完整性校验，避免损坏的缓存被标记为可播放 (#3821 by @leng-yue)\n- 缩短桌面端点击「重启更新」后的等待时间\n- 优化详情页封面加载，原图加载期间保留缩略图\n- 改善非中文系统下的中日韩文字显示 (#3749 by @NihilDigit)\n- 优化窄屏下的收藏统计显示，空间不足时自动缩写数字 (#3649 by @FatPanda8885)\n- 调整页面和个人信息区域的背景颜色，保持主题显示一致 (#3733 by @NihilDigit)\n- 降低弹幕播放时的内存开销 (#3708 by @myot233)\n- 优化半透明弹幕的绘制性能 (#3709 by @myot233)\n- 优化电视端侧边导航栏的动画性能 (#3712 by @myot233)\n- 减少电视端首页不必要的背景处理，降低资源占用 (#3721 by @myot233)\n- 优化电视端首页背景渲染，提升界面流畅度 (#3722 by @myot233)\n- 减少播放信息采集的性能开销，改善桌面端播放界面的流畅度\n- 修复网页视频和种子合集下载可能提前显示完成，导致文件不完整或无法播放的问题\n- 修复网络较慢或下载大文件时因耗时过长而反复重试、无法完成下载的问题\n- 修复部分投屏设备连接失败，以及开启代理时电视无法访问转发视频的问题\n- 修复后台下载导致投屏播放和控制卡住的问题\n- 修复合集种子中带有季数和集数的文件名识别错误，避免播放时选错剧集\n- 修复弹幕加载回退延迟和错集缓存问题，发送失败时保留编辑内容 (#3766 by @GeneralK1ng)\n- 修复顶部、底部和滚动弹幕的显示开关未生效的问题 (#3666 by @bighamx)\n- 修复掉帧或恢复播放后弹幕忽快忽慢的问题\n- 修复 iOS 打开视频增强菜单时的崩溃\n- 修复 iOS 界面图形兼容性问题\n- 修复鼠标停在播放器底栏或进度条上时控制栏仍自动隐藏的问题\n- 修复设置偶尔显示为默认值或未及时更新的问题\n- 修复 Bangumi 同步列表分页重复及由此导致的异常 (#3752 by @Verlintas)\n- 修复同一制作人员兼任多个职位时，导演等职位显示缺失的问题\n- 修复 macOS 应用异常退出后仍阻止显示器休眠的问题\n- macOS 安装包仅提供 Apple 芯片版本\n- fix(datasource-test-mcp): 用专属 dispatcher 运行无窗口 probe_video, 修复远程 HLS 的主线程校验误报 (#3628 by @wdw89)\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.1...v6.5.0\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.0/ani-6.5.0-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.0/ani-6.5.0-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.0/ani-6.5.0-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.0/ani-6.5.0-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.0/ani-6.5.0-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.0/ani-6.5.0.ipa\n\n[cf-android]: https://d.myani.org/v6.5.0/ani-6.5.0-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.0/ani-6.5.0-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.0/ani-6.5.0-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.0/ani-6.5.0-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.0%2Fani-6.5.0-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2",
+          "size": 49912940,
+          "minOSVersion": "14.0"
+        },
         {
           "date": "2026-11-18T14:44:06Z",
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
@@ -536,7 +544,8 @@
           "size": 48615556,
           "version": "6.4.1"
         }
-      ]
+      ],
+      "size": 49912940
     },
     {
       "bundleIdentifier": "app.anich",
@@ -2192,17 +2201,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7144413,
+      "size": 7195059,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.7-479",
-      "versionDate": "2026-12-28T16:31:25Z",
+      "version": "1.7.7-480",
+      "versionDate": "2026-12-29T07:20:09Z",
       "versions": [
+        {
+          "version": "1.7.7-480",
+          "date": "2026-12-29T07:20:09Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
+          "localizedDescription": "iGhostVT 1.7.7-480 lets you change the terminal's font on a Mac and in Ghost Remote, as 1.7.7-479 did on iPhone and iPad; it connects to devices on any 1.7 release.\n\n- The terminal on a Mac had one font. Open a `.igvtfont` file and iGhostVT asks to install it; Font is then in Settings under Appearance, and tabs that are already open change with it. The button beside it removes the font. Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic, is the `maple-mono-cn.igvtfont.zip` of [igvt-font-maple-mono-cn](https://github.com/owngoal-dev/igvt-font-maple-mono-cn/releases); unzip it first.\n- Ghost Remote can use the same files. Open one in Files and choose it in Settings under Display. A font is removed by swiping it left on the Font page.\n- On a Mac, a relay configuration opened from a folder named `Inbox` in Documents was deleted once it was read. It stays where it is now.\n\nOn iPhone and iPad with custom firmware, fonts work as they did in 1.7.7-479.\n\nFonts were tried on a Mac in development builds that show a fixed text, not in the published app; on virtual iPhones on iOS 26.4, rootless, and iOS 27.3, roothide; and in Ghost Remote on a simulated iPhone and iPad on iOS 27.3. They were not tried on a real iPhone or iPad. When the font in use is replaced by a newer version, tabs already open keep the old one until they are opened again.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.7-480-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.7-480.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7195059,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.7-479",
           "date": "2026-12-28T16:31:25Z",
@@ -2233,14 +2250,6 @@
           "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-474/GhostRemote-1.7.5-474.ipa",
           "localizedDescription": "iGhostVT 1.7.5-474 keeps a key you meant for something else from answering a question on the Mac, and carries out ⌘W and the other shortcuts every time on an iPad with a keyboard; it connects to devices on any 1.7 release.\n\n- When a program in one terminal window asked for the clipboard while you typed in another, its window came to the front and took the keyboard, and the Return you were typing pressed Allow. The question now waits until its window is in front, and no key answers it in its first half second.\n- With a question open, ⌘Q did nothing in 1.7.5-470. It quits the app again, and also while a list of devices or the MCP server's page is open in Settings.\n- A program that had asked to read the clipboard waited for good when the app quit or its window closed. It is told no now.\n- On a Mac, Escape closes the tab overview.\n- In Settings on a Mac, Return did nothing when you were asked whether to forget a device. It forgets the device now.\n- What you typed right after answering a question was lost. It now reaches the terminal.\n- The first letters typed after switching to a tab that was still connecting, as just after the app opens, were lost. They are sent once it is connected.\n- On an iPad with a hardware keyboard, ⌘W and other shortcuts sometimes did nothing once the key bar had been put away. They work every time now.\n- On an iPad with a hardware keyboard, what you typed while Settings or a question was open, or just coming up, could go to the terminal behind it, and Return ran it. It stays out of the terminal now.\n- ⌘W closed the whole window while Settings or the tab overview was open on an iPad. It closes only the page on top now.\n- With more tabs than fit, the sidebar opened at the top of the list. It opens at the current tab now.\n- After Open All, some previews in the tab overview were blank. Each shows what is in its terminal now.\n- On an iPad, the buttons at the left of the top bar could sit a few points further in or out from one launch to the next. They stay in one place now.\n- On an iPhone or iPad whose login shell is a plain `sh`, the prompt read `\\h:\\w \\u$`. Automatic now starts zsh there, or bash without it. To keep `sh`, choose it in Settings ▸ Advanced, or pass `--shell /bin/sh` to `ighostvt-cli new`.\n- The first launch on an iPhone or iPad opens with a short welcome, where iGhostVT also lets you choose the shell. After updating you see it once, and your tabs are below it.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-474-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-474.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
           "size": 7137097,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.5-470",
-          "date": "2026-12-25T05:24:09Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-470/GhostRemote-1.7.5-470.ipa",
-          "localizedDescription": "iGhostVT 1.7.5-470 puts iPhone Duo's status bar and tabs back on top and asks its questions in the system's own alerts; it connects to devices on any 1.7 release.\n\n- Unfolded, iPhone Duo stood the status bar on end at the right, and the buttons below it ended up under the battery and the signal, where they could not be pressed. The status bar is at the top now, the tabs and buttons share its row as in Safari, and the terminal has the full width and about three more lines.\n- Closing a tab, a program asking for the clipboard, forgetting a device and updating were asked on a card the app drew itself. They are system alerts now: Return presses the default button, Escape cancels, and a button that ends a session is red.\n- The question about closing a tab stayed up after the tab had ended on its own. It now leaves with the tab, and a clipboard request that was still waiting is denied.\n- After an update on a Mac the window came up empty, though its terminals were still running, and it did so at every launch until they had ended. They come back into the window now. On an earlier build, File ▸ New Window (⇧⌘N) brings them back until the next launch.\n- A paired device that had just been found could take half a minute to list its terminals. It is asked at once now.\n- Before iOS 27, dismissing the keyboard resized the terminal twice. It now changes size once.\n- Ghost Remote now carries only what it needs to connect to other devices. Its messages about updating a Mac, about a device or a relay on another version, and about a relay file no longer name iGhostVT, in every language; a shared log is called `GhostRemote-….log`. It pairs with the same devices as before.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-470-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-470.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "size": 7080436,
           "minOSVersion": "15.0"
         }
       ]
@@ -2419,12 +2428,20 @@
       "localizedDescription": "An app launcher that runs iOS apps without actually installing them. This build of LiveContainer comes with a built-in SideStore for refreshing your apps.",
       "minOSVersion": "15.0",
       "name": "LiveContainer+SideStore",
-      "size": 22045396,
+      "size": 22123736,
       "subtitle": "Run iOS apps without actually installing them!",
       "tintColor": "#0784FC",
-      "version": "2026-12-27",
-      "versionDate": "2026-12-27T13:27:15Z",
+      "version": "2026-12-29",
+      "versionDate": "2026-12-29T07:48:04Z",
       "versions": [
+        {
+          "version": "2026-12-29",
+          "date": "2026-12-29T07:48:04Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "localizedDescription": "> [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
+          "size": 22123736,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2026-12-27",
           "date": "2026-12-27T13:27:15Z",
@@ -2456,14 +2473,6 @@
           "minOSVersion": "15.0",
           "size": 22028267,
           "version": "2026-12-05"
-        },
-        {
-          "date": "2026-11-27T08:54:40Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "localizedDescription": "**Commit:** [f7965ef83fe281f008de180c2ac4a90f093451f9](https://github.com/LiveContainer/LiveContainer/commit/f7965ef83fe281f008de180c2ac4a90f093451f9)\n**Message:** Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).",
-          "minOSVersion": "15.0",
-          "size": 23997759,
-          "version": "2026-11-27"
         }
       ]
     },
@@ -3025,17 +3034,25 @@
       "bundleIdentifier": "com.twindesk.ios",
       "category": "utilities",
       "developerName": "Inuka Asith",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
       "minOSVersion": "16.0",
       "name": "TwinDesk",
-      "size": 7245358,
+      "size": 7656922,
       "subtitle": "Use your iPhone and your computers as one desk",
       "tintColor": "#5E5CE6",
-      "version": "3.6.3",
-      "versionDate": "2026-12-28T08:34:19Z",
+      "version": "3.6.5",
+      "versionDate": "2026-12-29T13:27:21Z",
       "versions": [
+        {
+          "version": "3.6.5",
+          "date": "2026-12-29T13:27:21Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
+          "localizedDescription": "## 3.6.5: faster and lighter\r\n\r\n**[⬇️ Download TwinDesk from twindesk.org](https://twindesk.org/download/)**, or pick a file below.\r\n\r\n- **Opens faster:** the window is there at once, with TwinDesk's logo in it, and the app's own files load from one pack. From the tray it opens about a fifth faster than 3.6.4.\r\n- **Snappier:** a page opens on the press, a page's own menu jumps at once, and Connect and Disconnect show a loading ring straight away.\r\n- **Less memory on the computer:** about 8 to 14 MB less with the window open. The file engine (19 MB) no longer runs for computers nearby that aren't paired with this one, and hidden windows for sound and pop-ups go when unused.\r\n\r\n\r\n\r\n## Introducing Flick\r\n\r\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v36-flick.gif\" alt=\"A photo pulled off the phone flies onto the computer, three more go with Send, and one comes back\" width=\"100%\"></p>\r\n\r\nThrow a photo off your phone and watch it land on your computer. **Flick** moves files between computers, phones and the browser, and you see them leave one screen and come in on the other. [Watch the video](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk-3.6.3-Flick.mp4)\r\n\r\n- **From the phone:** pull a photo or file sideways, off any side of the screen.\r\n- **A shelf and Send:** choose several and they wait on a shelf. Drag them off together, or press Send.\r\n- **Phone to phone,** and **from TwinDesk Web** to the computer.\r\n- **From the computer:** drag a file over the edge, and it goes on under the pointer on the next screen.\r\n- **Your choice:** turn off the animation, or flicking to a device.\r\n\r\n[How Flick works](https://github.com/InukaAsith/TwinDesk/blob/main/docs/flick.md)\r\n\r\n## ⬇️ Get TwinDesk 3.6.5\r\n\r\nPick your device. Every computer and phone you pair should run 3.6.5; an older one still connects, and a new feature turns on once both sides have it.\r\n\r\n#### Standard\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-Setup-3.6.5.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-Setup-3.6.5-arm64.exe) | Windows 10 or 11 (ARM: Windows 11 on ARM) |\r\n| 🍎 **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-arm64.dmg) · [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-x64_Intel.dmg) | macOS 13 Ventura or newer |\r\n| 🤖 **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-full.apk) · [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5.apk) | Android 10 or newer (wireless debugging: 11). Full adds notification access, SMS and Accessibility |\r\n| 📺 **Android TV** | [TwinDesk TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-TV-3.6.5.apk) | Android TV 7.0 or newer |\r\n| 📱 **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa) | iOS and iPadOS 16 or newer, sideloaded |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-amd64.deb) · [.deb ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-arm64.deb) · [AppImage x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-x86_64.AppImage) · [AppImage ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk-3.6.5-arm64.AppImage) | .deb: Debian, Ubuntu and their family. AppImage: most 64-bit distributions |\r\n| 🌐 **Any browser** | Turn on **TwinDesk Web** on a computer, then open `twindesk.local` | Any recent browser |\r\n\r\n#### Pro (free)\r\n\r\nEverything in Standard, plus a system service, so the mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and (System-wide) the login ",
+          "size": 7656922,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.6.3",
           "date": "2026-12-28T08:34:19Z",
@@ -3066,14 +3083,6 @@
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
           "localizedDescription": "## TwinDesk 3.4.1: Make it yours. Plugins, Automations, themes and a fully customizable TwinDesk\r\n\r\nEverything in TwinDesk is now yours to change. A **plugin store** adds whole features: **AI agents** that use your phone as far as you allow, a **command palette** for everything, eight new **crossing animations**, **phone games on your keyboard**, **automations** and more. **Themes** change the look. **Home, the sidebar and the pages** are yours to arrange, on the computer and on the phone. And **Share by QR code** sends files to any device on your network, even one without TwinDesk.\r\n\r\n> [!IMPORTANT]\r\n> **3.4.1 is a hotpatch and replaces 3.4.0.** On Linux, 3.4.0 stopped while starting and no window came. \r\nIf you have 3.4.0 on Linux and it can't update itself, download 3.4.1 below and install it over it. Your settings and paired devices stay. I'm really sorry for the inconvenience\r\n\r\n<details>\r\n<summary>What the hotpatch fixes</summary>\r\n\r\n- **Linux: TwinDesk opens again** (#645, #649, #646 by [@icariantk](https://github.com/icariantk)). 3.4.0 stopped while starting, on\r\n  every distribution and in both modes, and no window came. An installed 3.4.0 can't update itself: download 3.4.1 and\r\n  install it over it. Thanks to [@mehmedyusufo](https://github.com/mehmedyusufo), who found the cause,\r\n  [@WAABoy](https://github.com/WAABoy), [@rad14-dev](https://github.com/rad14-dev) and [@nanikore-araiwa](https://github.com/nanikore-araiwa).\r\n- **TwinDesk TV: a left-click in Accessibility mode** (#641, #642 by [@vaibhav011286](https://github.com/vaibhav011286)): when the TV\r\n  refuses the tap, the item under the pointer is pressed instead.\r\n- **Android: the names under Home's shortcuts are no longer cut off on phones** (#640 by [@bercedev](https://github.com/bercedev)).\r\n- **Clipboard and Notifications open on their list again**, not on the settings left open there before (#484, #643 by\r\n  [@bercedev](https://github.com/bercedev)). Search still finds those settings.\r\n- **Mac: Now Playing no longer crashes** on a stream without a length (#627 by [@bercedev](https://github.com/bercedev)).\r\n- **The other device's volume is kept** when its sound is connected before anything plays (#637), **ReZume finds the page in\r\n  older Chrome and Edge profiles** (#635), and **a plugin that stopped listening no longer keeps checking** (#634), all by\r\n  [@rudycelekli](https://github.com/rudycelekli).\r\n\r\n</details>\r\n\r\n![TwinDesk 3.4](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v34-hero.jpg)\r\n\r\n## ⬇️ Get TwinDesk 3.4.1\r\n\r\nPick your device. Every computer and phone you pair should run 3.4.1; an older one still connects, and a new feature turns on once both sides have it.\r\n\r\n#### Standard\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-Setup-3.4.1.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-Setup-3.4.1-arm64.exe) | Windows 10 or 11 (ARM: Windows 11 on ARM) |\r\n| 🍎 **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-arm64.dmg) · [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-x64_Intel.dmg) | macOS 13 Ventura or newer |\r\n| 🤖 **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-full.apk) · [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1.apk) | Android 10 or newer (wireless debugging: 11). Full adds notification access, SMS and Accessibility |\r\n| 📺 **Android TV** | [TwinDesk TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-TV-3.4.1.apk) | Android TV 7.0 or newer |\r\n| 📱 **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa) | iOS and iPadOS 16 or newer, sideloaded |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/I",
           "size": 5707205,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.4.0",
-          "date": "2026-12-23T14:10:53Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
-          "localizedDescription": "## TwinDesk 3.4.0: Make it yours. Plugins, Automations, themes and a fully customizable TwinDesk\r\n\r\nEverything in TwinDesk is now yours to change. A **plugin store** adds whole features: **AI agents** that use your phone as far as you allow, a **command palette** for everything, eight new **crossing animations**, **phone games on your keyboard**, **automations** and more. **Themes** change the look. **Home, the sidebar and the pages** are yours to arrange, on the computer and on the phone. And **Share by QR code** sends files to any device on your network, even one without TwinDesk.\r\n\r\n![TwinDesk 3.4](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v34-hero.jpg)\r\n\r\n## ⬇️ Get TwinDesk 3.4.0\r\n\r\nPick your device. Every computer and phone you pair should run 3.4.0; an older one still connects, and a new feature turns on once both sides have it.\r\n\r\n#### Standard\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-Setup-3.4.0.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-Setup-3.4.0-arm64.exe) | Windows 10 or 11 (ARM: Windows 11 on ARM) |\r\n| 🍎 **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-arm64.dmg) · [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-x64_Intel.dmg) | macOS 13 Ventura or newer |\r\n| 🤖 **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-full.apk) · [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0.apk) | Android 10 or newer (wireless debugging: 11). Full adds notification access, SMS and Accessibility |\r\n| 📺 **Android TV** | [TwinDesk TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-TV-3.4.0.apk) | Android TV 7.0 or newer |\r\n| 📱 **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa) | iOS and iPadOS 16 or newer, sideloaded |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-amd64.deb) · [.deb ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-arm64.deb) · [AppImage x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-x86_64.AppImage) · [AppImage ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-3.4.0-arm64.AppImage) | .deb: Debian, Ubuntu and their family. AppImage: most 64-bit distributions |\r\n| 🌐 **Any browser** | Turn on **TwinDesk Web** on a computer, then open `twindesk.local` | Any recent browser |\r\n\r\n#### Pro (free)\r\n\r\nEverything in Standard, plus a system service, so the mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and (System-wide) the login screen. Pro adds biometric unlock from your phone and can manage the mesh. It installs over Standard.\r\n\r\n| Device | Download | Runs on |\r\n|---|---|---|\r\n| 🪟 **Windows** | [Installer x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-Setup-3.4.0.exe) · [Installer ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-Setup-3.4.0-arm64.exe) | Windows 10 or 11 |\r\n| 🐧 **Linux** | [.deb x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-amd64.deb) · [.deb ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-arm64.deb) · [AppImage x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-x86_64.AppImage) · [AppImage ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk-FullKVM-3.4.0-arm64.AppImage) | As Standard |\r\n\r\n#### Portable\r\n\r\nNo install. Without administrator rights it does everything that doesn't need them; run as administrator it also sets up the fire",
-          "size": 5707204,
           "minOSVersion": "16.0"
         }
       ]
@@ -3137,17 +3146,25 @@
       "bundleIdentifier": "com.music.bitchord",
       "category": "entertainment",
       "developerName": "Hero154",
-      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa",
+      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
       "localizedDescription": "A native SwiftUI port of BitChord for Android. Search, browse and play the YouTube Music catalogue, with synced lyrics from a dozen providers, downloads, crossfade, Automix, SMB and WebDAV libraries, Last.fm scrobbling and Listen Together. Requires iOS 17 or later.",
       "minOSVersion": "17.0",
       "name": "BitChord",
-      "size": 58283576,
+      "size": 58272974,
       "subtitle": "Open-source YouTube Music client for iPhone and iPad",
       "tintColor": "#FC546C",
-      "version": "1.3",
-      "versionDate": "2026-12-18T00:13:37Z",
+      "version": "1.3.1",
+      "versionDate": "2026-12-29T08:38:25Z",
       "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-29T08:38:25Z",
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+          "localizedDescription": "Fixed\n- Songs that wouldn't load, with BitChord skipping from one to the next. YouTube had started refusing the ways 1.3 asks for songs. This version adds one that works and repairs another.\n\nNothing else has changed since 1.3.\n\nInstall over the previous app. Downloads, Library & Settings are kept.\n\nInstall from the sideload source `https://bitchord.zolsia.com/source.json`. The attached IPA is build 11, the same file as on the source. SHA-256: 3a786631ed4c031dcada2b8d197c530374529f80566d8a9f5fff14cc16b76f94.",
+          "size": 58272974,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.3",
           "date": "2026-12-18T00:13:37Z",
@@ -3458,17 +3475,25 @@
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "category": "entertainment",
       "developerName": "Suwayomi",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "localizedDescription": "Tsumiru is a native client for reading manga & manhwa from a Suwayomi-Server instance, built for long webtoon binges. Offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
       "minOSVersion": "14.0",
       "name": "Tsumiru",
-      "size": 17609340,
+      "size": 17655346,
       "subtitle": "Native manga & manhwa reader for Suwayomi-Server",
       "tintColor": "#7c7bff",
-      "version": "1.8.0",
-      "versionDate": "2026-12-24T05:16:28Z",
+      "version": "1.8.1",
+      "versionDate": "2026-12-29T10:57:11Z",
       "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-29T10:57:11Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added chapter filters saved per series and shared with WebUI, with **Set as default** and **Reset** (@aaronbamblett)\n- Added automatic sign-in on Android, iOS and desktop when a **Simple Login** session ends, after you sign in once more to save your password (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Opened the **Sort** options when tapping the chapter count on a series page (@aaronbamblett)\n- Sped up loading **History** (@yohanim)\n\n### 🧩 Fixes\n\n- Fixed long strip jumping a screen when you tap to stop a moving page (@aaronbamblett)\n- Fixed long strip pages turning black when you scroll back to them on desktop and on Android devices with at least 6 GB of memory (@aaronbamblett)\n- Fixed migrations failing after the keyboard opened or the phone rotated (@aaronbamblett)\n- Fixed the **Filter** button disappearing on wide screens when a filter hides every chapter (@aaronbamblett)\n- Fixed the last page not saving in paged modes when you close the app right after turning a page (@aaronbamblett)\n- Fixed **History** showing one page behind where you stopped (@aaronbamblett)\n- Fixed **Can't reach your server** staying on screen after the server comes back (@aaronbamblett)\n- Fixed a grey bar behind the navigation buttons on Android (@aaronbamblett)\n- Fixed a crash at launch on Linux without a password keyring (@aaronbamblett)\n- Fixed the window opening too large for small screens on Windows (@aaronbamblett)\n- Fixed the app showing too small on Linux when reopened maximised or after the display scale changes (@aaronbamblett)\n- Fixed keyboard shortcuts not working on web after opening a series or chapter (@aaronbamblett)\n\n*Thanks to our Weblate translators: Ariq Pradipa Santoso for Indonesian and Kisnov for Catalan.*\n\n## Install\n\nYou'll need a running Suwayomi server. See [Getting started](https://tsumiru.app/docs/guides/getting-started).\n\n### Mobile\n\n**Android:** download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n**iOS:** the `…-ios.ipa` below is unsigned and has to be sideloaded. Add `https://tsumiru.app/apps.json` as a source in [SideStore](https://sidestore.io/) or [AltStore](https://altstore.io/) to install it and get later releases as updates.\n\n<details>\n<summary>Which sideloading tool should I use?</summary>\n\n- **[SideStore](https://sidestore.io/)** signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n- **[AltStore](https://altstore.io/)** expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n- **[TrollStore](https://ios.cfw.guide/installing-trollstore/)** installs permanently with no expiry, but only works on older iPhones and iOS versions with the required vulnerability.\n\nWith SideStore or AltStore the app is re-signed periodically, which those tools automate. There is no App Store build.\n</details>\n\n### Desktop\n\n**Windows:** download `…-windows-x64.zip`, extract it anywhere, and run `tsumiru.exe`.\n\n**macOS:** download `…-macos-universal.zip`, extract it, and move the app to Applications. If macOS blocks the first launch, approve it under System Settings → Privacy & Security.\n\n**Linux:** the Flatpak is recommended and auto-updates.\n\n```sh\nflatpak remote-add --if-not-exists tsumiru https://flatpak.tsumiru.app/index.flatpakrepo\nflatpak install tsumiru app.tsumiru.Tsumiru\n```\n\nExisting Flatpak installs keep receiving updates under `io.github.aaronbamblett.tsumiru`; no data, settings or logins move. AppImage/deb also keep that ID.\n\nFor a portable option, download `…-linux-x86_64.AppImage`, mark it executable with `chmod +x`, and run it.\n\n### Web\n\nDownload `…-web.zip` and serve its contents with any static web server.\n\n[Full documentation](https://tsumiru.app/)",
+          "size": 17655346,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-24T05:16:28Z",
@@ -4039,12 +4064,20 @@
       "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
       "minOSVersion": "15.0",
       "name": "Shirox",
-      "size": 28285144,
+      "size": 28583255,
       "subtitle": "Personal anime and manga library manager for iOS",
       "tintColor": "#1C1C1E",
-      "version": "2026-12-27",
-      "versionDate": "2026-12-27T00:11:08Z",
+      "version": "2026-12-29",
+      "versionDate": "2026-12-29T16:29:13Z",
       "versions": [
+        {
+          "version": "2026-12-29",
+          "date": "2026-12-29T16:29:13Z",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "localizedDescription": "iPad and Mac: the Library, Downloads, Upcoming, profiles, Settings and the pages of modules, manga, Simkl and Jellyfin now look like Home, with one title's artwork filling the page. Settings > General > Full-Screen Design brings the old pages back.\n\niCloud sync: in the TestFlight version, Settings > Backup & Restore can keep your progress, My Library, settings and modules the same on your devices. It is off by default. Make a backup before you turn it on. It needs an Apple signature that sideloaded copies don't have, so it isn't available there.\n\nMy Library: it opens on a list of everything, its lists and collections sit in a row under the title, and holding a title moves or removes it. Libraries and backups saved by old versions load again, and restoring a backup no longer adds titles twice.\n\nSearch: movies and shows can be searched with Simkl without signing in. AniList and MyAnimeList stand in for each other when one can't be reached.\n\nUpcoming: the last days, your list status and a country filter.\n\nFixes: streams show in Control Center again, subtitles show in Picture in Picture, your subtitle language is kept over several episodes, closing Video Details no longer closes the player, and module files can be added on sideloaded copies.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "size": 28583255,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2026-12-27",
           "date": "2026-12-27T00:11:08Z",
@@ -5365,17 +5398,25 @@
       "bundleIdentifier": "com.huami.facet",
       "category": "utilities",
       "developerName": "huamidev",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
       "minOSVersion": "16.0",
       "name": "Facet",
-      "size": 3953348,
+      "size": 4176267,
       "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
       "tintColor": "#1C1C1E",
-      "version": "0.4.0",
-      "versionDate": "2026-12-29T05:34:22Z",
+      "version": "0.4.5",
+      "versionDate": "2026-12-29T18:09:42Z",
       "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-29T18:09:42Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+          "size": 4176267,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-29T05:34:22Z",
@@ -5537,7 +5578,7 @@
       "bundleIdentifier": "app.altriayu.jellume",
       "category": "entertainment",
       "developerName": "Altria",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.0%2B163-g4884ed58beee/Jellume-1.32.0-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.1%2B164-g3ec50532bb6b/Jellume-1.32.1-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "minOSVersion": "15.0",
@@ -5548,12 +5589,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ],
-      "size": 22036551,
+      "size": 22068798,
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "tintColor": "#D0E0F0",
-      "version": "1.32.0",
-      "versionDate": "2026-12-29T06:11:21Z",
+      "version": "1.32.1",
+      "versionDate": "2026-12-29T11:27:16Z",
       "versions": [
+        {
+          "version": "1.32.1",
+          "date": "2026-12-29T11:27:16Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.1%2B164-g3ec50532bb6b/Jellume-1.32.1-ios-unsigned.ipa",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n* 保持 HTTPS 默认限制，允许逐个确认和撤销媒体服务器的 HTTP 授权 by @eater-altria in https://github.com/eater-altria/Jellume/pull/13\n* 合并播放、浏览和备份维护分支，完善 HTTP 授权恢复与电视焦点 by @eater-altria in https://github.com/eater-altria/Jellume/pull/14\n* 修复播放失败和卡顿漏报，区分断流、缓冲与解码回退 by @eater-altria in https://github.com/eater-altria/Jellume/pull/15\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.32.1+164-g3ec50532bb6b",
+          "size": 22068798,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.32.0",
           "date": "2026-12-29T06:11:21Z",
@@ -5584,14 +5633,6 @@
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2%2B158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
           "localizedDescription": "## Android 应用内更新修复\n\n* 修复 Android 9 上读取更新包签名失败，导致无法启动安装程序的问题。此修复适用于 Direct 版手机、平板和电视。\n* Android 电视缺少单独的应用授权页时，Jellume 会检查全局安装开关，并尝试打开安装来源列表、电视安全设置或系统设置首页。可用入口取决于电视固件。\n\n如果旧版无法启动安装程序，请下载与设备架构匹配的 Direct APK，直接覆盖安装，无需卸载旧版。安装时仍需在系统界面确认。\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/compare/direct-v1.30.1+157-gcb0ba2691577...direct-v1.30.2+158-gbb724577137e",
           "size": 21904553,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.30.1",
-          "date": "2026-12-19T13:23:40Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1%2B157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.1+157-gcb0ba2691577",
-          "size": 21904389,
           "minOSVersion": "15.0"
         }
       ]
@@ -6103,17 +6144,25 @@
       "bundleIdentifier": "com.cupo.x",
       "category": "entertainment",
       "developerName": "kbykb",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "CupO-X",
-      "size": 17045685,
+      "size": 17062134,
       "subtitle": "影音娱乐 · 上游 kbykb",
       "tintColor": "#4E8DF5",
-      "version": "1.0.37",
-      "versionDate": "2026-12-28T08:01:49Z",
+      "version": "1.0.38",
+      "versionDate": "2026-12-29T14:38:01Z",
       "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-29T14:38:01Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+          "localizedDescription": "## 更新亮点\n\n- **iOS 新增原生 Apple AirPlay 投屏**：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n- **iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA**：声明标准 `NSBonjourServices` 并通过原生 `NetServiceBrowser` 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n- **修复酒店 Wi-Fi 局域网发现盲区**：放行国内酒店常用的 `100.64.0.0/10` 物理 Wi-Fi 网卡，组播 `1.2s` 静默无响应自动触发单播兜底并在 `3.5s` 补扫规避首次权限弹窗竞态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
+          "size": 17062134,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.37",
           "date": "2026-12-28T08:01:49Z",
@@ -6144,14 +6193,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
           "localizedDescription": "## 更新亮点\n\n- **彻底修复直播页面退出死循环**：固定 `CupoShell` 导航页面状态，防止手机横竖屏切换跨越 `840dp` 断点时重建 `LivePage` 进而再次触发自动进入直播。\n- **彻底修复播放页无法返回与自锁**：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 `goBack` 键路由。\n- **优化横竖屏方向管理**：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
           "size": 17035032,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.32",
-          "date": "2026-12-23T13:26:30Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
-          "localizedDescription": "## 更新亮点\n\n- **4K 字幕全链路重做与外挂字幕打通**：新增位图/文本字幕混合渲染路由（彻底解决位图字幕不显示且防止重影与 Android 缺字豆腐块），全面接回夸克/UC/百度网盘同目录及 `Subs/` 与 CatVod 外挂字幕（走本机鉴权代理并自动将 GBK/UTF-16 转为 UTF-8），支持简中优先与用户语言偏好记忆、字幕时间轴偏移（`±0.5s`）、字号与底边高度调节、手动挂外挂字幕，Apple 杜比 Native EDR 模式新增一键切至 `libmpv` 启用完整字幕；\n- **播放内核与容错全面升级**：修复本地代理将 DASH `.mpd` 误判为 HLS 报 502；新增网盘/CDN 直链过期自动无感刷新并续播原进度、点播（VOD）打开失败自动顺延下一条可用线路；音频放开 130% 音量增益、音画同步偏移（`±0.1s`）与 2.0/自动声道切换；\n- **追剧与五端操控体验补齐**：新增按剧记忆片头/片尾自动跳过、MKV 章节菜单、下一集 5 秒可取消倒计时与静默预解析；手机端补齐长按 2x 倍速与屏幕锁防误触，桌面补全倍速/字幕微调/切轨快捷键，TV 端支持左右长按加速快进与直播数字键换台；进度条拖动与续播改用精确定位，播放器实时展示硬解/软解状态并接入 Android 来电/音频焦点自动暂停。",
-          "size": 16990294,
           "minOSVersion": "15.0"
         }
       ]
@@ -6573,17 +6614,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 22774374,
+      "size": 22933400,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.22",
-      "versionDate": "2026-12-28T17:38:00Z",
+      "version": "0.4.23",
+      "versionDate": "2026-12-29T14:46:52Z",
       "versions": [
+        {
+          "version": "0.4.23",
+          "date": "2026-12-29T14:46:52Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.23-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.23-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 启动稳定性、断点续传、平台排序与核心提速（Android & iOS）** 修复 Android 启动内核途中被系统强杀或清后台后永久停在「内核上次启动时崩溃了」且覆盖重装无法进入的问题（单次强杀自动重启、连续两次才拦截并兼容 0.4.22 旧标记自恢复，#1808）；Android & iOS 全播放器新增画面旋转与镜像（#1775）；抖音评论回复三端统一按 `reply_to_reply_id` 展示嵌套层级（#1806）；手机/电视红果短剧「追剧」先出列表再后台检查更新、秒开不等待（#1790）；手机「切换平台」支持长按拖动自由排序（#1791）；影视下载支持断点续传并可保存到手机公共目录（#1781）；小红书/Instagram/X/Reddit/知乎插件支持视频与单图直接保存到相册（#1776）。\n- **Android TV 遥控器交互统一与手势/刷新修复（Android & Android TV）** 统一 Android TV 短视频与长视频遥控器交互：左右键快进/快退（步长可设）、底部精简信息栏与操作面板、信息栏显示发布时间与 IP 属地、缓冲不再反复弹出已隐藏的信息栏（#736、#1792、#1796、#1797）；在当前频道再按 OK 即可刷新，抖音和聚合直播新增「刷新」按钮（#1795）。修复手机短视频从「弹/锁/横屏」或右侧按钮起滑无法切视频（#1783）；从直播间返回「关注直播」自动刷新列表（#1774）；App 推荐载入失败时显示明确报错与登录/重试入口（#1777）；移动端连接漏发中间证书的自建 Jellyfin/Emby 服务器自动补全证书链并信任用户 CA（#1772）。\n- **共享核心升级（Android & iOS）** 虎牙账号同步「我的关注」（#1793）；虎牙长播超 10 秒 GOP 缓存去重防卡顿（#1807）；B 站收藏夹支持播放「仅自己可见」视频（#1794）；macOS/iOS 播放含重复 AUD 的 HLS TS 直播不再画面跳动（#1779）；红果短剧片库、评论与核心能力对齐。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.23-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 22933400,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.22",
           "date": "2026-12-28T17:38:00Z",
@@ -6615,14 +6664,6 @@
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.18-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.18-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 与电视播放修复** 修复旧版 WebView 的电视刷抖音约一分钟后闪退（#1565），以及 MStar 老电视（Android 6 及更早）播放各类视频都像幻灯片的问题（#1559）。4K 卡顿时先降到 2K，不再直接掉到 1080P，也不再因为偶尔一次解码出错就放弃 1080P（#1546）。修复部分设备自动播放下一条时停住不动的问题（#1558）。\n- **知乎与 YouTube** 手机上看知乎回答，可以左右滑动切换到同一问题的其他回答（#1571）；知乎新增「主页」，可查看自己的赞同、收藏和回答（#1569）。修复带 5.1 声道的 YouTube 视频无法播放。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.18-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
           "size": 18365630,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.16",
-          "date": "2026-12-25T05:17:52Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.16-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.16-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **聚合直播多屏换台、iOS 直播多窗与顶栏自定义排序** Android 手机/平板多屏同看（`1+2` / `2×2`）选台改为替换当前红框出声窗格并支持同台互换；**iOS 放开任意房间数开启直播多窗口**并补齐频道列表切换当前出声窗格；内核直播并发上限提至 5（#1508）。Android 手机端新增「设置 → 平台与账号 → 顶栏标签排序与显隐」，支持全平台自定义顶栏顺序与单开关隐藏（保底保留 1 项，#1494）。\n- **MyTV 多源批量导入、B 站历史、懂片帝与小红书** Android 手机/平板 MyTV 支持多行粘贴多仓配置及导入本地 `.json` / `.txt`（含 GBK）文件批量添加订阅源（#1514）。片库同步展示 B 站账号官方观看历史并修复下拉刷新不回弹（#1515）；懂片帝切换画质与线路即时生效并提示状态（#1516）；iOS 小红书首页支持缩放与列数联动（#1450），并修复 9 个 iOS 15 缺失的系统图标（#1533）。\n- **抖音推荐去重、自动隐藏控制栏、红果状态与 TV 升级** 手机与 Android TV 抖音推荐跨重启持续去重已看视频（#1521），手动选定清晰度优先最高码率档（#1313），私信免打扰会话不再计入未读红点（#1525）；修复 Android 手机登录后抖音竖屏控制栏 2.5 秒不自动隐藏（#1522）。手机端统一不同播放页弹幕大小并同步红果隐藏进度条（#1500）；红果同步显示「已看完 · 重温第 N 集」与「已看完 · 新季已预约」（#1518 #1519）。Android TV 更新失败展示具体 APK、状态码与系统原因，并避免在 32 位进程安装 64 位包（#1200）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.16-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "size": 18361483,
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -6630,17 +6671,25 @@
       "bundleIdentifier": "com.laincat.nekularity",
       "category": "entertainment",
       "developerName": "laincat",
-      "downloadURL": "https://github.com/laincat/Nekularity/releases/download/v0.5.2-beta.1/Nekularity.ipa",
+      "downloadURL": "https://github.com/laincat/Nekularity/releases/download/v0.5.2-beta.3/Nekularity.ipa",
       "iconURL": "https://raw.githubusercontent.com/laincat/Nekularity/v0.5.2-beta.1/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "localizedDescription": "基于 VeneraCat Core 的 iOS 漫画阅读客户端，支持漫画源、书架与阅读进度。未签名构建，需要使用侧载工具签名安装。\n\n项目主页：https://github.com/laincat/Nekularity",
       "minOSVersion": "26.0",
       "name": "Nekularity",
-      "size": 27353525,
+      "size": 31016222,
       "subtitle": "漫画阅读与源管理",
       "tintColor": "#6D5DF6",
-      "version": "0.5.2-beta.1",
-      "versionDate": "2026-12-17T07:59:42Z",
+      "version": "0.5.2-beta.3",
+      "versionDate": "2026-12-29T12:44:08Z",
       "versions": [
+        {
+          "version": "0.5.2-beta.3",
+          "date": "2026-12-29T12:44:08Z",
+          "downloadURL": "https://github.com/laincat/Nekularity/releases/download/v0.5.2-beta.3/Nekularity.ipa",
+          "localizedDescription": "**0.5.2-beta.3（构建 39）是预发布版。**\n\n## 这一版改了什么\n\n- 批量安装漫画源时，最多同时下载 4 份脚本，按原顺序安装。安装后直接用已加载的索引重新比对，失败项可以单独重试。\n- 在还没选过首页的资料库里，Beta 版默认打开新版《汐页》。点首页上方的版式按钮，可在 14 种原生布局间切换。升级会保留已选的原首页、自定义界面及手动恢复设置。\n- 「14 连载看板」会在打开详情时比对书架漫画、小说和待看视频的目录。首次取得可信目录时建立基准，之后发现新增章集才会提示。无需另设追更，仅出现在历史中的作品不计入。\n\n## 安装与验证\n\n最低支持 iOS 26.0。IPA 未签名，安装前需为主程序和小组件签名。覆盖升级请保持应用标识、签名团队和 App Group 一致。\n\n本附件由 Mac 使用 Xcode 27.3（27C47）从[本版源码](https://github.com/laincat/Nekularity/commit/249e541119cb147b65eb9cbc6d4b51deb5616ade)和 [Core](https://github.com/laincat/VeneraCat-Core/commit/adb4a5790b4e79b465982b3cae3f181691f71bdf)进行本地 Release 设备构建。[GitHub IPA 工作流](https://github.com/laincat/Nekularity/actions/runs/52514594439)两次均未获分配托管运行器，未开始编译。\n\n本地通过了 Core 竞态测试、Kit 回归、百源回环测试和失败重试验证。在模拟器上验证了首次启动、选择连载看板、从构建 38 覆盖升级、切换资料库和阅读新增章节。设备包已核验主程序及小组件的版本、标识和 arm64 架构，尚未在真机验证。\n\n## 已知限制\n\n- 切换版式不会主动刷新来源。目录不完整或无法可靠比对时保留未知状态。收藏不会自动变为追更，读到最新一章也不会自动标记全作完成。\n- 上一版在 Duo 27.2 模拟器上首次从汐页进入搜索时偶有长时间停顿。本轮未确认该现象已解决。\n\n[完整变更](https://github.com/laincat/Nekularity/compare/v0.5.2-beta.2...v0.5.2-beta.3)",
+          "size": 31016222,
+          "minOSVersion": "26.0"
+        },
         {
           "buildVersion": "37",
           "date": "2026-12-17T07:59:42Z",
@@ -7003,12 +7052,20 @@
       "localizedDescription": "Provenance 的 Alpha 构建，采用独立 Bundle ID 的无扩展 iOS 包；预览版可能出现回归。\n\n上游项目：https://github.com/Provenance-Emu/Provenance",
       "minOSVersion": "17.0",
       "name": "Provenance Alpha",
-      "size": 827948080,
+      "size": 827964739,
       "subtitle": "多系统模拟器预览版",
       "tintColor": "#8458BB",
-      "version": "2026-12-28",
-      "versionDate": "2026-12-28T04:39:05Z",
+      "version": "2026-12-29",
+      "versionDate": "2026-12-29T18:34:47Z",
       "versions": [
+        {
+          "version": "2026-12-29",
+          "date": "2026-12-29T18:34:47Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "localizedDescription": "## Alpha Build `36c6994`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`36c6994`](https://github.com/Provenance-Emu/Provenance/commit/36c6994723591d46a0f037f3ec7d302beb6b8707) |\n| **Built** | 2026-12-29 18:33 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52581711368) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nb8bef1cc6 chore(changelog): absorb 1 fragment(s)\n```\n\n### Merged PRs\n- #4213: chore(changelog): absorb 1 pending fragment(s)\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.9 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 234.4 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| fr",
+          "size": 827964739,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2026-12-28",
           "date": "2026-12-28T04:39:05Z",
@@ -7039,14 +7096,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "## Alpha Build `943e34e`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`943e34e`](https://github.com/Provenance-Emu/Provenance/commit/943e34e8547b52c18a419ac602cffd3f3c411f2e) |\n| **Built** | 2026-12-23 00:41 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51204888003) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n943e34e85 build(dolphin): advance iCube to develop at 449d71cea2\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 99 (114.3 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 779.6 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 261.9 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 218.3 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf | 138.6 KB |\n| freeintv | 693.4 KB |\n| fuse | 1.5 ",
           "size": 827215558,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2026-12-22",
-          "date": "2026-12-22T09:08:10Z",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "localizedDescription": "## Alpha Build `cbcdb13`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`cbcdb13`](https://github.com/Provenance-Emu/Provenance/commit/cbcdb13e98a313c58636977517edcfdff689933f) |\n| **Built** | 2026-12-22 09:07 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51009550371) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\ncbcdb13e9 [Agent] Fix controller-only skin alignment and DS stylus input (#4109)\n6d207d4e9 feat: fix DSP resampling and add live AUv3 effects, mixer output and spatial audio (#4110)\n57389ea7b [Agent] Fix Catalyst crash when displaying wheel pickers (#4107)\n014084b12 Share agent task rules and make the SwiftLint hook portable (#4108)\n8e7de24bb [Agent] Bundle patched Mupen64Plus-Next for iOS and tvOS (#4105)\nc095e8032 fix: use the MacDesktopKit menu bar width cap (#4106)\nddc51f709 fix: keep thin core serialization out of game startup (#4103)\n3a5d8fb97 fix: defer Realm sync when a background grant times out (#4102)\n30ed4eb29 feat(input): Wii Remote tilt from the phone, automatic for tilt games\nbbd474487 build(deps): align mtgto/unrar.swift to 0.6.0 (#4101)\n7c53f89b3 test(PVUI): distinguish iCube CPU warnings from fatal crashes (#4100)\n3dba7bf31 test: add regression test dropping paired-single Dolphin CPU reports (ICUBE-12K) (#4099)\ncbfe8e177 test(pvui): add regression test for Dolphin CachedInterpreterIR CPU exception (ICUBE-16Z) (#4098)\n5013b43e1 test(PVUI): assert dropping Core Animation MetricKit CPU exception (ICUBE-171) (#4097)\n0eba275c8 test: cover artwork retry budget reservation and rollback (#4095)\n9c2b3b2eb feat: use original artwork and selectable icon styles in the Mac menu bar (#4092)\n```\n\n### Merged PRs\n- #4092: feat: use original artwork and selectable icon styles in the Mac menu bar\n- #4095: test: cover artwork retry budget reservation and rollback\n- #4097: test(PVUI): assert dropping Core Animation MetricKit CPU exception (ICUBE-171)\n- #4098: test(pvui): add regression test for Dolphin CachedInterpreterIR CPU exception (ICUBE-16Z)\n- #4099: test: add regression test dropping paired-single Dolphin CPU reports (ICUBE-12K)\n- #4100: test(PVUI): distinguish iCube CPU warnings from fatal crashes\n- #4101: build(deps): align mtgto/unrar.swift to 0.6.0\n- #4102: fix: defer Realm sync when a background grant times out\n- #4103: fix: keep thin core serialization out of game startup\n- #4105: [Agent] Bundle patched Mupen64Plus-Next for iOS and tvOS\n- #4106: fix: use the MacDesktopKit menu bar width cap\n- #4107: [Agent] Fix Catalyst crash when displaying wheel pickers\n- #4108: Share agent task rules and make the SwiftLint hook portable\n- #4109: [Agent] Fix controller-only skin alignment and DS stylus input\n- #4110: feat: fix DSP resampling and add live AUv3 effects, mixer output and spatial audio\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> Th",
-          "size": 827131559,
           "minOSVersion": "17.0"
         }
       ]
