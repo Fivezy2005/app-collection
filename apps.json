@@ -440,16 +440,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta2/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta3/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 16993594,
+      "size": 16073461,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.6-beta2",
-      "versionDate": "2026-12-30T17:24:52Z",
+      "version": "1.4.6-beta3",
+      "versionDate": "2026-12-30T19:17:10Z",
       "versions": [
+        {
+          "version": "1.4.6-beta3",
+          "date": "2026-12-30T19:17:10Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta3/Quill.ipa",
+          "localizedDescription": "## Update 1.4.6 Beta 3\n\n**Changed:**\n* **Developer Tools UI**: removed the duplicate Setup section (uses `Settings → Installation → Setup` and mounts the developer disk image automatically when needed) and switched tool rows to clean Apple-style `Label` icons matching Settings\n* **Developer Tools stability:**\n  * Added timeouts (`idevice_set_global_timeout(12)` + continuation timeout gates) and fast VPN checks so tools never spin forever when disconnected\n  * Batched Live Console (`os_trace_relay`) log updates (newest 300 entries, text selection disabled while streaming so scrolling doesn't freeze)\n  * `Packet Capture` no longer cuts off at 20s while recording\n  * Faster Container Browser loading for large folders (skips per-file `stat` round-trips above 60 items)\n\n**Also included from 1.4.6 Beta 2:**\n* Source notifications cooldown fix, concurrent background refresh checks, background rescheduling, and `DevLog` diagnostics\n* Serialized Developer Disk Image mount coordinator, safer C-string marshaling, clean Battery/MobileGestalt formatting, double-tap guards, and `PairingHealth` recovery\n\nThis beta hasn't been tested on a device.",
+          "size": 16073461,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.6-beta2",
           "date": "2026-12-30T17:24:52Z",
@@ -480,14 +488,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta6/Quill.ipa",
           "localizedDescription": "## Update 1.4.5 Beta 6\n\n**Changed:**\n* The pairing choices in Setup open from their row, and the VPN step ticks whenever your VPN is on\n* Off Wi-Fi, My iPhone now says it may need Wi-Fi instead of only pointing at the VPN\n* Swipe to delete on My iPhone works like the Library's, and the \"Swipe an app to delete it\" line is gone\n* Cleaner New Certificate and Apple ID screens\n\n**Fixed:**\n* The rows in Setup now match, and it can see that the VPN is on over cellular\n* Apple ID sign-in gives up on a slow helper server instead of spinning, and retries with a new setup if Apple refuses one. This hasn't been tested against Apple yet\n\nThis beta hasn't been tested on a device.",
           "size": 15667832,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.5-beta5",
-          "date": "2026-12-28T00:48:39Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta5/Quill.ipa",
-          "localizedDescription": "## Update 1.4.5 Beta 5\n\n**Changed:**\n* My iPhone says right away when the VPN is off, and loads by itself once it connects\n* My iPhone is tidier: shorter text, one main button, app rows show just the version\n\n**Fixed:**\n* My iPhone's buttons no longer stay greyed out while it reconnects after you close the pairing screen\n* Open Settings on the pairing screen opened the Apps list. It now opens the first page of Settings, with Privacy & Security one tap away\n\nThis beta hasn't been tested on a device.",
-          "size": 15654339,
           "buildVersion": "201"
         }
       ]
