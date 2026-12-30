@@ -142,16 +142,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "bggRGjQaUbCoE",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
       "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus: third-party Bilibili client (upstream, not the BTR fork).",
       "name": "PiliPlus",
-      "size": 25155285,
+      "size": 25433314,
       "subtitle": "Third-party Bilibili client",
       "tintColor": "#FB7299",
-      "version": "2.2.2-pre2",
-      "versionDate": "2026-12-27T13:25:45Z",
+      "version": "2.2.2-pre3",
+      "versionDate": "2026-12-30T06:08:53Z",
       "versions": [
+        {
+          "version": "2.2.2-pre3",
+          "date": "2026-12-30T06:08:53Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "localizedDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\r\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454",
+          "size": 25433314
+        },
         {
           "version": "2.2.2-pre2",
           "date": "2026-12-27T13:25:45Z",
@@ -426,16 +433,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta1/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 16585312,
+      "size": 16027822,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.5",
-      "versionDate": "2026-12-28T16:10:06Z",
+      "version": "1.4.6-beta1",
+      "versionDate": "2026-12-30T04:05:44Z",
       "versions": [
+        {
+          "version": "1.4.6-beta1",
+          "date": "2026-12-30T04:05:44Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta1/Quill.ipa",
+          "localizedDescription": "## Update 1.4.6 Beta 1\n\n**New:**\n* **Developer Tools** (`Settings → Advanced → Developer Tools`): on-device tools over the paired loopback tunnel, including:\n  * Launch XCUITest Runner (discovers `testmanagerd` over RSD and launches with `XCTestConfigurationFilePath`, unbuffered I/O, and disabled memory limit)\n  * Launch apps with custom arguments and environment variables (saved per bundle ID)\n  * Live Console (`os_trace_relay`) with PID, level, and text filtering plus log export\n  * Process & Energy Monitor with `SIGTERM` / `SIGKILL` controls and 2-second energy sampling\n  * Crash Reports & Sysdiagnose capture, Packet Capture (`.pcap` export via `pcapd`), Location Simulation, Network & Thermal Condition Inducer, Diagnostics & Screenshots, Developer Mode reveal/enable, and a Container File Browser (browse, export, rename, delete)\n* **Selective extension provisioning on free Apple IDs**: keep specific extensions (such as widgets) when you have spare App IDs available; Quill shows your weekly App ID budget, lists registered App IDs, and provisions/embeds each kept extension's own profile\n* **Custom Plist & Entitlements editor** and **Mach-O Inspector** under `Signing → Advanced → Modify`\n* **Per-app signing presets**: save, auto-load, and delete full signing configurations per bundle ID\n\n**Changed:**\n* Bundle identifier rewriting now includes `.xctest` bundles alongside `.app` and `.appex`\n* Signing automatically strips `*.dSYM` and `*.bcsymbolmap` debug artifacts (including inside `PlugIns/`) by default, with a toggle under `Properties → Removal`\n* Zsign now updates `application-identifier` for nested bundles that carry their own `embedded.mobileprovision`\n\nThis beta hasn't been tested on a device.",
+          "size": 16027822,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.5",
           "date": "2026-12-28T16:10:06Z",
@@ -466,14 +481,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta2/Quill.ipa",
           "localizedDescription": "## Update 1.4.5 Beta 2\n\n**Removed:**\n* Weekly Summary, the Sunday notification (Settings → Notifications)\n\n**Changed:**\n* On iOS 27 and later, the My iPhone setup no longer shows an Import Pairing File link under Pair This iPhone. Importing a file is still in Settings → Installation Method\n\nThis beta hasn't been tested on a device.",
           "size": 15587013,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.5-beta1",
-          "date": "2026-12-27T15:46:57Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta1/Quill.ipa",
-          "localizedDescription": "## Update 1.4.5 Beta 1\n\n**New:**\n* Pair without a computer (iOS 27 and later): Quill makes the pairing file on your iPhone, from My iPhone, Settings → Installation Method or Built-in JIT\n\n**Fixed:**\n* The X on My iPhone → Set Up WireGuard now closes the screen\n* An idevice install that failed because the VPN was off no longer makes every later one fail until Quill is reopened\n\nThis beta hasn't been tested on a device.",
-          "size": 15604510,
           "buildVersion": "201"
         }
       ]
@@ -1195,17 +1202,25 @@
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "category": "utilities",
       "developerName": "ResistanceTo",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "localizedDescription": "MiniWatts: iPhone battery and charging monitor — real charger watts, cell input, heat loss, and every temperature sensor.",
       "minOSVersion": "17.0",
       "name": "MiniWatts",
-      "size": 3533319,
+      "size": 5053770,
       "subtitle": "Battery, charging and thermal instrument",
       "tintColor": "#30E0F0",
-      "version": "1.8.0",
-      "versionDate": "2026-12-25T03:29:55Z",
+      "version": "1.9.0",
+      "versionDate": "2026-12-30T02:11:25Z",
       "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-30T02:11:25Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts 才会开始，拔下充电器后自动停止。\n\n## 改进\n\n- 在 Raw data 里复制的内容会隐藏电池和充电器的序列号，方便贴到公开的反馈里。\n\n## 注意\n\n- 配对文件相当于这台手机的钥匙，请不要分享给别人。它只保存在本机，不参与备份；读到的数据也不会上传。\n- Lockdown 直连只在 iPhone Air（iOS 27.3.1）上验证过，其他系统版本可能会拒绝连接。连接失败时，常规读数不受影响。\n- 在后台时，实时活动仍可能显示为已暂停：iOS 会拒绝只在播放音频的 App 更新它。需要在后台看到会动的数字，请用“悬浮读数”。\n- 如果锁屏一段时间后读数中断，请带上机型和系统版本反馈。\n\n---\n\n## New\n\n- **Precise battery readings (optional, off by default).** Import this device's pairing file from [idevice_pair](https://github.com/jkcoxson/idevice_pair) in Settings → Precise battery readings, and MiniWatts can read the battery gauge that iOS normally keeps from apps: charge left in mAh, health and cycle count. Power on battery is worked out from the gauge's current instead of estimated from the level, the charge forecast follows the mAh, and wireless charging shows its input power. Thanks to @zhiqiang02 for the implementation. (#42)\n  - **A Lockdown file** connects directly over this device's own Wi-Fi address, with no VPN. It needs wireless debugging on and a Wi-Fi network with IPv4; it does not work on cellular alone.\n  - **A Remote Pairing file** needs a loopback VPN or a local gateway. The port is found automatically.\n- **Keep running in the background while charging (optional, off by default).** Turn it on in Settings → Recording and MiniWatts plays silence, so the readings and the charge recording carry on in the background or with the screen locked. It starts when you open MiniWatts with a charger connected, and stops after you unplug.\n\n## Improvements\n\n- Text copied from Raw data hides the battery's and the charger's serial numbers, so it can be pasted into a public issue.\n\n## Notes\n\n- A pairing file is a key to your phone: do not share it. It stays on the device and out of backups, and nothing that is read is uploaded.\n- The direct Lockdown connection has been checked on an iPhone Air with iOS 27.3.1 only; other versions may refuse it. If it fails, the standard readings carry on as before.\n- The Live Activity may still show as paused in the background: iOS refuses updates from an app that is only playing audio. For a number that moves while you are elsewhere, use the floating meter.\n- If readings stop after the screen has been locked for a while, please report it with your model and iOS version.\n\n## New Contributors\n\n- @zhiqiang02 made their first contribution in https://github.com/ResistanceTo/MiniWatts/pull/42\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.8.0...v1.9.0",
+          "size": 5053770,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-25T03:29:55Z",
@@ -2209,17 +2224,25 @@
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "category": "utilities",
       "developerName": "OwnGoal Studio",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-481/GhostRemote-1.7.7-481.ipa",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-482/GhostRemote-1.7.8-482.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "minOSVersion": "15.0",
       "name": "Ghost Remote",
-      "size": 7207017,
+      "size": 7207014,
       "subtitle": "Open terminals on your other iGhostVT devices",
       "tintColor": "#009051",
-      "version": "1.7.7-481",
-      "versionDate": "2026-12-30T01:19:23Z",
+      "version": "1.7.8-482",
+      "versionDate": "2026-12-30T02:15:51Z",
       "versions": [
+        {
+          "version": "1.7.8-482",
+          "date": "2026-12-30T02:15:51Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-482/GhostRemote-1.7.8-482.ipa",
+          "localizedDescription": "iGhostVT 1.7.8-482 advances the marketing version to 1.7.8 with the mode-2031 theme sync and multi-scene focus fixes introduced in 1.7.7-481; it connects to devices on any 1.7 release.\n\n- A TUI in a remote or local session that reads the terminal's light or dark mode (DEC mode 2031) could stay stuck in the wrong color scheme when opened in a live session, when switching back to a tab, or when using a custom theme whose background differs from the system appearance. iGhostVT and Ghost Remote now sync the active tab's resolved terminal palette immediately when a program enables mode 2031, on tab switch, and when a scene or Mac window returns to focus, without repeating reports at an idle shell prompt or into unrelated programs after a TUI exits unexpectedly.\n- Returning an iOS scene to the background could send a false opposite-appearance theme report while iOS captured light and dark app-switcher snapshots, sometimes leaving stray `997;2n` characters at the prompt. Background snapshot reports are now suppressed until the scene becomes active again.\n- With more than one iOS window open (such as on iPad or iPhone Duo), text selection display stayed active on an unfocused terminal, key-bar updates leaked across windows, and an inactive scene could keep or steal the keyboard during background reconnects. Selection display now follows a single active terminal responder, key-bar geometry stays scoped to its window scene, and automatic focus restoration yields to another active window while user-initiated taps, tab switches, and unlocks take focus cleanly. (On iOS 27.2, returning to a previously visited warm scene can still lose the system Pinyin candidate bar due to an OS InputUI bug that also reproduces in a plain `UITextView`.)\n\nVerified on virtual iPhones running iOS 26.4 and iOS 27.0.1 (roothide) with live mode-2031 reporting across app switches, and in Ghost Remote on an iPhone Duo simulator (iOS 27.2) with a loopback remote session for both fixes. Mac Catalyst and native AppKit builds pass `make check`, `make mac-zip-check`, and `make test`; the Mac-only window-focus and appearance hooks were not exercised in a live Mac run.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.8-482-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.8-482.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "size": 7207014,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.7.7-481",
           "date": "2026-12-30T01:19:23Z",
@@ -2250,14 +2273,6 @@
           "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa",
           "localizedDescription": "iGhostVT 1.7.5-476 fixes bar buttons that appeared small and tucked into the top-left corner before iOS 26 until tapped; it connects to devices on any 1.7 release.\n\n- On iPhone and iPad below iOS 26, the bottom bar's `⋯` and tab overview buttons — and other glass bar buttons placed during an animation — could draw their blur circle and symbol small in the top-left corner of their frame until tapped. They now start at their final size and settle cleanly outside the animation block.\n\nVerified for no regression on RootHide virtual iPhone (iOS 27.3) and iPad (iOS 27.0.1); the pre-iOS 26 layout path is based on the iOS 16.5 report and verification in #146.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-476-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-476.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
           "size": 7140320,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.5-475",
-          "date": "2026-12-25T19:43:02Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
-          "localizedDescription": "iGhostVT 1.7.5-475 loads its background service in the way iOS 27.3 asks for, keeps the tab overview readable with any theme, and can duplicate a tab; it connects to devices on any 1.7 release.\n\n- From iOS 27.3, launchd refuses to load a background service for a program without a new entitlement, and the `launchctl` of today's bootstraps does not have it. The iPhone and iPad packages now load `ighostvtd` through icli 1.2.0, which does. Irisin and other package managers install it along with iGhostVT; if you install the `.deb` by hand, install `com.icli.icli` 1.2.0 or later first.\n- After an update typed into iGhostVT's own terminal on an iPhone or iPad, the terminal could stay unavailable when the update had to replace the background service. The new service is loaded now. The update still loses its terminal at that point, so run `sudo dpkg --configure -a` in a new tab to finish it.\n- The tab overview and the sidebar can be read with a dark theme in light mode, and with a light theme in dark mode.\n- A tab restored but not opened since the launch looked empty in the tab overview. Its last screen can be seen now.\n- A tab's menu has Duplicate Tab: a new tab beside it, in the same directory.\n- On an unfolded iPhone Duo, the last row on the first page of the welcome was cut off. All four rows fit now.\n- Ghost Remote's Settings no longer list the privacy policy. The last page of its welcome still links to it.\n\nThe package scripts were run on virtual iPhones: RootHide on iOS 26.4, 27.0.1 and 27.3, and rootless on iOS 26.4 and 27.3.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-475-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-475.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "size": 7140067,
           "minOSVersion": "15.0"
         }
       ]
@@ -4945,7 +4960,7 @@
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "category": "utilities",
       "developerName": "xmz28",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
       "localizedDescription": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。",
       "name": "CarWithin",
@@ -4953,12 +4968,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
       ],
-      "size": 7551605,
+      "size": 7568490,
       "subtitle": "在 iPhone 上运行并操作 CarPlay",
       "tintColor": "#03E4BD",
-      "version": "1.4.0",
-      "versionDate": "2026-12-28T12:45:02Z",
+      "version": "1.4.1",
+      "versionDate": "2026-12-30T02:20:15Z",
       "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-30T02:20:15Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
+          "localizedDescription": "# CarWithin iOS 1.4.1（33）\n\n**使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。**\n\n- 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n- iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n- 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n- 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n- 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n### 锁屏前请留意\n\n先打开「锁屏与后台继续运行」。使用本机 CarPlay 时，还需在系统设置中开启「锁定时允许 CarPlay」。出画稳定约 30 至 45 秒后，系统才开始按自动锁定时长计时。持续操作可能延后锁屏。断电停止仅在检测到过充电后生效。\n\n下载 `CarWithin-1.4.1-unsigned.ipa` 后请自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n**If you use on-device CarPlay, hold off on upgrading to iOS 27.4. If you have already upgraded, use Compatibility mode with browsers and supported Wi-Fi dashboards while support is pending.**\n\n- Settings now has five groups. Add and select networks in Wi-Fi & Network. CarPlay Screen and Display & Layout have separate controls.\n- For Wi-Fi dashboards on iPhone, open Background & Automation → Vehicle automation to allow automatic locking after video starts or stop projection 5, 10, 30 or 60 seconds after power loss. Restoring power before the deadline cancels the stop.\n- The Stop CarPlay shortcut can run in the background and cancel a pending start.\n- Browser projection tries an alternate HTTP port when port 80 is busy. Use the full address shown in the app.\n- Logs exported from Feedback & Suggestions include the latest projection stage, audio interruptions and output changes. Individual historical logs omit the latest session summary.\n\nEnable background operation and, for on-device CarPlay, Allow CarPlay While Locked. The Auto-Lock timer starts about 30 to 45 seconds after stable video begins. Continued input may delay locking. Power-loss detection requires a previous charging state.\n\nSign `CarWithin-1.4.1-unsigned.ipa` before installing. For an in-place upgrade, keep your existing bundle ID and compatible signing settings.",
+          "size": 7568490
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-28T12:45:02Z",
@@ -5072,7 +5094,7 @@
       "bundleIdentifier": "com.hghubx.app",
       "category": "entertainment",
       "developerName": "zxsos",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
       "name": "HGhubX",
@@ -5081,12 +5103,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
       ],
-      "size": 8290643,
+      "size": 21896695,
       "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
       "tintColor": "#60CDFF",
-      "version": "3.10.0",
-      "versionDate": "2026-12-26T16:25:26Z",
+      "version": "3.10.3",
+      "versionDate": "2026-12-30T04:39:35Z",
       "versions": [
+        {
+          "version": "3.10.3",
+          "date": "2026-12-30T04:39:35Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+          "localizedDescription": "# HGhubX v3.10.3\n\n本版是标准版 `v3.10.2` 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 `tv-v3.10.2`）。\n\n## 新增与优化\n1. **主标签切换流畅度与温热预解冻优化（#802）**：恢复已访问主标签 45 秒离屏温热驻留，并在按下底栏标签、搜索球或返回球时提前预解冻已休眠页签（取消按压 2.5 秒后自动回休眠）；温热回切跳过同步滚动回填，记忆化分类频道卡片与横轨并将回切尺寸重测延后至 210ms 转场结束后；同步停用隐藏态底栏圆球与收起胶囊的实时毛玻璃和阴影开销，并为进场页签补齐布局绘制隔离，显著减少平板与手机切页首帧卡顿。\n\n## 修复\n1. **平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）**：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。\n2. **移动端点击搜索唤出软键盘抽搐跳动修复（#801）**：修复点击底部搜索栏或清空按钮时底栏上下抽搐、iOS 键盘动画中途重置视口偏移、竖屏高键盘误切换 48px 短横屏紧凑栏以及搜索球展开图标跳位与毛玻璃闪回的问题；键盘抬升改为纯 GPU 1:1 锁步跟踪，搜索球保持等高与固定 44px 图标槽位。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（原地覆盖升级保留数据）与便携包 `HGhubX_3.10.3_x64_portable.zip`，Linux 提供 `HGhubX_3.10.3_amd64.deb` 与 `HGhubX_3.10.3_x86_64.rpm`，macOS 提供 `HGhubX_3.10.3_arm64.dmg`（Apple 芯片）与 `HGhubX_3.10.3_x86_64.dmg`（Intel 芯片）；三端桌面包均随包内置对应架构的 LGPL `libmpv`。\n- Android 按处理器架构提供签名 APK（`versionCode=3010003`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 `HGhubX_3.10.3_ios.ipa`（内置 LGPL `MPVKit`）与 HarmonyOS 的 `HGhubX_3.10.3_ohos_arm64_unsigned.hap` 需自行签名安装。\n- Android TV 本次无代码变更，继续使用独立的 `tv-v3.10.2` 安装包，不与标准版混装。\n\n## 验证\n- 合并前完整变更已通过 [CI #52672547624](https://github.com/zxsos/HGhubX/actions/runs/52672547624)（全部 11 项通过，含 4 组浏览器冒烟与 2 组播放回归）、主干 [TV CI #52672942377](https://github.com/zxsos/HGhubX/actions/runs/52672942377) 与 [Publish i18n Packs #52672942275](https://github.com/zxsos/HGhubX/actions/runs/52672942275)。\n- 发布前已完成本地版本字段同步、i18n 词典、文档链接、壳净度、体积预算、Apple 工作流核验与 Chromium 多视口（Android 平板横竖屏 / iPad / 手机 / iPhone Duo）实测；各平台正式安装包与签名校验由 `v3.10.3` Release workflow 执行。",
+          "size": 21896695
+        },
         {
           "version": "3.10.0",
           "date": "2026-12-26T16:25:26Z",
@@ -7068,12 +7097,20 @@
       "localizedDescription": "Provenance 的 Alpha 构建，采用独立 Bundle ID 的无扩展 iOS 包；预览版可能出现回归。\n\n上游项目：https://github.com/Provenance-Emu/Provenance",
       "minOSVersion": "17.0",
       "name": "Provenance Alpha",
-      "size": 827964739,
+      "size": 828091710,
       "subtitle": "多系统模拟器预览版",
       "tintColor": "#8458BB",
-      "version": "2026-12-29",
-      "versionDate": "2026-12-29T18:34:47Z",
+      "version": "2026-12-30",
+      "versionDate": "2026-12-30T04:10:10Z",
       "versions": [
+        {
+          "version": "2026-12-30",
+          "date": "2026-12-30T04:10:10Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "localizedDescription": "## Alpha Build `ad50498`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`ad50498`](https://github.com/Provenance-Emu/Provenance/commit/ad50498d09dbb66397cb6ebf5225f40bd736d8f3) |\n| **Built** | 2026-12-30 04:09 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52668517790) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nad50498d0 fix: adopt PVUI Plus restore and console palette fixes (#4215)\n```\n\n### Merged PRs\n- #4215: fix: adopt PVUI Plus restore and console palette fixes\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.9 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 234.4 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.6 MB |\n| flycast | 18",
+          "size": 828091710,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2026-12-29",
           "date": "2026-12-29T18:34:47Z",
@@ -7104,14 +7141,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "## Alpha Build `22f6155`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`22f6155`](https://github.com/Provenance-Emu/Provenance/commit/22f61554df6773524a46df42f8fb6417c02913e7) |\n| **Built** | 2026-12-24 00:35 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51469204064) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n22f61554d build(deps): align getsentry/sentry-cocoa to 9.38.0 (#4132)\n```\n\n### Merged PRs\n- #4132: build(deps): align getsentry/sentry-cocoa to 9.38.0\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 107 |\n| **Support frameworks** | 99 (114.3 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 780.6 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 261.9 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 218.3 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf",
           "size": 809673103,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2026-12-23",
-          "date": "2026-12-23T00:42:31Z",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "localizedDescription": "## Alpha Build `943e34e`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`943e34e`](https://github.com/Provenance-Emu/Provenance/commit/943e34e8547b52c18a419ac602cffd3f3c411f2e) |\n| **Built** | 2026-12-23 00:41 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51204888003) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n943e34e85 build(dolphin): advance iCube to develop at 449d71cea2\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 99 (114.3 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 779.6 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 261.9 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 218.3 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf | 138.6 KB |\n| freeintv | 693.4 KB |\n| fuse | 1.5 ",
-          "size": 827215558,
           "minOSVersion": "17.0"
         }
       ]
