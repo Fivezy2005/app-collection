@@ -193,16 +193,23 @@
       "bundleIdentifier": "com.example.piliplus",
       "category": "entertainment",
       "developerName": "lemonteaau",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre2-fork.5972/PiliPlus-custom-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre3-fork.6017/PiliPlus-custom-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "PiliPlus 海外加速版：PiliPlus 分支，内置 B 站线程撕裂者（BTR）多线程下载，默认开启，自动 8–64 线程；番剧、电影也加速，直播不加速。与上游 PiliPlus 同包名，手机上只能二选一安装。",
       "name": "PiliPlus 海外加速版",
-      "size": 25244707,
+      "size": 25500885,
       "subtitle": "Third-party Bilibili client with BTR multi-thread acceleration",
       "tintColor": "#FB7299",
-      "version": "2.2.2-pre2-fork.5972",
-      "versionDate": "2026-12-28T00:40:48Z",
+      "version": "2.2.2-pre3-fork.6017",
+      "versionDate": "2026-12-30T14:39:07Z",
       "versions": [
+        {
+          "version": "2.2.2-pre3-fork.6017",
+          "date": "2026-12-30T14:39:07Z",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre3-fork.6017/PiliPlus-custom-ios-unsigned.ipa",
+          "localizedDescription": "## 本版修改\n\n本版没有自己的修改，只同步了上游代码。\n\n## 上游 2.2.2-pre3 更新内容\n\n修复直播间点赞 [#3857](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3857)\n修复 [#3831](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3831) [#3842](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3842) [#3847](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3847)\n修复重载评论时回顶 [#3867](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3867)\n修复 bug [#3879](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3879)（qianyouwu）\n修复`粗体`跟随自定义字体粗细 [#3805](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3805)\n修复 DLNA, test [#3822](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3822)（qwe795138426）\n修复 iOS 27 滑动卡顿 [#3886](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3886)（yddxyi）\n修复下载文件写入方式 [#3827](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3827)（huocai250）\n修复动态加载检查 offset [#3828](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3828)（huocai250）\n修复登录输入时错误隐藏输入法 [#3869](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3869)（xiaquwan1001）\n修复图片大图链接，支持关闭查看大图时显示加载进度条 [#3868](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3868)\n修复 WBI key [#3826](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3826)（huocai250） [#3889](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3889)（MiohalationM）\n修复空检查 [#3875](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3875)（MiohalationM） [#3891](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3891)（xiaquwan1001）\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 [#3830](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3830)（ShionjiArt）\n\n桌面端隐藏标题栏时支持拖拽窗口 [#3367](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3367)\n增加 AppStream metainfo 文件 [#3834](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3834)（guoyunhe）\n番剧复制链接时可选是否带播放进度 [#3862](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3862)（mmy-001）\n本地黑名单UID框支持换行符分隔导入多条UID [#3839](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3839)（AoiAihana）\n搜索放开结束时间可选范围，自动重置未改动起始时间 [#3860](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3860)（Alann454）\n\n---\n\n本次构建：安卓 APK、Windows、macOS、Linux、未签名 iOS IPA\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/948adfe5bddb566b1e4c3edebd8ae926882aa534) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre3) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/2af7a8150a694eec95271c9639816416622aa7b3)\n\n其中未签名 iOS IPA 是在本机打包后上传的。",
+          "size": 25500885
+        },
         {
           "version": "2.2.2-pre2-fork.5972",
           "date": "2026-12-28T00:40:48Z",
@@ -230,13 +237,6 @@
           "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5923/PiliPlus-custom-ios-unsigned.ipa",
           "localizedDescription": "## 本版修改\n\n- 空降助手各类别的默认跳过方式改成和社区插件一致：赞助/恰饭、填充内容/前黑/后黑、音乐:非音乐部分、惊吓片段默认“总是跳过”（惊吓片段在插件里是自动静音，App 没有静音功能，按跳过处理）；无偿/自我推广、三连/互动提醒、精彩时刻/重点、过场/开场动画、鸣谢/结束画面默认“手动跳过”；独家访问/抢先体验、回顾/概要默认“仅显示”；离题闲聊/玩笑默认“禁用”。以前没改过跳过方式的会直接用新的默认值，自己设过的保持不变。\n- 设置 → 空降助手的分类列表下面加了“恢复默认”，确认后把各分类的跳过方式恢复成上面的默认值。服务器地址、用户 ID、颜色等其它设置不受影响。\n- 设置 → 空降助手里填服务器地址时没写 https:// 会自动补上，以前存过这种地址的也会按 https:// 连接。\n- 空降助手设置里的服务器状态不再一直显示“错误”（同步了上游对社区服务器的适配，改用服务器的就绪检查接口）。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux。iOS 和 macOS 版是在本地 Mac 上打包的，其它平台由 GitHub Actions 构建。\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/b361d3e80baaa4471d06229574159303a4929a19) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/22acd93c80105b8fbbf806198a940eed0d958ab1)",
           "size": 25168151
-        },
-        {
-          "version": "2.2.1-fork.5907",
-          "date": "2026-12-15T01:29:08Z",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
-          "localizedDescription": "基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 已缓存视频的“片段”列表里出现本 App 还不认识的空降分类（比如社区服务器新加的 AIGC 标签）时不再显示出错，直接显示分类名。\n- 空降助手查询片段改为只发送视频号哈希的前 4 位，再在本地挑出当前视频和分 P 的片段，服务器不再知道你具体在看哪个视频。\n- 空降助手的官方服务器（两个域名）都连不上时，会自动从社区镜像读取片段。镜像名单来自社区维护的服务器目录，使用前会先确认对方确实是官方服务器的镜像。提交片段、投票、跳过统计和用户信息仍然只发给官方服务器。设置 → 空降助手里可以关掉这个功能，用自定义服务器时也不会启用。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux；构建失败、未包含：macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/d1fdfa18618360f85386334789d20c58a169647a) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/558ff554317fb503baabed348b77e09a348f327d)",
-          "size": 25208327
         }
       ]
     },
@@ -440,16 +440,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta3/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta4/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 16073461,
+      "size": 16096222,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.6-beta3",
-      "versionDate": "2026-12-30T19:17:10Z",
+      "version": "1.4.6-beta4",
+      "versionDate": "2026-12-30T19:49:38Z",
       "versions": [
+        {
+          "version": "1.4.6-beta4",
+          "date": "2026-12-30T19:49:38Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta4/Quill.ipa",
+          "localizedDescription": "## Update 1.4.6 Beta 4\n\n**Changed:**\n* **Preloaded numbers (animation kept):** `NBRollingText` now starts preloaded with the real value instead of `0` when opening a page, while keeping the rolling/blur animation whenever a number actually changes (also kept all rolling transitions in Certificate rings, Library counts, and Updates)\n* **Developer Tools caching:** added `DevToolsCache` to save installed apps, running processes, energy samples, crash reports, condition profiles, active condition, device diagnostics, container browser listings, and location coordinates/status so reopening pages shows saved data right away\n\n**Fixed:**\n* **Location Simulation & Developer Tools freezes:** moved blocking VPN/socket checks (`isTunnelUp`, `isVPNOn`) off the main thread in `VPNConnector` and `DevTunnelRunner.prepare()`, tightened connection timeout to 12s, and cached the Developer Disk Image mount state so repeat actions skip redundant tunnel checks\n* **Glitchy buttons:** added per-action inline `ProgressView` spinners across Location Simulation, Network & Conditions, Diagnostics, Crash Reports, and Container Browser, added `Connecting…` state to Live Console and Packet Capture to prevent overlapping streams, and kept Process Monitor scrollable while sending signals\n\n**Also included from 1.4.6 Beta 2 & 3:**\n* Developer Tools duplicate Setup section removed and Apple-style `Label` icons matching Settings\n* Source notifications cooldown fix, concurrent background refresh checks, background rescheduling, and `DevLog` diagnostics\n\nThis beta hasn't been tested on a device.",
+          "size": 16096222,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.6-beta3",
           "date": "2026-12-30T19:17:10Z",
@@ -480,14 +488,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5/Quill.ipa",
           "localizedDescription": "## Update 1.4.5\n\n**New:**\n* Pair without a computer (iOS 27 and later): Quill makes the pairing file on your iPhone, from My iPhone, Settings → Installation Method or Built-in JIT\n* Setup (the first row under Settings → Installation) shows what's done and what's left: your certificate, pairing, VPN and notifications\n* The Library warns when an installed app (or Quill) stops opening within 3 days, with a button to re-sign and install it\n* Pair Again reminder: changing your passcode breaks Quill's pairing, and Quill now notices and offers to fix it\n\n**Changed:**\n* Set Up WireGuard is one centered screen with three short steps\n* My iPhone is tidier, says right away when the VPN is off, and loads by itself once it connects\n* Swipe to delete on My iPhone works like the Library's\n* Cleaner New Certificate and Apple ID screens\n\n**Removed:**\n* Weekly Summary, the Sunday notification\n\n**Fixed:**\n* Apple ID sign-in said your account information was wrong even when it was right (-20970)\n* Apple ID sign-in no longer spins forever on a slow helper server, and retries if Apple refuses a setup\n* The X on My iPhone → Set Up WireGuard now closes the screen\n* An idevice install that failed because the VPN was off no longer makes every later one fail until Quill is reopened",
           "size": 16585312,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.5-beta6",
-          "date": "2026-12-28T04:40:39Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5-beta6/Quill.ipa",
-          "localizedDescription": "## Update 1.4.5 Beta 6\n\n**Changed:**\n* The pairing choices in Setup open from their row, and the VPN step ticks whenever your VPN is on\n* Off Wi-Fi, My iPhone now says it may need Wi-Fi instead of only pointing at the VPN\n* Swipe to delete on My iPhone works like the Library's, and the \"Swipe an app to delete it\" line is gone\n* Cleaner New Certificate and Apple ID screens\n\n**Fixed:**\n* The rows in Setup now match, and it can see that the VPN is on over cellular\n* Apple ID sign-in gives up on a slow helper server instead of spinning, and retries with a new setup if Apple refuses one. This hasn't been tested against Apple yet\n\nThis beta hasn't been tested on a device.",
-          "size": 15667832,
           "buildVersion": "201"
         }
       ]
@@ -1044,17 +1044,25 @@
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "category": "social",
       "developerName": "infinityf4p",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
       "localizedDescription": "TiebaPure: native SwiftUI Tieba client (unofficial).",
       "minOSVersion": "16.4",
       "name": "TiebaPure",
-      "size": 9640960,
+      "size": 9595357,
       "subtitle": "Third-party Tieba client",
       "tintColor": "#708070",
-      "version": "1.5.0",
-      "versionDate": "2026-12-28T22:01:14Z",
+      "version": "1.5.1",
+      "versionDate": "2026-12-30T22:47:47Z",
       "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-30T22:47:47Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)",
+          "size": 9595357,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.5.0",
           "date": "2026-12-28T22:01:14Z",
@@ -5471,17 +5479,25 @@
       "bundleIdentifier": "com.huami.facet",
       "category": "utilities",
       "developerName": "huamidev",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
       "minOSVersion": "16.0",
       "name": "Facet",
-      "size": 4238354,
+      "size": 4244344,
       "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
       "tintColor": "#1C1C1E",
-      "version": "0.4.6",
-      "versionDate": "2026-12-30T15:48:10Z",
+      "version": "0.4.8",
+      "versionDate": "2026-12-30T20:09:16Z",
       "versions": [
+        {
+          "version": "0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
+          "size": 4244344,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.4.6",
           "date": "2026-12-30T15:48:10Z",
@@ -5513,14 +5529,6 @@
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOG_ZH-CN.md)\n\n### Highlights\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): disables the 10-minute automatic revert back to “Contacts Only” via `OverrideTimeLimitEveryoneMode` in `com.apple.sharingd.plist` across all regions (including Mainland China models) — **takes effect immediately with no reboot or respring required**, with optional immediate “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing Unlock** (Tools → Watch Pairing): bidirectional `NanoRegistry` compatibility unlock (`maxPairingCompatibilityVersion`, `minPairingCompatibilityVersion`, `minPairingCompatibilityVersionWithChipID`, `minQuickSwitchCompatibilityVersion`, and EOL chip-ID blocklist reset) so lower-iOS iPhones can pair newer watchOS models without updating iOS, and newer iOS can revive retired Apple Watch models (existing Watch data preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card plus binary-verified `.GlobalPreferences` switches (**no KRW needed; applies on Refresh SpringBoard**) — including **per-surface specular rim removal** (Dock only, Folders only, Widgets only, or everywhere while keeping glass refraction), clear-glass drop-shadow removal, classic Dock fallback, flat icons, **forcing Liquid Glass onto older SDK apps**, **overriding developer `Info.plist` Liquid Glass opt-outs (`IgnoreSolariumOptOut`)**, and custom highlight/border opacity sliders.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): inspects `com.apple.CarPlayWallpaper` Dark & Light `.cpbitmap` cache slots, previews current wallpapers, and replaces single or batch Dark/Light slots in place at exact native dimensions (reconnect CarPlay to apply; untouched backups kept automatically).\n- **Verified iOS 27.0+ System Tweaks** (apply on Refresh SpringBoard): **numeric cellular RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center**, **permanent “No SIM Card Installed” alert suppression**, **force all apps to support window resizing**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notifications during screen sharing, haptic tap on Raise to Wake, and unlock hidden internal system widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with durable backups and readback verification, save themes locally, and restore original artwork.\n- **Wallet Card Face 50+ built-in gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, one-tap bulk apply across all Wallet cards, and `.json` skin pack import/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary/secondary SIM badge labels (#68), named status bar presets, full settings/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Hardening & Fixes\n\n- **Boot-safe system file write hardening**: added strict per-key `SystemStatus.framework` subclass preflight validation and live `STStatusBarData` unarchive verification before touching `StatusBarOverrides.archive`, eliminated premature `O_TRUNC` across file writers, and added transactional byte-for-byte readback verification with automatic rollback on mismatch.\n- **Accurate per-domain activation & live reload**: automatically posts Darwin reload notifications after plist edits — AirDrop activates immediately, Camera and Safari switches apply on app relaunch, and Liquid Glass / System Tweaks offer one-tap Refresh SpringBoard.\n- **Fixed iOS 17 / 18 `NSFileProviderErrorDomain -1005` on Library grants** (#66, #69, #81) via automatic PhotosFileProvider fallback.\n-",
           "size": 2607200,
           "minOSVersion": "16.0"
-        },
-        {
-          "date": "2026-12-16T08:44:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-          "minOSVersion": "16.0",
-          "size": 1621341,
-          "version": "0.2.5"
         }
       ]
     },
