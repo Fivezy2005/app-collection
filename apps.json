@@ -4,16 +4,23 @@
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "category": "entertainment",
       "developerName": "wzgrx",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.3/PureLive-6.1.3-6104-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/wzgrx/PureLive/master/apps/pure_live/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "Pure Live: watch live streams from many platforms in one app.",
       "name": "Pure Live",
-      "size": 71025006,
+      "size": 71041706,
       "subtitle": "Pure Live live-stream aggregator",
       "tintColor": "#E74C3C",
-      "version": "6.1.2",
-      "versionDate": "2026-12-30T17:24:58Z",
+      "version": "6.1.3",
+      "versionDate": "2026-12-31T05:24:15Z",
       "versions": [
+        {
+          "version": "6.1.3",
+          "date": "2026-12-31T05:24:15Z",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.3/PureLive-6.1.3-6104-ios-unsigned.ipa",
+          "localizedDescription": "# PureLive v6.1.3（构建 6104 · 全平台正式版）\n\n> 发布日期：2026-12-31 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\n>\n> **6.1.3 各端构建与验证范围**\n\n| 客户端 | 6.1.3 构建与功能 | 验证范围 |\n|---|---|---|\n| **Android 手机** | `arm64-v8a` 与 `armeabi-v7a` 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 `1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9`），修复 #374 多画面译文/双语弹幕中途清屏与底栏触发消失、#377 虚拟化 Android 容器（如鸿蒙卓易通）误报无网络导致局域网/直播加载失败，并在关注页收敛落地 #375 二级防误触批量取消关注 | Redmi ARM64 实测覆盖升级（`adb install -r`）与清数据冷启动（`pm clear`），多画面译文弹幕与底栏交互、关注页多选二级菜单“批量取消关注”二次确认实机截图验收通过，0 致命 logcat |\n| **Android 平板 / 折叠屏** | 与手机共用 APK，同步包含 #374、#375 与 #377 | 宽屏与窄屏 2x 大字号 Widget 测试全绿，长时间平板真机测试待完成 |\n| **Android TV** | 与手机共用 APK，“关注 -> 排序 -> 筛选并整理”同步支持带 `showTvConfirm` 二次确认的“批量取消关注”（#375） | 自动化回归全绿，实体电视 [未实测] |\n| **Windows x64** | 同步修复 #374（多画面与单房间译文弹幕恒定流引用及轻量 `hwdec-current` 探针）并支持关注页安全批量取消关注（#375） | GitHub Actions 与本机 Windows x64 构建及 16 包门禁验证通过 |\n| **Linux x64** | 同步修复 #374、落地 #375 与 `hive_ce 2.28.2` 升级 | WSLg / Linux x64 构建及 16 包全量自动化测试验证通过 |\n| **macOS / iOS / iPadOS** | GitHub Actions `macos-26` 构建 iOS/iPadOS IPA 与 macOS 通用包，同步包含 #374 / #375 / #377 全部改进 | `macos-26` CI 产物构建与签名校验通过，本地 Apple 真机 [未实测] |\n\n---\n\n## 本版核心修复与改进\n\n### 1. 彻底修复多画面下“仅译文 / 双语”弹幕中途消失与点开底栏清屏（#374）\n- **根因根治**：Dart `StreamController.broadcast().stream` 每次 getter 读取都会分配新 `_ControllerStream` 包装对象（`a == b` 为 `true` 但 `identical(a, b)` 恒为 `false`）。此前 `MultiviewCellDanmaku` 与单房间视图使用 `!identical(...)` 比对源流，导致翻译宿主状态通知、播放状态刷新或打开多画面底栏触发重绘时误重建中继流并调用 `DanmakuOverlay._clear()` 清空在飞弹幕。\n- **双保险修复**：`MultiviewController` 与 `LiveRoomController` 统一缓存恒定引用 `Stream<LiveMessage>` / `Stream<LiveRetraction>`；多画面格子弹幕层统一迁移至保序防抖的 `TranslatedDanmakuRelay` 并改用 `_boundSource != raw` 判定；同时将 `MultiviewCellTranslationBinding` 的硬件解码检测升级为单属性轻探针 `HardwareDecodeStatusSource`（对齐单房间低开销路径）。\n\n### 2. 修复华为鸿蒙“卓易通”等虚拟化 Android 容器误报无网络导致直播与局域网源加载失败（#377）\n- 在“卓易通”、WSA、Waydroid 等虚拟化 Android 容器中，虚拟桥接网卡虽可正常收发局域网与外网流量，但容器 `ConnectivityManager` 常不汇报标准 Wi-Fi/蜂窝传输能力（返回 `ConnectivityResult.none`），导致旧版 `MobileDataNotice.precheck` 直接抛出离线异常拦截热门、分区及 IPTV 局域网源请求。\n- `network.dart` 新增零外部流量的本机网卡单播地址兜底检测（`resolveNetworkKind` + `NetworkInterface.list`）：当插件上报 `none` 时自动检查是否存在非回环、非链路本地（排除 `127.0.0.0/8`、`169.254.0.0/16`、`fe80::/10`）的有效单播 IPv4/IPv6 地址——真飞行模式下依然准确判离线，虚拟化容器内自动放行局域网与互联网请求。\n\n### 3. 关注页收敛落地防误触“批量取消关注”（#375 `SCOPED_ACCEPT`）\n- **克制入口设计（零窄屏拥挤、零浏览页污染）**：拒绝在热门/分区/历史等浏览页铺设常驻批量取消按钮；仅在**关注页多选底栏右侧 `更多` 二级菜单**（独立抽出 `FavoriteSelectionBar`，拆薄 `favorite_page.dart`）以及全端（含 Android TV）**“筛选并整理”面板**新增危险操作项“批量取消关注”，与“移除标签”、“取消特别关注”严格物理隔离，补齐全部 15 种界面语言翻译。\n- **强制二次确认与单事务原子清理**：点击后强制弹出红色警示确认框（展示精确房间数，默认聚焦“取消”）；确认后通过 `LiveStore.unfollowRooms` 单事务原子删除所选关注、紧缩保留剩余关注顺序，并同步清理已取关房间的标签映射（`room_tags`）与单房间开播提醒键（`liveAlertRoomKeys`）。\n\n### 4. 确立实事求是的严格 Issue / PR 评审规范、依赖全量升级与历史死文件清理\n- **反盲目迎合评审机制**：在 `MAINTENANCE.md`、`CONTRIBUTING.md`、`AGENTS.md`、`docs/guides/AI_MAINTENANCE_GUIDE.md` 与 Issue/PR 模板中正式确立四级分流裁决规范（`ACCEPTED` / `SCOPED_ACCEPT` / `DEFERRED` / `DECLINED` 与 `REQUEST_CHANGES`），明确 4 画面硬解上限、平台风控防封禁、UI 布局密度、破坏性操作二次确认、WebDAV 凭据零信任隔离与反巨石文件（新建 `<= 400` 行、`> 800` 行存量文件净增 `> 50` 行须先拆分子模块）硬红线。\n- **依赖 100% 最新与仓库深度瘦身**：升级 `hive_ce` 至 `^2.28.2`（`check_latest` 全部 91 项依赖与工具链 0 落后）；彻底删除 `fixtures/` 下 34 个早期 3.x 一次性迁移死脚本 `legacy_expected.*`（净减 40,711 行冗余代码），修复 `fixtures/` 与 `third_party/*/PURELIVE_PATCH.md` 遗留文档引用并纳入 `tools/ci/check_repo_hygiene.py` 永久护栏；16 包全量 `scripts/gate.sh --all`、Rust `purelive_tinyasr`（36 + 2 项）与 Python 门禁测试（128 + 19 项）全绿，Astra 6.3 `xhigh` 分片终审签发 `ALL_SHARDS_NO_BLOCKING_DEFECTS`。",
+          "size": 71041706
+        },
         {
           "version": "6.1.2",
           "date": "2026-12-30T17:24:58Z",
@@ -1340,17 +1347,25 @@
       "bundleIdentifier": "com.kaichuan.bilifast",
       "category": "entertainment",
       "developerName": "KaiC",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
       "minOSVersion": "26.0",
       "name": "BiliFast",
-      "size": 19785700,
+      "size": 19801356,
       "subtitle": "还是熟悉的味道，就是快了亿点点",
       "tintColor": "#FB7299",
-      "version": "1.6.2-1",
-      "versionDate": "2026-12-20T10:01:04Z",
+      "version": "1.7.0-1",
+      "versionDate": "2026-12-31T04:44:46Z",
       "versions": [
+        {
+          "version": "1.7.0-1",
+          "date": "2026-12-31T04:44:46Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa",
+          "localizedDescription": "## 更新内容\n\n- iPad 全新布局，双指开合即可进出全屏\n- iPad 新增直播、热门和消息\n- 离线缓存支持排序，收藏夹可单独关闭自动缓存\n- 非全屏也能查看视频章节\n- 关闭竖屏模式后，竖屏视频全屏不再变横屏\n- 修复底栏图标变糊、全屏手势失灵、iPad 评论图片显示不全等问题\n\n感谢 @checkpoint1112 的反馈（#24）和 @zzzazaki 的反馈（#35）\n\n安装方法见 [README](https://github.com/KaiC5504/BiliFast#-%E5%AE%89%E8%A3%85)",
+          "size": 19801356,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.6.2-1",
           "date": "2026-12-20T10:01:04Z",
@@ -1382,14 +1397,6 @@
           "minOSVersion": "26.0",
           "size": 19391555,
           "version": "1.5.0-4"
-        },
-        {
-          "date": "2026-12-02T10:42:06Z",
-          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-3/BiliFast-1.5.0-3.ipa",
-          "localizedDescription": "## 更新内容\n\n- 新增视频章节和 Hi-Res 无损音质\n- 竖屏视频：评论和简介改为底部面板，相关视频可连续观看\n- 收藏夹支持缓存全部，新增收藏后自动缓存\n- 细节优化\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
-          "minOSVersion": "26.0",
-          "size": 19380512,
-          "version": "1.5.0-3"
         }
       ]
     },
@@ -3578,17 +3585,25 @@
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "category": "games",
       "developerName": "kuscholar",
-      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "localizedDescription": "Run Valve’s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. Experimental; requires iOS 26+, JIT, and user-provided Steam files.",
       "minOSVersion": "26.0",
       "name": "iDeck",
-      "size": 173289418,
+      "size": 61517171,
       "subtitle": "Steam Big Picture on iPhone and iPad",
       "tintColor": "#50D0F0",
-      "version": "0.1.3-alpha.8",
-      "versionDate": "2026-12-26T17:25:18Z",
+      "version": "0.2.0-beta.1",
+      "versionDate": "2026-12-31T06:01:52Z",
       "versions": [
+        {
+          "version": "0.2.0-beta.1",
+          "date": "2026-12-31T06:01:52Z",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
+          "localizedDescription": "**[Download the Build 810 IPA](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa)** · [Checksums](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SHA256SUMS) · [Source guide](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SOURCE-ACCESS.md) · [Credits](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/CREDITS.md)\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\n## Before you install\n\nKeep your Alpha 8 installation and back up your saves. **Logins and saves do not transfer automatically.** If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is `8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e`.\n\n## Installation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose **Install Steam**. Connect LocalDevVPN, tap **Pair in iDeck** and allow local network access. Open **Settings → Privacy & Security → Developer Mode** and choose **Pair with DroidDeck**. The name comes from the pairing helper. If it does not appear after you first allow local network access, return to iDeck and tap **Pair in iDeck** again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nBuild 810 received a positive hands-on report after an in-place upgrade. A clean install and five consecutive game sessions have not been verified for this build.\n\n## Credits and licenses\n\nThanks to Kurt Himebauch and the [DroidDeck-iOS contributors](https://gitlab.com/droiddeck/DroidDeck-iOS/-/tree/59ea9b4ab5e0a7c77fd4dde6e756d020215ee4fb) for the host, pairing, client integration, controller transport and Windows runtime. Thanks also to [Madeira](https://github.com/willfaust/Madeira) and the Wine, FEX, DXMT, Mesa and Proton contributors. iDeck is independently maintained. Component notices are available under **Runtime diagnostics → Credits and licenses**.\n\nThe included Windows runtime uses Proton’s Steam helper and compatibility bridge. The [Proton notices](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/Runtime-Proton.txt) include Valve’s BSD terms and the [Steamworks SDK agreement from the lsteamclient directory](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/LICENSE.lsteamclient). Each component retains its own terms. Steam is downloaded directly from Valve. iDeck is independent of Valve and Apple.\n\n## Sources and notices\n\nStart with the [source guide](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SOURCE-ACCESS.md) for pinned upstream revisions and separately obtained inputs. Use the archives below alongside the [tagged app source](https://github.com/kuscholar/iDeck/tree/v0.2.0-beta.1).\n\n| Attachment | Contents |\n| --- | --- |\n| [iDeck-0.2.0-build810-native-sources.tar.gz](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-native-sources.tar.gz) | iDeck application sources, host, helper extension, upstream source, display and controller support, build, packaging and local signing instructions |\n| [iDeck-0.2.0-build810-runtime-source.tar](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-runtime-source.tar) | The selected runtime source trees, patches, lock records, setup and restoration scripts |\n| [iDeck-0.2.0-build810-wine-recipes.tar.gz](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-bu",
+          "size": 61517171,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.3-alpha.8",
           "date": "2026-12-26T17:25:18Z",
@@ -4949,7 +4964,7 @@
       "bundleIdentifier": "dev.bilisail.bilisail",
       "category": "entertainment",
       "developerName": "CKopoer",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
       "name": "BiliSail",
@@ -4957,12 +4972,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
       ],
-      "size": 49308789,
+      "size": 49553154,
       "subtitle": "专注观看体验的跨平台 Bilibili 第三方客户端",
       "tintColor": "#F06080",
-      "version": "1.3.4",
-      "versionDate": "2026-12-27T07:27:33Z",
+      "version": "1.3.5",
+      "versionDate": "2026-12-30T14:49:20Z",
       "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-30T14:49:20Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新**\r\n\r\n**BiliSail 1.3.5+0 · 原生视频分层、画面增强与首页自定义 ⛵**\r\n\r\n本次汇总自 1.3.4+7 以来的更新。支持的设备可将点播画面与弹幕、字幕和控件分层显示。看番时可以开启 Anime4K 超分辨率，横放平板看竖屏视频也能保持横屏。首页标签支持隐藏和排序，评论与动态可分别过滤关键词和带货内容。\r\n\r\n**🎬 视频输出与画面增强**\r\n\r\n- **原生独立分层** Windows、macOS、iOS、Android 11 及以上和 Linux Wayland 支持在兼容设备上分层播放。新安装或旧版没有保存输出偏好时默认启用，升级会保留已保存的选择，包括「兼容渲染」。软件解码时暂用兼容渲染，Linux X11 沿用原有输出。\r\n- **画面异常时切换输出** 在「设置 → 画质与声音 → 视频输出」中选择「兼容渲染」，重新打开视频即可生效。Android 对应选项为「Android 视频输出」。在线点播失败时，播放器也会提示尝试更换「优先视频编码」或视频输出方式。离线文件只提示切换输出。\r\n- **Android HDR 直出** Android 14 及以上设备在硬解和屏幕支持时，可将音视频分轨的 HEVC HDR 画面直接输出到独立视频层。检测未通过时沿用原有渲染方式，HDR 截图保存为 SDR 图片。\r\n- **Anime4K 超分辨率** 在「画质与声音 → 画面增强」选择「效率」或「画质」，增强动画线条和放大后的细节。选定档位后默认只对番剧和国创自动开启，可取消这一限制。播放器内也能临时调整当前视频的档位，换 P 或换集后恢复全局设置。\r\n- **实验性插帧** 支持显示同步时，可混合相邻帧来减轻运动抖动，快速运动时可能有重影。超分和插帧默认关闭，仅适用于兼容的 SDR 点播画面。Android 使用独立视频层时，请在打开视频前启用画面增强，或改用兼容渲染。\r\n- **起播与清晰度** Windows 可直接在独立视频层起播，减少首帧等待，密集弹幕改为批量绘制。修复部分设备因临时播放列表写入失败而打不开媒体的问题。按原分辨率显示时对齐屏幕像素，减少居中或界面缩放引起的模糊。[反馈 #287](https://github.com/CKopoer/BiliSail/issues/287) · [反馈 #296](https://github.com/CKopoer/BiliSail/issues/296)\r\n\r\n**📱 全屏与播放页操作**\r\n\r\n- **全屏方向** 手机默认按视频方向全屏，平板和折叠大屏沿用应用方向。可在「播放与进度 → 全屏方向」指定横屏或竖屏，也能在全屏的「播放配置 → 播放」中临时调整。临时选择在换 P、换集和连播时保留，退出全屏后清除。[反馈 #290](https://github.com/CKopoer/BiliSail/issues/290)\r\n- **移动端播放导航** iOS 单、双标签播放页移除额外的固定标题栏。Android 和 iOS 的「返回」「回到主页」随播放器控件显隐。双标签下，点「回到主页」可保留播放页并切回浏览页，非全屏时点「关闭播放」可直接结束播放，无需逐条返回。[反馈 #299](https://github.com/CKopoer/BiliSail/issues/299)\r\n- **加载失败操作** 手机和平板加载播放页详情失败时，可在提示下方直接返回或回到主页，支持重试的页面也会显示「重试」按钮。\r\n- **精选与上下滑** 全屏时可用快捷键打开、切换或收起简介和评论。重新打开同一视频的评论面板时，保留已加载的内容与阅读位置。修复「还原画面」按钮被遮挡后无法点击的问题。[反馈 #280](https://github.com/CKopoer/BiliSail/issues/280) · [反馈 #286](https://github.com/CKopoer/BiliSail/issues/286)\r\n\r\n**🧭 首页、标签与外观**\r\n\r\n- **首页标签管理** 在「设置 → 导航与布局 → 首页标签管理」或快速设置中，可隐藏热门、直播、精选等入口，拖动手柄或点击箭头调整顺序。窄屏和宽屏共用显示开关，首页顶部、动态顶部、底栏和侧边栏的顺序可分别保存。首页、推荐、动态和我的始终显示，位置可调。[反馈 #297](https://github.com/CKopoer/BiliSail/issues/297)\r\n- **多标签拖动排序** 鼠标拖动标签图标或标题，触屏长按后拖动。工作区首页固定在首位。排序不会切换页面或打断播放，重启应用后不保留本次顺序。\r\n- **中性深灰主题** 可在「外观与显示 → 应用主题」或快速设置中预览并选择「中性深灰」。「跟随系统」在深色模式下仍使用原来的蓝灰配色。\r\n\r\n**💬 内容过滤、弹幕与直播**\r\n\r\n- **评论与动态过滤** 在「设置 → 推荐与过滤 → 评论与动态过滤」中，可分别设置关键词和带货屏蔽开关。楼中楼回复、转发的原动态和商品卡片也在过滤范围内。默认关闭，保存后立即筛选已加载的内容。\r\n- **推荐关键词扩容** 标题和分区各可保存 256 个关键词，UP 主名称可保存 1000 个。升级保留原有词表。设置页显示总数和前 3 个关键词，点开可编辑完整列表。\r\n- **桌面小窗弹幕** 视频、精选和直播小窗都能显示弹幕。字号随窗口缩小，还原后恢复原字号。小窗与普通播放页共用弹幕开关。[反馈 #281](https://github.com/CKopoer/BiliSail/issues/281)\r\n- **直播醒目留言** 在「设置 → 弹幕 → 直播间」开启「长期保留 SC」后，倒计时结束仍可查看本次观看期间最近的 100 条留言。已撤回的留言会移除，换房或切换账号后清空。此项默认关闭。\r\n\r\n**🖥️ 平台与界面修复**\r\n\r\n- **Windows 媒体键** 可在「播放与进度 → 开始播放」关闭默认开启的「系统媒体控制（SMTC）」。关闭后，哔帆退出系统媒体面板，停止响应键盘和耳机的系统媒体键，应用内快捷键仍可用。[反馈 #279](https://github.com/CKopoer/BiliSail/issues/279)\r\n- **macOS 双标签播放窗** 「返回」和「回到主页」移到播放器左上角，全屏时也可使用。回到主页会保留播放窗并切回浏览页。\r\n- **Android 启动与直播** 减少启动时因等待系统响应而停留在应用图标的情况。读取本地设置超过 5 秒时，可重试或导出日志。修复主播开始或结束 PK 时直播画面比例可能异常的问题。[反馈 #293](https://github.com/CKopoer/BiliSail/issues/293)\r\n- **界面缩放** 修复调整界面缩放后，滚动长专栏再选取文字时位置偏移的问题，以及 Android TV 全屏画面四周可能出现的黄色细框。[反馈 #284](https://github.com/CKopoer/BiliSail/issues/284)\r\n- **项目主页与 iOS 软件源** 可在[项目主页](https://ckopoer.github.io/BiliSail/)按设备查找安装包。iPhone 和 iPad 用户可用 Safari 打开[安装与更新](https://ckopoer.github.io/BiliSail/#ios)，通过 SideStore 或 LiveContainer 添加软件源。软件源跟随最新正式版。\r\n\r\n完整更新范围：[v1.3.4+7 → v1.3.5+0](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B7...61babb21f5c53f066240e2690e5e80092ab9f872)\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📦 构建与安装说明**\r\n\r\n- 源码提交：61babb21f5c53f066240e2690e5e80092ab9f872\r\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/52770338351) 中所列的来源构建产物。\r\n- BiliSail-1.3.5+0-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\r\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\r\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\r\n- macOS 分别提供 Apple Silicon",
+          "size": 49553154
+        },
         {
           "version": "1.3.4",
           "date": "2026-12-27T07:27:33Z",
@@ -5479,17 +5501,25 @@
       "bundleIdentifier": "com.huami.facet",
       "category": "utilities",
       "developerName": "huamidev",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
       "minOSVersion": "16.0",
       "name": "Facet",
-      "size": 4244344,
+      "size": 4244297,
       "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
       "tintColor": "#1C1C1E",
-      "version": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
+      "version": "0.4.9",
+      "versionDate": "2026-12-31T03:08:20Z",
       "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-31T03:08:20Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
+          "size": 4244297,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.4.8",
           "date": "2026-12-30T20:09:16Z",
@@ -5520,14 +5550,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.0/CHANGELOG_ZH-CN.md)\n\n## [0.4.0] - 2026-12-29\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- **WeType (微信输入法) Skin** (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import `.zip` skin packs, separate light/dark configs, automatic backup and one-tap restore.\n- **System Font replacement**: replace the system font (iOS 27 compatible).\n- **SpringBoard tweaks**: status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings.",
           "size": 3953348,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.2.6",
-          "date": "2026-12-20T17:15:54Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOG_ZH-CN.md)\n\n### Highlights\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): disables the 10-minute automatic revert back to “Contacts Only” via `OverrideTimeLimitEveryoneMode` in `com.apple.sharingd.plist` across all regions (including Mainland China models) — **takes effect immediately with no reboot or respring required**, with optional immediate “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing Unlock** (Tools → Watch Pairing): bidirectional `NanoRegistry` compatibility unlock (`maxPairingCompatibilityVersion`, `minPairingCompatibilityVersion`, `minPairingCompatibilityVersionWithChipID`, `minQuickSwitchCompatibilityVersion`, and EOL chip-ID blocklist reset) so lower-iOS iPhones can pair newer watchOS models without updating iOS, and newer iOS can revive retired Apple Watch models (existing Watch data preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card plus binary-verified `.GlobalPreferences` switches (**no KRW needed; applies on Refresh SpringBoard**) — including **per-surface specular rim removal** (Dock only, Folders only, Widgets only, or everywhere while keeping glass refraction), clear-glass drop-shadow removal, classic Dock fallback, flat icons, **forcing Liquid Glass onto older SDK apps**, **overriding developer `Info.plist` Liquid Glass opt-outs (`IgnoreSolariumOptOut`)**, and custom highlight/border opacity sliders.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): inspects `com.apple.CarPlayWallpaper` Dark & Light `.cpbitmap` cache slots, previews current wallpapers, and replaces single or batch Dark/Light slots in place at exact native dimensions (reconnect CarPlay to apply; untouched backups kept automatically).\n- **Verified iOS 27.0+ System Tweaks** (apply on Refresh SpringBoard): **numeric cellular RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center**, **permanent “No SIM Card Installed” alert suppression**, **force all apps to support window resizing**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notifications during screen sharing, haptic tap on Raise to Wake, and unlock hidden internal system widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with durable backups and readback verification, save themes locally, and restore original artwork.\n- **Wallet Card Face 50+ built-in gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, one-tap bulk apply across all Wallet cards, and `.json` skin pack import/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary/secondary SIM badge labels (#68), named status bar presets, full settings/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Hardening & Fixes\n\n- **Boot-safe system file write hardening**: added strict per-key `SystemStatus.framework` subclass preflight validation and live `STStatusBarData` unarchive verification before touching `StatusBarOverrides.archive`, eliminated premature `O_TRUNC` across file writers, and added transactional byte-for-byte readback verification with automatic rollback on mismatch.\n- **Accurate per-domain activation & live reload**: automatically posts Darwin reload notifications after plist edits — AirDrop activates immediately, Camera and Safari switches apply on app relaunch, and Liquid Glass / System Tweaks offer one-tap Refresh SpringBoard.\n- **Fixed iOS 17 / 18 `NSFileProviderErrorDomain -1005` on Library grants** (#66, #69, #81) via automatic PhotosFileProvider fallback.\n-",
-          "size": 2607200,
           "minOSVersion": "16.0"
         }
       ]
@@ -6233,17 +6255,25 @@
       "bundleIdentifier": "com.cupo.x",
       "category": "entertainment",
       "developerName": "kbykb",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.39/CupO-X-v1.0.39-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.41/CupO-X-v1.0.41-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "CupO-X",
-      "size": 17139114,
+      "size": 17157326,
       "subtitle": "影音娱乐 · 上游 kbykb",
       "tintColor": "#4E8DF5",
-      "version": "1.0.39",
-      "versionDate": "2026-12-30T15:33:41Z",
+      "version": "1.0.41",
+      "versionDate": "2026-12-31T06:33:12Z",
       "versions": [
+        {
+          "version": "1.0.41",
+          "date": "2026-12-31T06:33:12Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.41/CupO-X-v1.0.41-ios-unsigned.ipa",
+          "localizedDescription": "**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.40...v1.0.41",
+          "size": 17157326,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.39",
           "date": "2026-12-30T15:33:41Z",
@@ -6274,14 +6304,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
           "localizedDescription": "## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
           "size": 17039623,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-26T16:57:53Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
-          "localizedDescription": "## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-          "size": 17035161,
           "minOSVersion": "15.0"
         }
       ]
@@ -6703,17 +6725,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 22949347,
+      "size": 23171093,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.24",
-      "versionDate": "2026-12-30T08:05:11Z",
+      "version": "0.4.25",
+      "versionDate": "2026-12-31T05:55:41Z",
       "versions": [
+        {
+          "version": "0.4.25",
+          "date": "2026-12-31T05:55:41Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.25-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.25-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音「我的」主页、「同城」、同音乐作品、保存命名模板与听抖音省电（Android & iOS）** Android 新增抖音 / TikTok「我的」个人主页，支持编辑个人资料与作品隐私权限（#1702）；新增抖音「同城」频道，支持 IP 定位与手动切换城市（#1860）；短视频补齐精确到秒的发布时间与 IP 属地（#1865），修复搜索页视频弹幕与顶栏重叠（#1864）；右下角音乐新增「查看同音乐作品」并支持连续上下滑刷看（#1886）；抖音 / Twitter / 插件保存视频、图片与封面支持自定义命名模板（#1890）；修复浅色主题首页封面未加载时闪近白底（#1881）。修复「听抖音」（及番茄 / 喜马拉雅音频通道）暂停后前台服务与定时器未退出导致后台持续耗电（#1899），并优化手机息屏与后台无用轮询。\n- **红果家庭多账号、MyTV 竖版选台、央视直播花屏修复与 TV 遥控体验（Android & Android TV）** **红果短剧** 支持家庭多账号保存与切换，追剧、收藏、续播进度与云端回写按账号完全隔离（#1885）；安卓 / TV 短剧播放器面板内置倍速切换（#1852），同步对齐临近片尾原进度续播（#1895）与漫剧出品方标识（#1855）。**Android TV** 各模式从右侧按左键返回侧栏时精准回到当前频道不再乱跳（#1897），修复客厅伴侣配对输入配对码重复吞字与删除（#1861）。**MyTV** 手机 / 平板影视直播选台改为「左分组、右频道」竖版双栏菜单（#1884），手机端源列表直接提供内置本地 T3 引擎（#1875），支持影视仓多仓切换（#1849）并修复 T3 初始化失败崩溃（#1862）；修复 **央视直播（MyTVLive）** 手机与电视端 H5E 加密流斜条纹花屏（#1877）。\n- **本机直接网页/扫码登录、插件快捷安装卸载与平台补齐（Android & iOS）** Android 与 iOS 全面支持按内核声明在本机完成各平台网页登录，并新增虎牙、斗鱼扫码登录与经海外代理打开 YouTube 登录页；Android 手机端「切换平台」面板新增「+ 安装插件」快捷入口，支持长按插件拖至顶部垃圾桶二次确认卸载（#1908），知乎问题详情页每个回答的赞同/收藏/评论操作栏改为固定在对应回答底部不再随页面滚动悬浮（#1909）。Android 与 iOS 接入 YouTube 直播 DVR 进度条回看（#1863）；iOS 修复人人视频播完自动切下一集（#1854）；Android 封面加载不再阻塞等待 HEIF 探测（#1873），系统密钥库或解码器无响应时内核照常启动（#1878），全局搜索不再显示已隐藏平台（#1876）。\n- **共享核心升级（Android & iOS）** 内置 **看剧AI（`kanju 0.1.0`）**（#1604）、**PandaTV** 聚合直播与直连重试（#1770）、**MyTwitter 0.1.6**、**MyWebDAV `.nomedia`（#1856）** 与缩略图（#1846）、插件市场下载前能力/版本校验（#1902、#1907）、B 站 CDN 加速开关持久保存（#1868）与人人收藏完整展示（#1850）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.25-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 23171093,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.24",
           "date": "2026-12-30T08:05:11Z",
@@ -6744,14 +6774,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa",
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.20-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.20-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **自定义应用图标、按平台无痕与 WebDAV 自动同步（Android & iOS）** 设置页新增「应用图标」，支持在 10 个内置模式图标间自由切换（Android 通过 `activity-alias` 保留原桌面快捷方式并同步更换 TV 横幅，iOS 内置 9 套备用图标，#1650）。新增「按平台设置无痕模式」（Android 手机 / 平板 / TV 与 iOS 同步补齐，iOS 同步补齐无痕总开关，#1645）；双端支持坚果云 / WebDAV 自动双向同步，并接入 `MyWebDAV`、`MyAcFun`、Kick、SOOP 与插件文件夹浏览、多集批量下载及小红书三行标题（#1668 #1671 #1288）。\n- **抖音短视频交互与评论区全面升级（Android & iOS）** 同一视频评论区关闭再打开记忆列表与滚动位置（#1684）；竖屏打开评论时上方视频自动缩入 / 上推至可视区不再被遮挡（#1686）；评论顶栏新增可点击的「大家都在搜」（#1683）；设置新增「左滑进入作者主页」开关，关闭后画面中间左右滑直接拖进度条（#1689）。视频底部文案下新增「合集 · 名称 · 第 N 集」入口条支持选集连播（#1687）与官方「内容由 AI 生成」声明提示（#1685）；新增「过滤图文」（#1681）与「隐藏作者与标题」（保留右侧栏，#1673），推荐流弹幕默认贴屏顶并支持切回顶栏下方（#1639）。Android 手机新增左滑进入作者主页跟手推入动画（#1660），修复「我的」关注列表为空、作者页合集为空、本人主页缺失作品及卡片重复时长角标（#1658 #1655 #1657 #1664）；修复 iOS 伴侣同步误清本机抖音登录（感谢 @dowevip，#1629）。\n- **红果、番茄、YouTube、TikTok 与伴侣同步修复（Android & iOS）** 红果短剧修复全屏返回刷剧流回到当前集（#1654）、伴侣同步不再回灌已删记录并补齐手机端长按删除（#1679）、接入官方同 IP 关联与「出品方 / 看完」筛选（#1626 #1651），TV 端支持追剧更新提醒与自动连播未看集；番茄小说支持自定义书源，漫画支持章节离线下载（#1652）。YouTube 与 TikTok 支持标题 / 评论自动翻译（#1651）；YouTube 双语字幕优先匹配实际语音轨并按语言分行合并（#1669），同步受益于 SABR `poToken` 后台提前刷新（#1642）。\n- **Android 播放稳定性与界面修正** 修复网盘 MKV 等单文件片源遇瞬时 502 时因 PGS 字幕轨提前报错导致有缓冲仍中断（#1640）；修复 Android 伴侣页与诊断信息「上次同步」显示 UTC 慢 8 小时的问题（#1677）；同步对齐 Android 手机端顶栏、模式切换与短视频控件布局（#1632 #1644 #1646）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.20-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
           "size": 22596887,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.19",
-          "date": "2026-12-26T11:56:04Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.19/mydouyin-ios-0.4.19-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.19-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.19-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **双端 DLNA 投屏、本地插件安装与插件声明式播放（Android & iOS）** Android 与 iOS 播放页新增局域网 DLNA 投屏到电视（长视频、懂片帝、直播点顶栏电视图标，短视频从「更多」或分享面板进入，支持局域网代理转发，#1587）。手机端支持从桌面客厅伴侣一键同步本地插件，或在「设置 → 插件市场」直接选本地 `.zip`（iOS 同时支持 `.mdp`）安装与卸载（#1215）；同步支持插件 `apiVersion: 2` 的竖向连播、画面适配、隐藏标题与「相关推荐」（#1449）。\n- **抖音、TikTok、红果与知乎升级（Android & iOS）** 抖音「仅竖屏」优先拉取竖屏占比更高的 App 推荐流，双端起播持续预取减少卡「正在加载更多」，iOS 同步补齐「推荐画幅（不限 / 仅竖屏 / 仅横屏）」设置（#1583）。修复手机端抖音验证码拖动滑块时页面漂移与搜索弹窗误关（#1507），以及登录期间后台并发读取覆盖新登录的问题（#1590）。修复手机端 TikTok 评论一直误提示需 PC 客厅伴侣验证的问题，支持本机独立加载评论、回复与本机验证重试（#1616）；TikTok 与 YouTube 评论支持一键「翻译 / 查看原文」（#1605）。红果短剧新增「分类」全片库多维筛选与翻页频道（#1582），「追剧」显示连载/完结与预约上新提醒（#1589 #1595）；知乎回答页支持向下连续滚动阅读同问题下一回答（#1585）。\n- **Android 手机 / 平板与 TV 修复** Android 手机修复深色页状态栏图标颜色与媒体通知图标（#1607）、竖屏抖音频道标签独立成行（#1606）、从作者主页返回回到原视频（#1593）。Android & iOS 懂片帝等插件支持详情页与播放页写入「本地收藏」（#1586）；MyTV 直播支持直接弹窗切换直播源（#1601）；「继续观看」优先秒出本地历史再合并远端源（#1599）。Android TV 修复 T3 引擎因插件弹窗崩溃（#1611），长视频播放页新增「画面比例」（#1609）与 MKV 内封字幕选择（#1610）。\n- **iOS 专属补齐** 平台切换栏改为单行横向滚动（#1575）；聚合直播新增列表视图、iPad 紧凑卡片、画上弹幕与关注切房（#1579 #1580）；新增默认清晰度并在播放中延续已选清晰度（#1577）；红果追剧支持手动「检查更新」（#1578）；小红书、知乎、Reddit、虎牙、斗鱼与人人视频支持在各自页面独立登录（#1509）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.19-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "size": 18575129,
           "minOSVersion": "17.0"
         }
       ]
@@ -7149,12 +7171,20 @@
       "localizedDescription": "Provenance 的 Alpha 构建，采用独立 Bundle ID 的无扩展 iOS 包；预览版可能出现回归。\n\n上游项目：https://github.com/Provenance-Emu/Provenance",
       "minOSVersion": "17.0",
       "name": "Provenance Alpha",
-      "size": 828091710,
+      "size": 828006391,
       "subtitle": "多系统模拟器预览版",
       "tintColor": "#8458BB",
-      "version": "2026-12-30",
-      "versionDate": "2026-12-30T04:10:10Z",
+      "version": "2026-12-31",
+      "versionDate": "2026-12-31T05:00:01Z",
       "versions": [
+        {
+          "version": "2026-12-31",
+          "date": "2026-12-31T05:00:01Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "localizedDescription": "## Alpha Build `fb96238`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`fb96238`](https://github.com/Provenance-Emu/Provenance/commit/fb962385d2d5d86cfbb4ab93f1e54d11e4ab49df) |\n| **Built** | 2026-12-31 04:58 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52901485051) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nfb962385d [Agent] fix: prevent duplicate SwiftPM framework identifiers in focused apps (#4220)\n```\n\n### Merged PRs\n- #4220: [Agent] fix: prevent duplicate SwiftPM framework identifiers in focused apps\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.9 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 234.4 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n",
+          "size": 828006391,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2026-12-30",
           "date": "2026-12-30T04:10:10Z",
@@ -7185,14 +7215,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "## Alpha Build `4846ac6`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`4846ac6`](https://github.com/Provenance-Emu/Provenance/commit/4846ac6231d0a204f0a15178b5ccaa995d6f6910) |\n| **Built** | 2026-12-26 01:19 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51872186653) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n4846ac623 cheats scripts updates\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.8 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.3 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 234.4 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf | 138.6 KB |\n| freeintv | 693.4 KB |\n| fuse | 1.5 MB |\n| gambatte | 3.8 MB |\n| gea",
           "size": 827671747,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2026-12-24",
-          "date": "2026-12-24T00:36:30Z",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "localizedDescription": "## Alpha Build `22f6155`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`22f6155`](https://github.com/Provenance-Emu/Provenance/commit/22f61554df6773524a46df42f8fb6417c02913e7) |\n| **Built** | 2026-12-24 00:35 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51469204064) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n22f61554d build(deps): align getsentry/sentry-cocoa to 9.38.0 (#4132)\n```\n\n### Merged PRs\n- #4132: build(deps): align getsentry/sentry-cocoa to 9.38.0\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 107 |\n| **Support frameworks** | 99 (114.3 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 780.6 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 261.9 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 218.3 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\n### libretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.5 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf",
-          "size": 809673103,
           "minOSVersion": "17.0"
         }
       ]
