@@ -1920,17 +1920,25 @@
       "bundleIdentifier": "org.moviepilot.app",
       "category": "entertainment",
       "developerName": "jxxghp",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
       "minOSVersion": "17.0",
       "name": "MoviePilot",
-      "size": 34812597,
+      "size": 35072484,
       "subtitle": "MoviePilot 的 iOS 原生客户端",
       "tintColor": "#8844F6",
-      "version": "2.2.2",
-      "versionDate": "2026-12-28T23:56:38Z",
+      "version": "2.2.3",
+      "versionDate": "2027-01-01T02:25:01Z",
       "versions": [
+        {
+          "version": "2.2.3",
+          "date": "2027-01-01T02:25:01Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-unsigned.ipa",
+          "localizedDescription": "MoviePilot **2.2.3** 新增独立的媒体库入口，优化手机、平板和电视的浏览与播放体验。\n\n### 本次更新\n\n- 手机和平板的连接页可自动发现同一局域网内的 MoviePilot 服务。点选地址即可填入表单，支持手动输入。\n- 底部导航优先显示订阅。只有媒体库权限时，可直接从底栏进入媒体库。两项都有时，可从「更多」进入媒体库。「更多」没有可用项目时会变为「设置」。\n- 「我的」根据账号权限展示媒体统计、最近入库、整理趋势和下载器。详情页根据可用操作重新排列播放、订阅、收藏和搜索按钮。\n- 智能助手及其设置、订阅广场和日历分别遵循账号授权。常用工具仅供管理员使用。\n- 修复本地媒体库按字母跳转后无法继续向下加载的问题。\n- Android 增加播放内核选择，优化电视端播放器的遥控器焦点和分栏搜索。\n\n请配合支持独立媒体库权限的 MoviePilot V3 后端使用。升级后，已有账号默认保留媒体库和播放权限，分库授权及播放限制继续生效。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.3` | `MoviePilot-2.2.3-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.3` | `MoviePilot-2.2.3-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.3` | `MoviePilot-2.2.3-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.3` | `MoviePilot-2.2.3-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.3` | `MoviePilot-2.2.3-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.3` | `MoviePilot-2.2.3-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 9+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.3` | `MoviePilot-2.2.3-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.3` | `MoviePilot-2.2.3-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.3` | `MoviePilot-2.2.3-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `62`（Android 版本代码 `2020362`，HarmonyOS 版本代码 `2020362`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[b97cf86771f8971c86a04e27c30596b2527d9589](https://github.com/jxxghp/MoviePilot-App/commit/b97cf86771f8971c86a04e27c30596b2527d9589)。",
+          "size": 35072484,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-28T23:56:38Z",
@@ -1961,14 +1969,6 @@
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-unsigned.ipa",
           "localizedDescription": "MoviePilot **2.1.6** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **修复 STRM 蓝光原盘播放问题**，解决部分影片只播放片头、时长异常或无法拖动的问题。三端会按正片播放列表读取章节和跨片段进度。远程蓝光 ISO 需支持分段读取且未加密，Android 需使用 arm64 设备。\n- **简化播放设置**，Android 统一使用 MPV，鸿蒙统一使用 IJK。播放视频、音乐和语音时无需选择内核，视频仍可调整软硬解码、画质、音轨和字幕。\n- **新增媒体收藏**，在详情页收藏影片后，可从发现页「我的收藏」查看全部并翻页。修复了多台媒体服务器条目混淆、取消收藏后条目重新出现和 iOS 列表漏页的问题。\n- **优化发现页和底部导航**，优先展示已绑定媒体服务器的内容。修正 iOS 继续观看进度和底栏手动展开后的收起行为，改进鸿蒙的媒体库统计、音乐播放入口和观看标记刷新。\n- **改善连续播放**，修复 Android 和鸿蒙长时间播放 HLS 视频可能中断的问题，鸿蒙自动切换线路后会继续匹配弹幕。\n- **修复站点编辑和助手会话问题**，三端可以编辑部分选项留空的站点。Android 和鸿蒙查看只读助手会话时会提示新建对话。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.1.6` | `MoviePilot-2.1.6-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.1.6` | `MoviePilot-2.1.6-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Android（推荐）** | `2.1.6` | `MoviePilot-2.1.6-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.6` | `MoviePilot-2.1.6-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.6` | `MoviePilot-2.1.6-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `52`（Android 版本代码 `2010652`，HarmonyOS 版本代码 `2010652`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[9ab991c2c651bd78088f13e944737212068b2d6a](https://github.com/jxxghp/MoviePilot-App/commit/9ab991c2c651bd78088f13e944737212068b2d6a)。",
           "size": 33805525,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.1.5",
-          "date": "2026-12-22T02:16:07Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-unsigned.ipa",
-          "localizedDescription": "MoviePilot **2.1.5** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **更多与设置界面重构**。三端重构「更多」与设置首页，按五组聚焦分类对齐 Web 菜单结构；精简外观设置与插件详情入口，移除订阅页右上角重复的默认订阅规则入口，并统一 Android 与鸿蒙的下拉刷新交互。\n- **智能助手设置对齐 Web**。三端补齐供应商预设、字典、OAuth 授权、连接测试与 MCP 设置；改进历史会话恢复与提示卡片样式，支持撤回未发出的消息，并优化 iOS 输入栏按钮对比度与图片/文件原生选择器。\n- **插件市场与插件渲染**。原生插件市场支持刷新上游仓库并统一状态机；三端统一已安装插件的来源绑定与「关于与来源绑定」面板；优化插件卡片通透渐变，补齐动态 JSON 页面原生渲染、安全 CSS 解析与响应式栅格。\n- **搜索、发现与登录**。站点资源搜索支持流式实时展示结果；Android 发现页刷新补齐继续观看与最新入库，iOS 优化发现页顶部软边缘过渡；三端登录页重设计为一屏紧凑布局并统一连接页视觉。\n- **iOS 字幕与弹幕修复**。字幕改为先描边后填充，弹幕改为单图层先描边后填充，消除字形内部黑线污染；统一字幕字体、文件管理与蓝光光盘导入为 UIKit 原生选择器。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.1.5` | `MoviePilot-2.1.5-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.1.5` | `MoviePilot-2.1.5-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Android（推荐）** | `2.1.5` | `MoviePilot-2.1.5-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.5` | `MoviePilot-2.1.5-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.5` | `MoviePilot-2.1.5-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `51`（Android 版本代码 `2010551`，HarmonyOS 版本代码 `2010551`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[21ff8b31fe3a2f9fc7ed36406aa7d91405807aab](https://github.com/jxxghp/MoviePilot-App/commit/21ff8b31fe3a2f9fc7ed36406aa7d91405807aab)。",
-          "size": 33687885,
           "minOSVersion": "17.0"
         }
       ]
@@ -2354,17 +2354,25 @@
       "bundleIdentifier": "com.mori.downloader",
       "category": "utilities",
       "developerName": "coflyn",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
       "localizedDescription": "Save videos, photos and audio from TikTok, Instagram, YouTube, Twitter/X, Spotify, Apple Music, Pinterest, Facebook, Threads, Bandcamp, Pixiv, Bilibili, Douyin, RedNote, Reddit and TeraBox, with built-in tools for stream sniffing, audio extraction, image conversion and PDF compression. Everything runs on-device — no accounts, ads or tracking.",
       "minOSVersion": "14.0",
       "name": "Mori",
-      "size": 2337623,
+      "size": 2342454,
       "subtitle": "Client-side media downloader for 16 platforms",
       "tintColor": "#27282A",
-      "version": "4.10.0",
-      "versionDate": "2026-12-24T01:37:13Z",
+      "version": "4.10.1",
+      "versionDate": "2027-01-01T02:22:00Z",
       "versions": [
+        {
+          "version": "4.10.1",
+          "date": "2027-01-01T02:22:00Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "localizedDescription": "# What's New in Mori 4.10.1\n\nThis update repairs YouTube, Spotify, Facebook and Instagram downloads. If one of them stopped working for you in 4.10.0, please update.\n\n* **Mori is free**: Modified and resold copies are going around. Never pay for Mori, and only download it from https://github.com/coflyn/Mori/releases\n\n### Scraper Repairs\n\n* **YouTube**: Both servers work again. Server 2 moved to ytmp3s.sc, and when Server 1 refuses a copyrighted video, Mori goes straight to Server 2. Music videos can take up to half a minute to convert before the download starts.\n* **Spotify**: When SpotiDown asks for a browser check, Mori switches to SoundLoaders, also for single tracks of an album or playlist. Track and playlist titles are correct again on Server 2.\n* **Facebook**: If SnapSave fails or takes longer than 15 seconds, Mori reads the video from the public Facebook page.\n* **Instagram**: Server 2 now uses SnapSave, and posts are no longer titled \"InDown\".\n\n### Improvements\n\n* **Download All**: Follows your Concurrent Downloads setting up to 20. It used to stop at 5.\n* **Video Compressor**: Videos over 250 MB are accepted. The result can be up to about 500 MB.\n* **Tools**: Large results are saved in parts, so they use less memory.\n* **iOS**: The app uses the startup method that iOS 27 requires from apps built with its SDK.\n\n### Bug Fixes\n\n* **Gallery**: Photos saved one after another no longer go missing from the list.\n\n### Community\n\n* **Discord**: Ask questions and report problems at https://discord.gg/7e4zUg7z8x\n* **Play Protect**: GUIDE.md in the repository explains why it may flag Mori and how to check where your APK comes from.\n\n### Known Issues\n\n* **TeraBox**: Downloads can fail because the service Mori uses asks for a CAPTCHA.\n\n## Contributors\n\nEarlier release notes never listed the people who helped, so this list covers Mori from the start. Thank you!\n\n### Creator and maintainer\n\n@coflyn\n\n### Code and translations\n\n| Contributor | Contribution |\n| --- | --- |\n| @BunglonMewing | Gallery (#16) |\n| @iRELDevz | Share history, concurrent downloads and Bilibili part links (#23, #24) |\n| @iosrxwy | Simplified Chinese and extraction codes in share links (#26) |\n| @PedroFlores199 | Spanish translation (#30) |\n| @GoRaN9O | Kurdish translation (#34) and the language menu report (#33) |\n| @hrshappy | Renaming titles before download (#36) |\n| @anupamme | Security updates for dependencies (#4, #6, #9, #14) |\n| anupam-orbis | Security update for dependencies (#25) |\n| @Fahmi-XD | The TikTokIO scraper proposal (#2) |\n\n### Ideas and bug reports\n\n| Contributor | Report or idea |\n| --- | --- |\n| @Rippankaa | Automatic link detection (#3) |\n| @apippaizan-source | Ready-made Android builds (#7) |\n| @solarxcryptox | YouTube Shorts links and Facebook quality (#11) |\n| @GuZhi223 | Tracing the Douyin slideshow bug (#13) |\n| @ABCD2023 | Chinese for new users (#17) |\n| @daylight021 | Facebook downloads (#18) |\n| @FunkFeeder | YouTube Shorts (#20) and the Play Protect warning (#54) |\n| @angraf993 | Filename templates (#21) |\n| @nezrt | Download progress (#22) and long links pasted on Windows (#50) |\n| @1255942693-art | Saving to the iPhone photo library (#27), and the iOS zoom and Bilibili bugs (#31) |\n| @sytiiu and @qiyueliu | The black screen in LiveContainer (#48, #55) |\n| @fyv19 | Reddit downloads (#49) |\n| @super585 | File sizes and Facebook quality options (#52) |\n| @rezkianismu91-png | The crash on launch (#53) |\n\nCLI: Run `/update` in Mori CLI to get the same scraper repairs.\n\nFull Changelog: https://github.com/coflyn/Mori/compare/v4.10.0...v4.10.1",
+          "size": 2342454,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "4.10.0",
           "date": "2026-12-24T01:37:13Z",
