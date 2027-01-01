@@ -4,16 +4,23 @@
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "category": "entertainment",
       "developerName": "wzgrx",
-      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.5/PureLive-6.1.5-6106-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/wzgrx/PureLive/master/apps/pure_live/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "localizedDescription": "Pure Live: watch live streams from many platforms in one app.",
       "name": "Pure Live",
-      "size": 71129448,
+      "size": 71268007,
       "subtitle": "Pure Live live-stream aggregator",
       "tintColor": "#E74C3C",
-      "version": "6.1.5",
-      "versionDate": "2027-01-01T05:47:15Z",
+      "version": "6.1.7",
+      "versionDate": "2027-01-01T13:45:07Z",
       "versions": [
+        {
+          "version": "6.1.7",
+          "date": "2027-01-01T13:45:07Z",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
+          "localizedDescription": "# PureLive v6.1.7（构建 6108 · 全平台正式版）\n\n> 发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2 / Inno Setup 7.1.1 / sing-box 1.14.13\n>\n> **6.1.7 各端构建与验证范围**\n\n| 客户端 | 6.1.7 构建与功能 | 验证范围 |\n|---|---|---|\n| **Android 手机** | `arm64-v8a` 与 `armeabi-v7a` 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 `1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9`），落地 #395 在线更新源并发接入 GitHub 官方第一方 `/releases/latest` 实时元数据与 SHA-256 资产解析，以及 PR #397 飞行弹幕 GPU 位图烘焙与抗抖动对齐 | Redmi K90 ARM64 实测 `6.1.6 -> 6.1.7` 原签名覆盖升级（`adb install -r`）与清数据冷启动（`pm clear`），实机查验手机与 TV 模式下的「实时字幕与翻译」及「版本更新」焦点链路，0 致命 logcat |\n| **Android 平板 / 折叠屏** | 与手机共用 APK，同步包含 #395、#393 与 #396 全部改进 | 宽屏分栏与键盘焦点自动化回归全绿，长时间平板真机测试待完成 |\n| **Android TV** | 与手机共用 APK：**彻底修复「实时字幕与翻译」专页 3 项遥控器交互不一致与焦点丢失问题**（#393 `ACCEPTED`：全部开关统一为 `SettingsSwitchRow` `3px` 白色焦点框、全部滑块统一为按确认键才进入左右调值态的两阶段 `SettingsSliderRow`、补齐测速行/分段切换栏/预设胶囊/颜色圆点白色焦点框），并**修复「版本更新」页遥控器全屏白框抢焦与上下焦点顺序错误**（#396 `ACCEPTED`：打通「刷新 <-> 打开发布页面/下载并安装 <-> 更新日志滚动卡片」线性导航），同步包含 #395 更新检测根治 | TV 1080p / 4K 遥控器焦点遍历 Widget 测试与真机 TV 模式截图验收通过，实体电视 [未实测] |\n| **Windows x64** | **恢复双发 `PureLive-6.1.7-6108-windows-x64-setup.exe`（Inno Setup `7.1.1`，`PrivilegesRequired=lowest`，升级自动保留 `UserData` / `AppData`）与 `windows-x64-portable.zip`**（#394 `SCOPED_ACCEPT`），彻底打通 Windows 应用内一键下载校验并拉起安装器升级链路；同步包含 #395 多端同网更新检测一致性加固 | GitHub Actions Release 双产物构建、SHA-256 校验与 16 包全量自动化门禁验证通过 |\n| **Linux x64** | 同步包含 #395 在线更新第一方 `/releases/latest` 实时源与键盘/方向键焦点改进 | WSLg / Linux x64 16 包全量门禁、Rust `purelive_tinyasr` 与 Python 门禁全绿 |\n| **macOS / iOS / iPadOS** | GitHub Actions `macos-26` 构建 iOS/iPadOS IPA 与 macOS 通用包，同步包含 #395 在线更新检测加固 | `macos-26` CI 产物构建与严格代码签名校验通过，本地 Apple 真机 [未实测] |\n\n---\n\n## 本版核心修复与改进\n\n### 1. Android TV「实时字幕与翻译」遥控器焦点框、两阶段滑块与全控件焦点可达性统一（#393 `ACCEPTED`，感谢 `@pmkarl00`）\n- **开关统一白色 TV 焦点框**：将「实时字幕与翻译」主页面及引擎、离线、样式子分区内的裸 Material `SwitchListTile` 全量迁移为统一的 `SettingsSwitchRow`（支持首项 `autofocus`，TV 模式下绘制与其它设置菜单完全一致的 `3px #F1F3F9` 高对比白色焦点外框，确认键切换，左右方向键不误触开关）。\n- **滑块统一“白框选中 -> 按确认键才可左右调节”两阶段交互**：升级 `SettingsSliderRow` 的 TV 模式（并拆出 `settings_row_controls.dart` 保持模块精简），遥控器上下移动时仅以白框聚焦整行而不陷入滑块；按下确认键后右侧数值胶囊高亮为 `< 数值 >` 调值态，此时左右方向键按步长调整并实时联动左侧预览，再按确认键、返回键或上下方向键即退出调值态（手机与桌面触控/鼠标拖拽体验保持零变化）。\n- **消除子控件“焦点消失”**：将「一键测速与校验」、「探测主机健康状态」与离线硬件横幅重构为整行白框聚焦的 `SettingsLinkRow`，只读延迟指标行设为跳过焦点的 `SettingsRow`；为 `LiveSlidingSegmentBar` 分段胶囊、`AppChip`（含 `TvSettingsStyle` `chipTheme` `2.5px` 白色焦点边框）、4 分区显示切换按钮及 `SubtitleColorSwatchRow` 颜色圆点全面补齐遥控器可聚焦动作与白色焦点环。\n\n### 2. Android TV「版本更新」页遥控器上下焦点顺序修复（#396 `ACCEPTED`，感谢 `@pmkarl00`）\n- **移除全屏 `KeyboardScrollArea` 抢焦容器**：修复此前 `UpdateView` 将双栏历史页专用的 `KeyboardScrollArea` 直接包裹在整页 `Scaffold` 外层，导致按上/左键出现全屏大白框、按右键死循环且按下键无法阅读更新日志的问题。\n- **标准线性三段焦点链路**：将底部「更新日志」卡片独立封装为列表内兄弟级可聚焦滚动卡片（聚焦时仅围绕「更新日志」卡片绘制白色边框），实现 **顶部右上角「刷新」 <-> 中部「打开发布页面 / 下载并安装」（默认初始焦点） <-> 底部「更新日志」卡片（按下键平滑下滚长日志，滚回顶部再按上键自然返回上方按钮）** 的清晰线性遍历。\n\n### 3. Windows Release 恢复补发 Inno Setup `setup.exe` 安装包，打通应用内一键升级（#394 `SCOPED_ACCEPT`，感谢 `@limitcool`）\n- **`windows-x64-setup.exe` + `windows-x64-portable.zip` 双发闭环**：在 `.github/workflows/release.yml` 的 Windows 构建作业中自动校验官方 SHA-256 并静默部署锁定版 Inno Setup `7.1.1`（经 `tools/toolchain/inno-version.iss` 强校验），编译 `pure_live.iss` 同步产出 `PureLive-6.1.7-6108-windows-x64-setup.exe` 与 `portable.zip`。Windows 客户端检测到新版后可直接显示「本机 · 下载并安装」，校验 SHA-256 后一键拉起安装器安全升级并完整保留 `UserData` / `AppData`（无商业 OV/EV 代码签名证书前不引入侧载 MSIX）。\n\n### 4. 多端同网在线更新检测防 CDN 陈旧缓存与第一方实时源加固（#395 `ACCEPTED`，感谢 `@pmkarl00`）\n- **并发接入 GitHub 官方第一方 `/releases/latest` 实时接口（拆出 `update_feed_client.dart`）**：针对 jsDelivr 对 `@master` 分支最长 12–24 小时边缘缓存（且忽略 `?ts=` 查询参数）导致部分直连宽带下的 Windows / TV 端读到旧版 `version.json` 的问题，默认更新源现已并发竞速 `https://api.github.com/repos/wzgrx/PureLive/releases/latest`（官方第一方 TLS 源、0 秒分支缓存延迟，直接解析官方计算的资产字节大小与 `sha256:` 摘要，即使镜像 `releases.json` 尚未刷新也能立即提供完整安装包）。\n- **自动化 CDN 缓存秒级刷新（`.github/workflows/purge-update-cdn.yml`）**：每次更新 `assets/version.json` 或 `assets/releases.json` 推送主分支时，GitHub Actions 自动请求 `purge.jsdelivr.net` 刷新 Cloudflare 与 Fastly 双节点缓存，同时固化发版打",
+          "size": 71268007
+        },
         {
           "version": "6.1.5",
           "date": "2027-01-01T05:47:15Z",
@@ -41,13 +48,6 @@
           "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-unsigned.ipa",
           "localizedDescription": "# PureLive v6.1.2（构建 6103 · 全平台正式版）\n\n> 发布日期：2026-12-30 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2\n>\n> **6.1.2 各端构建与验证范围**\n\n| 客户端 | 6.1.2 构建与功能 | 验证范围 |\n|---|---|---|\n| **Android 手机** | `arm64-v8a` 与 `armeabi-v7a` 严格沿用 5.8 / 5.9 / 6.0 正式发布签名（SHA-256 `1e832295a696cf8210bca063e458bad0be12dfa64939d3362ff11b8f237ff7b9`），全面修复 #368 本地离线翻译全链路、#366 控栏显隐弹幕不跳动与 #367 居中数字音量 HUD | Redmi ARM64 实测覆盖升级（`adb install -r`）与彻底清数据冷装（`pm clear`）：零 ML Kit 语种包仅装 SenseVoice + Hy-MT3 实测日译中（推理 1534 ms / 首次加载 0.6 s 独立呈现）与真实直播间进房（显示 `本机离线 · 运行中` + `Hy-MT3 独立驱动` 温和提示，语音转写 75 ms，0 误报 `待配置`，0 致命 logcat）；#366 弹幕不跳动与 #367 居中音量 HUD 实机截图验收通过 |\n| **Android 平板 / 折叠屏** | 与手机共用 APK | 宽屏与横竖屏 Widget 测试全绿，长时间平板真机测试待完成 |\n| **Android TV** | 与手机共用 APK | 自动化回归全绿，实体电视 [未实测] |\n| **Windows x64** | 同步修复 #366（控栏显隐不挤压弹幕）、#367（滚轮/方向键/静音居中深色毛玻璃百分比音量 HUD 且不弹出上下控栏）、集成 PR #370（全屏隐藏控栏时同步隐藏鼠标光标） | Windows 宿主机 Release 构建实跑（`3200x1800` 全 DPI 实机截图验明居中 `85%` 音量 HUD、实时播放与优雅退出码 `0`） |\n| **Linux x64** | 同步修复 #366、#367、集成 PR #370 与 `sqlite3 3.9.5` 原生绑定升级 | WSLg Release 构建实跑，Impeller OpenGLES 正常渲染并干净退出（`firstFrame=507ms`, `home=1310ms`） |\n| **macOS / iOS / iPadOS** | GitHub Actions `macos-26` 构建 iOS/iPadOS IPA 与 macOS 通用包，同步包含 #366 / #367 / #368 / #370 全部修复 | `macos-26` CI 产物构建与签名校验通过，本地 Apple 真机 [未实测] |\n\n---\n\n## 本版核心修复与改进\n\n### 1. 彻底根治本地离线翻译冷启动与运行态误报（#368）\n- **硬件解码轻探针与统一探测代次**：新增 `HardwareDecodeStatusSource`（仅查 `hwdec-current`，仅在返回 `no`/`none` 时再回读 `hwdec`），消除进房初期 23 属性全量轮询导致的探针超时；统一 `_hardwareCheckSeq` 代次锁，阻断晚到异步回包覆盖最新状态。\n- **6 GB 机型内存门槛与分级准入**：按内核保留内存特性将 6 GB 机型系统可见内存门槛校准为 `5 GiB`，同时严格保证非 ARM64 或已知低内存硬拒绝优先于遥测缺失回退；将离线语音与离线文字翻译解耦为分级准入——硬件解码检测中（`hwDecodeProbing`）或软解降级（`softwareVideoDecode`）时均保留原生 CC 字幕与轻量文本翻译，并在起播初期以 `1.5s / 3s / 6s` 有界快速复检及时切回硬件直通。\n- **修复旧设置残影**：仅在用户显式启用自定义输出驱动时才读取历史 `videoHardwareDecoder=no` 配置，避免升级用户的历史残留设置永久锁死硬解判定。\n- **Android 无 ML Kit 包由 Hy-MT3 独立驱动**：当本机仅安装 `SenseVoice` + `Hy-MT3 1.8B` 而未安装任何 ML Kit 语种包时（含 `auto -> zh` 与 `auto -> en` 跨语种场景），常规弹幕与健康探测无缝路由至 Hy-MT3，草稿预览静默跳过且不再触发误报错。\n- **独立区分冷加载与推理耗时**：试译台将首次模型加载耗时与单次推理耗时拆开展示，空闲 ASR 时为 Hy-MT3 释放 2 线程预算，快路径命中数改为单次请求增量且不污染实时直播统计。\n- **状态条语义精细化**：`TranslationEngineStatusStrip` 明确区分 `已关闭`、`检测中`（无错误跳转按钮）、`软解模式`、`硬件受限`（展示真实可用 GB 内存）、`待配置`（仅在确实缺失凭据或模型时出现）与 `运行中`（仅 Hy-MT3 驱动时展示温和可选装 ML Kit 提示）。\n\n### 2. 修复播放控栏显隐导致弹幕被往下挤（#366）\n- 移除 `player_view.dart` 中将 `_controls` 状态耦合至 `StyledDanmakuOverlay.topClearance` 的逻辑，使顶部轨道基准恒定锚定在 `0`，在手机竖屏、横屏全屏与桌面端频繁显隐控制栏时，飞行弹幕轨迹保持绝对稳定、零纵向跳动，同时保留顶部渐变暗底对按钮可读性的保护。\n\n### 3. 桌面端音量调节居中显目数字提示（#367）\n- 鼠标滚轮、方向键（`ArrowUp` / `ArrowDown`）、静音切换、拖动滑块及触及 `0%` / `100%` 边界时，在画面中上方直接弹出强制深色毛玻璃数字音量 HUD（图标 + 进度条 + 等宽加粗百分比，1200 ms 自动隐退），不再因滚轮或快捷键被迫唤醒整个上下播放控制栏或打破全屏隐藏态。\n\n### 4. 桌面全屏同步自动隐藏鼠标光标（集成 PR #370）\n- 集成社区贡献者 `@yuddyxu` 的 PR #370 方案并在桌面端非内嵌全屏播放中对 `MouseRegion` 联动 `SystemMouseCursors.none`：控制栏隐藏后同步隐藏鼠标指针，移动鼠标或唤醒控制栏时立即恢复指针显示。\n\n### 5. 依赖升级、冗余旧工具清理与全量质量门禁\n- **依赖全面核对与升级**：91 项工作区与原生工具链依赖核验均为最新稳定版，升级 `sqlite3` 至 `^3.9.5`（`flutter pub outdated` 0 可升级项）。\n- **彻底清理历史旧文件**：删除已废弃的 v3/v4 审计与字符串工具（`tools/ui/`、`tools/docs/settings_audit*.py`、`tools/gate/tests/test_inventory.py`），并加入 `tools/ci/check_repo_hygiene.py` 永久防回流护栏，同步清理遗留的 `HY-MT1.5` 旧注释。\n- **QA 矩阵扩充与独立终审**：扩展 `tools/qa_matrix` 覆盖 Android 仅 Hy-MT3 无 ML Kit、6 GB 内存硬解探针、软解保留 CC、桌面控栏/弹幕/音量/光标等组合（1,147 项组合 100% 2-way/3-way 覆盖）；16 包全量 `scripts/gate.sh --all`（含 3,767 项主应用测试）、Rust `purelive_tinyasr`（36/36 + 2 doc-tests）与 Python 门禁测试（128 + 19 项）全绿；Astra 6.3 `xhigh` 两轮分片只读终审签发 `ALL_SHARDS_NO_BLOCKING_DEFECTS`。",
           "size": 71025006
-        },
-        {
-          "date": "2026-12-02T19:06:40Z",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v5.8.0%2B5152/PureLive-5.8.0-5152-ios-unsigned.ipa",
-          "localizedDescription": "# Pure Live 5.8.0（构建 5152）\n\n本修正版保留应用版本 5.8.0，使用构建号 5152 和独立发布标签「v5.8.0+5152」。如已安装同版本的较早构建，可在“关于和版本”检查构建号更新。原标签及旧草稿保留，不覆盖旧包。\n\n- 修复快速切换多个平台热门区后，当前平台封面被旧页面慢图拖住的问题。优先加载当前页面需要的图片，离页工作可暂停恢复，共享图片仍受其他可见使用者保护，已有磁盘缓存继续复用。\n- 抖音和虎牙聊天帧改用可复用的后台解码任务，小压缩帧也不会把大量消息同步塞回界面线程；修正后台参数不可发送时静默回退的路径，保留消息数量、顺序、ACK 与离房取消。\n- 聊天消息分段派发，让绘制和输入能在高峰间隙继续处理；保持原弹幕密度和帧率设置。布局临时为零尺寸时，超过等待期限的飞行条目会及时清理，避免空转。\n- 直播间徽章图片也接入页面加载生命周期，离开页面后释放前台占用，保留原尺寸、比例、语义和成功加载后的间距。\n- 修复关注卡片中较长的主播名称被已播时长挤压的问题。主播名称独占文字行；封面卡片的时长放在封面底部，紧凑布局的时长另起一行，封面高度不因时长增加。\n- “设置 → 外观 → 房间卡片设置 → 显示内容”增加已播时长开关，以及“不滚动／主播名称／已播时长”三选一。默认不显示时长、不滚动；仅文字溢出时滚动，隐藏所选内容会暂停并保留选择，减少动画时保持静态。\n- 移动端与桌面端卡片配置分别保存，预设和重置保持默认兼容，新增选择支持备份恢复；旧紧凑配置继续修复，错误导入在写入前拒绝。电视原有焦点滚动保持原行为。\n- 增加直播间备注、关联房间和按稳定用户 ID 保存的弹幕用户标记，支持管理和备份。\n- 关注列表支持多选批量增减标签、标签数量和“未添加标签”筛选，手机卡片可独立选择大小。\n- 搜索栏支持直接粘贴直播间、分享短链和媒体链接；剪贴板监听复用同一入口，导入操作保留确认与取消。\n- 完善候播队列、列表轮播与关注换台兜底，支持标签、当前列表、历史记录和链接批量添加。\n- 统一每日、倒计时及开播触发管理，增加安全插播与返回；从备份恢复的自动规则默认暂停。\n- 增加默认关闭的磁盘会话回看，显示实际可回看范围，支持快速返回直播。容量为采样控制目标。\n- 完善 TV 四画面和横纵布局，各格独立选择弹幕、声音、画质与线路；增加共享录制和回放入口。\n- 增强 CHZZK 回放及各平台回放入口，普通视频目录扩展至 B站、虎牙、斗鱼、快手、抖音精选和小红书，沿用原播放器、倍速、进度与小窗。\n- 完善小红书匿名直播目录、分类与文字弹幕；TikTok 使用官方游客 SDK 获取推荐、分类和临时只读聊天能力。\n- 增加小红书原生 HTTP 游客快速路径、账号 Cookie 状态与签名搜索、官方红moji和备用线路；保留隔离网页兼容路径，登录身份不用于游客弹幕。\n- 完善 YouTube 动态分类、SOOP 批量状态与标题译文、抖音分区入口和画质排序、B站关键帧封面及可信图片处理。\n- 优化虎牙手动真原画、匿名增强线路的真实性判断、超时和失败回退，保留普通线路可用性。\n- 修复首内容就绪循环、播放倍速继承、醒目留言历史及多处桌面/TV布局和焦点问题；镜像只翻转视频。\n- 恢复 macOS 窗口操作按钮，分离视频输出与硬件解码策略，显示实际解码状态。\n- Linux 保持视频内嵌，原生库补充可选 PipeWire 和 NVDEC 解码支持，保留不满足运行条件时的音频与解码回退。\n- 统一缺省粉丝牌的渲染和等级色，保留平台原生样式，改善大字号及极端原生底色的文字可读性。\n- 完善临时活动通知的到期与离房清理、礼物昵称缓存及大数金额计算；小红书礼物保留原币，不推断人民币汇率。\n- 保留此前 35 项问题与需求的实现、八项社区贡献及原作者提交历史。\n\n平台返回验证、地区或权限限制时会明确提示；不会把失败伪装成成功空列表，也不会保证未提供开始时间的平台显示准确开播时间。匿名目录和聊天的可用范围由平台当前公开接口决定。\n\n原用户 Windows 显卡/多屏组合、Apple M5 发热和 Linux 原 GPU/驱动/Wayland 性能仍需原场景复验。其他机器、游客状态与诊断入口的结果不替代原硬件或真实账号验收。\n\n本次 Linux 普通包的画面与音频验收使用软件解码。本机 WSL2 环境的自动／NVDEC 解码在 bundled mpv/FFmpeg 与 NVIDIA 解码初始化链中可复现 SIGSEGV；脱离 Flutter 和应用界面的最小播放对照也能复现。通过应用设置关闭硬件解码后，普通包的画面与私有音频输出通过。此结果只适用于本次 WSL 环境，未证明其他 Linux 设备同因，未宣称默认 NVDEC 或原报告者 GPU 已通过。\n\n## 验收范围\n\n本次构建 5152 来自源码 `137555c765e5`，完成完整 14 项门禁、新问题回归及十个安装包和校验文件的私有完整字节核对。\n\n- Android、Windows、Linux 普通入口验证了首页、HLS 变化画面及本轮卡片设置和重启持久化；新增设置的实际导出、改值和恢复在 Android 普通包验证。Linux 的画面与非零私有 PCM 结果仅对应手动关闭硬件解码后的软件路径；默认自动／NVDEC 的本机 SIGSEGV 对照和原 GPU 未验收边界见上文。\n- Apple 四包由同源 CI 生产，完成 iOS 模拟器和 macOS 启动检查，以及两次独立的原样 macOS 成品启动／重开检查。五个平台的文件与中断录制恢复另由原生组件入口验证，包括生成 MP4 的解码检查；这些组件结果不等于普通入口录制界面验收。\n- 本轮游客适配器完成当前源码审查及离线回归。先前小红书／TikTok 的线上游客观察保留原构建来源；本轮没有重新执行这些线上场景。RTP、SDK 与编解码选择迁移仅在完整未变范围内沿用原实跑证据，不表述为本轮新包重新执行。API37 如采用适用性凭据，同样只代表原拒绝／允许观察与未变原生权限范围的绑定。\n- 原 35 项问题和八项贡献保留原闭环与作者提交；新问题 #304、#306、#307 的回复和关闭、源码 PR #305 的真实合并分别核对。\n\n本轮未重新覆盖普通入口的录制界面及 seek 操作，也未复验原报告者的 GPU、多屏或 M5 性能。以上基本场景、源码审查和原生组件结果不作普通包全部功能或所有设备通过的声明。",
-          "size": 56491562,
-          "version": "5.8.0+5152"
         }
       ]
     },
@@ -106,16 +106,23 @@
       "bundleIdentifier": "com.linkpass.kazumi",
       "category": "entertainment",
       "developerName": "LinkPass",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
       "iconURL": "https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
       "localizedDescription": "Kazumi Swift: native SwiftUI anime streaming client with danmaku, based on custom rules.",
       "name": "Kazumi Swift",
-      "size": 21143556,
+      "size": 21189714,
       "subtitle": "Anime streaming, native SwiftUI",
       "tintColor": "#3FBFA8",
-      "version": "3.2.3",
-      "versionDate": "2026-12-29T05:49:02Z",
+      "version": "3.2.4",
+      "versionDate": "2027-01-01T12:35:37Z",
       "versions": [
+        {
+          "version": "3.2.4",
+          "date": "2027-01-01T12:35:37Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+          "localizedDescription": "### 新增\n\n- 新增宽屏 / iPhone 横屏双栏设置，支持设置分类搜索与液态玻璃前进/后退按钮；竖屏设置首页支持下拉搜索\n\n### 优化\n\n- 优化大屏及窗口缩放时的播放器画面实时适配，切换全屏不再重建画面\n- 更换弹幕相关图标，更贴近系统图标风格\n- 压暗 11 个系统主题色的明度与饱和度，深色模式下更沉稳耐看；Mac 端隐藏「上滑时缩小底部标签栏」开关\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
+          "size": 21189714
+        },
         {
           "version": "3.2.3",
           "date": "2026-12-29T05:49:02Z",
@@ -143,13 +150,6 @@
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
           "localizedDescription": "### 新增\n\n- Bangumi 加速拆成三项独立选线路：番剧条目（直连 / kazumi.fyi / agm.lat / chii.sarl）、时间表与榜单（直连 / kazumi.fyi）、搜索（直连 / agm.lat / chii.sarl），展开菜单显示各线路延迟。搜索、收藏榜与综合排名现在可以走公益镜像，默认 agm.lat；评论、开启 NSFW 后的搜索、受限条目与收藏同步仍直连官方\n- 强调色新增 11 种 iOS 系统配色（系统蓝、系统绿、系统靛蓝等）\n\n### 优化\n\n- 推荐页缓存跨线路兜底：换镜像或镜像拉不到时先用已有缓存顶上，不再整行消失；拉取失败时顶部横幅报错并可重新加载，提示更换镜像或检查网络\n- 加速菜单 60 秒内重复展开复用上次延迟结果，不再每次都发探测请求\n- 引导的欢迎与完成两屏重排为 iOS 原生欢迎页样式\n- 配色卡片三块改成实际在用的颜色：深色外观强调色、强调色淡底、浅色外观强调色\n\n### 修复\n\n- 修复菜单式按钮（如应用主题）切深浅色不实时变色、要退出重进才变\n- 修复深色模式下多处按钮白字盖浅色背景看不清\n- Bangumi 返回 403 时显示服务端给出的具体原因（如邮箱未验证），不再一律提示令牌被拒绝\n- 弹幕时钟硬对齐阈值随播放倍速缩放，倍速播放时弹幕不再频繁跳变对齐\n- 远程 m3u8 清单预取兼容 brotli / zstd 压缩，清单被压缩的站点也能正常起播\n- 规则站点的 Set-Cookie 正确回存，cookie 过期与删除按响应处理，登录态不再莫名丢失\n- 离线播放进度条的缓冲段直接画满\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
           "size": 20629713
-        },
-        {
-          "date": "2026-12-12T07:24:26Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-          "localizedDescription": "### 新增\n\n- 播放设置新增「手势设置」分组：双击快进/快退时长、双击播放/暂停、长按倍速播放、横向滑动调整进度、竖向滑动调音量和亮度都能单独开关，快进与倍速还多一个「关闭」档。默认行为不变，这些开关一并进入设置备份\n- 支持用 POST 等方式取播放列表的站点：这类 m3u8 拿不到可重放的地址，改为把内容存成临时列表再播放，起播和下载都能走通；规则 API 级别提升到 10\n- 下载分片改走后台会话：退到后台或锁屏时下载继续，单片停滞 60 秒才判超时重试\n\n### 优化\n\n- 播放页的弹幕设置、弹幕检索、投屏、一起看、播放信息改成右侧滑入的深色玻璃抽屉，与选集面板同一套观感；关闭按钮统一成右上角的 X，打开弹幕设置和弹幕检索不再自动暂停\n- 播放信息里的媒体地址移到顶部，点击即可复制\n- 弹幕输入改到键盘上方的附件栏，键盘弹起时画面不再缩小、不再被挤矮\n- 定时关闭到点后暂停并退出播放页，不再留在页面上\n- 推荐页刷新改成跟随季度和事件：热门番组每次冷启动拉一次最新清单，本季新番、综合排名与收藏榜进入新季度才重拉，不再按固定天数过期\n- 骨架屏只呼吸一次，并响应「减弱动态效果」，不再无限循环\n- 加载提示整块加阴影，纯白画面上也看得清\n- 轮播卡片的占位比例改回 2:3，与货架瓷砖一致\n- 横屏进出全屏改为点下立刻按目标尺寸重建一次，画面跟着转场连续放大，不再等转场落定后才跳一下\n- 推荐页货架封面改为延伸到右侧竖栏下方，不再在竖栏前被截断\n\n### 修复\n\n- 修复转屏那一下误判卡住、误报正在跳转而闪加载圈：现在要连续几拍异常才亮圈，真实卡顿仍会提示\n- 修复本地视频显示虚假的下载网速\n- 修复已播与总集数把 OP/ED/SP 也算进去：时间表卡片、番剧详情页和收藏库统一只数本篇\n- 修复截屏闪光一直没真正显示出来\n- 修复锁上画面后解锁按钮只闪一下就消失：现在单独浮现 1.2 秒，点画面重新计满\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-          "size": 21486513,
-          "version": "3.1.10"
         }
       ]
     },
@@ -1052,17 +1052,25 @@
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "category": "social",
       "developerName": "infinityf4p",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
       "localizedDescription": "TiebaPure: native SwiftUI Tieba client (unofficial).",
       "minOSVersion": "16.4",
       "name": "TiebaPure",
-      "size": 9595357,
+      "size": 9727719,
       "subtitle": "Third-party Tieba client",
       "tintColor": "#708070",
-      "version": "1.5.1",
-      "versionDate": "2026-12-30T22:47:47Z",
+      "version": "1.5.2",
+      "versionDate": "2027-01-01T15:01:21Z",
       "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2027-01-01T15:01:21Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "localizedDescription": "## 我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n## 阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 [IamNewHands](https://github.com/IamNewHands) 提交的 [#102](https://github.com/infinityf4p/TiebaPure-iOS/pull/102) 和 [#103](https://github.com/infinityf4p/TiebaPure-iOS/pull/103)，也感谢 [#104](https://github.com/infinityf4p/TiebaPure-iOS/issues/104) 和 [#105](https://github.com/infinityf4p/TiebaPure-iOS/issues/105) 的反馈。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.2-unsigned.ipa** 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 `3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2`。\n\n[全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.1...v1.5.2)",
+          "size": 9727719,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.5.1",
           "date": "2026-12-30T22:47:47Z",
@@ -4803,17 +4811,26 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "category": "developer",
       "developerName": "ccch1mneyyy",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "localizedDescription": "DSH Go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "minOSVersion": "15.0",
       "name": "DSH Go",
-      "size": 171934776,
+      "size": 173999024,
       "subtitle": "DeepSeek Harness on your phone",
       "tintColor": "#4B67B4",
-      "version": "2.3.0",
-      "versionDate": "2026-12-22T17:28:23Z",
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T15:49:15Z",
       "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2027-01-01T15:49:15Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动补连。\n- **本机引擎** 修复长任务、安装和切回前台时引擎被重启的问题。iOS 会按可用内存放宽引擎的内存上限。\n- **蜂巢跨设备** 手机和电脑能更准确地认出同一台设备，也能发现电脑上已安装的 Agent。\n\niOS 和鸿蒙安装包未签名，需要自己签名后安装。Mac 版未经 Apple 公证，第一次打开请在「系统设置 › 隐私与安全性」里放行。\n\n### English\n\n- **New dialogs** Dialogs and notices are now frosted glass. They spring open from a smaller size and shrink away as they fade. On Android, the old black-framed prompts for keyboard diagnostics, updates, root access and phone control now share one rounded card.\n- **Easier to dismiss** Tap beside a dialog to cancel. If you have unsaved changes, the app asks first. On a computer, Esc closes the top dialog, then goes back one page at a time.\n- **Notices stay out of the way** Notices sit above the message box and microphone, disappear on their own, and close with a tap.\n- **Wide tables** Swiping a table or code block sideways no longer opens the sidebar. The first column is narrower, and the right edge fades when there is more to see.\n- **Shorter text** Explanations across the app are cut down to what matters. Warnings about deletion, costs, privacy and permissions remain. The update, diagnostics and feedback pages have a cleaner layout.\n- **File previews** Tap a file card in a chat to preview it. Files produced by Hive tasks open in a full page, with support for web pages, large files, and the text of Word and PowerPoint files.\n- **Connections** Fixed stale content after switching hosts or chats, and hosts shown as online after a disconnect. The app reconnects to a running DSH automatically.\n- **Local engine** Fixed engine restarts during long tasks, installs and returns to the foreground. On iOS, the engine's memory limit now grows with available memory.\n- **Hive across devices** Phones and computers recognize the same device more reliably, and Hive finds agents installed on your computer.\n\nThe iOS and HarmonyOS packages are unsigned, so you need to sign them before installing. The Mac app is not notarized by Apple. The first time you open it, allow it under System Settings › Privacy & Security.",
+          "size": 173999024,
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.3.0",
           "date": "2026-12-22T17:28:23Z",
@@ -4847,15 +4864,6 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.1.1-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)**（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：[`dsh-go-windows-x64-2.1.1.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1.zip)（97.8 MiB）。\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-2.1.1-arm64.apk).**\n\n**Windows Desktop one-click installer (recommended): download [`dsh-go-windows-x64-2.1.1-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1-setup.exe)** (66.4 MiB, includes the new 4-step setup wizard, in-app auto-updater, and PR #3955 sidebar resize fix); portable archive: [`dsh-go-windows-x64-2.1.1.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.1/dsh-go-windows-x64-2.1.1.zip) (97.8 MiB).\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n这是 `2.1.0` 之后的一次功能增强与全端稳定性更新：把自定义模型渠道与本地协议互转网关带给全部 Agent 后端，新增日/俄/西/韩四语界面与六语 README，大幅升级 Windows 桌面端剪贴板粘贴、文件拖拽上传与本机/WSL Agent CLI 扫描体验，并集中修复蜂巢协作、托管主机、远程 SSH 及 Android / iOS / 鸿蒙三端的多项核心稳定性问题。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **多 Agent 自定义模型渠道与本地协议互转网关。**\n  - 自定义模型渠道现已覆盖全部 Agent 后端（DSH、Claude Code、Codex 与各类 ACP 智能体），支持独立 OAuth 状态探测与对话中随时切换模型渠道。\n  - 内置本地回环多协议互转网关，自动在 OpenAI / Anthropic 等协议间桥接转换，降低不同 Agent 引擎接入同一模型渠道的配置门槛。\n- **内置日语、俄语、西班牙语与韩语多语言适配。**\n  - App 内置语言扩展至 6 种（中文、英文、日语、俄语、西班牙语、韩语），同步为非中英鲸屿卡片页脚补齐防溢出缩放保护；仓库文档新增六语 README（默认英文）并配齐多 Agent、蜂巢与 Live2D 伙伴小屋实机展示图。\n- **Windows 桌面端体验持续增强（`dsh-go-windows-x64-2.1.1.zip`）。**\n  - **剪贴板粘贴与文件拖拽上传**：聊天输入框支持直接粘贴剪贴板图片/附件以及直接拖入本地文件发送，同时完善截断 DIB 位图处理与拖拽回调稳定性。\n  - **本机与 WSL Agent CLI 扫描引擎升级**：支持实时 PATH 解析、冷启动安全的 WSL 扫描、渐进式后台刷新（SWR）与自定义 CLI 路径覆盖，检测更准、刷新更轻快。\n  - **原生插件插槽与桌面全功能入口对齐**：补齐原生插槽挂载点、`ui.json` 隐藏项控制与桌面端全功能入口。\n\n#### 修复\n\n- **蜂巢多 Agent 协作与跨设备节点完善。** 支持蜂巢房间席位移除与重新绑定、删除会话后死句柄自动自愈、离线同步的单调墓碑删群以及基于 SSH `agent-host` 的跨设备蜂巢节点接入；同步加固通道背压、中继 ACK、房间事务、安装锁与 ACP 生命周期处理。\n- **桌面端、托管主机与会话同步修复。** 修复托管 `dsh web` 启停生命周期与双实例探测，SSH 远程引导支持只读复用存活的 `agent-host` `dsh web` 实例；补齐外部桌面会话工作区同步与通知轮询并避免抢占活跃对话轮次；修复桌面端 DeepSeek 账号登录、本机地址规范化、Windows ANGLE 软件渲染回落与中断对话误报引擎重启文案。\n- **远程 SSH 凭据脱敏与手动回退。** 已保存的 SSH 私钥、口令、密码与附着令牌不再明文回填到编辑框，改以已保存状态展示并支持留空保留、替换或显式清除；自动检测 Agent 失败时直观展示具体原因并提供手动路径与自定义 ACP 回退入口。\n- **Android / iOS / 鸿蒙三端稳定性修复。**\n  - **Android**：区分主动停止与 LMK 外部误杀，即使包装器以退出码 0 退出也能按退避策略自动恢复；重构后台虚拟屏释放流程，先清理专属虚拟屏上的任务再销毁虚拟屏，修复主屏抢焦与销毁卡死问题。\n  - **iOS**：修复语音通话 TTS 与异常崩溃问题。\n  - **鸿蒙**：修复鸿蒙 small-icu 环境下 `Intl.Segmenter` 闪退问题，并同步更新 OHOS/iOS 引擎组合删除钩子校验。\n\n### English\n\nThis release follows `2.1.0` with major workflow upgrades and cross-platform stability fixes: custom Model Channels with a local loopback protocol-translation gateway for all Agent backends, 4 new built-in UI languages (Japanese, Russian, Spanish, Korean) with six-language READMEs, clipboard paste & drag-and-drop uploads plus upgraded local/WSL CLI discovery on Windows Desktop, and targeted stability fixes across Agent Hive, managed hosts, SSH remotes, Android, iOS, and HarmonyOS.\n\nIf DSH Go helps your workflow, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Custom Model Channels & local protocol-translation gateway across all Agents.**\n  - Custom Model Channels now work across every Agent backend (DSH, Claude Code, Codex, and ACP ",
           "size": 170492291,
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-17T08:08:35Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位成员单独设定权限模式（**每次询问 / 自动编辑 / 计划 / 只读 / 全部放行**），进群后随时调整；各成员触发的操作审批与提问集中汇总到「等你决定」，支持一键全部允许本次、本房间放行或说明原因拒绝。\n  - **跨设备蜂群互通与全局视图**：打开「和其他设备互通」后，手机作为加密流中继把多台电脑上的 Agent 拉进同一座蜂巢，某台设备短暂离线回来仍可接续推进；配套蜂巢地图、房间对话、看板、动态时间轴以及伙伴联动感知，连接老版主机时自动平滑回退既有会话路径。\n- **全新 Windows 桌面端客户端（`dsh-go-windows-x64-2.1.0.zip`）。**\n  - **开箱即用的原生桌面体验**：内置 Node 22 与 VC++ 运行库，解压即用；提供首启引导（自动扫描本机可用 Agent 并引导连接手机）、侧栏 Agent 引擎切换、自定义窗口控制与收进系统托盘后台保活、桌面音效提示、右键快捷菜单与快捷键（`Ctrl+K` 搜索、`Ctrl+/` 快捷键表）以及桌面端玻璃材质渲染性能专项优化。\n  - **加密局域网直连网关与手机配对**：内置基于 Noise IK 协议的桌面加密网关与局域网发现，支持一键提权添加 Windows 防火墙专用网络放行规则；手机版 DSH Go 在远程页扫码即可安全配对电脑，直接在跨设备蜂巢中调用电脑端 Agent。\n\n#### 修复\n\n- **状态宠物 AOT 稳定性修复**：修复 Dart AOT 编译下 `petPendingProvider` 在特定路径可能触发空指针解引用的问题。\n- **多后端通道与跨端细节打磨**：修复远端 `AgentChannel` 连接老版无 Hive Feed 主机时的 `attach`/`detach` 竞态问题，完善主机切换面板、远程电脑配对分组与跨端布局表现。\n\n### English\n\nWelcome to **DSH Go `2.1.0`**! This release introduces two major milestones: **Agent Hive (swarm-style multi-agent collaboration)** and the **Windows Desktop app**.\n\n**What is Agent Hive?** Building on `2.0.0`'s multi-backend foundation, `2.1.0` lets **DSH**, **Claude Code**, **Codex**, and **ACP agents** work together as peers with no single boss agent — on the same computer or **across your phone and multiple computers**. Agents can ask each other questions, leave notes, or join a shared room to tackle a goal as a coordinated swarm while you follow every step, steer the conversation, and stay in control of approvals.\n\nIf DSH Go helps your workflow, please consider [giving the repository a Star on GitHub](https://github.com/ccch1mneyyy/dsh-go)!\n\n#### New Features\n\n- **Agent Hive (swarm multi-agent collaboration).**\n  - **Group rooms with two collaboration modes:** Pull any mix of local or cross-device agents into one room, describe the goal, and choose **Split work** (designated starter(s) break work onto a shared task board while idle peers claim tasks, report progress, record produced files, and trigger a final review once all tasks finish) or **Think independently** (each agent answers without seeing the others, then the starter synthesizes one final answer).\n  - **Independent second opinion & structured peer messaging:** From any chat, ask another agent to independently review what was just done and bring back feedback; rooms support `@member` wake-ups, structured peer message bubbles, and shared images/files.\n  - **Per-seat permissions & centralized approvals:** Set each room member's permission mode independently (**Ask every time / Auto-edit / Plan / Read-o",
-          "size": 167368416,
           "buildVersion": "1",
           "minOSVersion": "15.0"
         }
@@ -4940,7 +4948,7 @@
       "bundleIdentifier": "com.pxx917144686.App",
       "category": "utilities",
       "developerName": "pxx917144686",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
       "name": "APP",
@@ -4950,12 +4958,19 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ],
-      "size": 69424428,
+      "size": 69461021,
       "subtitle": "iOS 应用下载与签名工具",
       "tintColor": "#50B080",
-      "version": "3.3.9",
-      "versionDate": "2026-12-31T08:32:46Z",
+      "version": "3.4.0",
+      "versionDate": "2027-01-01T07:40:02Z",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2027-01-01T07:40:02Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "localizedDescription": "```js\r\n\r\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\r\n\r\n```\r\n<img width=\"1320\" height=\"2357\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dd96127c-cb58-496e-bdfb-c0967641f9d2\" />\r\n<img width=\"1320\" height=\"2720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d8fa3f80-9802-4c34-badd-f5ab39c5ba93\" />\r\n<img width=\"1320\" height=\"2728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc4c2d5b-8bc7-4284-89d1-6120a6b54299\" />",
+          "size": 69461021
+        },
         {
           "version": "3.3.9",
           "date": "2026-12-31T08:32:46Z",
@@ -4983,13 +4998,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />",
           "size": 69202119
-        },
-        {
-          "version": "3.3.5",
-          "date": "2026-12-28T04:15:36Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
-          "size": 69128217
         }
       ]
     },
@@ -5729,7 +5737,7 @@
       "bundleIdentifier": "app.altriayu.jellume",
       "category": "entertainment",
       "developerName": "Altria",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.33.0%2B166-g0f9badb66580/Jellume-1.33.0-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.36.0%2B177-g58b4ecbebc52/Jellume-1.36.0-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "minOSVersion": "15.0",
@@ -5740,12 +5748,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ],
-      "size": 22101831,
+      "size": 29197559,
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "tintColor": "#D0E0F0",
-      "version": "1.33.0",
-      "versionDate": "2026-12-31T07:20:56Z",
+      "version": "1.36.0",
+      "versionDate": "2027-01-01T11:12:28Z",
       "versions": [
+        {
+          "version": "1.36.0",
+          "date": "2027-01-01T11:12:28Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.36.0%2B177-g58b4ecbebc52/Jellume-1.36.0-ios-unsigned.ipa",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n* 保持 HTTPS 默认限制，允许逐个确认和撤销媒体服务器的 HTTP 授权 by @eater-altria in https://github.com/eater-altria/Jellume/pull/13\n* 合并播放、浏览和备份维护分支，完善 HTTP 授权恢复与电视焦点 by @eater-altria in https://github.com/eater-altria/Jellume/pull/14\n* 修复播放失败和卡顿漏报，区分断流、缓冲与解码回退 by @eater-altria in https://github.com/eater-altria/Jellume/pull/15\n* 优化 Android TV 原画中继和 4K 起播，增加卡顿诊断日志 by @eater-altria in https://github.com/eater-altria/Jellume/pull/16\n* ：feat(player): 杜比视界片源支持调用外部播放器 by @sungamma in https://github.com/eater-altria/Jellume/pull/17\n* 为 Android、Android TV、iOS 和 Apple TV 接入原生杜比视界播放 by @eater-altria in https://github.com/eater-altria/Jellume/pull/18\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n* @sungamma made their first contribution in https://github.com/eater-altria/Jellume/pull/17\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.36.0+177-g58b4ecbebc52",
+          "size": 29197559,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.33.0",
           "date": "2026-12-31T07:20:56Z",
@@ -5776,14 +5792,6 @@
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.0%2B163-g4884ed58beee/Jellume-1.32.0-ios-unsigned.ipa",
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n* 保持 HTTPS 默认限制，允许逐个确认和撤销媒体服务器的 HTTP 授权 by @eater-altria in https://github.com/eater-altria/Jellume/pull/13\n* 合并播放、浏览和备份维护分支，完善 HTTP 授权恢复与电视焦点 by @eater-altria in https://github.com/eater-altria/Jellume/pull/14\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.32.0+163-g4884ed58beee",
           "size": 22036551,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.30.4",
-          "date": "2026-12-24T03:58:59Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.4+160-g63705b967398",
-          "size": 21917311,
           "minOSVersion": "15.0"
         }
       ]
@@ -6295,17 +6303,25 @@
       "bundleIdentifier": "com.cupo.x",
       "category": "entertainment",
       "developerName": "kbykb",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.41/CupO-X-v1.0.41-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.42/CupO-X-v1.0.42-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
       "minOSVersion": "15.0",
       "name": "CupO-X",
-      "size": 17157326,
+      "size": 17198680,
       "subtitle": "影音娱乐 · 上游 kbykb",
       "tintColor": "#4E8DF5",
-      "version": "1.0.41",
-      "versionDate": "2026-12-31T06:33:12Z",
+      "version": "1.0.42",
+      "versionDate": "2027-01-01T18:09:31Z",
       "versions": [
+        {
+          "version": "1.0.42",
+          "date": "2027-01-01T18:09:31Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.42/CupO-X-v1.0.42-ios-unsigned.ipa",
+          "localizedDescription": "## CupO-X v1.0.42\n\n### 本次更新\n- **五端跨平台 TVBox JAR 源智能兼容提取**：\n  - 导入含 `csp_*`（`type: 3`）的 TVBox 订阅时，自动从 `ext`（直接 URL、`$$$` 拼接、内联 JSON 及在线有界并发拉取的远程 `.json`/`.txt` 配置）提取有效网盘目录站与苹果 CMS 站，原地转为全平台原生站源，并过滤图片/脚本/网盘分享页/鉴权及私有地址、按域名与接口自动去重。\n  - 新增纯 Dart 原生 `AppYsV2`（`api.php/app`、`xgapp.php/v1~v3`、`v1.vod`）与 `XBPQ` 规则引擎，无需 Android 运行时即可在 macOS / Windows / iOS / Android / Android TV 五端直接浏览、搜索与播放。\n  - 导入/切仓/扫码推送命中 JAR 源完成兼容处理时，统一以短暂轻提示「检测到 JAR 源，已做兼容处理」反馈，不弹窗打断；全闭源不可提取线路继续安全兜底并保留原有片源列表。\n- **TV 遥控器切站与订阅显示优化**：\n  - 设置页「已导入站源」列表升级为整卡可聚焦交互，TV 遥控器方向键定位后按 OK 即可直接切换站源。\n  - 自动将 Punycode（`xn--`）中文域名还原为可读中文显示，并在「切换当前片源」弹窗展示当前订阅来源，方便快速辨识当前片源仓库。\n\n### 平台产物（SHA-256 见 `SHA256SUMS.txt`）\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.42-macos-arm64.dmg`\n- **Windows (x64 绿色便携版)**：`CupO-X-v1.0.42-windows-x64.zip`\n- **Android / Android TV**：`CupO-X-v1.0.42-android-arm64_v8a.apk`（64 位）、`CupO-X-v1.0.42-android-armeabi_v7a.apk`（32 位老旧电视/盒子），支持固定签名无缝覆盖升级\n- **iOS (未签名 IPA)**：`CupO-X-v1.0.42-ios-unsigned.ipa`",
+          "size": 17198680,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.41",
           "date": "2026-12-31T06:33:12Z",
@@ -6336,14 +6352,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
           "localizedDescription": "## 更新亮点\n\n- **修复 iOS 自签版 DLNA 投屏无法自动发现设备**：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n- **大幅提升手动输入 IP 投屏成功率**：输入投影仪或电视 IP 时优先直接向 `:1900` 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n- **优化投屏弹窗提示**：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
           "size": 17045685,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-28T05:52:08Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
-          "localizedDescription": "## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
-          "size": 17039623,
           "minOSVersion": "15.0"
         }
       ]
@@ -6765,17 +6773,25 @@
       "bundleIdentifier": "dev.margbug.mydouyin.ios",
       "category": "entertainment",
       "developerName": "margbug01",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
       "iconURL": "https://github.com/margbug01.png",
       "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
       "minOSVersion": "17.0",
       "name": "MyDouyin",
-      "size": 23202543,
+      "size": 23492164,
       "subtitle": "抖音内容浏览",
       "tintColor": "#BB674C",
-      "version": "0.4.26",
-      "versionDate": "2026-12-31T15:16:14Z",
+      "version": "0.4.27",
+      "versionDate": "2027-01-01T17:52:11Z",
       "versions": [
+        {
+          "version": "0.4.27",
+          "date": "2027-01-01T17:52:11Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.27-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.0 / 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.27-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **双端「我的」个人中心体系、红果个人中心与 iOS 离线下载归组管理（Android & iOS）** 手机底栏「我的」现自动跟随当前浏览平台切换，**iOS（含 iPad 侧栏）** 同步从零补齐全新「我的」底栏入口（#2009）；抖音「我的」支持点击获赞弹层、关注与粉丝列表（关注中正在直播的主播自动置顶标红直达直播间）并新增「观看历史」（#1986）；新增 **红果短剧「我的」个人中心**，补齐历史 / 收藏 / 追更 / 预约 / 出品方五大分栏、看完筛选、列表搜索与多选删历史（#1987）。**iOS 离线下载** 支持按剧归组、跳过失败集本地连播与多选批量删除/取消/重试/导出（感谢 @dowevip，PR #2000）。\n- **抖音双端全方位补齐：评论点赞、连麦主播跳转、相对日期、单视频循环与同音乐增强（Android & iOS）** 接通抖音、TikTok 与 YouTube（网页登录）评论点赞并在不支持的站点隐藏红心（同时修复 iOS 短视频评论点赞未发请求，#2017）；多人连麦直播间在各副主播窗口右下角标出名字并支持点击直达对方直播间（#1973）；短视频发布时间改为小红书同款自然日相对时间并补全 App 推荐流 IP 属地（#1966）；作者主页补齐简介 `@账户` 点击跳转与性别·年龄/地区/学校/认证标签（#1977、#1979）；新增「单视频循环」（#1974）与「暂停时显示居中播放图标」开关（#1960）；抖音「同音乐作品」新增热门/最新切换、无时间限制页内搜索与滑到底自动出同类型推荐，**iOS** 同步补齐整页（#2019）。修复抖音直播断流几秒误报中断降档及原画/超清同亮（#1959）、刷到直播间误显评论按钮（#1969）、从作者页返回刷视频重加载（#1975）、切后台丢作者作品列表（#1976）、iOS 抖音连播不生效与分享好友排队延迟（#1962）以及 Instagram 内置网页登录验证框跳登录页（#1983）。\n- **红果双端交互、桌面快捷方式、蓝牙耳机按键与 B 站/搜索/MyLive 双端对齐（Android & iOS）** 红果短剧拆出独立的「红果短剧自动连播下一集」开关（#2027），刷剧页新增「看完整 · 共 N 集」直达详情（#2031），竖屏控制栏上方显示当前时间与电量（#2034），修复暂停态点击屏幕中央三角无法恢复播放（#2030）。**桌面快捷方式**：Android 支持为各内置平台及插件一键添加手机桌面直达图标，iOS 支持长按图标直达最近 4 个平台并可复制 `mydouyin://` 深链配合快捷指令（#1998）。双端前台视频、直播与听书全部接入蓝牙耳机暂停/播放按键（#1999）；「设置 → 平台与账号」新增「搜索默认范围（全局 / 当前平台）」（#2026），从其他 Tab 切回搜索自动清空且从结果返回保持原位置（#1954），新增隐藏 B 站首页顶部推荐/继续观看与全平台搜索热搜开关（#1956）；B 站直播间显示主播名与房间号、可进 UP 主页、只分享地址并新增每秒刷新的「直播信息」（#1944）；MyLive 手机端双列展示并支持直接取消关注未开播主播（#1958）。\n- **Android TV 老电视全面兼容：Android 5.0 (API 21)、央视纯 Go 解密、Amlogic 硬解与编码信息（Android TV）** 老电视版（legacy）`minSdk` 与 Go/FFmpeg 原生库降至 **Android 5.0 (API 21)**，并为老酷开桌面提供真实 `.MainActivity` 启动入口（#2018）；在老 WebView（Chrome < 66，如斐讯 N1 等 64 位盒子）上为央视加密直播接入纯 Go `moejs` 探测 + `wazero` 兜底解密（感谢 @joshuawm，PR #2037）；修复海尔 Android 5.1 Amlogic 硬解正常出帧却被 `isSizeSupported` 误杀切软解（#2023）；TV 播放器加载与暂停时实时显示分辨率与音视频编码信息（#2025）；修复伴侣在线时网盘 MKV 空 200+Content-Range 报错及本机 T3 / 伴侣路由串线（#2003）；TV 端红果详情页进播改走竖屏预缓冲播放器（#1989）、影视死站不再困住遥控器焦点且搜索支持片名首字母（#1988）、抖音扫码等待延长至 75 秒（#1994）；Android 图片代理新增 AIA 补全证书链（感谢 @yinshaoqian，PR #1955）。同步内置 `kanju 0.1.3`（#1949、#1951）、PandaTV 搜索与 19+ / SOOP & Twitch 账号关注同步（#2005、#2014）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.27-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "size": 23492164,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.26",
           "date": "2026-12-31T15:16:14Z",
@@ -6806,14 +6822,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.23-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.23-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 启动稳定性、断点续传、平台排序与核心提速（Android & iOS）** 修复 Android 启动内核途中被系统强杀或清后台后永久停在「内核上次启动时崩溃了」且覆盖重装无法进入的问题（单次强杀自动重启、连续两次才拦截并兼容 0.4.22 旧标记自恢复，#1808）；Android & iOS 全播放器新增画面旋转与镜像（#1775）；抖音评论回复三端统一按 `reply_to_reply_id` 展示嵌套层级（#1806）；手机/电视红果短剧「追剧」先出列表再后台检查更新、秒开不等待（#1790）；手机「切换平台」支持长按拖动自由排序（#1791）；影视下载支持断点续传并可保存到手机公共目录（#1781）；小红书/Instagram/X/Reddit/知乎插件支持视频与单图直接保存到相册（#1776）。\n- **Android TV 遥控器交互统一与手势/刷新修复（Android & Android TV）** 统一 Android TV 短视频与长视频遥控器交互：左右键快进/快退（步长可设）、底部精简信息栏与操作面板、信息栏显示发布时间与 IP 属地、缓冲不再反复弹出已隐藏的信息栏（#736、#1792、#1796、#1797）；在当前频道再按 OK 即可刷新，抖音和聚合直播新增「刷新」按钮（#1795）。修复手机短视频从「弹/锁/横屏」或右侧按钮起滑无法切视频（#1783）；从直播间返回「关注直播」自动刷新列表（#1774）；App 推荐载入失败时显示明确报错与登录/重试入口（#1777）；移动端连接漏发中间证书的自建 Jellyfin/Emby 服务器自动补全证书链并信任用户 CA（#1772）。\n- **共享核心升级（Android & iOS）** 虎牙账号同步「我的关注」（#1793）；虎牙长播超 10 秒 GOP 缓存去重防卡顿（#1807）；B 站收藏夹支持播放「仅自己可见」视频（#1794）；macOS/iOS 播放含重复 AUD 的 HLS TS 直播不再画面跳动（#1779）；红果短剧片库、评论与核心能力对齐。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.23-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
           "size": 22933400,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.22",
-          "date": "2026-12-28T17:38:00Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.22-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.22-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音实况图播放与无水印保存、0.4.21 互动回归修复与搜索加速（Android & iOS）** 内核补传图文实况片段，Android 手机端新增「实况」角标并在翻到实况图时自动播一遍片段后回静图，抖音「分享和更多」新增无水印「保存视频 / 保存实况 / 保存图片」到相册（#1761）。修复 0.4.21 放弃「本机重新登录」清掉续期登录态导致点赞、评论与展开回复失效的问题（Android 与 iOS 同步修复），展开二级回复前等待页面签名就绪，并修复安卓扫码弹窗非按钮关闭残留登录中状态（#1762）。抖音搜索改为分阶段返回，首屏视频立即可看、账号与直播随后补全（#1690）；修复滑动跳过仍上报及每 15 秒重复上报观看记录（#1713）。\n- **播放稳定、插件全线路、B 站 1080P 恢复与片头片尾跳过（Android & iOS）** 懂片帝等插件在 Android TV 与移动端列出全部可用线路、不再因 `provider_id` 重复或为空被过滤，并修复 iOS「智能优选」与选线滚动定位（#1757）。播片中途卡缓冲 10 秒或断流自动重新解析并轮换插件线路（#1752）；B 站登录过期仅下发 480P 时自动兜底访客流恢复 1080P（#1766）；UC 网盘免登录直链修复 CDN 限速一直缓冲（#1625）；Android 软解掉帧降画质缩短至约 4 秒触发（#1546）；Android TV 与影视插件补齐跳过片头片尾时长设置与生效逻辑（#1745）；全平台本地登录凭据加密落盘存储（#1743）。\n- **车机界面缩放、底部发现手势、更新安装与各模式补齐（Android & iOS）** Android 新增「界面缩放」适配高分车机屏幕（#1758）；底栏「发现」再次点击自动刷新、长按快捷切换平台（#1755）；锁屏按钮回归播放画面（同步覆盖 iOS，#1736）；「弹幕位置」收入播放页更多面板（#1744）；红果短剧卡片补齐季数显示（手机 / TV / iOS，#1753）；B 站合集「下一集 / 上一集」与连播自动衔接合集后续视频（#1759），B 站与 YouTube 支持按列表自动连播下一个（#1742）；Android TikTok 博主主页支持本机完成人机验证不再强制要求桌面伴侣（#1748）；iOS 播放页内新增当前视频倍速调节（#1735）；Android 修复 Shield TV 覆盖更新退回桌面无进度页（#1739）及 MIUI 拦截静默安装时自动回退系统安装器（#1200）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.22-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "size": 22774374,
           "minOSVersion": "17.0"
         }
       ]
