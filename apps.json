@@ -448,16 +448,24 @@
       "bundleIdentifier": "dev.madebynuz.dev.feather",
       "category": "utilities",
       "developerName": "NuzFlameV2",
-      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta4/Quill.ipa",
+      "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta5/Quill.ipa",
       "iconURL": "https://raw.githubusercontent.com/NuzProjects/Quill/main/Quill/Resources/Assets.xcassets/AppIcon.appiconset/quill.png",
       "localizedDescription": "Quill 1.4.0-beta3 (Build 182). Fork of Feather that signs and installs apps on your iPhone or iPad with your own developer certificate: in-app updates, certificate expiry and revocation alerts, GitHub sources, Backup & Transfer, iCloud certificate sync.",
       "name": "Quill",
-      "size": 16096222,
+      "size": 16080867,
       "subtitle": "On-device signing with in-app updates",
       "tintColor": "#848EF9",
-      "version": "1.4.6-beta4",
-      "versionDate": "2026-12-30T19:49:38Z",
+      "version": "1.4.6-beta5",
+      "versionDate": "2027-01-02T00:28:38Z",
       "versions": [
+        {
+          "version": "1.4.6-beta5",
+          "date": "2027-01-02T00:28:38Z",
+          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta5/Quill.ipa",
+          "localizedDescription": "## Update 1.4.6 Beta 5\n\n**LiveContainer:**\n* The menu item is now **Run in LiveContainer**, with a short explainer of what it does and what won't work\n* Quill checks first and shows **Get LiveContainer** if it isn't installed\n* Extra apps wait in a queue, and each one starts when you come back to Quill\n\n**Developer Tools, fixed:**\n* **Location** and **Network & Temperature** now stay on until you stop them or close Quill\n* **Screenshots** work on iOS 17 and later\n* **Live Console** no longer freezes on a busy device, and filters keep their matches\n* **Packet Capture**, **Crash Reports**, **App Files**, **Sysdiagnose** and **Launch App** bugs fixed\n\n**Developer Tools, changed:**\n* Shorter names in four groups. Launching a test runner is now part of Launch App\n\nThis beta hasn't been tested on a device.",
+          "size": 16080867,
+          "buildVersion": "201"
+        },
         {
           "version": "1.4.6-beta4",
           "date": "2026-12-30T19:49:38Z",
@@ -488,14 +496,6 @@
           "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.6-beta1/Quill.ipa",
           "localizedDescription": "## Update 1.4.6 Beta 1\n\n**New:**\n* **Developer Tools** (`Settings → Advanced → Developer Tools`): on-device tools over the paired loopback tunnel, including:\n  * Launch XCUITest Runner (discovers `testmanagerd` over RSD and launches with `XCTestConfigurationFilePath`, unbuffered I/O, and disabled memory limit)\n  * Launch apps with custom arguments and environment variables (saved per bundle ID)\n  * Live Console (`os_trace_relay`) with PID, level, and text filtering plus log export\n  * Process & Energy Monitor with `SIGTERM` / `SIGKILL` controls and 2-second energy sampling\n  * Crash Reports & Sysdiagnose capture, Packet Capture (`.pcap` export via `pcapd`), Location Simulation, Network & Thermal Condition Inducer, Diagnostics & Screenshots, Developer Mode reveal/enable, and a Container File Browser (browse, export, rename, delete)\n* **Selective extension provisioning on free Apple IDs**: keep specific extensions (such as widgets) when you have spare App IDs available; Quill shows your weekly App ID budget, lists registered App IDs, and provisions/embeds each kept extension's own profile\n* **Custom Plist & Entitlements editor** and **Mach-O Inspector** under `Signing → Advanced → Modify`\n* **Per-app signing presets**: save, auto-load, and delete full signing configurations per bundle ID\n\n**Changed:**\n* Bundle identifier rewriting now includes `.xctest` bundles alongside `.app` and `.appex`\n* Signing automatically strips `*.dSYM` and `*.bcsymbolmap` debug artifacts (including inside `PlugIns/`) by default, with a toggle under `Properties → Removal`\n* Zsign now updates `application-identifier` for nested bundles that carry their own `embedded.mobileprovision`\n\nThis beta hasn't been tested on a device.",
           "size": 16027822,
-          "buildVersion": "201"
-        },
-        {
-          "version": "1.4.5",
-          "date": "2026-12-28T16:10:06Z",
-          "downloadURL": "https://github.com/NuzProjects/Quill/releases/download/v1.4.5/Quill.ipa",
-          "localizedDescription": "## Update 1.4.5\n\n**New:**\n* Pair without a computer (iOS 27 and later): Quill makes the pairing file on your iPhone, from My iPhone, Settings → Installation Method or Built-in JIT\n* Setup (the first row under Settings → Installation) shows what's done and what's left: your certificate, pairing, VPN and notifications\n* The Library warns when an installed app (or Quill) stops opening within 3 days, with a button to re-sign and install it\n* Pair Again reminder: changing your passcode breaks Quill's pairing, and Quill now notices and offers to fix it\n\n**Changed:**\n* Set Up WireGuard is one centered screen with three short steps\n* My iPhone is tidier, says right away when the VPN is off, and loads by itself once it connects\n* Swipe to delete on My iPhone works like the Library's\n* Cleaner New Certificate and Apple ID screens\n\n**Removed:**\n* Weekly Summary, the Sunday notification\n\n**Fixed:**\n* Apple ID sign-in said your account information was wrong even when it was right (-20970)\n* Apple ID sign-in no longer spins forever on a slow helper server, and retries if Apple refuses a setup\n* The X on My iPhone → Set Up WireGuard now closes the screen\n* An idevice install that failed because the VPN was off no longer makes every later one fail until Quill is reopened",
-          "size": 16585312,
           "buildVersion": "201"
         }
       ]
@@ -540,16 +540,24 @@
       "bundleIdentifier": "org.animeko.animeko",
       "category": "entertainment",
       "developerName": "open-ani",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "localizedDescription": "Animeko: one-stop danmaku anime platform with Bangumi sync, BT sources and offline cache.",
       "minOSVersion": "14.0",
       "name": "Animeko",
       "subtitle": "One-stop danmaku anime platform",
       "tintColor": "#0050A0",
-      "version": "6.5.1",
-      "versionDate": "2026-12-30T00:22:07Z",
+      "version": "6.5.2",
+      "versionDate": "2027-01-02T01:19:24Z",
       "versions": [
+        {
+          "version": "6.5.2",
+          "date": "2027-01-02T01:19:24Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.2/ani-6.5.2.ipa\n\n[cf-android]: https://d.myani.org/v6.5.2/ani-6.5.2-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.2/ani-6.5.2-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-macos-aarch64.dmg\n\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2.ios\n\n[ghproxy-android]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-universal.apk\n\n[ghproxy-android-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-arm64-v8a.apk\n\n[ghproxy-android-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-armeabi-v7a.apk\n\n[ghproxy-android-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-x86_64.apk\n\n[github-android-tv]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-universal.apk\n\n[github-android-tv-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-arm64-v8a.apk\n\n[github-android-tv-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-armeabi-v7a.apk\n\n[github-android-tv-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-x86_64.apk\n\n[cf-android-tv]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-universal.apk\n\n[cf-android-tv-arm64-v8a]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-arm64-v8a.apk\n\n[cf-android-tv-armeabi-v7a]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-armeabi-v7a.apk\n\n[cf-android-tv-x86_64]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-x86_64.apk\n\n[ghproxy-android-tv]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%",
+          "size": 49912613,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.5.1",
           "date": "2026-12-30T00:22:07Z",
@@ -575,7 +583,7 @@
           "version": "6.4.1"
         }
       ],
-      "size": 49913460
+      "size": 49912613
     },
     {
       "bundleIdentifier": "app.anich",
@@ -4158,12 +4166,20 @@
       "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
       "minOSVersion": "15.0",
       "name": "Shirox",
-      "size": 28583255,
+      "size": 28838458,
       "subtitle": "Personal anime and manga library manager for iOS",
       "tintColor": "#1C1C1E",
-      "version": "2026-12-29",
-      "versionDate": "2026-12-29T16:29:13Z",
+      "version": "2027-01-02",
+      "versionDate": "2027-01-02T01:06:32Z",
       "versions": [
+        {
+          "version": "2027-01-02",
+          "date": "2027-01-02T01:06:32Z",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "localizedDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings > Player.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "size": 28838458,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2026-12-29",
           "date": "2026-12-29T16:29:13Z",
@@ -4195,14 +4211,6 @@
           "minOSVersion": "15.0",
           "size": 27327422,
           "version": "2026-11-21"
-        },
-        {
-          "date": "2026-10-08T13:11:34Z",
-          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "localizedDescription": "Discord: your status now goes out while something plays, not only once you pause, and it has a progress bar that follows seeks and playback speed. Titles played from Simkl show their season (\"Season 2 · Episode 5\"), and manga shows the same TV icon as anime. The status keeps working after the app was away for a while, and two token refreshes at once no longer sign you out of Discord without a word.\n\nSubtitles: every cue on screen is shown at once, so a long sign no longer hides the dialogue under it. Bottom Padding goes up to 400 pt, so subtitles can sit on the picture when you watch in portrait. The units on the Subtitles settings page are translated.\n\nSimkl: episodes of a title opened from Simkl can be downloaded and have their progress reset from their menu, like AniList episodes.\n\nShirox speaks Thai, in Settings › General › Change Language. The Started On and Finished On labels read as dates in every language, and the already downloaded and already queued toasts are translated.\n\nApp icons: Manga, a new home screen icon in Settings › General › App Icon.\n\nAlso: the player's subtitle settings and episode pickers take your accent color, holding the tab bar opens its menu on every tab when the bar minimizes on scroll, and a few spots that could crash on bad input from a server now handle it.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
-          "minOSVersion": "15.0",
-          "size": 27327422,
-          "version": "1.0.6"
         }
       ]
     },
@@ -5469,7 +5477,7 @@
       "bundleIdentifier": "opensource.pikapika",
       "category": "entertainment",
       "developerName": "ComicSparks",
-      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.33/pikapika-v1.8.33-ios_nosign-flutter_3.38.4.ipa",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "localizedDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and transferring downloads between devices.",
       "minOSVersion": "13.0",
@@ -5480,12 +5488,20 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
       ],
-      "size": 22241531,
+      "size": 32928676,
       "subtitle": "Ad-free Bika manga client for iOS and other platforms",
       "tintColor": "#F080A0",
-      "version": "1.8.32",
-      "versionDate": "2026-12-19T12:08:32Z",
+      "version": "1.8.33",
+      "versionDate": "2027-01-01T22:01:41Z",
       "versions": [
+        {
+          "version": "1.8.33",
+          "date": "2027-01-01T22:01:41Z",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.33/pikapika-v1.8.33-ios_nosign-flutter_3.38.4.ipa",
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その",
+          "size": 32928676,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.8.32",
           "date": "2026-12-19T12:08:32Z",
